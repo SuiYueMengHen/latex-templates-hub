@@ -224,7 +224,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/gaoxian-classical-mechanics",
       "upstream_commit": "",
       "build_time_s": 2.4,
-      "vote_issue_number": null
+      "vote_issue_number": 1
     },
     {
       "id": "books/elegantbook",
@@ -388,7 +388,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/elegantbook",
       "upstream_commit": "8b90c11e4a5ffd9d1e07174011303c133093d09c",
       "build_time_s": 29.4,
-      "vote_issue_number": null
+      "vote_issue_number": 2
     },
     {
       "id": "books/kaobook",
@@ -539,7 +539,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/kaobook",
       "upstream_commit": "22225a174f1b667a50c0a80afb48c498e8126dc1",
       "build_time_s": 2.9,
-      "vote_issue_number": null
+      "vote_issue_number": 3
     },
     {
       "id": "books/latex-mimosis",
@@ -684,7 +684,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/latex-mimosis",
       "upstream_commit": "54e43088a06a1808c7914540a7b7cd9f38fad326",
       "build_time_s": 21.2,
-      "vote_issue_number": null
+      "vote_issue_number": 4
     },
     {
       "id": "thesis/thuthesis",
@@ -852,7 +852,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/thuthesis",
       "upstream_commit": "fd3be474b1e66be85bcf286ea4be524b26c7e512",
       "build_time_s": 10.9,
-      "vote_issue_number": null
+      "vote_issue_number": 5
     },
     {
       "id": "thesis/ustcthesis",
@@ -1019,7 +1019,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/ustcthesis",
       "upstream_commit": "6e442dca24e755aee15d6daa13c10d2ff5067276",
       "build_time_s": 7.9,
-      "vote_issue_number": null
+      "vote_issue_number": 6
     },
     {
       "id": "papers/arxiv-style",
@@ -1136,7 +1136,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/arxiv-style",
       "upstream_commit": "920514696f6e7270cab0558fd97c44515c63b4c4",
       "build_time_s": 1.9,
-      "vote_issue_number": null
+      "vote_issue_number": 7
     },
     {
       "id": "papers/elegantpaper",
@@ -1263,7 +1263,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/elegantpaper",
       "upstream_commit": "40275032d6e3073e658038de30a98e1b4785f052",
       "build_time_s": 5.6,
-      "vote_issue_number": null
+      "vote_issue_number": 8
     },
     {
       "id": "slides/moloch",
@@ -1413,7 +1413,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/moloch",
       "upstream_commit": "3927fdd5458f179394d42bf157ef0c31baafcd97",
       "build_time_s": 21.6,
-      "vote_issue_number": null
+      "vote_issue_number": 9
     },
     {
       "id": "slides/sjtubeamer",
@@ -1557,7 +1557,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/sjtubeamer",
       "upstream_commit": "525aa1dfd8eed1955e55c2897ed0c84aaab8f7a4",
       "build_time_s": 48.2,
-      "vote_issue_number": null
+      "vote_issue_number": 10
     },
     {
       "id": "slides/thu-beamer-theme",
@@ -1701,7 +1701,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/thu-beamer-theme",
       "upstream_commit": "061f088d1c7e4b2d2f1f581f3745945ecbb63f25",
       "build_time_s": 8.3,
-      "vote_issue_number": null
+      "vote_issue_number": 11
     },
     {
       "id": "notes/elegantnote",
@@ -1846,7 +1846,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/notes/elegantnote",
       "upstream_commit": "e45cde75e4d265f72042097cd10be03a961440c3",
       "build_time_s": 3.7,
-      "vote_issue_number": null
+      "vote_issue_number": 12
     },
     {
       "id": "resumes/awesome-cv",
@@ -1964,7 +1964,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/resumes/awesome-cv",
       "upstream_commit": "dfe863541ccc6ea624c48338a7ce550494530b31",
       "build_time_s": 0.3,
-      "vote_issue_number": null
+      "vote_issue_number": 13
     },
     {
       "id": "resumes/billryan-resume",
@@ -2081,7 +2081,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/resumes/billryan-resume",
       "upstream_commit": "eadc3955cf006254dc8f2419e971fbe3f5bab413",
       "build_time_s": 1.2,
-      "vote_issue_number": null
+      "vote_issue_number": 14
     },
     {
       "id": "resumes/sb2nov-resume",
@@ -2209,7 +2209,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/resumes/sb2nov-resume",
       "upstream_commit": "7b70fe14876f97180034787f2a7f661597416a17",
       "build_time_s": 0.7,
-      "vote_issue_number": null
+      "vote_issue_number": 15
     },
     {
       "id": "posters/gemini-poster",
@@ -2342,7 +2342,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/posters/gemini-poster",
       "upstream_commit": "8a8d4d40765d60ff2f2a9b98c7d9211b8ac8b46b",
       "build_time_s": 7.7,
-      "vote_issue_number": null
+      "vote_issue_number": 16
     },
     {
       "id": "homework-exams/latex-homework",
@@ -2475,7 +2475,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/homework-exams/latex-homework",
       "upstream_commit": "e13596d5ae99c932d003208ec869245583108350",
       "build_time_s": 0.8,
-      "vote_issue_number": null
+      "vote_issue_number": 17
     },
     {
       "id": "homework-exams/exam-zh",
@@ -2597,7 +2597,7 @@
       "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/homework-exams/exam-zh",
       "upstream_commit": "afffaeac068a2ba2b3bb39cc8c3878840f701ea0",
       "build_time_s": 3.3,
-      "vote_issue_number": null
+      "vote_issue_number": 18
     }
   ]
 }
