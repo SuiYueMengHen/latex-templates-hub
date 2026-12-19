@@ -160,5 +160,221 @@
     "time_s": 3.3,
     "pdf": "example-single.pdf",
     "tail": ""
+  },
+  "books/cntextbook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 13,
+    "size_kb": 187.3,
+    "time_s": 2.5,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/sjtuthesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 47,
+    "size_kb": 607.1,
+    "time_s": 9.9,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/zjuthesis": {
+    "status": "FAIL",
+    "rc": 0,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 7.0,
+    "pdf": "zjuthesis.pdf",
+    "tail": "Changed files or newly in use/created:\n  out/zjuthesis.xdv\nCategory 'changed_source_rules':\n  xelatex\nCategory 'no_dest':\n  xdvipdfmx\n\n------------\nRun number 1 of rule 'xdvipdfmx'\n------------\n------------\nRunning 'xdvipdfmx -q -E -o \"out/zjuthesis.pdf\"  \"out/zjuthesis.xdv\"'\n------------\nLatexmk: All targets (out/zjuthesis.xdv out/zjuthesis.pdf) are up-to-date\n\n\nLatexmk: Missing bbl file 'out/zjuthesis.bbl' in following:\n No file zjuthesis.bbl.\nLatexmk: Missing input file 'zjuthesis.toc' (or dependence on it) from following:\n  No file zjuthesis.toc."
+  },
+  "thesis/fduthesis": {
+    "status": "FAIL",
+    "rc": -1,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 150.0,
+    "pdf": "test/main.pdf",
+    "tail": "TIMEOUT"
+  },
+  "thesis/njuthesis": {
+    "status": "FAIL",
+    "rc": 11,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 0.1,
+    "pdf": "template/main.pdf",
+    "tail": "Rc files read:\n  NONE\nLatexmk: This is Latexmk, John Collins, 27 Dec. 2024. Version 4.86a.\n\n\n------------\nLatexmk: Could not find file 'main.tex'.\n-- Use the -f option to force complete processing."
+  },
+  "thesis/cambridge-phd-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 39,
+    "size_kb": 507.3,
+    "time_s": 3.2,
+    "pdf": "thesis.pdf",
+    "tail": ""
+  },
+  "thesis/whu-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 31,
+    "size_kb": 256.8,
+    "time_s": 4.9,
+    "pdf": "demo.pdf",
+    "tail": ""
+  },
+  "thesis/scientific-thesis": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 2.4,
+    "pdf": "main-basic-listings-english.pdf",
+    "tail": " file produced!SyncTeX written on main-basic-listings-english.synctex.\n\nTranscript written on main-basic-listings-english.log.\nLatexmk: Getting log file 'main-basic-listings-english.log'\nLatexmk: Examining 'main-basic-listings-english.fls'\nLatexmk: Examining 'main-basic-listings-english.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  pdflatex: Command for 'pdflatex' gave return code 1\n      Refer to 'main-basic-listings-english.log' and/or above output for details\n\n\nLatexmk: Missing input file 'zebra.sty' (or dependence on it) from following:\n  ! LaTeX Error: File `zebra.sty' not found.\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "papers/arxiv-template-pro": {
+    "status": "PDF_WITH_WARN",
+    "rc": 12,
+    "pages": 12,
+    "size_kb": 637.5,
+    "time_s": 1.1,
+    "pdf": "paper.pdf",
+    "tail": "  LaTeX Warning: File `pngs/image3.png' not found on input line 9.\nLatexmk: Missing input file 'pngs/image4.png' (or dependence on it) from following:\n  LaTeX Warning: File `pngs/image4.png' not found on input line 10.\nLatexmk: Missing bbl file 'paper.bbl' in following:\n No file paper.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Reference `fig:teaser' on page 4 undefined on input line 13\n  Reference `fig:method_overview' on page 5 undefined on input line 21\n  Reference `fig:data_pipeline' on page 5 undefined on input line 20\n  Citation `sample_reference' on page 5 undefined on input line 28\n  Reference `sec:evaluation' on page 6 undefined on input line 20\n  Reference `sec:evaluation' on page 6 undefined on input line 20\n  Reference `fig:application_example' on page 7 undefined on input line 16\n And 2 more --- see log file 'paper.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "papers/scientific-article": {
+    "status": "FAIL",
+    "rc": 11,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 0.1,
+    "pdf": "template/main.pdf",
+    "tail": "Rc files read:\n  NONE\nLatexmk: This is Latexmk, John Collins, 27 Dec. 2024. Version 4.86a.\n\n\n------------\nLatexmk: Could not find file 'main.tex'.\n-- Use the -f option to force complete processing."
+  },
+  "slides/simpleplus-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 11,
+    "size_kb": 108.1,
+    "time_s": 2.2,
+    "pdf": "sample.pdf",
+    "tail": ""
+  },
+  "slides/simpledarkblue-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 11,
+    "size_kb": 123.9,
+    "time_s": 2.3,
+    "pdf": "sample.pdf",
+    "tail": ""
+  },
+  "slides/arguelles-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 7,
+    "size_kb": 1143.9,
+    "time_s": 18.8,
+    "pdf": "demo-arguelles.pdf",
+    "tail": ""
+  },
+  "slides/execushares-beamer": {
+    "status": "PDF_WITH_WARN",
+    "rc": 12,
+    "pages": 11,
+    "size_kb": 20.4,
+    "time_s": 0.8,
+    "pdf": "sample.pdf",
+    "tail": "      Refer to 'sample.log' and/or above output for details\n\n\nLatexmk: Missing input file 'sample.nav' (or dependence on it) from following:\n  No file sample.nav.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no A (\"41) in font nullfont!\n  Missing character: There is no N (\"4E) in font nullfont!\n  Missing character: There is no e (\"65) in font nullfont!\n  Missing character: There is no w (\"77) in font nullfont!\n  Missing character: There is no B (\"42) in font nullfont!\n  Missing character: There is no e (\"65) in font nullfont!\n  Missing character: There is no a (\"61) in font nullfont!\n And 3382 more --- see log file 'sample.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "slides/awesome-beamer": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 0.7,
+    "pdf": "demo.pdf",
+    "tail": "   avail lists: 2:19,3:2,4:1,5:2\n!  ==> Fatal error occurred, no output PDF file produced!\nTranscript written on demo.log.\nLatexmk: Getting log file 'demo.log'\nLatexmk: Examining 'demo.fls'\nLatexmk: Examining 'demo.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  lualatex: Command for 'lualatex' gave return code 1\n      Refer to 'demo.log' and/or above output for details\n\n\nLatexmk: Missing input file 'smile.sty' (or dependence on it) from following:\n  ! LaTeX Error: File `smile.sty' not found.\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "slides/ustcbeamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 17,
+    "size_kb": 156.6,
+    "time_s": 2.1,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "slides/scu-beamer": {
+    "status": "PDF_WITH_WARN",
+    "rc": 12,
+    "pages": 45,
+    "size_kb": 2922.6,
+    "time_s": 22.0,
+    "pdf": "main.pdf",
+    "tail": "  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Reference `fig:ZhangmenBtdzt' on page 24 undefined on input line 18\n  Reference `fig:ZhangmenWsdzt' on page 24 undefined on input line 18"
+  },
+  "slides/thubeamer-yang": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 16,
+    "size_kb": 214.1,
+    "time_s": 5.0,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "resumes/deedy-resume": {
+    "status": "PDF_WITH_WARN",
+    "rc": 11,
+    "pages": 1,
+    "size_kb": 66.0,
+    "time_s": 0.1,
+    "pdf": "OpenFonts/deedy_resume-openfont.pdf",
+    "tail": "Rc files read:\n  NONE\nLatexmk: This is Latexmk, John Collins, 27 Dec. 2024. Version 4.86a.\n\n\n------------\nLatexmk: Could not find file 'deedy_resume-openfont.tex'.\n-- Use the -f option to force complete processing."
+  },
+  "resumes/twenty-seconds-cv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 65.5,
+    "time_s": 1.0,
+    "pdf": "Twenty-Seconds_cv.pdf",
+    "tail": ""
+  },
+  "resumes/simple-resume-cv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 88.5,
+    "time_s": 1.0,
+    "pdf": "CV.pdf",
+    "tail": ""
+  },
+  "posters/a0-poster-template": {
+    "status": "PDF_WITH_WARN",
+    "rc": 12,
+    "pages": 1,
+    "size_kb": 459.6,
+    "time_s": 2.3,
+    "pdf": "poster.pdf",
+    "tail": "\nLatexmk: Missing input file 'poster.nav' (or dependence on it) from following:\n  No file poster.nav.\nLatexmk: Missing bbl file 'poster.bbl' in following:\n No file poster.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no R (U+0052) in font nullfont!\n  Missing character: There is no F (U+0046) in font nullfont!\n  Missing character: There is no I (U+0049) in font nullfont!\n  Missing character: There is no D (U+0044) in font nullfont!\n  Missing character: There is no B (U+0042) in font nullfont!\n  Missing character: There is no a (U+0061) in font nullfont!\n  Missing character: There is no n (U+006E) in font nullfont!\n And 4305 more --- see log file 'poster.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "posters/china3dv-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 435.5,
+    "time_s": 2.6,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "homework-exams/gaokaotex": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 109.1,
+    "time_s": 1.4,
+    "pdf": "exam-a4.pdf",
+    "tail": ""
   }
 }

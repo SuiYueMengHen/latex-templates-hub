@@ -3,139 +3,185 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Awesome LaTeX Templates Hub · 精选开源 LaTeX 模板库</title>
-  <meta name="description" content="Curated open-source LaTeX templates across 8 categories with verified builds, module screenshots, dual human/AI READMEs, and live community voting." />
+  <title>TeX Index — Curated Open-Source LaTeX Templates</title>
+  <meta name="description" content="An editorial open-source gallery of 39 verified LaTeX templates and Beamer themes with module previews, dual human/AI READMEs, full upstream attribution, and live community voting." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand" href="#browse" id="brandHome">
-        <span class="brand-mark">TeX</span>
-        <span class="brand-text">
-          <strong>LaTeX Templates Hub</strong>
-          <small id="brandSub">精选开源模板库</small>
-        </span>
-      </a>
+  <div class="app-shell">
+    <!-- Persistent Editorial Left Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation and filters">
+      <div class="sidebar-head">
+        <a href="#gallery" class="brand" id="brandHome">
+          <span class="brand-glyph" aria-hidden="true">L<span class="glyph-a">A</span>T<span class="glyph-e">E</span>X</span>
+          <span class="brand-meta">
+            <strong id="brandName">TeX Index</strong>
+            <small id="brandSub">开源模板档案库</small>
+          </span>
+        </a>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close menu"></button>
+      </div>
 
-      <nav class="nav-tabs" aria-label="View Switcher">
-        <button class="nav-tab active" data-view="browse" id="tabBrowse">模板库</button>
-        <button class="nav-tab" data-view="leaderboard" id="tabLeaderboard">🔥 投票榜</button>
+      <nav class="side-nav" aria-label="Views">
+        <button class="side-nav-item active" data-view="gallery" id="navGallery">
+          <span class="nav-icon" data-icon="grid"></span>
+          <span id="navGalleryLabel">模板画廊</span>
+        </button>
+        <button class="side-nav-item" data-view="leaderboard" id="navLeaderboard">
+          <span class="nav-icon" data-icon="award"></span>
+          <span id="navLeaderboardLabel">投票榜单</span>
+        </button>
+        <button class="side-nav-item" data-view="sources" id="navSources">
+          <span class="nav-icon" data-icon="shield"></span>
+          <span id="navSourcesLabel">来源与协议</span>
+        </button>
       </nav>
 
-      <div class="topbar-actions">
-        <button class="icon-btn" id="langToggle" title="Switch language">EN</button>
-        <button class="icon-btn" id="themeToggle" title="Toggle theme">🌙</button>
-        <a class="gh-link" id="repoLink" href="https://github.com/SuiYueMengHen/latex-templates-hub" target="_blank" rel="noopener">
-          GitHub ↗
+      <div class="side-section">
+        <div class="side-section-label" id="catSectionLabel">分类索引</div>
+        <div class="cat-list" id="categoryList"></div>
+      </div>
+
+      <div class="side-section">
+        <div class="side-section-label" id="filterSectionLabel">筛选条件</div>
+        <div class="side-filters">
+          <label class="filter-field">
+            <span id="engineLabel">编译引擎</span>
+            <select id="engineFilter"></select>
+          </label>
+          <label class="filter-field">
+            <span id="langFieldLabel">模板语言</span>
+            <select id="langFilter"></select>
+          </label>
+          <label class="filter-field">
+            <span id="licenseLabel">开源协议</span>
+            <select id="licenseFilter"></select>
+          </label>
+          <button class="reset-btn" id="resetFiltersBtn"></button>
+        </div>
+      </div>
+
+      <div class="sidebar-foot">
+        <a id="repoSideLink" href="https://github.com/SuiYueMengHen/latex-templates-hub" target="_blank" rel="noopener" class="side-ext-link">
+          <span class="nav-icon" data-icon="github"></span>
+          <span>SuiYueMengHen / latex-templates-hub</span>
+          <span class="nav-icon tiny" data-icon="external"></span>
         </a>
       </div>
+    </aside>
+
+    <div class="sidebar-backdrop hidden" id="sidebarBackdrop"></div>
+
+    <!-- Main Workspace -->
+    <div class="main-col">
+      <!-- Slim Utility Topbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-only" id="menuBtn" aria-label="Open menu"></button>
+          <label class="search-box">
+            <span class="search-ico" data-icon="search"></span>
+            <input id="searchInput" type="search" autocomplete="off" />
+            <kbd class="search-kbd">/</kbd>
+          </label>
+        </div>
+
+        <div class="topbar-right">
+          <div class="sync-pill" id="syncPill" title="GitHub Issues live reaction sync">
+            <span class="sync-dot" id="syncDot"></span>
+            <span id="syncText">--</span>
+            <button class="sync-refresh" id="refreshVotesBtn" aria-label="Refresh votes"></button>
+          </div>
+          <div class="segmented" role="group" aria-label="Display mode">
+            <button class="seg-btn active" id="modeCards" aria-label="Card view"></button>
+            <button class="seg-btn" id="modeList" aria-label="List view"></button>
+          </div>
+          <button class="lang-btn" id="langToggle" aria-label="Toggle language">EN</button>
+          <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme"></button>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- View 1: Gallery -->
+        <section id="galleryView">
+          <div class="editorial-hero">
+            <div class="hero-main">
+              <div class="eyebrow" id="heroEyebrow"></div>
+              <h1 id="heroTitle"></h1>
+              <p id="heroDesc"></p>
+            </div>
+            <div class="kpi-strip" id="kpiStrip"></div>
+          </div>
+
+          <div class="list-toolbar">
+            <div class="result-meta" id="resultCount"></div>
+            <div class="toolbar-right">
+              <label class="inline-sort">
+                <span id="sortLabel">排序</span>
+                <select id="sortSelect"></select>
+              </label>
+            </div>
+          </div>
+
+          <div class="specimen-grid" id="templateGrid"></div>
+          <div class="specimen-table-wrap hidden" id="templateTableWrap"></div>
+          <div class="empty-state hidden" id="emptyState"></div>
+        </section>
+
+        <!-- View 2: Leaderboard -->
+        <section id="leaderboardView" class="hidden">
+          <div class="section-header">
+            <div class="eyebrow" id="lbEyebrow"></div>
+            <h1 id="lbTitle"></h1>
+            <p id="lbDesc"></p>
+          </div>
+          <div class="lb-layout">
+            <div class="panel">
+              <div class="panel-title" id="lbPanelTitle"></div>
+              <div class="lb-rows" id="leaderboardList"></div>
+            </div>
+            <div class="panel">
+              <div class="panel-title" id="catPanelTitle"></div>
+              <div class="cat-breakdown" id="categoryBreakdown"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- View 3: Sources & Licenses -->
+        <section id="sourcesView" class="hidden">
+          <div class="section-header">
+            <div class="eyebrow" id="srcEyebrow"></div>
+            <h1 id="srcTitle"></h1>
+            <p id="srcDesc"></p>
+          </div>
+          <div class="panel table-panel">
+            <div class="sources-table-wrap" id="sourcesTableWrap"></div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div id="footerLeft"></div>
+          <div class="footer-links">
+            <a id="footReadme" href="https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/README.md" target="_blank" rel="noopener">README</a>
+            <a id="footLicenses" href="https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/THIRD_PARTY_LICENSES.md" target="_blank" rel="noopener">Third-Party Licenses</a>
+            <a id="footIssues" href="https://github.com/SuiYueMengHen/latex-templates-hub/issues?q=is%3Aissue+label%3Atemplate-vote" target="_blank" rel="noopener">Vote Issues</a>
+          </div>
+        </footer>
+      </main>
     </div>
-  </header>
+  </div>
 
-  <main class="container">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="hero-badge" id="heroBadge">MIT · 8 大分类 · 真实编译预览</span>
-        <h1 id="heroTitle">发现、预览并投票选出最实用的 LaTeX 模板</h1>
-        <p id="heroDesc">收录全网高星开源模板与原创教材模板，每套均附 <strong>人类/AI 编译指南</strong> 与 <strong>多模块真实截图</strong>。投票数据实时同步自 GitHub Issues Reactions（👍）。</p>
-      </div>
-      <div class="hero-stats" id="heroStats"></div>
-    </section>
-
-    <!-- Browse View -->
-    <section id="browseView">
-      <div class="toolbar">
-        <div class="search-wrap">
-          <span class="search-icon">⌕</span>
-          <input id="searchInput" type="search" placeholder="搜索模板名称、标签、作者、引擎..." autocomplete="off" />
-        </div>
-        <div class="filter-controls">
-          <select id="engineFilter" aria-label="Engine filter">
-            <option value="all">全部引擎</option>
-            <option value="XeLaTeX">XeLaTeX</option>
-            <option value="pdfLaTeX">pdfLaTeX</option>
-            <option value="LuaLaTeX">LuaLaTeX</option>
-          </select>
-          <select id="langFilter" aria-label="Language filter">
-            <option value="all">全部语言</option>
-            <option value="zh">中文</option>
-            <option value="bilingual">中英双语</option>
-            <option value="en">英文</option>
-          </select>
-          <select id="licenseFilter" aria-label="License filter">
-            <option value="all">全部协议</option>
-            <option value="MIT">MIT</option>
-            <option value="LPPL-1.3c">LPPL-1.3c</option>
-            <option value="Apache-2.0">Apache-2.0</option>
-            <option value="CC-BY-SA-4.0">CC-BY-SA-4.0</option>
-          </select>
-          <select id="sortSelect" aria-label="Sort by">
-            <option value="votes">按点赞票数</option>
-            <option value="stars">按 GitHub 星标</option>
-            <option value="pages">按示例页数</option>
-            <option value="name">按名称</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="cat-pills" id="categoryPills"></div>
-
-      <div class="status-bar">
-        <span id="resultCount">—</span>
-        <div class="vote-sync">
-          <span class="dot" id="syncDot"></span>
-          <span id="syncText">正在同步 GitHub 投票数据…</span>
-          <button class="text-btn" id="refreshVotesBtn">刷新票数</button>
-        </div>
-      </div>
-
-      <div class="grid" id="templateGrid"></div>
-      <div class="empty-state hidden" id="emptyState"></div>
-    </section>
-
-    <!-- Leaderboard View -->
-    <section id="leaderboardView" class="hidden">
-      <div class="lb-grid">
-        <div class="panel">
-          <div class="panel-head">
-            <h2 id="lbTitle">🔥 模板人气点赞排行榜</h2>
-            <p id="lbSubtitle">票数来自 GitHub Issues 的真实 👍 Reaction 计数，点击任意模板的「投票」按钮即可前往参与。</p>
-          </div>
-          <div id="leaderboardList" class="lb-list"></div>
-        </div>
-        <div class="panel">
-          <div class="panel-head">
-            <h2 id="catStatsTitle">📊 分类分布与统计</h2>
-            <p id="catStatsSub">按当前仓库收录模板与累计票数汇总</p>
-          </div>
-          <div id="categoryBreakdown" class="cat-bars"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Detail Modal -->
+  <!-- Specimen Lightbox Modal -->
   <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal">
-      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <button class="modal-close" id="modalClose" aria-label="Close modal"></button>
       <div class="modal-body" id="modalContent"></div>
     </div>
   </div>
 
-  <div class="toast hidden" id="toast"></div>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span id="footerText">MIT License · 第三方模板保留各自原始开源协议（LPPL / MIT / Apache-2.0 / CC-BY-SA-4.0）</span>
-      <div class="footer-links">
-        <a href="https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/README.md" target="_blank" rel="noopener">README</a>
-        <a href="https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/THIRD_PARTY_LICENSES.md" target="_blank" rel="noopener">Licenses</a>
-        <a href="https://github.com/SuiYueMengHen/latex-templates-hub/issues?q=is%3Aissue+label%3Atemplate-vote" target="_blank" rel="noopener">Vote Issues</a>
-      </div>
-    </div>
-  </footer>
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 
   <script type="module" src="./app.js"></script>
 </body>

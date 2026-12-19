@@ -1,0 +1,2 @@
+# Optional project settings for latexindent (see .pre-commit-config.yaml).
+defaultIndent: "  "

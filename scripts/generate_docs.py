@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Generate catalog/templates.json, dual READMEs per template, root bilingual README.md,
-and THIRD_PARTY_LICENSES.md from verified local build & preview manifests.
+"""Generate catalog/templates.json, zero-emoji dual READMEs per template,
+bilingual root README.md, and THIRD_PARTY_LICENSES.md for all 39 templates.
 """
 import json
 import os
+import re
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO_OWNER = "SuiYueMengHen"
@@ -11,959 +12,1526 @@ REPO_NAME = "latex-templates-hub"
 REPO_URL = f"https://github.com/{REPO_OWNER}/{REPO_NAME}"
 PAGES_URL = f"https://{REPO_OWNER.lower()}.github.io/{REPO_NAME}/"
 
+# Zero emojis in categories — icon field stores an SVG icon key used by GitHub Pages
 CATEGORIES = [
-    {"id": "books", "name_zh": "书籍与教材", "name_en": "Books & Textbooks", "icon": "📘"},
-    {"id": "thesis", "name_zh": "学位论文", "name_en": "Theses & Dissertations", "icon": "🎓"},
-    {"id": "papers", "name_zh": "学术论文与预印本", "name_en": "Papers & Preprints", "icon": "📄"},
-    {"id": "slides", "name_zh": "演示文稿", "name_en": "Beamer Slides", "icon": "🎞️"},
-    {"id": "notes", "name_zh": "笔记与讲义", "name_en": "Notes & Handouts", "icon": "📝"},
-    {"id": "resumes", "name_zh": "简历", "name_en": "Resumes & CVs", "icon": "👤"},
-    {"id": "posters", "name_zh": "学术海报", "name_en": "Academic Posters", "icon": "🖼️"},
-    {"id": "homework-exams", "name_zh": "作业与试卷", "name_en": "Homework & Exams", "icon": "📐"},
+    {"id": "slides", "icon": "presentation", "name_zh": "演示文稿 (Beamer)", "name_en": "Beamer Slides"},
+    {"id": "thesis", "icon": "graduation", "name_zh": "学位论文", "name_en": "Theses & Dissertations"},
+    {"id": "books", "icon": "book", "name_zh": "书籍与教材", "name_en": "Books & Textbooks"},
+    {"id": "papers", "icon": "file-text", "name_zh": "学术论文与预印本", "name_en": "Papers & Preprints"},
+    {"id": "resumes", "icon": "user", "name_zh": "简历与 CV", "name_en": "Resumes & CVs"},
+    {"id": "posters", "icon": "layout", "name_zh": "学术海报", "name_en": "Academic Posters"},
+    {"id": "notes", "icon": "edit", "name_zh": "笔记与讲义", "name_en": "Notes & Handouts"},
+    {"id": "homework-exams", "icon": "check-square", "name_zh": "作业与试卷", "name_en": "Homework & Exams"},
 ]
 
-# Curated rich metadata for all 18 templates
+# Full 39-template metadata. Every non-original entry includes exact upstream_url.
 TEMPLATES = [
+    # --- BOOKS (5) ---
     {
         "id": "books/gaoxian-classical-mechanics",
-        "category": "books",
-        "slug": "gaoxian-classical-mechanics",
+        "category": "books", "slug": "gaoxian-classical-mechanics",
         "name_zh": "经典力学（高显）风格教材模板",
         "name_en": "Gaoxian Classical Mechanics Textbook",
-        "tagline_zh": "严格还原科学出版社《经典力学》版面风格的物理/理工教材模板",
-        "tagline_en": "Science Press style Chinese physics textbook class based on ctexbook",
-        "description_zh": "基于 ctexbook 原创制作的中文科技教材模板（gaoxian-cm.cls），复刻科学出版社《经典力学》的版面几何、字体体系、页眉页码、章节层次、浅灰徽章跨页例题框、框选核心公式、按页带圈脚注与章末习题排版。",
-        "description_en": "An original Chinese STEM textbook class (gaoxian-cm.cls) built on ctexbook, recreating the layout geometry, typography, headers, gray-badge breakable example boxes, boxed key equations, circled footnotes, and chapter-end exercises of Science Press textbooks.",
-        "lang": "zh",
-        "engine": "XeLaTeX",
-        "license": "MIT",
-        "origin": "original",
-        "author": "SuiYueMengHen (Original Local Template)",
-        "upstream_url": REPO_URL,
-        "stars": 0,
-        "entry": "main.tex",
-        "cls_file": "gaoxian-cm.cls",
-        "work_dir": ".",
-        "compile_cmd": "latexmk",
-        "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "tagline_zh": "复刻科学出版社《经典力学》版面风格的物理教材模板",
+        "tagline_en": "Science Press style Chinese physics textbook class on ctexbook",
+        "description_zh": "基于 ctexbook 原创制作的中文科技教材模板（gaoxian-cm.cls），还原科学出版社《经典力学》的版面几何、字体体系、页眉页码、章节层次、浅灰徽章跨页例题框、框选核心公式、按页带圈脚注与章末习题排版。",
+        "description_en": "An original Chinese STEM textbook class (gaoxian-cm.cls) built on ctexbook, recreating the layout geometry, typography, headers, breakable example boxes, boxed key equations, circled footnotes, and chapter exercises of Science Press textbooks.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "MIT", "origin": "original",
+        "author": "SuiYueMengHen", "upstream_url": REPO_URL, "stars": 0,
+        "entry": "main.tex", "cls_file": "gaoxian-cm.cls", "work_dir": ".",
+        "compile_cmd": "latexmk", "manual_cmd": "xelatex main.tex && xelatex main.tex",
         "compile_status": "verified",
         "tags": ["教材", "物理", "科学出版社", "中文", "ctexbook", "原创"],
         "highlights_zh": [
             "严格复刻科学出版社科技教材版心、页眉页脚与章节标题层次",
-            "内置 `example` 浅灰徽章跨页例题框、`exercises` 章末习题环境与 `\\keyeq` 框选核心公式",
-            "符合 GB/T 3102 物理量符号规范：提供 `\\dd`、`\\ee`、`\\ii`、`\\vv`、`\\dv`、`\\pdv`、`\\fdv`",
-            "支持 `fontset=auto/mac/fandol` 自动回退，macOS 使用 Songti SC / Heiti SC，其他系统回退 Fandol",
-            "支持 `period=dot/circle` 切换中文句号为科技书实心圆点 `.` 或空心句号 `。`",
+            "内置 example 浅灰徽章跨页例题框、exercises 章末习题与 \\keyeq 框选核心公式",
+            "符合 GB/T 3102 物理量符号规范：\\dd、\\ee、\\ii、\\vv、\\dv、\\pdv、\\fdv",
+            "支持 fontset=auto/mac/fandol 自动字体回退",
+            "支持 period=dot/circle 切换实心圆点句号或空心句号",
         ],
         "highlights_en": [
-            "Faithfully reproduces Science Press textbook margins, headers, footers, and heading hierarchy",
-            "Includes breakable `example` boxes, `exercises` lists, and boxed core equations (`\\keyeq`, `keyalign`)",
-            "GB/T 3102 compliant physics macros: `\\dd`, `\\ee`, `\\ii`, `\\vv`, `\\dv`, `\\pdv`, `\\fdv`",
-            "Automatic font fallback via `fontset=auto/mac/fandol` (macOS Songti/Heiti SC or Fandol)",
-            "Toggle Chinese period style between dot `.` and circle `。` via `period=dot/circle`",
+            "Reproduces Science Press textbook margins, headers, footers, and heading hierarchy",
+            "Breakable example boxes, exercises lists, and boxed equations (\\keyeq, keyalign)",
+            "GB/T 3102 physics macros: \\dd, \\ee, \\ii, \\vv, \\dv, \\pdv, \\fdv",
+            "Automatic font fallback via fontset=auto/mac/fandol",
+            "Switch period style between dot and circle via period=dot/circle",
         ],
         "options_table": [
-            ("`fontset`", "`auto` / `mac` / `fandol`", "`auto`", "自动选择 macOS 原生宋黑体或 TeX Live Fandol 字体"),
-            ("`period`", "`dot` / `circle`", "`dot`", "科技书实心圆点句号或标准空心句号"),
-            ("`openany` / `openright`", "—", "`openany`", "章可起于奇/偶页，或仅起于奇数页"),
-            ("`colorlinks`", "`false` / `true`", "`false`", "纯黑印刷风（保留超链接）或彩色超链接"),
+            ("fontset", "auto / mac / fandol", "auto", "macOS 宋黑体或 Fandol 字体"),
+            ("period", "dot / circle", "dot", "科技书实心圆点或标准空心句号"),
+            ("openany / openright", "-", "openany", "章起始页奇偶规则"),
+            ("colorlinks", "false / true", "false", "纯黑印刷风或彩色超链接"),
         ],
         "ai_tips_zh": [
-            "必须使用 **XeLaTeX** 编译，切勿切换到 pdfLaTeX。",
-            "保留 `gaoxian-cm.cls` 中的物理宏，正文中微分算子用 `\\dd`、自然底数用 `\\ee`、虚数单位用 `\\ii`、矢量用 `\\vv{F}`。",
-            "扉页、版权页、前言、绪论、附录分别使用 `\\maketitlepage`、`bookinfopage`、`preface`、`\\introchapter`、`\\startappendix`。",
-            "三线表表头统一用 `\\gxth{列名}`，表身建议开启 `\\gxtablefont`（10pt 宋体）。",
-            "在 Linux / CI 环境若无 macOS 字体，请传 `\\documentclass[fontset=fandol]{gaoxian-cm}`。",
+            "必须使用 XeLaTeX 编译，切勿切换到 pdfLaTeX。",
+            "保留 gaoxian-cm.cls 物理宏：微分用 \\dd、自然底数用 \\ee、虚数单位用 \\ii、矢量用 \\vv{F}。",
+            "非 macOS 环境请传入 \\documentclass[fontset=fandol]{gaoxian-cm}。",
+            "三线表表头统一用 \\gxth{列名}，表身启用 \\gxtablefont。",
         ],
         "troubleshooting_zh": [
-            "**字体报错**：非 macOS 系统改为 `\\documentclass[fontset=fandol]{gaoxian-cm}`。",
-            "**目录或公式编号未更新**：运行两遍 `xelatex main.tex` 或直接使用 `latexmk`。",
+            "非 macOS 字体缺失：指定 fontset=fandol。",
+            "目录或公式编号未更新：连续运行两遍 xelatex 或使用 latexmk。",
+        ],
+    },
+    {
+        "id": "books/cntextbook",
+        "category": "books", "slug": "cntextbook",
+        "name_zh": "cntextbook 中文理工教材模板",
+        "name_en": "cntextbook",
+        "tagline_zh": "基于 ctexbook 的现代中文教材模板，支持 B5/A4 与 TikZ 封面",
+        "tagline_en": "Modern Chinese textbook template with B5/A4 sizing and TikZ cover",
+        "description_zh": "轻量级中文高校教材/讲义模板（cntextbook.cls），支持 B5/A4 版心切换、TikZ 矢量封面、按章编号的定理与证明环境、以及清晰简洁的参考文献列表。",
+        "description_en": "A clean XeLaTeX template for Chinese textbooks built on ctexbook, offering B5/A4 paper options, TikZ vector cover, chapter-based theorem numbering, and concise bibliography layout.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "SuiYueMengHen", "upstream_url": "https://github.com/SuiYueMengHen/cntextbook", "stars": 1,
+        "entry": "main.tex", "cls_file": "cntextbook.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex main.tex", "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["教材", "中文", "TikZ封面", "B5", "A4", "MIT"],
+        "highlights_zh": [
+            "MIT 协议，代码极其精简（约 224 KB），适合直接二开定制课程讲义",
+            "内置 TikZ 几何矢量封面，无需外部图片素材",
+            "支持定理、定义、例题与证明按章自动编号",
+            "支持 B5（教材印刷）与 A4（打印分发）版面切换",
+        ],
+        "highlights_en": [
+            "MIT licensed and ultra-compact (~224 KB), easy to customize for course texts",
+            "Built-in TikZ geometric vector cover requiring no raster images",
+            "Chapter-based numbering for theorems, definitions, examples, and proofs",
+            "Supports both B5 textbook and A4 handout paper formats",
+        ],
+        "options_table": [
+            ("paper", "b5 / a4", "b5", "纸张规格"),
+            ("fontset", "auto / mac / fandol", "auto", "中文字体方案"),
+        ],
+        "ai_tips_zh": [
+            "必须使用 XeLaTeX 编译。",
+            "章节正文保持简洁结构，数学定理优先复用类文件已定义的环境。",
+        ],
+        "troubleshooting_zh": [
+            "封面几何元素偏移：运行两遍 xelatex 以确保 TikZ remember picture 定位完成。",
         ],
     },
     {
         "id": "books/elegantbook",
-        "category": "books",
-        "slug": "elegantbook",
+        "category": "books", "slug": "elegantbook",
         "name_zh": "ElegantBook 优雅书籍模板",
         "name_en": "ElegantBook",
         "tagline_zh": "中文社区极具代表性的中英双语书籍与讲义模板",
-        "tagline_en": "A refined bilingual LaTeX book template for textbooks and notes",
-        "description_zh": "由 ElegantLaTeX 团队维护的经典书籍模板，内置多套配色主题（green/cyan/blue/gray/black）、fancy/simple 两种定理框模式、代码高亮、封面定制及中英文双模式切换。",
-        "description_en": "One of the most popular Chinese/English book templates maintained by ElegantLaTeX, featuring 5 built-in color themes, fancy/simple theorem boxes, cover customization, and seamless CN/EN mode switching.",
-        "lang": "bilingual",
-        "engine": "XeLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "ElegantLaTeX",
-        "upstream_url": "https://github.com/ElegantLaTeX/ElegantBook",
-        "stars": 2665,
-        "entry": "elegantbook-cn.tex",
-        "cls_file": "elegantbook.cls",
-        "work_dir": ".",
+        "tagline_en": "Refined bilingual LaTeX book template with 5 color themes",
+        "description_zh": "由 ElegantLaTeX 团队维护的经典书籍模板，内置五套配色主题（green/cyan/blue/gray/black）、fancy/simple 两种定理框模式、封面定制与中英文双模式。",
+        "description_en": "One of the most widely adopted Chinese/English book templates from ElegantLaTeX, featuring 5 color themes, fancy/simple theorem boxes, cover customization, and CN/EN switching.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "ElegantLaTeX", "upstream_url": "https://github.com/ElegantLaTeX/ElegantBook", "stars": 2665,
+        "entry": "elegantbook-cn.tex", "cls_file": "elegantbook.cls", "work_dir": ".",
         "compile_cmd": "latexmk -xelatex elegantbook-cn.tex",
-        "manual_cmd": "xelatex elegantbook-cn.tex && biber elegantbook-cn && xelatex elegantbook-cn.tex && xelatex elegantbook-cn.tex",
+        "manual_cmd": "xelatex elegantbook-cn.tex && biber elegantbook-cn && xelatex elegantbook-cn.tex",
         "compile_status": "verified",
         "tags": ["书籍", "教材", "双语", "多主题", "定理框", "LPPL"],
         "highlights_zh": [
-            "提供 `green` / `cyan` / `blue` / `gray` / `black` 五套精致主题配色",
-            "内置 `theorem`、`definition`、`lemma`、`corollary`、`example`、`exercise`、`remark` 等完整数学环境",
-            "同时附带 `elegantbook-cn.tex`（中文）与 `elegantbook-en.tex`（英文）两套开箱即用示例",
-            "支持 `pad` / `normal` 纸张尺寸选项与 `biblatex` 参考文献管理",
+            "提供 green / cyan / blue / gray / black 五套配色主题",
+            "基于 tcolorbox 的 theorem / definition / lemma / example 等完整数学环境",
+            "附带 elegantbook-cn.tex 与 elegantbook-en.tex 双版本示例",
+            "支持 pad / normal 设备尺寸与 biblatex 文献管理",
         ],
         "highlights_en": [
-            "Five curated color themes: `green`, `cyan`, `blue`, `gray`, and `black`",
-            "Rich theorem/definition/example/exercise environments powered by `tcolorbox`",
-            "Ships with both `elegantbook-cn.tex` (Chinese) and `elegantbook-en.tex` (English)",
-            "Supports `pad`/`normal` device sizing and `biblatex` citations",
+            "Five built-in color themes: green, cyan, blue, gray, and black",
+            "tcolorbox-powered theorem, definition, lemma, and example environments",
+            "Ships with both Chinese and English starter files",
+            "Supports pad/normal sizing and biblatex bibliographies",
         ],
         "options_table": [
-            ("`lang`", "`cn` / `en`", "`en`", "切换中英文引导词与标点规范"),
-            ("`color`", "`green`/`cyan`/`blue`/`gray`/`black`", "`green`", "全局主色调主题"),
-            ("`mode`", "`fancy` / `simple`", "`fancy`", "彩框定理模式或简洁排版模式"),
-            ("`device`", "`normal` / `pad`", "`normal`", "普通印刷纸张或平板阅读比例"),
-            ("`chinesefont`", "`ctexfont` / `founder` / `nofont`", "`ctexfont`", "中文字体方案"),
+            ("lang", "cn / en", "en", "语言与标点引导词"),
+            ("color", "green/cyan/blue/gray/black", "green", "主题配色"),
+            ("mode", "fancy / simple", "fancy", "彩框或简洁定理样式"),
+            ("device", "normal / pad", "normal", "纸张或平板比例"),
         ],
         "ai_tips_zh": [
-            "中文版入口为 `elegantbook-cn.tex`，务必使用 **XeLaTeX** 编译，英文版 `elegantbook-en.tex` 亦可用 pdfLaTeX。",
-            "定理类环境默认采用 `\\begin{theorem}{标题}{标签}` 语法（注意标签参数不是 `\\label{}`）。",
-            "引用参考文献需配合 `biber`（如无参考文献变更可直接用 `latexmk -xelatex`）。",
-            "本模板使用 LPPL-1.3c 协议，若大幅修改 `elegantbook.cls` 后再分发请按协议重命名。",
+            "中文版使用 XeLaTeX 编译 elegantbook-cn.tex。",
+            "定理环境语法为 \\begin{theorem}{标题}{标签}，标签作为第二参数传入。",
+            "遵守 LPPL-1.3c，若修改 elegantbook.cls 后再分发需重命名。",
         ],
         "troubleshooting_zh": [
-            "**中文字体缺失**：尝试设置 `chinesefont=ctexfont` 或检查系统字体。",
-            "**引用显示 `[?]`**：确认已运行 `biber elegantbook-cn` 后再次运行 XeLaTeX。",
+            "引用显示问号：执行 biber elegantbook-cn 后再编译。",
         ],
     },
     {
         "id": "books/kaobook",
-        "category": "books",
-        "slug": "kaobook",
+        "category": "books", "slug": "kaobook",
         "name_zh": "kaobook 旁注风格学术书籍模板",
         "name_en": "kaobook",
-        "tagline_zh": "融合 Tufte 风格旁注栏与现代排版美学的多功能学术书/讲义模板",
-        "tagline_en": "A modern Tufte-inspired LaTeX book & report class with rich margin notes",
-        "description_zh": "基于 KOMA-Script 打造的高级英文书籍与报告模板，主打宽边栏旁注（marginnote）、旁注图表（marginfigure/margintable）、侧边引用（sidecite）、章节目录与精美的 Part 扉页。",
-        "description_en": "An advanced KOMA-Script based class ideal for textbooks, theses, and lecture notes, featuring wide margins for side notes, margin figures/tables, side citations, glossary, and alphabetical index.",
-        "lang": "en",
-        "engine": "pdfLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "Federico Marotta",
-        "upstream_url": "https://github.com/fmarotta/kaobook",
-        "stars": 1132,
-        "entry": "examples/documentation/main.tex",
-        "cls_file": "kaobook.cls",
-        "work_dir": "examples/documentation",
+        "tagline_zh": "融合 Tufte 风格宽边栏旁注的学术书与讲义模板",
+        "tagline_en": "Modern Tufte-inspired book and lecture-notes class with margin notes",
+        "description_zh": "基于 KOMA-Script 的高级英文书籍模板，主打宽边栏旁注（sidenote/marginnote）、旁注图表、侧边引用（sidecite）、章节迷你目录、术语表与索引。",
+        "description_en": "An advanced KOMA-Script class for textbooks and theses featuring wide margins for sidenotes, margin figures/tables, side citations, mini-TOCs, glossary, and index.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Federico Marotta", "upstream_url": "https://github.com/fmarotta/kaobook", "stars": 1132,
+        "entry": "examples/documentation/main.tex", "cls_file": "kaobook.cls", "work_dir": "examples/documentation",
         "compile_cmd": "TEXINPUTS=\"$(pwd)/../..//:\" latexmk -pdf main.tex",
         "manual_cmd": "export TEXINPUTS=\"$(pwd)/../..//:\" && pdflatex main.tex && biber main && makeindex main && pdflatex main.tex",
         "compile_status": "verified",
         "tags": ["书籍", "Tufte", "旁注", "英文", "讲义", "LPPL"],
         "highlights_zh": [
-            "极具辨识度的 **Tufte 风格宽边栏**：正文旁直接放批注、小图、小表与参考文献",
-            "同时附带 `minimal_book`、`minimal_report`、`machine_learning_project`、`documentation` 多个示例",
-            "内置 `kaotheorems` 定理环境、`kaobiblio` 侧边引用、`glossary` 术语表与索引支持",
-            "章节开头支持自动迷你目录（Mini-TOC），阅读长篇技术书非常友好",
+            "Tufte 风格宽边栏：正文旁直接放置注释、图表与引用",
+            "附带 minimal_book、minimal_report、machine_learning_project 等多套示例",
+            "内置 kaotheorems、kaobiblio、glossary 与字母索引模块",
+            "支持章节开篇迷你目录（Mini-TOC）",
         ],
         "highlights_en": [
-            "Signature **Tufte-style wide margin** for sidenotes, margin figures/tables, and side citations",
-            "Ships with multiple examples: `minimal_book`, `minimal_report`, `machine_learning_project`, and full docs",
-            "Built-in `kaotheorems`, `kaobiblio`, glossary, and alphabetical index modules",
-            "Automatic chapter-level mini table of contents for long-form technical books",
+            "Signature Tufte-style wide margin for sidenotes, figures, and citations",
+            "Multiple examples: minimal_book, minimal_report, ML project, full docs",
+            "Integrated theorem, bibliography, glossary, and index packages",
+            "Chapter-level mini table of contents",
         ],
         "options_table": [
-            ("`open`", "`any` / `right` / `left`", "`right`", "章节起始页奇偶规则"),
-            ("`secnumdepth`", "整数", "`1`", "章节编号深度"),
-            ("`bibliography`", "`biber`", "`biber`", "默认使用 biblatex + biber"),
+            ("open", "any / right / left", "right", "章节起始页奇偶规则"),
+            ("secnumdepth", "整数", "1", "编号深度"),
         ],
         "ai_tips_zh": [
-            "**关键路径提示**：编译 `examples/*/` 下的示例时必须将仓库根目录加入 `TEXINPUTS`（如 `TEXINPUTS=\"../../:\"`），否则会报 `kaobook.cls not found`！且使用 `&&` 连接多条命令时务必 `export TEXINPUTS=...`。",
-            "新建个人项目时，建议直接把 `kao.sty`、`kaobook.cls`、`kao*.sty` 复制到你的项目根目录。",
-            "旁注使用 `\\sidenote{...}` 或 `\\marginnote{...}`，侧边图片使用 `\\begin{marginfigure}`。",
+            "编译 examples/ 下示例时必须 export TEXINPUTS=\"$(pwd)/../..//:\"，否则找不到 kaobook.cls。",
+            "新建项目推荐把 kaobook.cls 与 kao*.sty 复制到项目根目录。",
         ],
         "troubleshooting_zh": [
-            "**报 `kaobook.cls not found`**：在示例目录执行 `export TEXINPUTS=\"$(pwd)/../..//:\"` 后再运行 `latexmk -pdf main.tex`。",
-            "**交叉引用或参考文献未生成**：按顺序跑 `pdflatex -> biber -> makeindex -> pdflatex`。",
+            "报错 kaobook.cls not found：设置 TEXINPUTS 包含仓库根目录后再执行 latexmk。",
         ],
     },
     {
         "id": "books/latex-mimosis",
-        "category": "books",
-        "slug": "latex-mimosis",
-        "name_zh": "latex-mimosis 极简现代专著/论文模板",
+        "category": "books", "slug": "latex-mimosis",
+        "name_zh": "latex-mimosis 极简现代专著模板",
         "name_en": "latex-mimosis",
-        "tagline_zh": "受排版圣经启发、极简优雅的 LuaLaTeX 专著与学位论文模板",
-        "tagline_en": "A minimal, modern LuaLaTeX package for books and theses",
-        "description_zh": "受 Robert Bringhurst《The Elements of Typographic Style》启发打造的轻量现代模板，默认使用 LuaLaTeX + biblatex，留白舒适、线条克制，特别适合英文专著、技术报告与博士论文。",
-        "description_en": "Inspired by Robert Bringhurst's typography principles, latex-mimosis provides generous whitespace, restrained styling, and clean LuaLaTeX + biblatex defaults for monographs, technical reports, and theses.",
-        "lang": "en",
-        "engine": "LuaLaTeX",
-        "license": "MIT",
-        "origin": "github",
-        "author": "Bastian Rieck",
-        "upstream_url": "https://github.com/Pseudomanifold/latex-mimosis",
-        "stars": 1244,
-        "entry": "Thesis.tex",
-        "cls_file": "mimosis.cls",
-        "work_dir": ".",
+        "tagline_zh": "受排版圣经启发、极简优雅的 LuaLaTeX 专著与博士论文模板",
+        "tagline_en": "Minimal, modern LuaLaTeX package for books and dissertations",
+        "description_zh": "受 Robert Bringhurst《The Elements of Typographic Style》启发，留白舒适、线条克制，默认 LuaLaTeX + biblatex，适合英文专著、报告与博士论文。",
+        "description_en": "Inspired by Bringhurst's typographic style principles, providing restrained styling, generous whitespace, and a clean LuaLaTeX + Biber workflow.",
+        "lang": "en", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "Bastian Rieck", "upstream_url": "https://github.com/Pseudomanifold/latex-mimosis", "stars": 1244,
+        "entry": "Thesis.tex", "cls_file": "mimosis.cls", "work_dir": ".",
         "compile_cmd": "latexmk -lualatex Thesis.tex",
-        "manual_cmd": "lualatex Thesis.tex && biber Thesis && lualatex Thesis.tex && lualatex Thesis.tex",
+        "manual_cmd": "lualatex Thesis.tex && biber Thesis && lualatex Thesis.tex",
         "compile_status": "verified",
         "tags": ["专著", "博士论文", "极简", "英文", "LuaLaTeX", "MIT"],
         "highlights_zh": [
-            "MIT 协议，代码结构极度精简，非常容易二次魔改与 AI 协同维护",
-            "默认配置优雅的留白比例、首行与段落节奏及微排版（`microtype`）",
-            "自带多套名校风格标题页模板（如 ETH Zurich、Heidelberg 示例）",
-            "原生配合 LuaLaTeX + Biber，字体替换与数学排版现代化",
+            "MIT 协议，代码极简清晰，便于二次修改",
+            "舒适留白与微排版（microtype）默认配置",
+            "内置多套名校标题页示例（ETH Zurich、Heidelberg）",
+            "原生 LuaLaTeX + Biber 现代化工具链",
         ],
         "highlights_en": [
             "MIT licensed with an ultra-clean, hackable codebase",
-            "Tuned margins, vertical rhythm, and `microtype` defaults for long-form reading",
-            "Includes multiple title page examples (including ETH Zurich and Heidelberg layouts)",
-            "Modern LuaLaTeX + Biber workflow with straightforward OpenType font customization",
+            "Tuned margins, vertical rhythm, and microtype defaults",
+            "Includes title page templates (ETH Zurich, Heidelberg)",
+            "Modern LuaLaTeX + Biber workflow",
         ],
         "options_table": [
-            ("`fontspec`", "系统字体", "默认", "在 `Thesis.tex` 中可取消注释自定义主/无衬线/等宽字体"),
-            ("`biblatex`", "`biber`", "默认", "在 `Thesis.bib` 维护文献，运行 `biber Thesis`"),
+            ("fontspec", "OpenType 字体", "默认", "在 Thesis.tex 中按需取消注释切换字体"),
+            ("biblatex", "biber", "默认", "维护 Thesis.bib 并运行 biber"),
         ],
         "ai_tips_zh": [
-            "推荐使用 **LuaLaTeX** 编译（`latexmk -lualatex Thesis.tex`）。",
-            "正文模块化放置在 `Sources/` 目录下（如 `Abstract.tex`、`Introduction.tex`、`Title.tex`）。",
-            "新增章节时在 `Thesis.tex` 中通过 `\\include{Sources/...}` 或 `\\input{...}` 引入。",
+            "使用 LuaLaTeX 编译 Thesis.tex。",
+            "正文章节拆分在 Sources/ 目录，按需 \\include 引入。",
         ],
         "troubleshooting_zh": [
-            "**字体警告**：若取消注释示例字体，请确认本机已安装对应 OpenType 字体。",
-            "**文献报错**：确认安装了 `biber` 并与当前 `biblatex` 版本匹配。",
+            "字体警告：确认本机已安装取消注释的 OpenType 字体。",
+        ],
+    },
+
+    # --- THESIS (7) ---
+    {
+        "id": "thesis/thuthesis",
+        "category": "thesis", "slug": "thuthesis",
+        "name_zh": "ThuThesis 清华大学学位论文模板",
+        "name_en": "ThuThesis (Tsinghua)",
+        "tagline_zh": "国内维护最成熟的本/硕/博学位论文 LaTeX 标杆模板",
+        "tagline_en": "Flagship LaTeX thesis template for Tsinghua University",
+        "description_zh": "清华大学 TUNA 协会维护的学位论文模板，涵盖中英封面、答辩委员会页、授权书、摘要、图表清单、符号说明、GB/T 7714 参考文献与附录。",
+        "description_en": "Maintained by TUNA, supporting bachelor, master, doctoral, and postdoc theses with full formatting compliance and GB/T 7714 citations.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Tsinghua TUNA", "upstream_url": "https://github.com/tuna/thuthesis", "stars": 5515,
+        "entry": "thuthesis-example.tex", "cls_file": "thuthesis.cls (由 thuthesis.ins 生成)", "work_dir": ".",
+        "compile_cmd": "xetex thuthesis.ins && latexmk -xelatex thuthesis-example.tex",
+        "manual_cmd": "xetex thuthesis.ins && xelatex thuthesis-example.tex && bibtex thuthesis-example && xelatex thuthesis-example.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "清华", "硕博", "GB/T 7714", "LPPL"],
+        "highlights_zh": [
+            "覆盖本科、学术/专业硕士、博士及博士后报告",
+            "内置盲审模式、双面/单面打印与 BibTeX/BibLaTeX 切换",
+            "规范的中英文封面、校徽矢量图、答辩决议页与符号表",
+            "适合作为其他高校改造学位论文模板的工程参考",
+        ],
+        "highlights_en": [
+            "Supports bachelor, master, doctor, and postdoc report formats",
+            "Includes anonymous review mode and BibTeX/BibLaTeX switching",
+            "Complete frontmatter: covers, logos, committee page, notation",
+            "Reference architecture for Chinese university thesis classes",
+        ],
+        "options_table": [
+            ("degree", "bachelor/master/doctor/postdoc", "master", "学位类型"),
+            ("degree-type", "academic / professional", "academic", "学术或专业学位"),
+            ("language", "chinese / english", "chinese", "论文主语言"),
+        ],
+        "ai_tips_zh": [
+            "首次编译须先执行 xetex thuthesis.ins 生成 thuthesis.cls。",
+            "论文元数据统一在 thusetup.tex 修改，正文位于 data/ 目录。",
+        ],
+        "troubleshooting_zh": [
+            "找不到 thuthesis.cls：执行 xetex thuthesis.ins。",
         ],
     },
     {
-        "id": "thesis/thuthesis",
-        "category": "thesis",
-        "slug": "thuthesis",
-        "name_zh": "ThuThesis 清华大学学位论文模板",
-        "name_en": "ThuThesis (Tsinghua University)",
-        "tagline_zh": "国内最成熟、维护最活跃的高校学位论文 LaTeX 标杆模板",
-        "tagline_en": "The flagship LaTeX thesis template for Tsinghua University",
-        "description_zh": "由清华大学 TUNA 协会维护的本/硕/博学位论文模板，涵盖中英文封面、答辩委员会页、授权书、摘要、图表清单、符号说明、GB/T 7714 参考文献与附录等全套高校规范。",
-        "description_en": "Maintained by TUNA, ThuThesis supports Tsinghua bachelor, master, and doctoral theses with bilingual covers, committee pages, declarations, notation tables, GB/T 7714 references, and complete compliance.",
-        "lang": "bilingual",
-        "engine": "XeLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "Tsinghua TUNA Association",
-        "upstream_url": "https://github.com/tuna/thuthesis",
-        "stars": 5515,
-        "entry": "thuthesis-example.tex",
-        "cls_file": "thuthesis.cls (由 thuthesis.ins 生成)",
-        "work_dir": ".",
-        "compile_cmd": "xetex thuthesis.ins && latexmk -xelatex thuthesis-example.tex",
-        "manual_cmd": "xetex thuthesis.ins && xelatex thuthesis-example.tex && bibtex thuthesis-example && xelatex thuthesis-example.tex && xelatex thuthesis-example.tex",
+        "id": "thesis/sjtuthesis",
+        "category": "thesis", "slug": "sjtuthesis",
+        "name_zh": "SJTUThesis 上海交通大学学位论文模板",
+        "name_en": "SJTUThesis (SJTU)",
+        "tagline_zh": "Apache-2.0 协议、开箱即用的上海交大本硕博论文模板",
+        "tagline_en": "Apache-2.0 licensed SJTU bachelor, master, and doctoral thesis class",
+        "description_zh": "由 SJTUG 维护的高星学位论文模板（近 4000 星），结构清晰、支持本硕博及开题报告，配置集中于 setup.tex，编译稳定流畅。",
+        "description_en": "Maintained by SJTUG with nearly 4,000 stars, supporting bachelor, master, and doctoral dissertations with centralized setup.tex configuration.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "Apache-2.0", "origin": "github",
+        "author": "SJTUG", "upstream_url": "https://github.com/sjtug/SJTUThesis", "stars": 3928,
+        "entry": "main.tex", "cls_file": "sjtuthesis (TeX Live 内置或源码)", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex main.tex",
+        "manual_cmd": "xelatex main.tex && biber main && xelatex main.tex",
         "compile_status": "verified",
-        "tags": ["学位论文", "清华", "本科", "硕博", "GB/T 7714", "LPPL"],
+        "tags": ["学位论文", "交大", "硕博", "Apache-2.0", "高星"],
         "highlights_zh": [
-            "完整支持本科、学术/专业硕士、学术/专业博士及博士后研究报告",
-            "一键切换盲审模式、双面/单面打印及 BibTeX / BibLaTeX 参考文献",
-            "内置规范的中英文封面、校徽矢量图、答辩决议页、符号表与成果清单",
-            "可作为其他国内高校改造自己学位论文模板的工程参考典范",
+            "Apache-2.0 协议，清晰易扩展",
+            "仓库极轻量（约 292 KB），直接调用 TeX Live 内置 sjtuthesis 宏包",
+            "完整的封面、原创性声明、中英摘要、公式与个人简历页",
+            "配置统一在 setup.tex，适合 AI 批量填写元数据",
         ],
         "highlights_en": [
-            "Supports bachelor, master, doctoral, and postdoc report formats",
-            "Built-in anonymous review mode, one/two-sided printing, and BibTeX/BibLaTeX options",
-            "Complete frontmatter: covers, vector logos, committee page, notation, and achievements",
-            "Widely referenced architecture for Chinese university thesis templates",
+            "Apache-2.0 licensed and easy to adapt",
+            "Ultra-lightweight repository (~292 KB) using standard sjtuthesis package",
+            "Full covers, declaration, bilingual abstracts, math, and author CV",
+            "Centralized setup.tex configuration",
         ],
         "options_table": [
-            ("`degree`", "`bachelor`/`master`/`doctor`/`postdoc`", "`master`", "学位类型"),
-            ("`degree-type`", "`academic` / `professional`", "`academic`", "学术学位或专业学位"),
-            ("`language`", "`chinese` / `english`", "`chinese`", "论文主语言"),
-            ("`secret`", "布尔值", "`false`", "密级标注开关"),
+            ("type", "bachelor/master/doctor", "master", "学位类型"),
+            ("lang", "zh / en", "zh", "论文语言"),
         ],
         "ai_tips_zh": [
-            "**首次编译前必做**：本仓库为源码版，须先执行 `xetex thuthesis.ins` 生成 `thuthesis.cls`，再编译 `thuthesis-example.tex`。",
-            "个人信息与论文元数据统一在 `thusetup.tex` 中修改，正文章节放在 `data/` 目录中。",
-            "修改参考文献条目在 `ref/refs.bib` 中进行，默认使用 GB/T 7714 样式。",
+            "使用 XeLaTeX 编译 main.tex。",
+            "元数据在 setup.tex 中维护，请勿修改宏包核心命令。",
         ],
         "troubleshooting_zh": [
-            "**提示找不到 `thuthesis.cls`**：运行 `xetex thuthesis.ins`（或 `make cls`）。",
-            "**双面打印产生空白页**：属于高校印刷偶数页对齐规范，如需预览去掉空白页可查阅 `openany` 配置。",
+            "提示缺少 sjtuthesis.cls：执行 tlmgr install sjtuthesis。",
+        ],
+    },
+    {
+        "id": "thesis/zjuthesis",
+        "category": "thesis", "slug": "zjuthesis",
+        "name_zh": "zjuthesis 浙江大学学位论文模板",
+        "name_en": "zjuthesis (Zhejiang Univ.)",
+        "tagline_zh": "MIT 协议、覆盖全学部与本科/硕博的浙大学位论文模板",
+        "tagline_en": "MIT-licensed Zhejiang University thesis template for all degrees",
+        "description_zh": "由 TheNetAdmin 维护的高星浙大毕业论文模板，支持本科设计、硕士、博士以及文献综述与开题考核表，MIT 协议方便二次定制。",
+        "description_en": "Popular MIT-licensed thesis template for Zhejiang University supporting undergraduate, master, and doctoral degrees plus proposal review forms.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "TheNetAdmin", "upstream_url": "https://github.com/TheNetAdmin/zjuthesis", "stars": 3869,
+        "entry": "zjuthesis.tex", "cls_file": "zjuthesis.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex zjuthesis.tex",
+        "manual_cmd": "xelatex -output-directory=out zjuthesis.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "浙大", "本科", "硕博", "MIT", "高星"],
+        "highlights_zh": [
+            "MIT 协议，3800+ 星，持续适配浙大各学院格式细节",
+            "包含承诺书、致谢、作者简历及文献综述/开题考核完整表格",
+            "编译产物默认整齐输出至 out/ 目录，不污染源码",
+        ],
+        "highlights_en": [
+            "MIT licensed with 3,800+ stars and active college-level support",
+            "Includes pledge, acknowledgements, author CV, and proposal review pages",
+            "Outputs compiled artifacts cleanly into out/",
+        ],
+        "options_table": [
+            ("Degree", "undergraduate / graduate", "undergraduate", "学位级别"),
+            ("Major", "cs / ee / 等", "默认", "学院专业配置"),
+        ],
+        "ai_tips_zh": [
+            "主入口为 zjuthesis.tex，默认输出 PDF 位于 out/zjuthesis.pdf。",
+            "使用 XeLaTeX 编译，个人信息在 config/ 或导言区修改。",
+        ],
+        "troubleshooting_zh": [
+            "在根目录找不到 PDF：请查看 out/zjuthesis.pdf。",
         ],
     },
     {
         "id": "thesis/ustcthesis",
-        "category": "thesis",
-        "slug": "ustcthesis",
+        "category": "thesis", "slug": "ustcthesis",
         "name_zh": "ustcthesis 中国科学技术大学学位论文模板",
         "name_en": "ustcthesis (USTC)",
-        "tagline_zh": "现代 LaTeX3 架构编写、支持 unicode-math 的中科大学位论文模板",
-        "tagline_en": "Modern LaTeX3 thesis template for USTC with unicode-math support",
-        "description_zh": "由 USTC LUG 维护的本/硕/博学位论文模板，采用规范的 `ustcsetup.tex` 集中配置、清晰的 `chapters/` 分章结构与 `unicode-math` 现代数学字体方案，编译干净迅速。",
-        "description_en": "Maintained by USTC LUG, ustcthesis features centralized configuration in `ustcsetup.tex`, clean chapter modularization, `unicode-math` typography, and fast XeLaTeX compilation.",
-        "lang": "bilingual",
-        "engine": "XeLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "USTC LUG",
-        "upstream_url": "https://github.com/ustctug/ustcthesis",
-        "stars": 2142,
-        "entry": "main.tex",
-        "cls_file": "ustcthesis.cls",
-        "work_dir": ".",
+        "tagline_zh": "现代 LaTeX3 架构、支持 unicode-math 的中科大学位论文模板",
+        "tagline_en": "Modern LaTeX3 USTC thesis template with unicode-math",
+        "description_zh": "USTC LUG 维护的本/硕/博学位论文模板，配置集中于 ustcsetup.tex，chapters/ 分章清晰，自带预编译好的 ustcthesis.cls。",
+        "description_en": "Maintained by USTC LUG with centralized ustcsetup.tex, modular chapters/, unicode-math support, and prebuilt ustcthesis.cls.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "USTC LUG", "upstream_url": "https://github.com/ustctug/ustcthesis", "stars": 2142,
+        "entry": "main.tex", "cls_file": "ustcthesis.cls", "work_dir": ".",
         "compile_cmd": "latexmk -xelatex main.tex",
-        "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex && xelatex main.tex",
+        "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex",
         "compile_status": "verified",
         "tags": ["学位论文", "中科大", "LaTeX3", "unicode-math", "LPPL"],
         "highlights_zh": [
-            "开箱即用，仓库已内置生成好的 `ustcthesis.cls` 与 GB/T 7714 引用样式",
-            "清晰分离：`ustcsetup.tex` 填元数据，`chapters/` 写正文，`references.bib` 管文献",
-            "完整展示外封面、中英扉页、中英摘要、插图/附表清单、创新点、致谢与成果",
-            "内置 `unicode-math` 配置，兼容传统与现代数学命令",
+            "内置现成的 ustcthesis.cls 与 GB/T 7714 引用样式，开箱即用",
+            "清晰分离 ustcsetup.tex、chapters/ 与 references.bib",
+            "完整展示外封面、中英扉页、摘要、清单与参考文献",
         ],
         "highlights_en": [
-            "Ready to compile out of the box with prebuilt `ustcthesis.cls` and GB/T 7714 styles",
-            "Clean separation: `ustcsetup.tex` metadata, `chapters/` content, `references.bib`",
-            "Full suite of front/back matter: covers, bilingual titles/abstracts, LOF/LOT, acknowledgments",
-            "Modern `unicode-math` setup compatible with standard math notation",
+            "Ready to build with bundled ustcthesis.cls and GB/T 7714 styles",
+            "Clean separation of metadata, chapters, and bibliography",
+            "Full suite of front/back matter pages",
         ],
         "options_table": [
-            ("`degree`", "`bachelor`/`master`/`doctor`", "`doctor`", "学位类型"),
-            ("`degree-type`", "`academic` / `professional`", "`academic`", "学术或专业学位"),
-            ("`language`", "`chinese` / `english`", "`chinese`", "论文语言"),
-            ("`bib-backend`", "`bibtex` / `biblatex`", "`bibtex`", "文献后端"),
+            ("degree", "bachelor/master/doctor", "doctor", "学位类型"),
+            ("language", "chinese / english", "chinese", "论文语言"),
+            ("bib-backend", "bibtex / biblatex", "bibtex", "参考文献后端"),
         ],
         "ai_tips_zh": [
-            "改论文标题、作者、导师、院系与分类号请统一编辑 `ustcsetup.tex`。",
-            "章节文件位于 `chapters/`（如 `1-introduction.tex`、`2-figures-tables.tex`、`3-math.tex`）。",
-            "使用 `unicode-math` 时请避免再手动加载 `amssymb`/`bm` 产生冲突。",
+            "元数据统一改 ustcsetup.tex，避免再加载 amssymb/bm 以防与 unicode-math 冲突。",
         ],
         "troubleshooting_zh": [
-            "**`ustcthesis-doc.pdf` 与 `main.pdf`**：日常写作只需编译 `main.tex`。",
-            "**数学字体警告**：建议在 macOS/Linux 上确保安装了 TeX Gyre Termes Math 或 XITS Math。",
+            "数学字体警告：建议安装 TeX Gyre Termes Math 或 XITS Math。",
         ],
     },
     {
-        "id": "papers/arxiv-style",
-        "category": "papers",
-        "slug": "arxiv-style",
-        "name_zh": "arxiv-style 经典预印本论文模板",
-        "name_en": "arXiv Style Preprint",
-        "tagline_zh": "基于 NeurIPS 美学、极简利落的 arXiv 预印本标准模板",
-        "tagline_en": "A clean NeurIPS-inspired LaTeX preprint template for arXiv",
-        "description_zh": "GitHub 上最受欢迎的轻量 arXiv 预印本样式（仅单文件 `arxiv.sty`），顶部横线标题区、多作者机构排版、居中摘要框、三线表与标准 BibTeX 引用，几乎零依赖、秒级编译。",
-        "description_en": "An ultra-lightweight single-style (`arxiv.sty`) preprint template inspired by NeurIPS, offering clean title rules, multi-author blocks, centered abstract, ORCID badge support, and sub-second pdfLaTeX builds.",
-        "lang": "en",
-        "engine": "pdfLaTeX",
-        "license": "MIT",
-        "origin": "github",
-        "author": "George Kour",
-        "upstream_url": "https://github.com/kourgeorge/arxiv-style",
-        "stars": 1642,
-        "entry": "template.tex",
-        "cls_file": "arxiv.sty (配合 article)",
-        "work_dir": ".",
-        "compile_cmd": "latexmk -pdf template.tex",
-        "manual_cmd": "pdflatex template.tex && bibtex template && pdflatex template.tex && pdflatex template.tex",
+        "id": "thesis/whu-thesis",
+        "category": "thesis", "slug": "whu-thesis",
+        "name_zh": "whu-thesis 武汉大学学位论文模板",
+        "name_en": "whu-thesis (Wuhan Univ.)",
+        "tagline_zh": "符合武汉大学最新排版规范的本/硕/博学位论文模板",
+        "tagline_en": "Official-style LaTeX thesis class for Wuhan University",
+        "description_zh": "由 WHUTUG 维护的武汉大学学位论文模板，提供分类号/密级/UDC 封面、英文扉页、原创性声明、中英摘要及规范的正文数学与参考文献排版。",
+        "description_en": "Maintained by WHUTUG, providing Wuhan University compliant covers, bilingual title pages, originality declarations, abstracts, and formatted chapters.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "WHUTUG", "upstream_url": "https://github.com/whutug/whu-thesis", "stars": 1364,
+        "entry": "demo.tex", "cls_file": "whu-thesis.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex demo.tex",
+        "manual_cmd": "xelatex demo.tex && bibtex demo && xelatex demo.tex",
         "compile_status": "verified",
-        "tags": ["论文", "arXiv", "预印本", "NeurIPS风格", "MIT", "轻量"],
+        "tags": ["学位论文", "武汉大学", "硕博", "LPPL"],
         "highlights_zh": [
-            "单文件 `arxiv.sty`，直接复制进任何项目即可启用 NeurIPS 质感排版",
-            "自带 `orcid.pdf` 图标支持，页眉可显示预印本标签与论文短标题",
-            "编译飞快（约 1~2 秒），兼容 arXiv 官方在线编译环境",
-            "MIT 协议，无额外商业版权顾虑",
+            "自带现成 whu-thesis.cls 与完整 31 页 demo.tex 示例",
+            "规范包含中图分类号、UDC、学校代码 10486 与原创性声明",
+            "5 秒内即可完成本地 XeLaTeX 编译",
         ],
         "highlights_en": [
-            "Single drop-in `arxiv.sty` stylesheet giving NeurIPS-style polish",
-            "Built-in ORCID icon support (`orcid.pdf`) and clean running headers",
-            "Blazingly fast compilation (~1–2s) and arXiv-submission friendly",
-            "MIT licensed with minimal package dependencies",
+            "Prebuilt whu-thesis.cls with a complete 31-page demo.tex",
+            "Includes CLC, UDC, university code 10486, and declaration pages",
+            "Fast local XeLaTeX builds in ~5 seconds",
         ],
         "options_table": [
-            ("`\\headeright{...}`", "文本", "`A Preprint`", "首页右上角标记"),
-            ("`\\undertitle{...}`", "文本", "`A Preprint`", "标题下方副标"),
-            ("`\\shorttitle{...}`", "文本", "—", "页眉短标题"),
+            ("type", "bachelor/master/doctor", "master", "学位类型"),
+            ("degree", "academic/professional", "academic", "学术或专业学位"),
         ],
         "ai_tips_zh": [
-            "默认使用 **pdfLaTeX** 编译，保持包精简以确保直接打包上传 arXiv 零报错。",
-            "表格建议用 `booktabs` 三线表，图片使用 PDF/PNG 矢量/高清图并保留 `\\label`。",
-            "如果需要中文支持，可切换至 `ctex` + XeLaTeX 或使用同目录下的 `elegantpaper`。",
+            "示例入口为 demo.tex，请使用 XeLaTeX 编译。",
         ],
         "troubleshooting_zh": [
-            "**`orcid.pdf` 缺失**：确保 `orcid.pdf` 与 `template.tex` 在同一目录。",
+            "中文字体提示缺失时请指定系统对应 fontset 参数。",
+        ],
+    },
+    {
+        "id": "thesis/fduthesis",
+        "category": "thesis", "slug": "fduthesis",
+        "name_zh": "fduthesis 复旦大学学位论文模板",
+        "name_en": "fduthesis (Fudan Univ.)",
+        "tagline_zh": "高规范性、设计优雅的复旦大学本硕博学位论文模板",
+        "tagline_en": "Clean, compliant LaTeX thesis class for Fudan University",
+        "description_zh": "由 stone-zeng 维护的复旦大学学位论文类，采用现代 LaTeX3 架构编写，附带完整的指导小组页、目录、插图/表格目录、符号表与独创性声明。",
+        "description_en": "A polished LaTeX3 thesis class for Fudan University maintained by stone-zeng, featuring committee pages, lists of figures/tables, notation, and originality declaration.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "stone-zeng", "upstream_url": "https://github.com/stone-zeng/fduthesis", "stars": 1065,
+        "entry": "test/test.tex", "cls_file": "source/fduthesis.cls (由 fduthesis.ins 生成)", "work_dir": "test",
+        "compile_cmd": "TEXINPUTS=\"$(pwd)/../source//:\" latexmk -xelatex test.tex",
+        "manual_cmd": "cd source && xetex fduthesis.ins && cd ../test && TEXINPUTS=\"../source//:\" xelatex test.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "复旦", "LaTeX3", "LPPL"],
+        "highlights_zh": [
+            "复旦社区公认最规范的 LaTeX3 学位论文模板",
+            "39 页完整测试文档覆盖脚注、定理、图表与 biblatex 引用",
+            "支持本科、硕士与博士多种学位配置",
+        ],
+        "highlights_en": [
+            "Premier LaTeX3 thesis template for Fudan University",
+            "39-page test suite covering footnotes, theorems, floats, and biblatex",
+            "Supports bachelor, master, and doctoral formats",
+        ],
+        "options_table": [
+            ("type", "bachelor/master/doctor", "bachelor", "学位类型"),
+            ("bib-backend", "biblatex / bibtex", "biblatex", "文献后端"),
+        ],
+        "ai_tips_zh": [
+            "源码版需先在 source/ 下运行 xetex fduthesis.ins 生成 .cls，编译 test/ 时加 TEXINPUTS=\"../source//:\"。",
+        ],
+        "troubleshooting_zh": [
+            "找不到 fduthesis.cls：先执行 xetex source/fduthesis.ins 或直接 tlmgr install fduthesis。",
+        ],
+    },
+    {
+        "id": "thesis/njuthesis",
+        "category": "thesis", "slug": "njuthesis",
+        "name_zh": "NJUThesis 南京大学学位论文模板",
+        "name_en": "NJUThesis (Nanjing Univ.)",
+        "tagline_zh": "南大 LUG 维护、带校徽矢量图与多字库选项的学位论文模板",
+        "tagline_en": "Nanjing University thesis class maintained by NJU-LUG",
+        "description_zh": "由南大 LUG 维护的本/硕/博学位论文模板，支持 win/mac/fandol 字体切换、盲审模式、国图封面与模块化 njuthesis-setup.def 配置。",
+        "description_en": "Maintained by NJU-LUG, supporting bachelor, master, doctoral, and postdoc theses with configurable fontsets, anonymous mode, and clean setup file.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "NJU-LUG", "upstream_url": "https://github.com/nju-lug/NJUThesis", "stars": 723,
+        "entry": "template/njuthesis-sample.tex", "cls_file": "njuthesis.cls (由 l3build unpack 生成)", "work_dir": "template",
+        "compile_cmd": "TEXINPUTS=\"$(pwd)/../build/local//:\" latexmk -xelatex njuthesis-sample.tex",
+        "manual_cmd": "l3build unpack && cd template && TEXINPUTS=\"../build/local//:../source//:\" xelatex njuthesis-sample.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "南大", "LaTeX3", "LPPL"],
+        "highlights_zh": [
+            "已将示例模板调整为跨平台 fontset = fandol，避免非 Windows 系统出现乱码方框",
+            "清晰拆分 njuthesis-sample.tex、njuthesis-setup.def 与 .bib",
+            "内置黑白与南大紫两套官方校徽及校名矢量 PDF",
+        ],
+        "highlights_en": [
+            "Sample configured with cross-platform fontset=fandol (no tofu boxes on macOS/Linux)",
+            "Cleanly separated sample, setup definitions, and BibLaTeX file",
+            "Bundled black and purple Nanjing University vector emblems",
+        ],
+        "options_table": [
+            ("type", "bachelor/master/doctor/postdoc", "bachelor", "学位类型"),
+            ("fontset", "win / mac / fandol / none", "fandol", "中文字体方案"),
+            ("anonymous", "布尔值", "false", "盲审模式"),
+        ],
+        "ai_tips_zh": [
+            "本仓库源码版需先在根目录执行 l3build unpack 生成 build/local/njuthesis.cls。",
+            "在 macOS/Linux 上请保持 fontset = fandol 或 mac，不要改回 win。",
+        ],
+        "troubleshooting_zh": [
+            "封面中文变成方框：检查 \\documentclass 中是否误设 fontset = win。",
+        ],
+    },
+    {
+        "id": "thesis/cambridge-phd-thesis",
+        "category": "thesis", "slug": "cambridge-phd-thesis",
+        "name_zh": "Cambridge PhD Thesis 剑桥博士论文模板",
+        "name_en": "Cambridge University PhD Thesis",
+        "tagline_zh": "经典的国际英文 PhD 博士论文排版模板（CUED）",
+        "tagline_en": "Classic Cambridge University Engineering Dept. PhD thesis class",
+        "description_zh": "广受全球理工科博士生欢迎的 MIT 协议英文学位论文模板（PhDThesisPSnPDF.cls），涵盖题献、声明、致谢、缩略语、索引与完整章节排版。",
+        "description_en": "Popular MIT-licensed English dissertation template (PhDThesisPSnPDF.cls) featuring dedication, declaration, acknowledgements, lists, and index.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Krishna Kumar (kks32)", "upstream_url": "https://github.com/kks32/phd-thesis-template", "stars": 908,
+        "entry": "thesis.tex", "cls_file": "PhDThesisPSnPDF.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -pdf thesis.tex",
+        "manual_cmd": "pdflatex thesis.tex && bibtex thesis && makeindex thesis.idx && pdflatex thesis.tex",
+        "compile_status": "verified",
+        "tags": ["博士论文", "英文", "剑桥", "MIT"],
+        "highlights_zh": [
+            "MIT 协议，900+ 星，英文博士/硕士论文久经考验的经典选择",
+            "信息配置集中于 thesis-info.tex，章节独立成目录",
+            "pdfLaTeX 编译极快（约 3 秒）",
+        ],
+        "highlights_en": [
+            "MIT licensed and battle-tested across international STEM dissertations",
+            "Metadata isolated in thesis-info.tex with modular chapter directories",
+            "Fast pdfLaTeX builds (~3 seconds)",
+        ],
+        "options_table": [
+            ("times / fourier", "字体选项", "默认", "英文正文与数学字体切换"),
+            ("print / online", "输出模式", "online", "打印装订或电子阅览模式"),
+        ],
+        "ai_tips_zh": [
+            "个人信息修改 thesis-info.tex，章节按 Chapter1/Chapter2... 目录组织。",
+        ],
+        "troubleshooting_zh": [
+            "索引未生成：运行 makeindex thesis.idx 后再次运行 pdflatex。",
+        ],
+    },
+
+    # --- PAPERS (4) ---
+    {
+        "id": "papers/arxiv-style",
+        "category": "papers", "slug": "arxiv-style",
+        "name_zh": "arxiv-style 经典预印本论文模板",
+        "name_en": "arXiv Style Preprint",
+        "tagline_zh": "基于 NeurIPS 美学、极简利落的 arXiv 预印本模板",
+        "tagline_en": "Clean NeurIPS-inspired LaTeX preprint template for arXiv",
+        "description_zh": "最受欢迎的轻量 arXiv 预印本单文件样式（arxiv.sty），横线标题区、多作者排版、居中摘要、ORCID 徽标与三线表，秒级编译。",
+        "description_en": "Ultra-lightweight single-file arxiv.sty preprint style inspired by NeurIPS, with ORCID icon, clean title rules, and fast pdfLaTeX compilation.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "George Kour", "upstream_url": "https://github.com/kourgeorge/arxiv-style", "stars": 1642,
+        "entry": "template.tex", "cls_file": "arxiv.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -pdf template.tex",
+        "manual_cmd": "pdflatex template.tex && bibtex template && pdflatex template.tex",
+        "compile_status": "verified",
+        "tags": ["论文", "arXiv", "预印本", "NeurIPS", "MIT"],
+        "highlights_zh": [
+            "单文件 arxiv.sty 即插即用，兼容 arXiv 官方提交",
+            "自带 orcid.pdf 图标与页眉预印本标签",
+            "编译耗时不到 2 秒",
+        ],
+        "highlights_en": [
+            "Drop-in arxiv.sty compatible with arXiv submission servers",
+            "Includes ORCID badge support and running header controls",
+            "Compiles in under 2 seconds",
+        ],
+        "options_table": [
+            ("\\headeright", "文本", "A Preprint", "右上角标记"),
+            ("\\shorttitle", "文本", "-", "页眉短标题"),
+        ],
+        "ai_tips_zh": [
+            "保持 pdfLaTeX 编译与精简宏包依赖，确保 arXiv 打包上传零错误。",
+        ],
+        "troubleshooting_zh": [
+            "缺少 orcid.pdf：确保其与 template.tex 位于同一目录。",
+        ],
+    },
+    {
+        "id": "papers/arxiv-template-pro",
+        "category": "papers", "slug": "arxiv-template-pro",
+        "name_zh": "arXiv-Template 现代资源栏论文模板",
+        "name_en": "arXiv Template (with Resource Links)",
+        "tagline_zh": "带 GitHub/HuggingFace/主页资源徽标与 Teaser 图的现代 AI 论文模板",
+        "tagline_en": "Modern AI/ML arXiv preprint with GitHub/HF links and teaser figure",
+        "description_zh": "针对机器学习/计算机视觉/AI 研究者优化的现代预印本模板，标题下方直接呈现代码仓库、HuggingFace 模型与项目主页图标链接。",
+        "description_en": "Tailored for modern ML/CV/AI papers, featuring polished title block with GitHub, HuggingFace, and homepage vector icon badges plus teaser figure support.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "choucisan", "upstream_url": "https://github.com/choucisan/arXiv-Template", "stars": 19,
+        "entry": "paper.tex", "cls_file": "onethree.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -pdf paper.tex",
+        "manual_cmd": "pdflatex paper.tex && bibtex paper && pdflatex paper.tex",
+        "compile_status": "verified",
+        "tags": ["论文", "arXiv", "AI/ML", "Teaser图", "MIT"],
+        "highlights_zh": [
+            "自带 github-logo.pdf、hf-logo.pdf、internet-icon.pdf 矢量图标",
+            "清晰的 sections/ 分节架构与附录支持",
+            "非常适合作为开源 AI 项目技术报告模板",
+        ],
+        "highlights_en": [
+            "Includes vector badges for GitHub, HuggingFace, and project website",
+            "Modular sections/ layout with appendix support",
+            "Ideal for open-source AI/ML technical reports",
+        ],
+        "options_table": [
+            ("sections/", "目录", "-", "分章节维护正文内容"),
+        ],
+        "ai_tips_zh": [
+            "已清理上游演示用 21MB 冗余 pngs/ 目录；编译使用 pdfLaTeX，确保 assets/ 图标完整。",
+        ],
+        "troubleshooting_zh": [
+            "部分示例交叉引用未定义：补充对应 \\label 或删除示例占位引用即可。",
         ],
     },
     {
         "id": "papers/elegantpaper",
-        "category": "papers",
-        "slug": "elegantpaper",
+        "category": "papers", "slug": "elegantpaper",
         "name_zh": "ElegantPaper 工作论文模板",
         "name_en": "ElegantPaper",
         "tagline_zh": "优雅的中英文学术工作论文、课程论文与技术报告模板",
-        "tagline_en": "A refined bilingual working paper and technical report template",
-        "description_zh": "ElegantLaTeX 家族的论文成员，主打清爽的版面比例、开箱即用的中英文切换、美观的回归/学术三线表与简洁定理环境，非常适合课程论文、研究草稿与工作论文。",
-        "description_en": "Part of the ElegantLaTeX suite, designed for working papers, term papers, and technical reports with clean proportions, bilingual CN/EN modes, sharp tables, and theorem environments.",
-        "lang": "bilingual",
-        "engine": "XeLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "ElegantLaTeX",
-        "upstream_url": "https://github.com/ElegantLaTeX/ElegantPaper",
-        "stars": 1491,
-        "entry": "elegantpaper-cn.tex",
-        "cls_file": "elegantpaper.cls",
-        "work_dir": ".",
+        "tagline_en": "Refined bilingual working paper and term-paper template",
+        "description_zh": "ElegantLaTeX 家族成员，版面清爽克制，支持中英文无缝切换、美观回归表/三线表与简洁数学定理环境。",
+        "description_en": "Part of the ElegantLaTeX suite with clean proportions, CN/EN modes, sharp tables, and theorem styling for drafts and working papers.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "ElegantLaTeX", "upstream_url": "https://github.com/ElegantLaTeX/ElegantPaper", "stars": 1491,
+        "entry": "elegantpaper-cn.tex", "cls_file": "elegantpaper.cls", "work_dir": ".",
         "compile_cmd": "latexmk -xelatex elegantpaper-cn.tex",
-        "manual_cmd": "xelatex elegantpaper-cn.tex && bibtex elegantpaper-cn && xelatex elegantpaper-cn.tex && xelatex elegantpaper-cn.tex",
+        "manual_cmd": "xelatex elegantpaper-cn.tex && bibtex elegantpaper-cn && xelatex elegantpaper-cn.tex",
         "compile_status": "verified",
         "tags": ["论文", "工作论文", "课程论文", "双语", "LPPL"],
         "highlights_zh": [
-            "同时附带中文示例 `elegantpaper-cn.tex` 与英文示例 `elegantpaper-en.tex`",
-            "简洁清晰的摘要、关键词、公式、三线表与附录布局",
-            "相比学位论文类模板极其轻量，几秒即可出稿",
-            "内置经济/社科/理工通用的实证表格与数学定理风格",
+            "附带中英文两套开箱即用示例",
+            "轻量快速，适合课程报告与研究草稿",
+            "内置规范的 booktabs 三线表与定理排版",
         ],
         "highlights_en": [
-            "Ships with ready-to-use Chinese (`elegantpaper-cn.tex`) and English (`elegantpaper-en.tex`) demos",
-            "Crisp abstract, keywords, equations, regression tables, and appendix layout",
-            "Far lighter than full thesis classes—ideal for quick drafts and term papers",
-            "Fits economics, social sciences, and STEM working papers alike",
+            "Includes both Chinese and English starter files",
+            "Lightweight and ideal for term papers and working drafts",
+            "Clean booktabs tables and theorem environments",
         ],
         "options_table": [
-            ("`lang`", "`cn` / `en`", "`en`", "中英文语言模式"),
-            ("`chinesefont`", "`ctexfont` / `founder` / `nofont`", "`ctexfont`", "中文字体方案"),
-            ("`bibstyle`", "`numeric` / `authoryear` 等", "默认", "文献引用风格"),
+            ("lang", "cn / en", "en", "语言模式"),
+            ("chinesefont", "ctexfont / founder / nofont", "ctexfont", "中文字体选项"),
         ],
         "ai_tips_zh": [
-            "写中文论文请从 `elegantpaper-cn.tex` 起步并用 **XeLaTeX** 编译；英文可从 `elegantpaper-en.tex` 起步。",
-            "表格默认采用 `booktabs` 规范，避免使用多余竖线。",
-            "引用使用 `reference.bib`，改完文献记得重新运行 `bibtex`。",
+            "中文版使用 XeLaTeX 编译 elegantpaper-cn.tex。",
         ],
         "troubleshooting_zh": [
-            "**中文字体报错**：如遇字体缺失，在 `\\documentclass` 中显式指定 `chinesefont=ctexfont` 或检查系统 CJK 字体。",
+            "字体缺失时显式传 chinesefont=ctexfont。",
         ],
     },
     {
+        "id": "papers/scientific-article",
+        "category": "papers", "slug": "scientific-article",
+        "name_zh": "scientific-article 极简科学文章模板",
+        "name_en": "Scientific Article Template",
+        "tagline_zh": "轻量干净的英文期刊/实验文章双页即用模板",
+        "tagline_en": "Compact, MIT-licensed scientific article template",
+        "description_zh": "结构极其简洁的英文科技文章模板（publication.sty），内置摘要、双栏/单栏可读布局、图表与 BibTeX 参考文献，适合短篇科研论文与实验简报。",
+        "description_en": "A minimalist MIT-licensed article template (publication.sty) with clean abstract, figures, and BibTeX setup for concise scientific notes.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "David Kowalk", "upstream_url": "https://github.com/davidkowalk/latex_paper_template", "stars": 28,
+        "entry": "template/template.tex", "cls_file": "template/publication.sty", "work_dir": "template",
+        "compile_cmd": "latexmk -pdf template.tex",
+        "manual_cmd": "pdflatex template.tex && bibtex template && pdflatex template.tex",
+        "compile_status": "verified",
+        "tags": ["论文", "短文", "英文", "极简", "MIT"],
+        "highlights_zh": [
+            "MIT 协议，单目录即拷即用，学习成本几乎为零",
+            "pdfLaTeX 编译速度极快",
+        ],
+        "highlights_en": [
+            "MIT licensed, single-folder drop-in template",
+            "Sub-second pdfLaTeX builds",
+        ],
+        "options_table": [
+            ("publication.sty", "样式文件", "默认", "自定义标题、页眉与版心"),
+        ],
+        "ai_tips_zh": [
+            "进入 template/ 目录运行 latexmk -pdf template.tex。",
+        ],
+        "troubleshooting_zh": [
+            "无参考文献时可直接跳过 bibtex 步骤。",
+        ],
+    },
+
+    # --- SLIDES / BEAMER (10!) ---
+    {
         "id": "slides/moloch",
-        "category": "slides",
-        "slug": "moloch",
+        "category": "slides", "slug": "moloch",
         "name_zh": "Moloch 现代极简 Beamer 主题",
         "name_en": "Moloch Beamer Theme",
-        "tagline_zh": "经典 Metropolis Beamer 主题的现代活跃维护版，极简高级",
-        "tagline_en": "A modern, actively maintained fork of the Metropolis Beamer theme",
-        "description_zh": "由 Johan Larsson 维护的 Metropolis 现代继承者，保留极简清爽的设计美学，同时重构并大幅增强了色彩主题切换、标题页变体、章节进度条、Block 样式与 Standout 高亮页。",
-        "description_en": "The modern successor to Metropolis Beamer, featuring refined typography, flexible color theme switching, multiple title page variants, section progress bars, cleaner block styles, and bold standout frames.",
-        "lang": "en",
-        "engine": "LuaLaTeX",
-        "license": "CC-BY-SA-4.0",
-        "origin": "github",
-        "author": "Johan Larsson",
-        "upstream_url": "https://github.com/jolars/moloch",
-        "stars": 282,
-        "entry": "examples/demo.tex",
-        "cls_file": "source/beamerthememoloch.sty",
-        "work_dir": "examples",
+        "tagline_zh": "经典 Metropolis Beamer 的现代活跃维护版",
+        "tagline_en": "Modern, actively maintained fork of Metropolis Beamer",
+        "description_zh": "由 Johan Larsson 维护的 Metropolis 现代继承者，保留极简美学并强化了色彩切换、多种标题页变体、章节进度条与 standout 强调页。",
+        "description_en": "The modern successor to Metropolis Beamer with refined typography, color switching, multiple title slide variants, section progress bars, and standout frames.",
+        "lang": "en", "engine": "LuaLaTeX", "license": "CC-BY-SA-4.0", "origin": "github",
+        "author": "Johan Larsson", "upstream_url": "https://github.com/jolars/moloch", "stars": 282,
+        "entry": "examples/demo.tex", "cls_file": "source/beamerthememoloch.sty", "work_dir": "examples",
         "compile_cmd": "TEXINPUTS=\"$(pwd)/../source//:\" lualatex demo.tex",
         "manual_cmd": "export TEXINPUTS=\"$(pwd)/../source//:\" && lualatex demo.tex && lualatex demo.tex",
         "compile_status": "verified",
-        "tags": ["幻灯片", "Beamer", "极简", "Metropolis", "LuaLaTeX", "CC-BY-SA"],
+        "tags": ["Beamer", "极简", "Metropolis", "LuaLaTeX", "CC-BY-SA"],
         "highlights_zh": [
-            "相比老旧停更的 Metropolis，持续修复 Beamer 新版兼容性并提供更多开关",
-            "提供多种标题页变体（`plain` / `moloch` / `split`）与丰富的主题色演示",
-            "极具设计感的章节过渡页进度条与 `standout` 金句过渡页",
-            "适合国际学术会议报告、组会汇报与技术分享",
+            "持续兼容新版 Beamer，修复老版 Metropolis 各类历史问题",
+            "提供 plain / moloch / split 多种标题页样式与丰富配色示例",
+            "章节过渡进度条与 standout 金句页极具辨识度",
         ],
         "highlights_en": [
-            "Actively maintained fork solving legacy Metropolis compatibility issues",
-            "Multiple title page styles (`plain`, `moloch`, `split`) and color switching",
-            "Sleek section progress bars and high-impact `standout` frames",
-            "Ideal for conference talks, lab seminars, and engineering presentations",
+            "Actively maintained compatibility with modern Beamer releases",
+            "Multiple title slide layouts and built-in color switching",
+            "Signature progress bars and bold standout frames",
         ],
         "options_table": [
-            ("`\\usetheme{moloch}`", "选项如 `progressbar=frametitle`", "默认", "启用 Moloch 主题并控制进度条位置"),
-            ("`sectionpage`", "`progressbar` / `simple` / `none`", "`progressbar`", "章节过渡页样式"),
-            ("`aspectratio`", "`169` / `43`", "`43`", "推荐在 `\\documentclass[aspectratio=169]{beamer}` 使用宽屏"),
+            ("progressbar", "frametitle / head / foot / none", "none", "进度条位置"),
+            ("sectionpage", "progressbar / simple / none", "progressbar", "章节过渡页"),
         ],
         "ai_tips_zh": [
-            "本仓库示例需要把 `source//` 加入 `TEXINPUTS`（如 `export TEXINPUTS=\"$(pwd)/../source//:\"`）。",
-            "TeX Live 2025+ 若已全局安装 `moloch`，可直接 `\\usetheme{moloch}` 而无需手动指定路径。",
-            "如需中文幻灯片，将引擎改为 LuaLaTeX/XeLaTeX 并加载 `ctex` 宏包即可。",
+            "编译本仓库示例时需设置 TEXINPUTS=\"$(pwd)/../source//:\"。",
         ],
         "troubleshooting_zh": [
-            "**提示找不到 `beamerthememoloch.sty`**：先执行 `export TEXINPUTS=\"$(pwd)/../source//:\"`。",
+            "找不到 beamerthememoloch.sty：导出 TEXINPUTS 包含 source// 目录。",
         ],
     },
     {
         "id": "slides/sjtubeamer",
-        "category": "slides",
-        "slug": "sjtubeamer",
+        "category": "slides", "slug": "sjtubeamer",
         "name_zh": "SJTUBeamer 上海交通大学 Beamer 主题",
         "name_en": "SJTUBeamer (SJTU)",
-        "tagline_zh": "视觉设计极其惊艳的 16:9 高校中英文 Beamer 演示主题",
-        "tagline_en": "A visually stunning 16:9 bilingual Beamer theme from SJTUG",
-        "description_zh": "由上海交通大学 Linux 用户组（SJTUG）打造的学术幻灯片主题，内置交大红/蓝配色与 VI 规范、优雅的 16:9 宽屏排版、丰富的数学/TikZ 示例及多种封面与过渡页。",
-        "description_en": "Created by SJTUG, SJTUBeamer delivers polished 16:9 slides with official SJTU visual identity, red/blue color palettes, multiple cover options, TikZ vector diagrams, and crisp Chinese/English typesetting.",
-        "lang": "bilingual",
-        "engine": "XeLaTeX",
-        "license": "Apache-2.0",
-        "origin": "github",
-        "author": "SJTUG (Alexara Wu et al.)",
-        "upstream_url": "https://github.com/sjtug/SJTUBeamer",
-        "stars": 844,
-        "entry": "main.tex",
-        "cls_file": "beamerthemesjtubeamer.sty",
-        "work_dir": ".",
+        "tagline_zh": "视觉设计极其出色的 16:9 高校中英文 Beamer 主题",
+        "tagline_en": "Polished 16:9 bilingual Beamer theme from SJTUG",
+        "description_zh": "上海交通大学 Linux 用户组（SJTUG）打造的学术幻灯片主题，内置交大红/蓝配色与 VI 规范、16:9 宽屏排版及丰富的公式与 TikZ 示例。",
+        "description_en": "Created by SJTUG with official SJTU visual identity, red/blue palettes, multiple cover options, TikZ vector diagrams, and crisp CN/EN typography.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "Apache-2.0", "origin": "github",
+        "author": "SJTUG", "upstream_url": "https://github.com/sjtug/SJTUBeamer", "stars": 844,
+        "entry": "main.tex", "cls_file": "beamerthemesjtubeamer.sty", "work_dir": ".",
         "compile_cmd": "latexmk -xelatex main.tex",
         "manual_cmd": "xelatex main.tex && xelatex main.tex",
         "compile_status": "verified",
-        "tags": ["幻灯片", "Beamer", "交大", "16:9", "中文", "Apache-2.0"],
+        "tags": ["Beamer", "交大", "16:9", "中文", "Apache-2.0"],
         "highlights_zh": [
-            "原生 16:9 宽屏比例，视觉质感与组件丰富度堪称国内高校 Beamer 天花板",
-            "Apache-2.0 协议，可自由改编为本组/本校专属学术汇报风格",
-            "内置完整示例（66 页 LaTeX 教学幻灯片），涵盖公式、TikZ 3D 绘图、代码、分栏",
-            "支持 `min` / `max` / `my` 等多种导航栏与封面风格",
+            "原生 16:9 比例，组件完整度与视觉质感极高",
+            "Apache-2.0 协议，方便改编为其他高校或课题组风格",
+            "自带 66 页完整 LaTeX 教学幻灯片示例",
         ],
         "highlights_en": [
-            "Native 16:9 widescreen layout with top-tier visual polish among university themes",
-            "Apache-2.0 licensed, easy to adapt into custom lab or institution decks",
-            "Rich 66-slide demo covering math, TikZ 3D figures, code, and columns",
-            "Multiple navigation bar and cover layout options",
+            "Native 16:9 widescreen with high-polish university styling",
+            "Apache-2.0 licensed, easy to adapt into custom lab decks",
+            "66-slide sample covering math, TikZ 3D, and layouts",
         ],
         "options_table": [
-            ("`\\usetheme[style=...]{sjtubeamer}`", "`red`/`blue`/`light`/`dark`", "默认", "配色与明暗风格"),
-            ("`aspectratio`", "`169` / `43`", "`169`", "幻灯片画幅比例"),
+            ("style", "red/blue/light/dark", "默认", "配色与明暗风格"),
+            ("aspectratio", "169 / 43", "169", "画幅比例"),
         ],
         "ai_tips_zh": [
-            "示例文档已模块化拆分到 `contents/` 目录，修改内容时优先编辑 `contents/*.tex`。",
-            "虽然上游 Makefile 带 `-shell-escape`（用于 minted），普通编译直接用 `latexmk -xelatex main.tex` 即可成功。",
-            "使用 `sjtubeamer` 做日常答辩时，可参考 `contents/thesis.tex` 精简保留自己需要的章节。",
+            "正文模块化于 contents/ 目录；日常使用可直接精简保留所需章节。",
         ],
         "troubleshooting_zh": [
-            "**编译耗时较长**：示例包含 66 页与大量矢量图，删减至个人幻灯片后通常只需数秒。",
+            "完整示例含 66 页编译约 40s；删减后只需数秒。",
         ],
     },
     {
         "id": "slides/thu-beamer-theme",
-        "category": "slides",
-        "slug": "thu-beamer-theme",
+        "category": "slides", "slug": "thu-beamer-theme",
         "name_zh": "THU-Beamer-Theme 清华大学 Beamer 主题",
-        "name_en": "THU Beamer Theme (Tsinghua)",
-        "tagline_zh": "简洁耐看、开箱即用的经典清华紫中文答辩/开题 Beamer 模板",
-        "tagline_en": "Classic Tsinghua-purple Chinese Beamer theme for defenses and talks",
-        "description_zh": "非常经典的单样式文件（`Tsinghua.sty`）高校演示文稿模板，顶部自带章节进度导航栏、清华紫学术配色、目录自动高亮、数学公式与代码展示环境，轻量易上手。",
-        "description_en": "A clean, lightweight single-style (`Tsinghua.sty`) university presentation theme featuring Tsinghua purple palette, top section navigation bar, automatic outline highlighting, math, and code listings.",
-        "lang": "zh",
-        "engine": "XeLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "Trinkle23897 / TUNA",
-        "upstream_url": "https://github.com/tuna/THU-Beamer-Theme",
-        "stars": 472,
-        "entry": "slide.tex",
-        "cls_file": "Tsinghua.sty",
-        "work_dir": ".",
+        "name_en": "THU Beamer Theme (TUNA)",
+        "tagline_zh": "简洁耐看、开箱即用的经典清华紫中文答辩 Beamer",
+        "tagline_en": "Classic Tsinghua-purple Chinese Beamer theme for defenses",
+        "description_zh": "经典的单样式文件（Tsinghua.sty）演示模板，顶部带章节导航栏、目录自动高亮、公式与代码展示环境，轻量易上手。",
+        "description_en": "Lightweight single-style (Tsinghua.sty) presentation theme featuring Tsinghua purple palette, top navigation bar, math, and code listings.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Trinkle23897 / TUNA", "upstream_url": "https://github.com/tuna/THU-Beamer-Theme", "stars": 472,
+        "entry": "slide.tex", "cls_file": "Tsinghua.sty", "work_dir": ".",
         "compile_cmd": "latexmk -xelatex slide.tex",
         "manual_cmd": "xelatex slide.tex && xelatex slide.tex",
         "compile_status": "verified",
-        "tags": ["幻灯片", "Beamer", "清华", "开题答辩", "中文", "LPPL"],
+        "tags": ["Beamer", "清华", "开题答辩", "中文", "LPPL"],
         "highlights_zh": [
-            "单文件 `Tsinghua.sty` + 单入口 `slide.tex`，上手门槛极低",
-            "顶部清晰呈现章节导航与当前小节进度，非常适合开题与毕业答辩",
-            "内置多行公式、代码高亮、参考文献（`ref.bib`）与致谢页示例",
-            "体积仅约 500 KB，几秒完成编译",
+            "单文件 Tsinghua.sty + 单入口 slide.tex，门槛极低",
+            "顶部清晰呈现章节导航进度，适配开题与答辩",
         ],
         "highlights_en": [
-            "Single `Tsinghua.sty` + single `slide.tex` setup with near-zero learning curve",
-            "Clear top navigation bar ideal for thesis proposals and defenses",
-            "Includes multi-line equations, code blocks, BibTeX refs, and thank-you slide",
-            "Compact (~500 KB) and compiles in seconds",
+            "Single-style setup with near-zero learning curve",
+            "Top progress navigation bar suited for thesis defenses",
         ],
         "options_table": [
-            ("`\\usepackage{Tsinghua}`", "—", "默认", "加载清华紫主题样式与校徽页眉"),
-            ("`aspectratio`", "`43` / `169`", "`43`", "可在 documentclass 添加 `aspectratio=169` 改为宽屏"),
+            ("aspectratio", "43 / 169", "43", "可在 documentclass 改为 169 宽屏"),
         ],
         "ai_tips_zh": [
-            "必须使用 **XeLaTeX** 编译以支持中文。",
-            "切换章节时在 `\\section{...}` 中保持标题简短（2~4 字），避免顶部导航栏换行拥挤。",
-            "若希望使用 16:9 现代投影比例，给 `\\documentclass` 增加 `aspectratio=169`。",
+            "使用 XeLaTeX 编译，保持 \\section 标题简短以避免导航栏拥挤。",
         ],
         "troubleshooting_zh": [
-            "**顶部导航栏缺失章节圆点**：连跑两遍 `xelatex slide.tex` 即可刷新 aux 目录信息。",
+            "导航圆点缺失：连跑两遍 xelatex。",
         ],
     },
     {
+        "id": "slides/thubeamer-yang",
+        "category": "slides", "slug": "thubeamer-yang",
+        "name_zh": "thubeamer (YangLaTeX) 清华开题答辩 Beamer",
+        "name_en": "thubeamer (YangLaTeX)",
+        "tagline_zh": "另一套高完成度的清华紫学术报告与开题 Beamer 模板",
+        "tagline_en": "Alternative Tsinghua Beamer theme for proposals and talks",
+        "description_zh": "由 YangLaTeX 维护的清华主题 Beamer，提供中英文双版 main.tex / main-en.tex、清晰的研究进度框架与干净的插图与致谢页。",
+        "description_en": "Maintained by YangLaTeX with bilingual main.tex and main-en.tex demos, clean research progress slides, figures, and thank-you frame.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "YangLaTeX", "upstream_url": "https://github.com/YangLaTeX/thubeamer", "stars": 106,
+        "entry": "main.tex", "cls_file": "macros.tex", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex main.tex",
+        "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "清华", "双语", "答辩", "LPPL"],
+        "highlights_zh": [
+            "同时附带中文 main.tex 与英文 main-en.tex",
+            "结构直接面向学术开题与进展汇报，5 秒出稿",
+        ],
+        "highlights_en": [
+            "Includes both Chinese and English presentation starters",
+            "Structured for thesis proposals and progress reviews",
+        ],
+        "options_table": [
+            ("main.tex / main-en.tex", "入口切换", "main.tex", "中英文演示入口"),
+        ],
+        "ai_tips_zh": [
+            "使用 XeLaTeX 编译；可在 macros.tex 中集中调整配色与字号。",
+        ],
+        "troubleshooting_zh": [
+            "目录进度未更新：运行两遍 xelatex。",
+        ],
+    },
+    {
+        "id": "slides/ustcbeamer",
+        "category": "slides", "slug": "ustcbeamer",
+        "name_zh": "ustcbeamer 中国科学技术大学 Beamer 主题",
+        "name_en": "ustcbeamer (USTC)",
+        "tagline_zh": "清爽干净的 16:9 中科大蓝白学术汇报 Beamer 模板",
+        "tagline_en": "Clean 16:9 USTC blue-and-white Beamer presentation theme",
+        "description_zh": "由 USTC LUG 维护的 16:9 宽屏 Beamer 主题，内置校徽与科大气质蓝白配色，适合组会、物理/数学公式报告与毕业答辩。",
+        "description_en": "Maintained by USTC LUG, offering a crisp 16:9 widescreen layout, official USTC palette, and clean math slides.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "USTC LUG", "upstream_url": "https://github.com/ustctug/ustcbeamer", "stars": 362,
+        "entry": "main.tex", "cls_file": "ustcbeamer.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex main.tex",
+        "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "中科大", "16:9", "中文", "LPPL"],
+        "highlights_zh": [
+            "体积仅约 256 KB，编译仅需 2 秒",
+            "16:9 现代比例，底部导航简洁克制",
+            "自带开放量子体系理论公式排版范例",
+        ],
+        "highlights_en": [
+            "Compact (~256 KB) and compiles in ~2 seconds",
+            "Modern 16:9 layout with restrained bottom navigation",
+            "Includes physics/quantum equation demo slides",
+        ],
+        "options_table": [
+            ("aspectratio", "169 / 43", "169", "画幅比例"),
+        ],
+        "ai_tips_zh": [
+            "在 ustctheme.tex 调整配色选项，使用 XeLaTeX 编译 main.tex。",
+        ],
+        "troubleshooting_zh": [
+            "确保目录中保留 ustctheme.tex 与校徽资源。",
+        ],
+    },
+    {
+        "id": "slides/scu-beamer",
+        "category": "slides", "slug": "scu-beamer",
+        "name_zh": "SCU-Beamer-Theme 四川大学 Beamer 主题",
+        "name_en": "SCU Beamer Theme (Sichuan Univ.)",
+        "tagline_zh": "内容极其丰富、川大红风格的 16:9 学术汇报 Beamer 模板",
+        "tagline_en": "Feature-rich 16:9 Sichuan University red Beamer theme",
+        "description_zh": "由社区维护的川大主题 Beamer，配备 45 页完整示例与独立手册 manual.pdf，涵盖目录、公式推导、分段函数、附录与中英文 main.tex / main-en.tex。",
+        "description_en": "Community-maintained 16:9 Sichuan University theme with a 45-slide demo, bilingual entry points, rich math examples, and appendix styling.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "FvNCCR228", "upstream_url": "https://github.com/FvNCCR228/SCU-Beamer-Theme", "stars": 204,
+        "entry": "main.tex", "cls_file": "beamerthemescu.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex main.tex",
+        "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "川大", "16:9", "双语", "LPPL"],
+        "highlights_zh": [
+            "45 页详尽示例，覆盖公式、图文、附录与双语版本",
+            "川大红经典学术配色，顶部进度清晰",
+        ],
+        "highlights_en": [
+            "Comprehensive 45-slide bilingual demo with equations and appendices",
+            "Classic Sichuan University crimson palette",
+        ],
+        "options_table": [
+            ("aspectratio", "169 / 43", "169", "幻灯片比例"),
+        ],
+        "ai_tips_zh": [
+            "注意示例第 1 页部分旧字体选项在 TeX Live 2025 下会打印调试字样，使用时检查首页字体设置即可。",
+        ],
+        "troubleshooting_zh": [
+            "引用缺失警告不影响 PDF 生成，可按需删减示例页。",
+        ],
+    },
+    {
+        "id": "slides/simpleplus-beamer",
+        "category": "slides", "slug": "simpleplus-beamer",
+        "name_zh": "SimplePlus-BeamerTheme 极简清新 Beamer",
+        "name_en": "SimplePlus Beamer Theme",
+        "tagline_zh": "Unlicense 公有领域、清爽克制的英文 16:9 汇报模板",
+        "tagline_en": "Minimalist Unlicense 16:9 Beamer theme for clean talks",
+        "description_zh": "备受好评的极简清爽 Beamer 主题（完全公有领域 Unlicense），重点突出三线表、高亮内容块、定理框与简洁标题页，非常适合日常学术汇报。",
+        "description_en": "A minimalist public-domain (Unlicense) Beamer theme featuring clean tables, callout blocks, theorem boxes, and generous breathing room.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "Unlicense", "origin": "github",
+        "author": "pm25", "upstream_url": "https://github.com/pm25/SimplePlus-BeamerTheme", "stars": 285,
+        "entry": "sample.tex", "cls_file": "beamerthemeSimplePlus.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -pdf sample.tex",
+        "manual_cmd": "pdflatex sample.tex && pdflatex sample.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "极简", "16:9", "Unlicense", "英文"],
+        "highlights_zh": [
+            "Unlicense 公有领域协议，完全无限制自由改编商用",
+            "编译飞快（约 2 秒），零复杂字体依赖",
+            "清晰的高亮块、三线表与定理环境设计",
+        ],
+        "highlights_en": [
+            "Unlicense public domain—completely unrestricted reuse",
+            "Fast ~2s pdfLaTeX builds with zero custom font hassle",
+            "Clean blocks, tables, and theorem frames",
+        ],
+        "options_table": [
+            ("beamerthemeSimplePlus.sty", "主题文件", "默认", "搭配 colortheme 定制色调"),
+        ],
+        "ai_tips_zh": [
+            "可直接改用 XeLaTeX + ctex 即可排中文 16:9 幻灯片。",
+        ],
+        "troubleshooting_zh": [
+            "确认同目录下包含四个 beamer*SimplePlus.sty 文件。",
+        ],
+    },
+    {
+        "id": "slides/simpledarkblue-beamer",
+        "category": "slides", "slug": "simpledarkblue-beamer",
+        "name_zh": "SimpleDarkBlue-BeamerTheme 深蓝商务学术 Beamer",
+        "name_en": "SimpleDarkBlue Beamer Theme",
+        "tagline_zh": "Unlicense 深海蓝极简 Beamer，稳重大气适合答辩与汇报",
+        "tagline_en": "Deep-blue minimalist Unlicense Beamer theme",
+        "description_zh": "SimplePlus 的深蓝配色姊妹款，配色稳重专业，提供相同的简洁块、三线表、定理框与无干扰页面布局。",
+        "description_en": "Deep-blue sister theme to SimplePlus, delivering calm, executive academic styling with clean blocks, tables, and theorems.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "Unlicense", "origin": "github",
+        "author": "pm25", "upstream_url": "https://github.com/pm25/SimpleDarkBlue-BeamerTheme", "stars": 102,
+        "entry": "sample.tex", "cls_file": "beamerthemeSimpleDarkBlue.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -pdf sample.tex",
+        "manual_cmd": "pdflatex sample.tex && pdflatex sample.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "深蓝", "16:9", "Unlicense", "英文"],
+        "highlights_zh": [
+            "Unlicense 公有领域协议",
+            "深蓝商务学术配色，投影对比度出色",
+            "2 秒极速编译",
+        ],
+        "highlights_en": [
+            "Unlicense public domain",
+            "High-contrast deep-blue palette great for projectors",
+            "Fast ~2s compilation",
+        ],
+        "options_table": [
+            ("beamerthemeSimpleDarkBlue.sty", "主题文件", "默认", "深蓝主色配置"),
+        ],
+        "ai_tips_zh": [
+            "如需中文幻灯片，将编译命令切换为 xelatex 并引入 ctex。",
+        ],
+        "troubleshooting_zh": [
+            "保持所有 SimpleDarkBlue*.sty 文件在同级目录。",
+        ],
+    },
+    {
+        "id": "slides/arguelles-beamer",
+        "category": "slides", "slug": "arguelles-beamer",
+        "name_zh": "Arguelles 排版美学 Beamer 主题",
+        "name_en": "Arguelles Beamer Theme",
+        "tagline_zh": "深黑封面 + 衬线/无衬线精妙混排的现代文艺学术 Beamer",
+        "tagline_en": "Simple, typographic dark-cover Beamer theme",
+        "description_zh": "以极致字体排版著称的 MIT 协议 Beamer 主题，深炭黑封面配合图标联系信息、优雅公式展示、全屏背景图帧与极简尾页，气质独树一帜。",
+        "description_en": "A distinctive MIT-licensed typographic Beamer theme featuring a dark charcoal title slide, clean contact icons, crisp equations, and full-bleed background frames.",
+        "lang": "en", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "Michele Piazzai", "upstream_url": "https://github.com/piazzai/arguelles", "stars": 291,
+        "entry": "demo-arguelles.tex", "cls_file": "beamerthemeArguelles.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -lualatex demo-arguelles.tex",
+        "manual_cmd": "lualatex demo-arguelles.tex && lualatex demo-arguelles.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "排版美学", "深色封面", "LuaLaTeX", "MIT"],
+        "highlights_zh": [
+            "极具辨识度的深色排版封面与极简内页节奏",
+            "MIT 协议，自带高质量字体搭配（Alegreya / Sans）",
+            "完美支持全屏背景图与干净定理框",
+        ],
+        "highlights_en": [
+            "Striking dark charcoal typographic cover and clean interior frames",
+            "MIT licensed with refined font pairing",
+            "Supports full-bleed image frames and minimalist theorems",
+        ],
+        "options_table": [
+            ("beamerthemeArguelles.sty", "主题文件", "默认", "配合 LuaLaTeX 或 XeLaTeX 编译"),
+        ],
+        "ai_tips_zh": [
+            "务必使用 LuaLaTeX 编译 demo-arguelles.tex。",
+        ],
+        "troubleshooting_zh": [
+            "pdfLaTeX 下字体配置会报错，请使用 LuaLaTeX。",
+        ],
+    },
+    {
+        "id": "slides/execushares-beamer",
+        "category": "slides", "slug": "execushares-beamer",
+        "name_zh": "Execushares 现代暗红极简 Beamer 主题",
+        "name_en": "Execushares Beamer Theme",
+        "tagline_zh": "大色块撞色标题页 + 底部细进度条的经典现代 Beamer",
+        "tagline_en": "Bold crimson-and-cream minimalist Beamer theme",
+        "description_zh": "深受工程与数据团队喜爱的 MIT 协议 Beamer 主题，标志性暗红/米白撞色封面、章节过渡大字页与克制的底部进度条；本仓库已为其添加系统字体自动回退。",
+        "description_en": "A bold, modern MIT-licensed Beamer theme with crimson-and-cream title slide, section banners, and subtle progress bar. Includes automatic font fallback.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Kenton Hamaluik", "upstream_url": "https://github.com/hamaluik/Beamer-Theme-Execushares", "stars": 298,
+        "entry": "sample.tex", "cls_file": "beamerthemeExecushares.sty", "work_dir": ".",
+        "compile_cmd": "xelatex sample.tex && xelatex sample.tex",
+        "manual_cmd": "xelatex sample.tex && xelatex sample.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "撞色", "极简", "XeLaTeX", "MIT"],
+        "highlights_zh": [
+            "MIT 协议，强烈红白撞色视觉冲击力极佳",
+            "已增加 \\IfFontExistsTF 字体回退（未装 Source Pro 时自动回退 Georgia / Helvetica Neue / Menlo）",
+            "自带备份页（Backup slide）与章节进度提示",
+        ],
+        "highlights_en": [
+            "MIT licensed with striking crimson-and-cream cover contrast",
+            "Patched with graceful font fallback when Adobe Source Pro fonts are absent",
+            "Includes backup slides and clean section progress indicators",
+        ],
+        "options_table": [
+            ("beamerthemeExecushares.sty", "主题文件", "默认", "内置配色与字体自动回退"),
+        ],
+        "ai_tips_zh": [
+            "使用 XeLaTeX 编译；如希望还原原作者字体请安装 Source Serif/Sans/Code Pro。",
+        ],
+        "troubleshooting_zh": [
+            "首次编译后须再跑一遍 xelatex 以刷新页码与进度条。",
+        ],
+    },
+
+    # --- NOTES (1) ---
+    {
         "id": "notes/elegantnote",
-        "category": "notes",
-        "slug": "elegantnote",
+        "category": "notes", "slug": "elegantnote",
         "name_zh": "ElegantNote 优雅笔记与讲义模板",
         "name_en": "ElegantNote",
         "tagline_zh": "专为 Pad/Kindle 阅读与日常课程笔记优化的护眼双语模板",
-        "tagline_en": "Bilingual note-taking template optimized for iPad, Kindle, and eye comfort",
-        "description_zh": "ElegantLaTeX 系列中专为笔记、讲义、阅读摘录设计的模板，支持 `pad` / `kindle` / `screen` 等设备比例以及护眼绿豆沙（`mode=geye`）、朦胧淡蓝（`mode=hazy`）纸张底色。",
-        "description_en": "Designed specifically for lecture notes and study guides, offering device-tailored page sizes (iPad/Kindle/screen), eye-care background modes (`geye`, `hazy`), and clean math/table styling.",
-        "lang": "bilingual",
-        "engine": "XeLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "ElegantLaTeX",
-        "upstream_url": "https://github.com/ElegantLaTeX/ElegantNote",
-        "stars": 1077,
-        "entry": "elegantnote-cn.tex",
-        "cls_file": "elegantnote.cls",
-        "work_dir": ".",
+        "tagline_en": "Bilingual note-taking template for iPad, Kindle, and eye comfort",
+        "description_zh": "ElegantLaTeX 专为笔记和讲义打造的模板，支持 pad/kindle/screen 比例以及护眼绿豆沙（geye）与朦胧淡蓝（hazy）纸张底色。",
+        "description_en": "Built for lecture notes and study guides with device-tailored page ratios and eye-care color modes (geye, hazy).",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "ElegantLaTeX", "upstream_url": "https://github.com/ElegantLaTeX/ElegantNote", "stars": 1077,
+        "entry": "elegantnote-cn.tex", "cls_file": "elegantnote.cls", "work_dir": ".",
         "compile_cmd": "latexmk -xelatex elegantnote-cn.tex",
         "manual_cmd": "xelatex elegantnote-cn.tex && xelatex elegantnote-cn.tex",
         "compile_status": "verified",
-        "tags": ["笔记", "讲义", "iPad", "护眼模式", "双语", "LPPL"],
+        "tags": ["笔记", "讲义", "iPad", "护眼", "双语", "LPPL"],
         "highlights_zh": [
-            "横版/平板友好比例（`device=pad` / `kindle` / `normal`），电子屏幕阅读舒适度满分",
-            "内置 `mode=geye`（护眼绿）与 `mode=hazy`（淡蓝）背景色调",
-            "开箱即用 `elegantnote-cn.tex` 与 `elegantnote-en.tex` 双版本",
-            "极速编译（约 3 秒），非常适配课程实时记笔记或 AI 自动整理课堂讲义",
+            "横版平板友好比例（device=pad / kindle / normal）",
+            "内置 mode=geye 护眼绿与 mode=hazy 淡蓝背景模式",
+            "约 3 秒极速编译，适配课堂笔记整理",
         ],
         "highlights_en": [
-            "Tablet-friendly dimensions (`device=pad`, `kindle`, `normal`) for digital reading",
-            "Eye-care color modes: `mode=geye` (soft green) and `mode=hazy` (pale blue)",
-            "Includes both Chinese and English starter documents",
-            "Fast compilation (~3s), great for course notes and structured summaries",
+            "Tablet-friendly sizing options (pad, kindle, normal)",
+            "Eye-care background modes (geye, hazy)",
+            "Fast ~3s builds for structured course notes",
         ],
         "options_table": [
-            ("`device`", "`pad` / `kindle` / `normal` / `screen`", "`pad`", "输出纸张/设备比例"),
-            ("`mode`", "`normal` / `geye` / `hazy`", "`normal`", "纸张背景护眼色调"),
-            ("`lang`", "`cn` / `en`", "`en`", "语言模式"),
-            ("`chinesefont`", "`ctexfont` / `founder` / `nofont`", "`ctexfont`", "中文字体配置"),
+            ("device", "pad / kindle / normal", "pad", "输出设备比例"),
+            ("mode", "normal / geye / hazy", "normal", "纸张底色"),
+            ("lang", "cn / en", "en", "语言模式"),
         ],
         "ai_tips_zh": [
-            "中文笔记使用 `elegantnote-cn.tex` + **XeLaTeX**。",
-            "如需打印请改用 `device=normal` 并关闭有色护眼背景（`mode=normal`）。",
-            "特别适合作为 AI 课程笔记导出模板：结构简洁、宏包冲突少。",
+            "中文使用 XeLaTeX 编译 elegantnote-cn.tex；打印请改为 device=normal。",
         ],
         "troubleshooting_zh": [
-            "**文字在 PDF 阅读器里偏大/偏小**：这是 `device=pad` 默认针对平板屏幕缩放的结果，切换 `device=normal` 即可回归 A4。",
+            "字号视觉偏大：系 device=pad 默认缩放所致，切换 normal 即为 A4。",
         ],
     },
+
+    # --- RESUMES (6) ---
     {
         "id": "resumes/awesome-cv",
-        "category": "resumes",
-        "slug": "awesome-cv",
-        "name_zh": "Awesome-CV 现代高颜值简历模板",
+        "category": "resumes", "slug": "awesome-cv",
+        "name_zh": "Awesome-CV 现代高颜值简历套装",
         "name_en": "Awesome-CV",
         "tagline_zh": "GitHub 近 3 万星现象级简历、学术 CV 与求职信套装",
-        "tagline_en": "The ~29k-star flagship modern resume, CV, and cover letter template",
-        "description_zh": "GitHub 上最负盛名的 LaTeX 简历项目，涵盖简洁现代的求职简历（`resume.tex`）、多页学术 CV（`cv.tex`）与配套求职信（`coverletter.tex`），排版极具现代科技感与识别度。",
-        "description_en": "One of the most starred LaTeX repositories on GitHub, providing a unified design language across a concise resume (`resume.tex`), an academic CV (`cv.tex`), and a matching cover letter (`coverletter.tex`).",
-        "lang": "en",
-        "engine": "LuaLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "Byungjin Park (posquit0)",
-        "upstream_url": "https://github.com/posquit0/Awesome-CV",
-        "stars": 29139,
-        "entry": "examples/resume.tex",
-        "cls_file": "awesome-cv.cls",
-        "work_dir": ".",
-        "compile_cmd": "latexmk (需安装 fontawesome6 宏包)",
+        "tagline_en": "Flagship ~29k-star modern resume, CV, and cover letter suite",
+        "description_zh": "GitHub 最高星 LaTeX 简历项目，同一套 .cls 覆盖单页求职简历、多页学术 CV 与配套求职信。",
+        "description_en": "One of the highest-starred LaTeX repos on GitHub, unifying resume, academic CV, and cover letter design.",
+        "lang": "en", "engine": "LuaLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Byungjin Park (posquit0)", "upstream_url": "https://github.com/posquit0/Awesome-CV", "stars": 29139,
+        "entry": "examples/resume.tex", "cls_file": "awesome-cv.cls", "work_dir": ".",
+        "compile_cmd": "tlmgr install fontawesome6 && latexmk",
         "manual_cmd": "tlmgr install fontawesome6 && latexmk",
         "compile_status": "needs_pkg",
         "tags": ["简历", "CV", "求职信", "英文", "高星", "LPPL"],
         "highlights_zh": [
-            "一体化视觉体系：同一份 `.cls` 同时搞定 Resume、Academic CV 与 Cover Letter",
-            "醒目的彩色首字母/章节标题线（支持 emerald、skyblue、red、awesome-darknight 等多色）",
-            "高度模块化：`examples/resume/` 按教育、经历、项目、荣誉等拆分为独立小文件",
-            "本仓库保留了上游预编译的高清示例 PDF 用于预览（`examples/resume.pdf`、`cv.pdf`）",
+            "一体化设计覆盖 Resume / Academic CV / Cover Letter",
+            "多套强调色主题与高度模块化内容目录",
+            "本仓库保留上游预编译高清 PDF 供预览",
         ],
         "highlights_en": [
-            "Unified design across Resume, Academic CV, and Cover Letter",
-            "Distinctive accent colors and clean typographic hierarchy",
-            "Modular section files under `examples/resume/` and `examples/cv/`",
-            "Includes upstream compiled reference PDFs for instant visual inspection",
+            "Unified layout for Resume, Academic CV, and Cover Letter",
+            "Accent color presets and modular section files",
+            "Includes upstream compiled reference PDFs",
         ],
         "options_table": [
-            ("`\\colorlet{awesome}{...}`", "`awesome-emerald`/`awesome-skyblue`/`awesome-red` 等", "`awesome-red`", "简历主题强调色"),
-            ("`\\photo[...]{...}`", "路径", "—", "可选圆形/方形证件照"),
-            ("`a4paper` / `letterpaper`", "—", "`a4paper`", "纸张尺寸"),
+            ("\\colorlet{awesome}", "awesome-red/emerald/skyblue 等", "awesome-red", "主题强调色"),
+            ("a4paper / letterpaper", "-", "a4paper", "纸张尺寸"),
         ],
         "ai_tips_zh": [
-            "**重要依赖说明**：上游最新版 `awesome-cv.cls` 第 85 行依赖 `fontawesome6.sty`（TeX Live 2025 默认可能仅预装了 `fontawesome5`）。本地若报缺包，请先执行 `tlmgr install fontawesome6`（或参考上游 Docker 镜像）后再在**仓库根目录**运行 `latexmk`。",
-            "务必在仓库根目录运行 `latexmk`（其 `latexmkrc` 默认使用 **LuaLaTeX** 并将输出写入 `build/`）。",
-            "如需中文简历，可优先选用本仓库同分类下的 `resumes/billryan-resume`。",
+            "最新版 awesome-cv.cls 依赖 fontawesome6.sty，编译前请先运行 tlmgr install fontawesome6 并在根目录执行 latexmk。",
         ],
         "troubleshooting_zh": [
-            "**报错 `File fontawesome6.sty not found`**：运行 `sudo tlmgr update --self && sudo tlmgr install fontawesome6`；或使用 Overleaf / 上游 Dockerfile 编译。",
-            "**切勿在 `examples/` 子目录直接跑**：需从 `awesome-cv/` 根目录执行以保证路径正确。",
+            "File fontawesome6.sty not found：运行 sudo tlmgr install fontawesome6，或使用上游 Dockerfile。",
         ],
     },
     {
         "id": "resumes/billryan-resume",
-        "category": "resumes",
-        "slug": "billryan-resume",
+        "category": "resumes", "slug": "billryan-resume",
         "name_zh": "billryan/resume 中英文优雅 XeLaTeX 简历",
         "name_en": "Bill Ryan Resume (CN/EN)",
-        "tagline_zh": "超 1.1 万星的经典中英文双语简历模板，支持照片位与技能条",
+        "tagline_zh": "1.1 万星经典中英双语简历，支持照片位与技能条",
         "tagline_en": "Classic 11k+ star bilingual XeLaTeX resume with photo and skill bars",
-        "description_zh": "由 Bill Ryan 创建的高星经典简历模板，原生支持中文/英文（XeLaTeX + FontAwesome 图标），自带无照片版 `resume.tex` 与带照片+技能进度条版 `resume_photo.tex`，单页紧凑干练。",
-        "description_en": "A beloved 11k+ star bilingual resume template using XeLaTeX and bundled FontAwesome icons. Offers both clean text (`resume.tex`) and photo + skill-bar (`resume_photo.tex`) single-page layouts.",
-        "lang": "bilingual",
-        "engine": "XeLaTeX",
-        "license": "MIT",
-        "origin": "github",
-        "author": "Bill Ryan",
-        "upstream_url": "https://github.com/billryan/resume",
-        "stars": 11617,
-        "entry": "resume_photo.tex",
-        "cls_file": "resume.cls",
-        "work_dir": ".",
+        "description_zh": "MIT 协议经典简历模板，原生支持 XeLaTeX 与内置 FontAwesome 图标，提供无照片版与带照片+技能进度条双版本。",
+        "description_en": "MIT-licensed bilingual XeLaTeX resume with bundled icons and both minimal text and photo+skill-bar layouts.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Bill Ryan", "upstream_url": "https://github.com/billryan/resume", "stars": 11617,
+        "entry": "resume_photo.tex", "cls_file": "resume.cls", "work_dir": ".",
         "compile_cmd": "latexmk -xelatex resume_photo.tex",
         "manual_cmd": "xelatex resume_photo.tex",
         "compile_status": "verified",
         "tags": ["简历", "双语", "照片位", "技能条", "MIT", "高星"],
         "highlights_zh": [
-            "MIT 协议，1.1 万+ 星经过海量求职者长期实战检验",
-            "自带 `fonts/` 目录与 FontAwesome 图标，离线编译极快（约 1 秒）",
-            "双版本选择：简洁纯文本版 `resume.tex` 与带头像+技能条版 `resume_photo.tex`",
-            "可轻松扩展中文支持（`zh_CN-Adobefonts_external.sty` / `ctex`）",
+            "自带 fonts/ 离线图标，约 1 秒出稿",
+            "双版本选择：resume.tex 与 resume_photo.tex",
+            "内置中文字体适配样式表",
         ],
         "highlights_en": [
-            "MIT licensed, battle-tested by 11k+ developers and graduates",
-            "Bundled `fonts/` and FontAwesome icons compile offline in ~1 second",
-            "Two ready layouts: `resume.tex` (minimal) and `resume_photo.tex` (avatar + skill bars)",
-            "Includes built-in Chinese font helper stylesheets for CJK resumes",
+            "Bundled offline fonts and icons compile in ~1 second",
+            "Includes both minimal and photo+skill-bar variants",
+            "Includes Chinese font helper stylesheets",
         ],
         "options_table": [
-            ("`\\name{...}`", "文本", "—", "顶部姓名"),
-            ("`\\email{...}` / `\\phone{...}` / `\\github{...}`", "文本", "—", "带图标的联系方式"),
-            ("`\\datedsubsection{...}{...}`", "标题 / 时间", "—", "左对齐经历标题 + 右对齐时间"),
+            ("\\datedsubsection", "标题 / 时间", "-", "经历条目"),
+            ("\\email / \\phone / \\github", "文本", "-", "带图标联系方式"),
         ],
         "ai_tips_zh": [
-            "必须使用 **XeLaTeX** 编译，保持 `fonts/` 目录与 `.tex` 同级。",
-            "使用 `\\datedsubsection` 与 `itemize` 控制严格一页纸长度（如溢出到第 2 页请微调行距或精简描述）。",
-            "中文内容请引入 `ctex` 或仓库自带 `zh_CN-Adobefonts_*.sty` 并配置本机中文字体。",
+            "使用 XeLaTeX 编译，保持内容紧凑在单页内。",
         ],
         "troubleshooting_zh": [
-            "**照片未显示或报错**：替换同目录下的 `avatar.jpg`，或改用无照片版 `resume.tex`。",
+            "照片未显示：替换同目录 avatar.jpg 或改用 resume.tex。",
         ],
     },
     {
         "id": "resumes/sb2nov-resume",
-        "category": "resumes",
-        "slug": "sb2nov-resume",
+        "category": "resumes", "slug": "sb2nov-resume",
         "name_zh": "sb2nov/resume 极简工程师单页简历",
         "name_en": "sb2nov Software Engineer Resume",
-        "tagline_zh": "硅谷程序员与 ATS 机筛最爱用的单文件极简一页简历",
-        "tagline_en": "Minimalist, ATS-friendly single-file resume favored by software engineers",
-        "description_zh": "大名鼎鼎的 Jake's Resume 鼻祖模板，仅一个 `.tex` 文件、纯黑白高密度排版、对 ATS（招聘系统自动解析）极其友好，pdfLaTeX 不到 1 秒出稿。",
-        "description_en": "The renowned minimalist single-file resume that inspired Jake's Resume. Pure black-and-white, ATS-friendly typography, zero external class dependencies, compiling in under a second with pdfLaTeX.",
-        "lang": "en",
-        "engine": "pdfLaTeX",
-        "license": "MIT",
-        "origin": "github",
-        "author": "Sourabh Bajaj (sb2nov)",
-        "upstream_url": "https://github.com/sb2nov/resume",
-        "stars": 7104,
-        "entry": "sourabh_bajaj_resume.tex",
-        "cls_file": "单文件（基于 article）",
-        "work_dir": ".",
+        "tagline_zh": "程序员与 ATS 机筛最爱用的单文件极简一页简历",
+        "tagline_en": "Minimalist, ATS-friendly single-file software engineer resume",
+        "description_zh": "Jake's Resume 鼻祖模板，纯黑白单文件零依赖，ATS 解析友好度极高，pdfLaTeX 不到 1 秒完成编译。",
+        "description_en": "The renowned single-file resume that inspired Jake's Resume—clean, dense, ATS-friendly, and compiles in 0.7 seconds.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Sourabh Bajaj (sb2nov)", "upstream_url": "https://github.com/sb2nov/resume", "stars": 7104,
+        "entry": "sourabh_bajaj_resume.tex", "cls_file": "单文件 (article)", "work_dir": ".",
         "compile_cmd": "latexmk -pdf sourabh_bajaj_resume.tex",
         "manual_cmd": "pdflatex sourabh_bajaj_resume.tex",
         "compile_status": "verified",
-        "tags": ["简历", "程序员", "ATS友好", "极简", "单文件", "MIT"],
+        "tags": ["简历", "程序员", "ATS友好", "单文件", "MIT"],
         "highlights_zh": [
-            "真正零依赖单文件 `.tex`，直接拷走就能用，最适合 AI 自动定制修改",
-            "极致 ATS 机筛友好：无多栏错位、无花哨背景、文本提取顺序 100% 正确",
-            "信息密度高，一页纸轻松放下教育、多段实习、核心项目与完整技术栈",
-            "MIT 协议，编译耗时仅 **0.7 秒**",
+            "零依赖单文件，极易配合 AI 自动定制岗位关键词",
+            "极致 ATS 友好，单栏文本提取顺序准确",
+            "编译耗时仅 0.7 秒",
         ],
         "highlights_en": [
-            "Zero-dependency single `.tex` file—perfect for quick editing and AI tailoring",
-            "Highly ATS-friendly: clean single-column hierarchy with accurate PDF text extraction",
-            "High information density fits education, internships, projects, and skills on 1 page",
-            "MIT licensed and compiles in **0.7 seconds**",
+            "Zero-dependency single .tex file ideal for AI tailoring",
+            "ATS-friendly single-column structure",
+            "Compiles in 0.7 seconds",
         ],
         "options_table": [
-            ("`\\resumeSubheading`", "4 个参数", "—", "公司/学校、地点、职位/学位、时间"),
-            ("`\\resumeItem`", "标题 / 内容", "—", "精炼的 STAR 法则经历要点"),
-            ("`\\resumeSubItem`", "标题 / 内容", "—", "项目或技能子项"),
+            ("\\resumeSubheading", "4 参数", "-", "机构、地点、职位、时间"),
+            ("\\resumeItem", "标题 / 要点", "-", "量化成果描述"),
         ],
         "ai_tips_zh": [
-            "使用 **pdfLaTeX** 编译，保持所有内容严格控制在 **1 页** 内。",
-            "帮用户定制简历时，优先改写 `\\resumeItem` 里的量化成果，不要随意破坏页边距参数。",
-            "如需输入特殊字符（如 `%`、`$`、`&`、`#`、`_`），务必进行 LaTeX 转义。",
+            "严格控制在 1 页内；注意转义 % $ & # _。",
         ],
         "troubleshooting_zh": [
-            "**意外变成 2 页**：略微缩短项目要点文案，或微调 `\\addtolength{\\textheight}{...}` 与 `\\vspace`。",
+            "溢出第 2 页：精简文案或微调 \\vspace。",
         ],
     },
     {
+        "id": "resumes/deedy-resume",
+        "category": "resumes", "slug": "deedy-resume",
+        "name_zh": "Deedy-Resume 经典双栏单页简历",
+        "name_en": "Deedy Resume",
+        "tagline_zh": "5000+ 星高信息密度双栏设计，CS/理工求职经典",
+        "tagline_en": "5k+ star high-density two-column single-page resume",
+        "description_zh": "硅谷与高校极为流行的双栏单页简历模板（Apache-2.0），左栏放教育、课程、链接与技能，右栏放实习、项目与获奖，自带 OpenFonts 开源字体包。",
+        "description_en": "Iconic Apache-2.0 two-column resume separating education/skills on the left and experience/projects on the right, bundled with OpenFonts.",
+        "lang": "en", "engine": "XeLaTeX", "license": "Apache-2.0", "origin": "github",
+        "author": "Debarghya Das (deedy)", "upstream_url": "https://github.com/deedy/Deedy-Resume", "stars": 5069,
+        "entry": "OpenFonts/deedy_resume-openfont.xtx", "cls_file": "OpenFonts/deedy-resume-openfont.cls", "work_dir": "OpenFonts",
+        "compile_cmd": "xelatex deedy_resume-openfont.xtx",
+        "manual_cmd": "xelatex deedy_resume-openfont.xtx",
+        "compile_status": "verified",
+        "tags": ["简历", "双栏", "程序员", "Apache-2.0", "高星"],
+        "highlights_zh": [
+            "Apache-2.0 协议，5000+ 星超高知名度",
+            "自带 OpenFonts/fonts 开源字体，离线即编译",
+            "双栏结构在单页内呈现极高信息密度",
+        ],
+        "highlights_en": [
+            "Apache-2.0 licensed, 5,000+ stars",
+            "Bundled OpenFonts for reproducible offline builds",
+            "High-density two-column layout on a single page",
+        ],
+        "options_table": [
+            ("OpenFonts / MacFonts", "目录变体", "OpenFonts", "跨平台推荐 OpenFonts"),
+        ],
+        "ai_tips_zh": [
+            "注意主文件扩展名为 .xtx，在 OpenFonts/ 目录下使用 xelatex 编译。",
+        ],
+        "troubleshooting_zh": [
+            "latexmk 默认可能不识别 .xtx，请直接调用 xelatex。",
+        ],
+    },
+    {
+        "id": "resumes/twenty-seconds-cv",
+        "category": "resumes", "slug": "twenty-seconds-cv",
+        "name_zh": "TwentySecondsCV 侧边栏现代简历",
+        "name_en": "Twenty Seconds Curriculum Vitae",
+        "tagline_zh": "浅灰侧边栏 + 圆形头像 + 技能条的 20 秒速读设计简历",
+        "tagline_en": "Modern sidebar CV designed to be scanned in 20 seconds",
+        "description_zh": "MIT 协议视觉系简历模板（twentysecondcv.cls），左侧集中展示头像、联系方式、简介与可视化技能条，右侧用彩色强调标题呈现时间线经历。",
+        "description_en": "MIT-licensed visual CV (twentysecondcv.cls) pairing a tinted profile/skills sidebar with a crisp chronological main column.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Carmine Spagnuolo", "upstream_url": "https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex", "stars": 622,
+        "entry": "Twenty-Seconds_cv.tex", "cls_file": "twentysecondcv.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -pdf Twenty-Seconds_cv.tex",
+        "manual_cmd": "pdflatex Twenty-Seconds_cv.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "侧边栏", "技能条", "MIT", "现代"],
+        "highlights_zh": [
+            "MIT 协议，1 秒 pdfLaTeX 出稿",
+            "醒目的彩色首段标题胶囊与可视化技能条",
+            "内置带图标变体 Twenty-Seconds-Icons_cv.tex",
+        ],
+        "highlights_en": [
+            "MIT licensed with 1-second pdfLaTeX build",
+            "Distinctive accented section headers and skill bars",
+            "Includes an icon-enhanced variant file",
+        ],
+        "options_table": [
+            ("\\skills{...}", "名称/分值(0-6)", "-", "生成左侧可视化技能条"),
+            ("\\profilepic", "图片路径", "-", "圆形头像文件"),
+        ],
+        "ai_tips_zh": [
+            "使用 pdfLaTeX 编译；控制经历条数在 1 页内避免右侧溢出。",
+        ],
+        "troubleshooting_zh": [
+            "头像比例失真：建议使用正方形裁剪图片。",
+        ],
+    },
+    {
+        "id": "resumes/simple-resume-cv",
+        "category": "resumes", "slug": "simple-resume-cv",
+        "name_zh": "simple-resume-cv 公有领域极简简历/CV",
+        "name_en": "Simple Resume / CV",
+        "tagline_zh": "Unlicense 公有领域、结构严谨清爽的多页学术/求职 CV",
+        "tagline_en": "Clean Unlicense multi-page resume and academic CV template",
+        "description_zh": "采用 XeLaTeX 编译的完全公有领域简历与学术 CV 类（simpleresumecv.cls），自带详尽的排版说明页，非常适合需要多页展示发表论文与奖项的学者。",
+        "description_en": "A crisp public-domain (Unlicense) XeLaTeX resume/CV class suitable for both concise resumes and multi-page academic CVs.",
+        "lang": "en", "engine": "XeLaTeX", "license": "Unlicense", "origin": "github",
+        "author": "Zach Scrivena", "upstream_url": "https://github.com/zachscrivena/simple-resume-cv", "stars": 558,
+        "entry": "CV.tex", "cls_file": "simpleresumecv.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex CV.tex",
+        "manual_cmd": "xelatex CV.tex && xelatex CV.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "CV", "学术", "Unlicense", "XeLaTeX"],
+        "highlights_zh": [
+            "Unlicense 公有领域，零版权束缚",
+            "示例第 3 页内置详细排版参数用法说明",
+            "多页自动分页与清晰左栏标签对齐",
+        ],
+        "highlights_en": [
+            "Unlicense public domain",
+            "Page 3 ships with inline typography usage notes",
+            "Clean left-margin section headers across multiple pages",
+        ],
+        "options_table": [
+            ("LetterPaper / A4Paper", "纸张选项", "LetterPaper", "切换纸张尺寸"),
+        ],
+        "ai_tips_zh": [
+            "使用 XeLaTeX 编译 CV.tex。",
+        ],
+        "troubleshooting_zh": [
+            "无明显依赖坑，1 秒左右即可完成编译。",
+        ],
+    },
+
+    # --- POSTERS (2) ---
+    {
         "id": "posters/gemini-poster",
-        "category": "posters",
-        "slug": "gemini-poster",
+        "category": "posters", "slug": "gemini-poster",
         "name_zh": "gemini 现代极简学术海报模板",
         "name_en": "Gemini Academic Poster",
-        "tagline_zh": "基于 beamerposter 的现代大气 A0 学术会议海报，内置 16+ 高校配色",
-        "tagline_en": "Modern A0 landscape conference poster theme with 16+ university palettes",
-        "description_zh": "由 Anish Athalye 打造的极简学术海报模板，抛弃传统圆角框堆砌，采用清爽的顶栏标题 + 三栏网格 + 留白分割线 + 柔和提示框，并内置 MIT、KIT、Rochester、Bristol 等十余套配色主题。",
-        "description_en": "A clean, modern alternative to cluttered academic posters. Features a bold banner header, crisp 3-column grid, subtle callout boxes, and over 16 built-in university color themes (MIT, KIT, Warwick, etc.).",
-        "lang": "en",
-        "engine": "LuaLaTeX",
-        "license": "MIT",
-        "origin": "github",
-        "author": "Anish Athalye",
-        "upstream_url": "https://github.com/anishathalye/gemini",
-        "stars": 1289,
-        "entry": "poster.tex",
-        "cls_file": "beamerthemegemini.sty",
-        "work_dir": ".",
+        "tagline_zh": "基于 beamerposter 的大气 A0 学术会议海报，内置 16+ 高校配色",
+        "tagline_en": "Modern A0 conference poster theme with 16+ university palettes",
+        "description_zh": "Anish Athalye 打造的极简学术海报，清爽顶栏 + 三栏网格 + 留白分割线 + 柔和提示框，内置 MIT、KIT、Rochester、Bristol 等十余套主题色。",
+        "description_en": "Clean modern academic poster theme featuring bold header banner, 3-column grid, subtle alert boxes, and 16+ university color themes.",
+        "lang": "en", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "Anish Athalye", "upstream_url": "https://github.com/anishathalye/gemini", "stars": 1289,
+        "entry": "poster.tex", "cls_file": "beamerthemegemini.sty", "work_dir": ".",
         "compile_cmd": "latexmk -lualatex poster.tex",
         "manual_cmd": "lualatex poster.tex && lualatex poster.tex",
         "compile_status": "verified",
-        "tags": ["学术海报", "A0", "beamerposter", "多配色", "会议", "MIT"],
+        "tags": ["学术海报", "A0", "beamerposter", "多配色", "MIT"],
         "highlights_zh": [
-            "现代极简学术审美，在顶会海报展区（NeurIPS/CVPR/ICML 等）辨识度极高",
-            "`colorthemes/` 内置 **16+ 套现成配色主题**，一行命令换肤",
-            "标准 A0 横版尺寸（`120cm × 84cm`），轻松适配印刷厂出图",
-            "MIT 协议，LuaLaTeX 原生编译，完美兼容矢量 TikZ / pgfplots 图表",
+            "colorthemes/ 内置 16+ 套现成主题配色，一行切换",
+            "标准 A0 横版尺寸，直接送印无压力",
+            "LuaLaTeX 原生兼容矢量 TikZ / pgfplots",
         ],
         "highlights_en": [
-            "Clean, contemporary aesthetic that stands out at major conferences",
-            "Ships with **16+ color themes** under `colorthemes/` for one-line restyling",
-            "Standard A0 landscape dimensions ready for print shops",
-            "MIT licensed with native LuaLaTeX + TikZ/pgfplots vector support",
+            "16+ built-in university color themes under colorthemes/",
+            "Print-ready A0 landscape layout",
+            "Native LuaLaTeX + TikZ/pgfplots vector rendering",
         ],
         "options_table": [
-            ("`\\usecolortheme{...}`", "`gemini`/`mit`/`kit`/`rochester` 等", "`gemini`", "切换配色方案"),
-            ("`size`", "`a0` / `a1` / `customwidth=...`", "`a0`", "在 `beamerposter` 选项中调整物理尺寸"),
+            ("\\usecolortheme", "gemini/mit/kit/rochester 等", "gemini", "配色主题"),
+            ("size", "a0 / a1", "a0", "物理尺寸"),
         ],
         "ai_tips_zh": [
-            "必须使用 **LuaLaTeX** 编译（`latexmk -lualatex poster.tex`）。",
-            "使用三栏 `columns` 布局时，确保栏宽比例之和留出适当 `\\sepwidth` 间隙，避免左右贴边。",
-            "如需竖版海报，将 `beamerposter` 的 `orientation=landscape` 改为 `orientation=portrait` 并改为双栏。",
+            "必须使用 LuaLaTeX 编译；三栏宽度之和预留适当 \\sepwidth。",
         ],
         "troubleshooting_zh": [
-            "**海报字体偏小**：通过 `scale=1.2`（`beamerposter` 选项）整体等比缩放字号。",
+            "整体字号偏小：在 beamerposter 选项调整 scale。",
         ],
     },
     {
+        "id": "posters/china3dv-poster",
+        "category": "posters", "slug": "china3dv-poster",
+        "name_zh": "china3dv-poster 计算机视觉会议海报",
+        "name_en": "China3DV Conference Poster",
+        "tagline_zh": "清爽宽幅横版 3D/CV 学术海报模板（MIT）",
+        "tagline_en": "Clean landscape computer-vision conference poster template",
+        "description_zh": "面向 3D 视觉与 AI 会议设计的横版学术海报模板（china3dv_poster.sty），布局直观紧凑，LuaLaTeX 约 2.6 秒极速出图。",
+        "description_en": "MIT-licensed landscape poster template tailored for computer vision and 3D/AI conferences, compiling cleanly in ~2.6 seconds with LuaLaTeX.",
+        "lang": "en", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "yxlao", "upstream_url": "https://github.com/yxlao/china3dv-poster-template", "stars": 3,
+        "entry": "main.tex", "cls_file": "china3dv_poster.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -lualatex main.tex",
+        "manual_cmd": "lualatex main.tex && lualatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学术海报", "会议", "CV", "横版", "MIT"],
+        "highlights_zh": [
+            "MIT 协议，单样式文件极易修改配色与栏数",
+            "约 2.6 秒完成 LuaLaTeX 编译",
+        ],
+        "highlights_en": [
+            "MIT licensed and easy to restyle",
+            "Fast ~2.6s LuaLaTeX build",
+        ],
+        "options_table": [
+            ("china3dv_poster.sty", "样式文件", "默认", "海报标题栏与版面样式"),
+        ],
+        "ai_tips_zh": [
+            "使用 LuaLaTeX 编译 main.tex。",
+        ],
+        "troubleshooting_zh": [
+            "替换为自己会议尺寸时修改 beamerposter 物理宽高参数。",
+        ],
+    },
+
+    # --- HOMEWORK & EXAMS (3) ---
+    {
         "id": "homework-exams/latex-homework",
-        "category": "homework-exams",
-        "slug": "latex-homework",
+        "category": "homework-exams", "slug": "latex-homework",
         "name_zh": "latex-homework 经典课程作业模板",
         "name_en": "LaTeX Homework Template",
         "tagline_zh": "清晰规范的理工科课程作业、证明题与解答单文件模板",
-        "tagline_en": "Clean single-file LaTeX template for STEM homework and problem sets",
-        "description_zh": "GitHub 上广受欢迎的轻量课程作业模板（MIT 协议），自带大气的封面标题页、自动页眉页脚、结构化的 `homeworkProblem` 与解答环境，支持插图与多步公式推导。",
-        "description_en": "A popular MIT-licensed single-file template for university problem sets, featuring a clean cover page, automatic running headers/footers, numbered problem environments, and multi-step proof/math examples.",
-        "lang": "en",
-        "engine": "pdfLaTeX",
-        "license": "MIT",
-        "origin": "github",
-        "author": "Josh Davis (jdavis)",
-        "upstream_url": "https://github.com/jdavis/latex-homework-template",
-        "stars": 1211,
-        "entry": "homework.tex",
-        "cls_file": "单文件（基于 article）",
-        "work_dir": ".",
+        "tagline_en": "Clean single-file LaTeX template for STEM homework sets",
+        "description_zh": "MIT 协议单文件课程作业模板，含封面页、自动页眉页脚、灵活题号 homeworkProblem 环境与多步公式推导示例。",
+        "description_en": "Popular MIT-licensed single-file problem-set template with cover page, running headers, flexible numbering, and math proof examples.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Josh Davis (jdavis)", "upstream_url": "https://github.com/jdavis/latex-homework-template", "stars": 1211,
+        "entry": "homework.tex", "cls_file": "单文件 (article)", "work_dir": ".",
         "compile_cmd": "latexmk -pdf homework.tex",
         "manual_cmd": "pdflatex homework.tex && pdflatex homework.tex",
         "compile_status": "verified",
-        "tags": ["作业", "习题", "数学", "单文件", "pdfLaTeX", "MIT"],
+        "tags": ["作业", "习题", "数学", "单文件", "MIT"],
         "highlights_zh": [
-            "单文件极简架构，修改顶部课程名、作业编号、姓名与截止日期即可交作业",
-            "每道题目支持自定义题号（跳过教材中未布置的题）与自动换页",
-            "内置 `\\part` 小问环境与丰富的微积分/线性代数推导范例",
-            "MIT 协议，编译仅需 **0.8 秒**",
+            "单文件极简架构，修改头部信息即可提交作业",
+            "支持自定义题号跳过未布置习题",
+            "0.8 秒极速编译",
         ],
         "highlights_en": [
-            "Single-file structure—edit course, assignment number, due date, and name at the top",
-            "Supports arbitrary problem numbering matching textbook assignments",
-            "Built-in multi-part problem helpers and math derivation examples",
-            "MIT licensed and compiles in **0.8 seconds**",
+            "Single-file structure with editable metadata block",
+            "Supports arbitrary problem numbering",
+            "Compiles in 0.8 seconds",
         ],
         "options_table": [
-            ("`\\hmwkTitle`", "文本", "`Homework\\ #2`", "作业标题"),
-            ("`\\hmwkClass`", "文本", "`Calculus`", "课程名称"),
-            ("`\\hmwkDueDate`", "文本", "日期", "截止时间"),
-            ("`\\hmwkAuthorName`", "文本", "姓名", "学生姓名"),
+            ("\\hmwkTitle", "文本", "Homework #2", "作业标题"),
+            ("\\hmwkClass", "文本", "Calculus", "课程名"),
+            ("\\hmwkAuthorName", "文本", "姓名", "学生姓名"),
         ],
         "ai_tips_zh": [
-            "使用 **pdfLaTeX** 编译；如需写中文作业，将 `\\documentclass{article}` 替换为 `ctexart` 并改用 XeLaTeX。",
-            "用 `\\begin{homeworkProblem}[Problem N]` 可以手动指定任意题号。",
+            "中文作业可将 article 改为 ctexart 并用 XeLaTeX 编译。",
         ],
         "troubleshooting_zh": [
-            "**缺少 `images/` 示例图**：删掉示例中的图片引用或替换为自己的图片路径即可。",
+            "删减示例图引用即可在无 images/ 时独立编译。",
         ],
     },
     {
         "id": "homework-exams/exam-zh",
-        "category": "homework-exams",
-        "slug": "exam-zh",
+        "category": "homework-exams", "slug": "exam-zh",
         "name_zh": "exam-zh 中文标准试卷模板",
         "name_en": "exam-zh (Chinese Exam Class)",
-        "tagline_zh": "高度还原国内高考/期末标准排版的中文试卷与答题排版宏包",
-        "tagline_en": "Standardized Chinese exam paper LaTeX class modeled on Gaokao layouts",
-        "description_zh": "采用现代 LaTeX3 开发的中文试卷模板（`exam-zh.cls`），自带“绝密★启用前”卷头、注意事项、自动对齐选择题选项、填空横线、解答题分值标注、带圈数字与试卷密封线支持。",
-        "description_en": "A modern LaTeX3 class designed for Chinese exams and quizzes, featuring authentic exam headers, aligned multiple-choice options, fill-in-the-blank rules, scoring markers, and circled numbering.",
-        "lang": "zh",
-        "engine": "XeLaTeX",
-        "license": "LPPL-1.3c",
-        "origin": "github",
-        "author": "xkwxdyy",
-        "upstream_url": "https://github.com/xkwxdyy/exam-zh",
-        "stars": 59,
-        "entry": "example-single.tex",
-        "cls_file": "exam-zh.cls",
-        "work_dir": ".",
+        "tagline_zh": "高度还原国内高考/期末标准排版的中文试卷与解答宏包",
+        "tagline_en": "Standardized Chinese exam paper class modeled on Gaokao layouts",
+        "description_zh": "现代 LaTeX3 开发的中文试卷模板，含标准卷头、注意事项、自动分列选择题选项、填空横线、解答题分值标注与参考答案开关。",
+        "description_en": "Modern LaTeX3 Chinese exam class featuring authentic headers, auto-aligned choices, fill-in-the-blank lines, scoring markers, and solution toggles.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "xkwxdyy", "upstream_url": "https://github.com/xkwxdyy/exam-zh", "stars": 59,
+        "entry": "example-single.tex", "cls_file": "exam-zh.cls", "work_dir": ".",
         "compile_cmd": "latexmk -xelatex example-single.tex",
         "manual_cmd": "xelatex example-single.tex && xelatex example-single.tex",
         "compile_status": "verified",
-        "tags": ["试卷", "高考", "中文", "选择题", "LaTeX3", "LPPL"],
+        "tags": ["试卷", "高考", "中文", "选择题", "LPPL"],
         "highlights_zh": [
-            "高度还原国内高考与高校期末考卷的卷头、字体层级、页码与注意事项格式",
-            "智能 `choices` 选择题环境：根据选项长度自动排成 1/2/4 列",
-            "内置 `\\fillin` 填空横线、解答题自动分值统计与参考答案/解析开关",
-            "同时附带单栏 `example-single.tex` 与双栏/多栏 `example-multiple.tex` 示例",
+            "智能 choices 环境根据选项长度自动排列 1/2/4 列",
+            "同时附带单栏与多栏试卷示例",
+            "支持一键隐藏或显示参考答案与解析",
         ],
         "highlights_en": [
-            "Authentic Chinese standardized exam headers, typography, and instructions",
-            "Smart `choices` environment that auto-arranges options into 1, 2, or 4 columns",
-            "Built-in `\\fillin` blanks, scoring markers, and toggleable solution keys",
-            "Ships with both single-column (`example-single.tex`) and multi-column demos",
+            "Smart choices environment auto-arranges 1, 2, or 4 columns",
+            "Ships with both single- and multi-column demos",
+            "Toggleable teacher solution keys",
         ],
         "options_table": [
-            ("`solution`", "`show-stay` / `hide`", "默认", "控制是否输出参考答案与解析"),
-            ("`font`", "`mac` / `windows` / `fandol`", "自动", "中文字体方案"),
+            ("solution", "show-stay / hide", "默认", "答案显示开关"),
+            ("font", "mac / windows / fandol", "自动", "中文字体方案"),
         ],
         "ai_tips_zh": [
-            "必须使用 **XeLaTeX** 编译。",
-            "选择题统一用 `\\begin{choices} \\item ... \\end{choices}`，勿手工敲空格对齐选项。",
-            "生成试卷时建议同步保留 `\\begin{solution}...\\end{solution}` 方便一键导出教师答案卷与学生空白卷。",
+            "使用 XeLaTeX 编译；选择题统一使用 choices 环境。",
         ],
         "troubleshooting_zh": [
-            "**总页数或题号显示异常**：运行两遍 `xelatex` 以刷新交叉引用与题号计数器。",
+            "页数或题号异常：连跑两遍 xelatex。",
+        ],
+    },
+    {
+        "id": "homework-exams/gaokaotex",
+        "category": "homework-exams", "slug": "gaokaotex",
+        "name_zh": "GaokaoTeX 模拟试卷与答题卡套装",
+        "name_en": "GaokaoTeX (Exams & Answer Sheets)",
+        "tagline_zh": "支持 A3/A4 试卷、A/B 答题卡、双栏与密封线的中文试卷模板",
+        "tagline_en": "XeLaTeX suite for A3/A4 exams, A/B answer sheets, and sealing lines",
+        "description_zh": "开源 MIT 协议中文考试全套模板，同时提供 A3/A4 试卷（exam-a3/a4.tex）及配套 A/B 答题卡（answer-a3/a4*.tex），支持双栏排版、密封线与自定义题目环境。",
+        "description_en": "MIT-licensed Chinese exam toolkit providing A3/A4 exam papers plus matching A/B answer sheets with sealing lines and two-column layouts.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "SuiYueMengHen", "upstream_url": "https://github.com/SuiYueMengHen/GaokaoTeX", "stars": 0,
+        "entry": "exam-a4.tex", "cls_file": "gaokao*.sty/cls", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex exam-a4.tex",
+        "manual_cmd": "xelatex exam-a4.tex && xelatex exam-a4.tex",
+        "compile_status": "verified",
+        "tags": ["试卷", "答题卡", "A3", "A4", "密封线", "MIT"],
+        "highlights_zh": [
+            "MIT 协议，体积极轻（约 68 KB），编译仅 1.4 秒",
+            "同时覆盖 A3 双栏试卷、A4 单栏试卷及对应 A/B 答题卡",
+            "内容与版式分离（exam-content.tex / answer-*-content.tex）",
+        ],
+        "highlights_en": [
+            "MIT licensed, ultra-light (~68 KB), builds in 1.4 seconds",
+            "Covers A3/A4 exams plus matching A/B answer sheets",
+            "Separates content from layout files cleanly",
+        ],
+        "options_table": [
+            ("exam-a3.tex / exam-a4.tex", "试卷入口", "exam-a4.tex", "选择 A3 双栏或 A4 单栏"),
+            ("answer-a3.tex / answer-a4.tex", "答题卡入口", "-", "生成配套答题卡"),
+        ],
+        "ai_tips_zh": [
+            "使用 XeLaTeX 编译；录题时编辑 exam-content.tex，版式无需改动。",
+        ],
+        "troubleshooting_zh": [
+            "密封线与页码错位：运行两遍 xelatex 刷新绝对定位。",
         ],
     },
 ]
 
+def assert_no_emoji(text, ctx):
+    # Check common emoji unicode ranges
+    emoji_re = re.compile(
+        "[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0001F1E6-\U0001F1FF]"
+    )
+    m = emoji_re.search(text)
+    if m:
+        raise ValueError(f"Emoji detected in {ctx}: {repr(m.group(0))}")
+
 def build_template_readme(t, prev_info, commit_info):
     cat = next(c for c in CATEGORIES if c["id"] == t["category"])
     sha_short = commit_info.get("commit", "")[:8] if commit_info else ""
-    upstream_line = (
-        "本仓库原创模板（用户本地收集）"
-        if t["origin"] == "original"
-        else f"[{t['upstream_url'].replace('https://github.com/', '')}]({t['upstream_url']})"
-        + (f" (`{sha_short}`)" if sha_short else "")
-    )
-    status_badge = (
-        "✅ 本地编译通过（`rc=0`）"
+    if t["origin"] == "original":
+        upstream_line = "本仓库原创模板（Original Local Template）"
+    else:
+        slug_disp = t["upstream_url"].replace("https://github.com/", "")
+        upstream_line = f"[{slug_disp}]({t['upstream_url']})" + (f" (`{sha_short}`)" if sha_short else "")
+
+    status_txt = (
+        "已通过本地编译验证 (`rc=0`)"
         if t["compile_status"] == "verified"
-        else "⚠️ 上游依赖 `fontawesome6`（详见下方环境说明；仓库附带上游预编译 PDF）"
+        else "上游依赖 `fontawesome6`（详见排查说明，仓库附上游预编译 PDF）"
     )
-    opts_rows = "\n".join(
-        f"| {a} | {b} | {c} | {d} |" for a, b, c, d in t["options_table"]
-    )
+    opts_rows = "\n".join(f"| `{a}` | {b} | `{c}` | {d} |" for a, b, c, d in t["options_table"])
     ai_bullets = "\n".join(f"- {tip}" for tip in t["ai_tips_zh"])
     faq_bullets = "\n".join(f"- {f}" for f in t["troubleshooting_zh"])
     pages = prev_info["total_pages"]
+    work_suffix = f"/{t['work_dir']}" if t["work_dir"] != "." else ""
 
-    return f"""# {t['name_zh']} — 使用与编译指南
+    md = f"""# {t['name_zh']} — 使用与编译指南
 
 > **English Title**: {t['name_en']}  
-> **快速跳转**：[🖼️ 查看各模块截图与特点 (`README_SHOWCASE.md`)](./README_SHOWCASE.md) · [📚 返回仓库总目录](../../README.md) · [🌐 GitHub Pages 在线浏览与投票]({PAGES_URL})
+> **Navigation**: [模块截图与特点 (`README_SHOWCASE.md`)](./README_SHOWCASE.md) · [返回仓库总目录](../../README.md) · [GitHub Pages 在线浏览]({PAGES_URL})
 
 {t['description_zh']}
 
@@ -973,43 +1541,43 @@ def build_template_readme(t, prev_info, commit_info):
 
 | 项目 | 详情 |
 | --- | --- |
-| **分类** | {cat['icon']} {cat['name_zh']}（{cat['name_en']}） |
+| **分类** | {cat['name_zh']} / {cat['name_en']} |
 | **语言支持** | `{t['lang']}` |
 | **推荐编译引擎** | **{t['engine']}** |
 | **主入口文件** | `{t['entry']}` |
 | **核心类/样式** | `{t['cls_file']}` |
 | **示例页数** | {pages} 页 |
 | **开源协议** | `{t['license']}` |
-| **作者 / 来源** | {t['author']} · {upstream_line} |
-| **本地编译状态** | {status_badge} |
+| **作者 / 原始地址** | {t['author']} · {upstream_line} |
+| **本地编译状态** | {status_txt} |
 
 ---
 
 ## 编译方式
 
-### 方式一：一键自动编译（推荐）
+### 一键编译（推荐）
 
 ```bash
-cd {t['id']}{('/' + t['work_dir']) if t['work_dir'] != '.' else ''}
+cd {t['id']}{work_suffix}
 {t['compile_cmd']}
 ```
 
-### 方式二：手动分步编译
+### 手动分步编译
 
 ```bash
-cd {t['id']}{('/' + t['work_dir']) if t['work_dir'] != '.' else ''}
+cd {t['id']}{work_suffix}
 {t['manual_cmd']}
 ```
 
-### 环境依赖检查
+### 环境要求
 
-- **TeX 发行版**：TeX Live 2024/2025（推荐安装完整版 `MacTeX` 或 `TeX Live Full`）
-- **核心引擎**：`{t['engine'].lower()}` + `latexmk`
-- **预览图重新生成**（可选）：根目录运行 `python3 scripts/render_previews.py`
+- **TeX 发行版**：TeX Live 2024/2025（建议安装 MacTeX 或 TeX Live Full）
+- **核心工具**：`{t['engine'].lower()}`、`latexmk`
+- **重新生成截图**：仓库根目录执行 `python3 scripts/render_previews.py`
 
 ---
 
-## 常用文档类选项与参数
+## 常用选项与参数
 
 | 选项 / 命令 | 可选值 / 参数 | 默认值 | 说明 |
 | --- | --- | --- | --- |
@@ -1017,13 +1585,13 @@ cd {t['id']}{('/' + t['work_dir']) if t['work_dir'] != '.' else ''}
 
 ---
 
-## 🤖 AI Agent 使用与改写规范
+## AI Agent 使用与改写规范
 
-当人类或 AI Agent（如 Claude / Gemini / Cursor / Copilot）基于本模板生成或修改文档时，请遵循以下规则：
+当人类或 AI Agent 基于本模板生成、修改或检查文档时，请遵守以下要点：
 
 {ai_bullets}
-- **编译验证**：修改 `.tex` 后务必在正确的工作目录运行上方编译命令，检查 `.log` 中无 `! LaTeX Error` 且输出 PDF 页数符合预期。
-- **保留协议声明**：本模板原始协议为 `{t['license']}`，分发修改版时请保留原作者署名与协议说明。
+- **编译校验**：修改 `.tex` 后务必在正确工作目录重新编译，确认 `.log` 中无致命错误且 PDF 页数合理。
+- **保留署名与原始协议**：本模板原始协议为 `{t['license']}`，原始来源为 {upstream_line}，再分发修改版时请保留原作者署名与协议说明。
 
 ---
 
@@ -1033,41 +1601,44 @@ cd {t['id']}{('/' + t['work_dir']) if t['work_dir'] != '.' else ''}
 
 ---
 
-## 下一步
+## 相关链接
 
-- 想直观查看封面、目录、公式、表格等各个模块的排版效果？👉 **[点击打开模块截图展示 `README_SHOWCASE.md`](./README_SHOWCASE.md)**
-- 想对比其他同类模板或为本模板点赞投票？👉 **[返回总目录](../../README.md)** · **[在线可视化浏览]({PAGES_URL})**
+- 查看各模块渲染截图与设计特点：[`README_SHOWCASE.md`](./README_SHOWCASE.md)
+- 返回全部模板总目录：[`README.md`](../../README.md)
+- 在线检索、预览与投票：{PAGES_URL}
 """
+    assert_no_emoji(md, f"{t['id']}/README.md")
+    return md
 
-
-def build_showcase_readme(t, prev_info):
+def build_showcase_readme(t, prev_info, commit_info):
     cat = next(c for c in CATEGORIES if c["id"] == t["category"])
+    source_line = (
+        "Original local template"
+        if t["origin"] == "original"
+        else f"[{t['upstream_url']}]({t['upstream_url']})"
+    )
     hl_zh = "\n".join(f"- {h}" for h in t["highlights_zh"])
     hl_en = "\n".join(f"- {h}" for h in t["highlights_en"])
-
-    mod_sections = []
-    for idx, p in enumerate(prev_info["previews"], start=1):
-        mod_type = "局部模块特写" if p.get("is_crop") else f"第 {p['page']} 页预览"
-        mod_sections.append(
-            f"""### {idx}. {p['label_zh']}（{p['label_en']}）
-
-> 对应来源：{mod_type} · 分辨率：{p['width']}×{p['height']}
-
-![{p['label_zh']}](./previews/{p['stem']}.png)
-"""
+    mods = []
+    for i, p in enumerate(prev_info["previews"], start=1):
+        kind = "局部模块特写" if p.get("is_crop") else f"第 {p['page']} 页"
+        mods.append(
+            f"### {i}. {p['label_zh']} ({p['label_en']})\n\n"
+            f"> 来源：{kind} · 尺寸：{p['width']}x{p['height']} px\n\n"
+            f"![{p['label_zh']}](./previews/{p['stem']}.png)\n"
         )
-    mods_md = "\n---\n\n".join(mod_sections)
+    mods_md = "\n---\n\n".join(mods)
 
-    return f"""# {t['name_zh']} — 模块截图与特点展示
+    md = f"""# {t['name_zh']} — 模块截图与特点展示
 
 > **English Title**: {t['name_en']}  
-> **快速跳转**：[📖 使用与 AI 编译指南 (`README.md`)](./README.md) · [📚 返回仓库总目录](../../README.md) · [🌐 GitHub Pages 在线浏览与投票]({PAGES_URL})
+> **Navigation**: [使用与 AI 编译指南 (`README.md`)](./README.md) · [返回总目录](../../README.md) · [GitHub Pages 在线浏览]({PAGES_URL})
 
 ![封面预览](./previews/{prev_info['previews'][0]['stem']}.png)
 
 ---
 
-## 核心亮点与设计特点
+## 核心特点
 
 ### 中文说明
 {hl_zh}
@@ -1075,156 +1646,159 @@ def build_showcase_readme(t, prev_info):
 ### English Highlights
 {hl_en}
 
-**推荐场景**：{cat['name_zh']}（`{', '.join(t['tags'])}`） · **引擎**：`{t['engine']}` · **协议**：`{t['license']}`
+- **分类**：{cat['name_zh']} ({cat['name_en']})
+- **引擎 / 协议**：`{t['engine']}` / `{t['license']}`
+- **原始地址**：{source_line}
+- **标签**：`{', '.join(t['tags'])}`
 
 ---
 
-## 各模块高清截图
+## 模块截图
 
-以下截图全部由真实编译输出的 PDF（`{prev_info['pdf']}`，共 {prev_info['total_pages']} 页）通过 PyMuPDF 渲染生成：
+以下截图均由真实编译 PDF（`{prev_info['pdf']}`，共 {prev_info['total_pages']} 页）通过 PyMuPDF 渲染生成：
 
 {mods_md}
 
 ---
 
-## 如何使用本模板？
+## 下一步
 
-请前往 👉 **[`README.md`（完整编译命令、参数表与 AI 改写规范）](./README.md)**。  
-如果这个模板帮到了你，欢迎在 **[GitHub Pages 模板站]({PAGES_URL})** 为它投票点赞 👍！
+- 前往 [`README.md`](./README.md) 查看完整编译步骤、选项说明与 AI 改写规范。
+- 前往 [GitHub Pages 模板库]({PAGES_URL}) 可视化对比同类模板并参与投票。
 """
-
+    assert_no_emoji(md, f"{t['id']}/README_SHOWCASE.md")
+    return md
 
 def build_root_readme(catalog):
     total_tpl = len(catalog)
     total_cats = len(CATEGORIES)
     total_shots = sum(len(t["previews"]) for t in catalog)
 
-    # Bilingual category sections
-    zh_tables = []
-    en_tables = []
+    zh_sections, en_sections = [], []
     for cat in CATEGORIES:
         items = [t for t in catalog if t["category"] == cat["id"]]
         if not items:
             continue
-        rows_zh = []
-        rows_en = []
+        r_zh, r_en = [], []
         for t in items:
             cover = t["previews"][0]["png"]
-            status = "✅" if t["compile_status"] == "verified" else "⚠️"
-            rows_zh.append(
-                f"| <img src=\"{cover}\" width=\"110\" alt=\"{t['name_zh']}\"/> "
+            status = "Verified" if t["compile_status"] == "verified" else "Extra Pkg"
+            src_zh = "本仓库原创" if t["origin"] == "original" else f"[上游仓库]({t['upstream_url']})"
+            src_en = "Original" if t["origin"] == "original" else f"[Upstream]({t['upstream_url']})"
+            r_zh.append(
+                f"| <img src=\"{cover}\" width=\"104\" alt=\"{t['name_zh']}\"/> "
                 f"| **{t['name_zh']}**<br/><sub>{t['tagline_zh']}</sub> "
-                f"| `{t['engine']}` | `{t['license']}` | {status} "
-                f"| [📖 使用/AI指南](./{t['id']}/README.md)<br/>[🖼️ 模块截图](./{t['id']}/README_SHOWCASE.md) |"
+                f"| `{t['engine']}` | `{t['license']}` | `{status}` | {src_zh} "
+                f"| [使用/AI指南](./{t['id']}/README.md)<br/>[模块截图](./{t['id']}/README_SHOWCASE.md) |"
             )
-            rows_en.append(
-                f"| <img src=\"{cover}\" width=\"110\" alt=\"{t['name_en']}\"/> "
+            r_en.append(
+                f"| <img src=\"{cover}\" width=\"104\" alt=\"{t['name_en']}\"/> "
                 f"| **{t['name_en']}**<br/><sub>{t['tagline_en']}</sub> "
-                f"| `{t['engine']}` | `{t['license']}` | {status} "
-                f"| [📖 Guide](./{t['id']}/README.md)<br/>[🖼️ Showcase](./{t['id']}/README_SHOWCASE.md) |"
+                f"| `{t['engine']}` | `{t['license']}` | `{status}` | {src_en} "
+                f"| [Guide](./{t['id']}/README.md)<br/>[Showcase](./{t['id']}/README_SHOWCASE.md) |"
             )
-        zh_tables.append(
-            f"### {cat['icon']} {cat['name_zh']}（{len(items)}）\n\n"
-            "| 预览 | 模板名称与简介 | 引擎 | 协议 | 本地编译 | 文档链接 |\n"
-            "| :---: | --- | :---: | :---: | :---: | :---: |\n"
-            + "\n".join(rows_zh)
+        zh_sections.append(
+            f"### {cat['name_zh']} ({len(items)})\n\n"
+            "| 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |\n"
+            "| :---: | --- | :---: | :---: | :---: | :---: | :---: |\n"
+            + "\n".join(r_zh)
         )
-        en_tables.append(
-            f"### {cat['icon']} {cat['name_en']} ({len(items)})\n\n"
-            "| Preview | Template | Engine | License | Build | Docs |\n"
-            "| :---: | --- | :---: | :---: | :---: | :---: |\n"
-            + "\n".join(rows_en)
+        en_sections.append(
+            f"### {cat['name_en']} ({len(items)})\n\n"
+            "| Preview | Template | Engine | License | Status | Source | Docs |\n"
+            "| :---: | --- | :---: | :---: | :---: | :---: | :---: |\n"
+            + "\n".join(r_en)
         )
 
-    zh_dir_md = "\n\n".join(zh_tables)
-    en_dir_md = "\n\n".join(en_tables)
+    zh_dir_md = "\n\n".join(zh_sections)
+    en_dir_md = "\n\n".join(en_sections)
 
-    return f"""# 📚 Awesome LaTeX Templates Hub · 精选开源 LaTeX 模板库
+    md = f"""# Awesome LaTeX Templates Hub
 
 <div align="center">
 
-**精选 {total_tpl} 套高质量 LaTeX 模板 · {total_cats} 大分类 · {total_shots} 张真实编译模块截图 · 双 README（人类/AI 编译指南 + 截图展示）**
+**{total_tpl} 套精选开源 LaTeX 模板 · {total_cats} 大分类 · {total_shots} 张真实编译截图 · 含 10 套 Beamer 主题**
 
-[![GitHub Pages](https://img.shields.io/badge/🌐_GitHub_Pages-可视化浏览与投票-2563eb?style=for-the-badge)]({PAGES_URL})
-[![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-{total_tpl}-f59e0b?style=for-the-badge)](#模板总目录)
-[![Screenshots](https://img.shields.io/badge/Previews-{total_shots}_PNGs-8b5cf6?style=for-the-badge)](#模板总目录)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)]({PAGES_URL})
+[![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
+[![Templates](https://img.shields.io/badge/Templates-{total_tpl}-334155?style=flat-square)](#模板总目录)
+[![Beamer](https://img.shields.io/badge/Beamer_Themes-10-475569?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-{total_shots}-64748b?style=flat-square)](#模板总目录)
 
-**[🇨🇳 中文说明](#中文说明)** · **[🇺🇸 English Documentation](#english-documentation)** · **[🌐 在线可视化检索与排行榜]({PAGES_URL})**
+**[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点]({PAGES_URL})** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
 </div>
 
 ---
 
-<a id="中文说明"></a>
-## 🇨🇳 中文说明
+<a id="中文文档"></a>
+## 中文文档
 
-这是一个面向**人类研究者/学生与 AI Agent** 的精选开源 LaTeX 模板集合仓库。所有模板均已分类整理、本地验证编译并生成真实 PDF 模块截图；**每个模板目录都配备两份独立文档**：
+这是一个面向人类研究者、学生与 **AI Agent** 的精选开源 LaTeX 模板库。全部模板已按类别归档、完成本地编译与模块截图渲染，所有非原创模板均明确标注原始仓库地址与开源协议。
 
-1. **`README.md`**：完整的编译命令、文档类选项、目录结构、AI 改写防踩坑规范与常见问题排查。
-2. **`README_SHOWCASE.md`**：高清封面与各个核心模块（目录、例题框、公式、三线表、旁注、幻灯片、简历分区等）的真实渲染截图与亮点总结。
+每个模板目录均配备两份独立 README：
 
-同时提供 **[GitHub Pages 可视化模板库]({PAGES_URL})**，支持按分类/引擎/语言/协议检索、预览各模块高清轮播图、一键复制编译命令，并基于 **GitHub Issues Reactions（👍）** 提供真实共享的模板投票与热门排行榜！
+1. **`README.md`**：编译引擎、一键与手动命令、参数选项、AI 改写防踩坑规范与 FAQ。
+2. **`README_SHOWCASE.md`**：核心特点汇总与所有主要模块的真实渲染截图。
+
+同时提供 **[GitHub Pages 可视化模板库]({PAGES_URL})**，支持分类检索、引擎/协议/语言筛选、模块截图轮播预览、一键复制编译命令，并基于 GitHub Issues Reaction 提供真实共享的模板投票排行榜。
 
 ### 目录结构
 
 ```text
 latex-templates-hub/
-├── books/              # 📘 书籍与教材（含原创「经典力学（高显）风格教材模板」）
-├── thesis/             # 🎓 学位论文（ThuThesis / ustcthesis）
-├── papers/             # 📄 学术论文与预印本（arxiv-style / ElegantPaper）
-├── slides/             # 🎞️ 演示文稿 Beamer（Moloch / SJTUBeamer / THU-Beamer）
-├── notes/              # 📝 笔记与讲义（ElegantNote）
-├── resumes/            # 👤 简历（Awesome-CV / billryan / sb2nov）
-├── posters/            # 🖼️ 学术海报（gemini）
-├── homework-exams/     # 📐 作业与试卷（latex-homework / exam-zh）
-├── catalog/            # 结构化 JSON 元数据与编译/截图清单
-├── docs/               # GitHub Pages 静态可视化站点（含投票榜单）
-├── scripts/            # 截图渲染与文档生成自动化脚本
-├── LICENSE             # 仓库主体 MIT 协议
-└── THIRD_PARTY_LICENSES.md  # 第三方开源模板协议与致谢清单
+|-- slides/              # 演示文稿 Beamer（10 套）
+|-- thesis/              # 学位论文（8 套：清华/上交/浙大/中科大/武大/复旦/南大/剑桥）
+|-- books/               # 书籍与教材（5 套：含原创「经典力学（高显）风格教材模板」）
+|-- papers/              # 学术论文与预印本（4 套）
+|-- resumes/             # 简历与 CV（6 套）
+|-- posters/             # 学术海报（2 套）
+|-- notes/               # 笔记与讲义（1 套）
+|-- homework-exams/      # 作业与试卷（3 套）
+|-- catalog/             # 结构化 JSON 数据清单
+|-- docs/                # GitHub Pages 静态站点
+|-- scripts/             # 截图渲染、文档生成与投票同步脚本
+|-- LICENSE              # 仓库主体 MIT 协议
+`-- THIRD_PARTY_LICENSES.md  # 所有非原创模板的原始地址与协议清单
 ```
 
 <a id="模板总目录"></a>
 ### 模板总目录
 
-> 状态说明：`✅` 表示已在本地 TeX Live 2025 完整编译通过（`rc=0`）；`⚠️` 表示需额外安装 `fontawesome6`（仓库已保留上游高清预编译 PDF 与截图）。
+> 状态说明：`Verified` 表示本地 TeX Live 2025 编译通过；`Extra Pkg` 表示上游需要额外安装 `fontawesome6`（已保留上游编译 PDF 供预览）。
 
 {zh_dir_md}
 
 ### 快速开始
 
 ```bash
-# 克隆仓库
 git clone {REPO_URL}.git
 cd {REPO_NAME}
 
-# 进入任意模板目录查看使用指南并编译（示例：高显经典力学教材模板）
+# 进入任意模板目录编译（示例：高显经典力学教材模板）
 cd books/gaoxian-classical-mechanics
 latexmk
 ```
 
 ### 协议说明
 
-本仓库的编排结构、脚本、双语文档、GitHub Pages 站点及原创模板 `books/gaoxian-classical-mechanics` 采用 **[MIT 协议](./LICENSE)**。各第三方开源模板保留其各自原始开源协议（LPPL-1.3c / MIT / Apache-2.0 / CC-BY-SA-4.0），详见 **[`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md)** 与各模板目录下的 `LICENSE` 文件。
+本仓库的编排结构、脚本、双语文档、GitHub Pages 站点与原创模板 `books/gaoxian-classical-mechanics` 采用 **[MIT 协议](./LICENSE)**。所有非原创模板均标注原始仓库地址并保留其原始开源协议（MIT / LPPL-1.3c / Apache-2.0 / Unlicense / CC-BY-SA-4.0），详见 **[`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md)**。
 
 ---
 
 <a id="english-documentation"></a>
-## 🇺🇸 English Documentation
+## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated, categorized collection of **{total_tpl} high-quality open-source LaTeX templates** across **{total_cats} categories**, locally built and verified with **{total_shots} rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **{total_tpl} open-source LaTeX templates** across **{total_cats} categories** (including **10 Beamer presentation themes** and **8 university thesis classes**), verified locally with **{total_shots} rendered module screenshots**.
 
-Every single template directory ships with **two dedicated README files**:
+Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
-1. **`README.md`** — Complete human- and **AI-agent-friendly** build guide (engine, one-line & manual compile commands, class options, editing conventions, and troubleshooting).
-2. **`README_SHOWCASE.md`** — Visual showcase featuring highlights and high-resolution rendered screenshots of every core module (cover, TOC, equations, tables, margin notes, slides, resume blocks, poster columns, etc.).
+1. **`README.md`** — Human- and AI-agent-friendly build guide, class options, editing conventions, and troubleshooting.
+2. **`README_SHOWCASE.md`** — Key highlights and high-resolution rendered screenshots for every core module.
 
-Explore, filter, preview, and **vote for your favorite templates** on the **[Interactive GitHub Pages Site]({PAGES_URL})** (powered by live GitHub Issues 👍 reactions with zero external backend).
+Visit the **[Interactive GitHub Pages Gallery]({PAGES_URL})** to filter by category, engine, language, or license, inspect module screenshots, copy compile commands, and vote via live GitHub Issues reactions.
 
 ### Template Directory
-
-> Status legend: `✅` verified local build (`rc=0` on TeX Live 2025); `⚠️` requires an extra package (`fontawesome6`, upstream compiled PDFs included for preview).
 
 {en_dir_md}
 
@@ -1234,45 +1808,49 @@ Explore, filter, preview, and **vote for your favorite templates** on the **[Int
 git clone {REPO_URL}.git
 cd {REPO_NAME}
 
-# Build any template (e.g., arXiv-style preprint)
-cd papers/arxiv-style
-latexmk -pdf template.tex
+cd slides/arguelles-beamer
+latexmk -lualatex demo-arguelles.tex
 ```
 
 ### License & Attribution
 
-This repository's curation, scripts, bilingual documentation, GitHub Pages site, and original template (`books/gaoxian-classical-mechanics`) are released under the **[MIT License](./LICENSE)**. Third-party templates remain under their respective upstream open-source licenses (`LPPL-1.3c`, `MIT`, `Apache-2.0`, `CC-BY-SA-4.0`). See **[`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md)** for full attribution and commit SHAs.
-
----
-
-<div align="center">
-  <sub>Built with TeX Live, PyMuPDF & GitHub Pages · Star & vote for your favorite templates! ⭐</sub>
-</div>
+Curation, scripts, documentation, the GitHub Pages site, and the original template `books/gaoxian-classical-mechanics` are released under the **[MIT License](./LICENSE)**. Third-party templates remain under their respective upstream licenses, listed in **[`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md)**.
 """
-
+    assert_no_emoji(md, "README.md")
+    return md
 
 def build_third_party_licenses(catalog, commits):
     rows = []
     for t in catalog:
         c = commits.get(t["id"], {})
-        sha = c.get("commit", "—")[:10] if c else "original"
+        sha = c.get("commit", "-")[:10] if (c and t["origin"] != "original") else "original"
         src = "Original local template" if t["origin"] == "original" else f"[{t['upstream_url']}]({t['upstream_url']})"
         rows.append(f"| `{t['id']}` | {t['author']} | `{t['license']}` | `{sha}` | {src} |")
-    return """# Third-Party Licenses & Attribution · 第三方协议与致谢
+    md = """# Third-Party Licenses & Attribution
 
-The curation, directory layout, build & preview scripts, bilingual READMEs, GitHub Pages site, and the original template `books/gaoxian-classical-mechanics` are licensed under the **[MIT License](./LICENSE)**.
+The curation, directory organization, build/preview scripts, bilingual documentation, GitHub Pages site, and the original template `books/gaoxian-classical-mechanics` are licensed under the **[MIT License](./LICENSE)**.
 
-Each collected third-party template remains under its own upstream open-source license listed below. Please respect the corresponding license terms (especially LPPL-1.3c file renaming rules if you redistribute modified `.cls`/`.sty` files, and CC-BY-SA-4.0 attribution/share-alike for `moloch`).
+All non-original templates remain licensed under their respective upstream open-source licenses below. When redistributing modified versions, please comply with upstream license requirements (including LPPL-1.3c file-renaming rules and CC-BY-SA-4.0 attribution/share-alike for `slides/moloch`).
 
-| Template Path | Upstream Author | License | Upstream Commit | Source |
+| Template Path | Author | License | Commit | Upstream URL |
 | --- | --- | :---: | :---: | --- |
 """ + "\n".join(rows) + "\n"
-
+    assert_no_emoji(md, "THIRD_PARTY_LICENSES.md")
+    return md
 
 def main():
     commits = json.load(open(os.path.join(BASE, "catalog", "upstream_commits.json"), encoding="utf-8"))
     previews = json.load(open(os.path.join(BASE, "catalog", "previews_manifest.json"), encoding="utf-8"))
     compile_rep = json.load(open(os.path.join(BASE, "catalog", "compile_report.json"), encoding="utf-8"))
+
+    # Preserve existing vote issue numbers if already assigned
+    existing_issues = {}
+    old_cat_path = os.path.join(BASE, "catalog", "templates.json")
+    if os.path.exists(old_cat_path):
+        old_cat = json.load(open(old_cat_path, encoding="utf-8"))
+        for ot in old_cat.get("templates", []):
+            if ot.get("vote_issue_number"):
+                existing_issues[ot["id"]] = ot["vote_issue_number"]
 
     catalog = []
     for t in TEMPLATES:
@@ -1281,14 +1859,11 @@ def main():
         commit_info = commits.get(tid)
         build_info = compile_rep.get(tid, {})
 
-        # Write template README.md
         t_dir = os.path.join(BASE, tid)
         with open(os.path.join(t_dir, "README.md"), "w", encoding="utf-8") as f:
             f.write(build_template_readme(t, prev_info, commit_info))
-
-        # Write template README_SHOWCASE.md
         with open(os.path.join(t_dir, "README_SHOWCASE.md"), "w", encoding="utf-8") as f:
-            f.write(build_showcase_readme(t, prev_info))
+            f.write(build_showcase_readme(t, prev_info, commit_info))
 
         entry = dict(t)
         entry["pages"] = prev_info["total_pages"]
@@ -1301,11 +1876,10 @@ def main():
         entry["folder_url"] = f"{REPO_URL}/tree/main/{tid}"
         entry["upstream_commit"] = commit_info.get("commit", "") if commit_info else ""
         entry["build_time_s"] = build_info.get("time_s")
-        entry["vote_issue_number"] = None  # filled automatically after creating GitHub Issues
+        entry["vote_issue_number"] = existing_issues.get(tid)
         catalog.append(entry)
 
-    # Write catalog/templates.json and docs/data/templates.json
-    cat_payload = {
+    payload = {
         "repo_owner": REPO_OWNER,
         "repo_name": REPO_NAME,
         "repo_url": REPO_URL,
@@ -1313,22 +1887,18 @@ def main():
         "categories": CATEGORIES,
         "templates": catalog,
     }
-    with open(os.path.join(BASE, "catalog", "templates.json"), "w", encoding="utf-8") as f:
-        json.dump(cat_payload, f, indent=2, ensure_ascii=False)
-
+    with open(old_cat_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
     os.makedirs(os.path.join(BASE, "docs", "data"), exist_ok=True)
     with open(os.path.join(BASE, "docs", "data", "templates.json"), "w", encoding="utf-8") as f:
-        json.dump(cat_payload, f, indent=2, ensure_ascii=False)
+        json.dump(payload, f, indent=2, ensure_ascii=False)
 
-    # Write root bilingual README.md
     with open(os.path.join(BASE, "README.md"), "w", encoding="utf-8") as f:
         f.write(build_root_readme(catalog))
-
-    # Write THIRD_PARTY_LICENSES.md
     with open(os.path.join(BASE, "THIRD_PARTY_LICENSES.md"), "w", encoding="utf-8") as f:
         f.write(build_third_party_licenses(catalog, commits))
 
-    print(f"Generated docs for {len(catalog)} templates across {len(CATEGORIES)} categories.")
+    print(f"OK: generated zero-emoji docs for {len(catalog)} templates across {len(CATEGORIES)} categories.")
 
 if __name__ == "__main__":
     main()

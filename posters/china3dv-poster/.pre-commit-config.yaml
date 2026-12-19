@@ -1,0 +1,46 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+
+  - repo: local
+    hooks:
+      - id: latexindent
+        name: latexindent
+        language: system
+        entry: bash
+        files: \.(tex|sty|cls)$
+        types: [text]
+        args:
+          - -c
+          - |
+            set -euo pipefail
+            for f in "$@"; do
+              t=$(mktemp)
+              latexindent -g=/dev/null -l=.latexindent.yaml "$f" > "$t"
+              mv "$t" "$f"
+            done
+          - "--"
+
+      - id: collapse-multiple-blank-lines
+        name: collapse multiple blank lines (TeX)
+        language: system
+        entry: bash
+        files: \.(tex|sty|cls|bib)$
+        types: [text]
+        args:
+          - -c
+          - |
+            set -euo pipefail
+            for f in "$@"; do
+              t=$(mktemp)
+              perl -0777 -pe 's/\n{3,}/\n\n/g' "$f" > "$t"
+              mv "$t" "$f"
+            done
+          - "--"
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: end-of-file-fixer

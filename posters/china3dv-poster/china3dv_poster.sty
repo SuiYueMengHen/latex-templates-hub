@@ -1,0 +1,57 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{china3dv_poster}[2026/04/05 China3DV poster theme]
+
+\RequirePackage{graphicx}
+\RequirePackage{tikz}
+\RequirePackage{tcolorbox}
+\RequirePackage{newtxtext}
+\RequirePackage{newtxmath}
+
+\definecolor{posterheader}{HTML}{CFE3F4}
+\definecolor{posterborder}{HTML}{4C7098}
+\definecolor{postertext}{HTML}{222222}
+\definecolor{posterhint}{HTML}{FF0000}
+
+\def\PosterTitle{Poster Title}
+\def\PosterAuthor{Author}
+\def\PosterAffiliation{Affiliation}
+\def\PosterLogo{assets/china3dv_2026_logo.png}
+
+\newcommand{\postertitle}[1]{\gdef\PosterTitle{#1}}
+\newcommand{\posterauthor}[1]{\gdef\PosterAuthor{#1}}
+\newcommand{\posteraffiliation}[1]{\gdef\PosterAffiliation{#1}}
+\newcommand{\posterlogo}[1]{\gdef\PosterLogo{#1}}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{background canvas}{bg=white}
+\setbeamersize{text margin left=0pt,text margin right=0pt}
+
+\newtcolorbox{posterbox}[1][]{
+  width=\linewidth,
+  colback=white,
+  colframe=posterborder,
+  boxrule=4pt,
+  arc=16mm,
+  left=12mm,
+  right=12mm,
+  top=12mm,
+  bottom=12mm,
+  boxsep=0mm,
+  valign=top,
+  #1
+}
+
+\newcommand{\posterheader}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[posterheader] (current page.north west)
+    rectangle ([yshift=-0.1293\paperheight]current page.north east);
+    \node[anchor=north,align=center,text=postertext,font=\bfseries\fontsize{62}{66}\selectfont]
+    at ([xshift=0.4785\paperwidth,yshift=-0.0125\paperheight]current page.north west) {\PosterTitle};
+    \node[anchor=north,align=center,text=postertext,font=\fontsize{41}{45}\selectfont]
+    at ([xshift=0.4647\paperwidth,yshift=-0.0610\paperheight]current page.north west)
+    {\PosterAuthor\\[0.42em]\PosterAffiliation};
+    \node[anchor=north east,inner sep=0pt]
+    at ([xshift=-0.002\paperwidth,yshift=-0.0024\paperheight]current page.north east)
+    {\includegraphics[width=0.149\paperwidth]{\PosterLogo}};
+  \end{tikzpicture}%
+}

@@ -1118,5 +1118,1143 @@
         "is_crop": false
       }
     ]
+  },
+  "books/cntextbook": {
+    "pdf": "main.pdf",
+    "total_pages": 13,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "TikZ 几何封面",
+        "label_en": "TikZ Cover Page",
+        "png": "books/cntextbook/previews/01-cover.png",
+        "webp": "assets/previews/books--cntextbook/01-cover.webp",
+        "width": 1100,
+        "height": 1563,
+        "is_crop": false
+      },
+      {
+        "stem": "02-title",
+        "page": 3,
+        "label_zh": "内扉页",
+        "label_en": "Title Page",
+        "png": "books/cntextbook/previews/02-title.png",
+        "webp": "assets/previews/books--cntextbook/02-title.webp",
+        "width": 1100,
+        "height": 1563,
+        "is_crop": false
+      },
+      {
+        "stem": "03-chapter",
+        "page": 7,
+        "label_zh": "正文章节排版",
+        "label_en": "Chapter Opener & Body",
+        "png": "books/cntextbook/previews/03-chapter.png",
+        "webp": "assets/previews/books--cntextbook/03-chapter.webp",
+        "width": 1100,
+        "height": 1563,
+        "is_crop": false
+      },
+      {
+        "stem": "04-theorem",
+        "page": 8,
+        "label_zh": "定理与证明环境",
+        "label_en": "Theorem & Proof",
+        "png": "books/cntextbook/previews/04-theorem.png",
+        "webp": "assets/previews/books--cntextbook/04-theorem.webp",
+        "width": 1100,
+        "height": 1563,
+        "is_crop": false
+      },
+      {
+        "stem": "05-refs",
+        "page": 13,
+        "label_zh": "参考文献列表",
+        "label_en": "References",
+        "png": "books/cntextbook/previews/05-refs.png",
+        "webp": "assets/previews/books--cntextbook/05-refs.webp",
+        "width": 1100,
+        "height": 1563,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/sjtuthesis": {
+    "pdf": "main.pdf",
+    "total_pages": 47,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "中文封面",
+        "label_en": "Chinese Cover",
+        "png": "thesis/sjtuthesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--sjtuthesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-cover-en",
+        "page": 3,
+        "label_zh": "英文封面",
+        "label_en": "English Cover",
+        "png": "thesis/sjtuthesis/previews/02-cover-en.png",
+        "webp": "assets/previews/thesis--sjtuthesis/02-cover-en.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-declaration",
+        "page": 5,
+        "label_zh": "原创性声明页",
+        "label_en": "Declaration",
+        "png": "thesis/sjtuthesis/previews/03-declaration.png",
+        "webp": "assets/previews/thesis--sjtuthesis/03-declaration.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-abstract",
+        "page": 7,
+        "label_zh": "中文摘要",
+        "label_en": "Chinese Abstract",
+        "png": "thesis/sjtuthesis/previews/04-abstract.png",
+        "webp": "assets/previews/thesis--sjtuthesis/04-abstract.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-math",
+        "page": 26,
+        "label_zh": "数学公式与标注",
+        "label_en": "Math Equations",
+        "png": "thesis/sjtuthesis/previews/05-math.png",
+        "webp": "assets/previews/thesis--sjtuthesis/05-math.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-cv",
+        "page": 47,
+        "label_zh": "攻读学位期间简历",
+        "label_en": "Author Resume",
+        "png": "thesis/sjtuthesis/previews/06-cv.png",
+        "webp": "assets/previews/thesis--sjtuthesis/06-cv.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/zjuthesis": {
+    "pdf": "out/zjuthesis.pdf",
+    "total_pages": 47,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "本科毕业论文封面",
+        "label_en": "Cover Page",
+        "png": "thesis/zjuthesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--zjuthesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-pledge",
+        "page": 3,
+        "label_zh": "承诺书页",
+        "label_en": "Pledge Page",
+        "png": "thesis/zjuthesis/previews/02-pledge.png",
+        "webp": "assets/previews/thesis--zjuthesis/02-pledge.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-ack",
+        "page": 5,
+        "label_zh": "致谢页",
+        "label_en": "Acknowledgements",
+        "png": "thesis/zjuthesis/previews/03-ack.png",
+        "webp": "assets/previews/thesis--zjuthesis/03-ack.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-resume",
+        "page": 23,
+        "label_zh": "作者简历",
+        "label_en": "Author Resume",
+        "png": "thesis/zjuthesis/previews/04-resume.png",
+        "webp": "assets/previews/thesis--zjuthesis/04-resume.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-review",
+        "page": 47,
+        "label_zh": "开题考核页",
+        "label_en": "Proposal Review",
+        "png": "thesis/zjuthesis/previews/05-review.png",
+        "webp": "assets/previews/thesis--zjuthesis/05-review.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/fduthesis": {
+    "pdf": "test/test.pdf",
+    "total_pages": 39,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "复旦学位论文封面",
+        "label_en": "Cover Page",
+        "png": "thesis/fduthesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--fduthesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-committee",
+        "page": 2,
+        "label_zh": "指导小组页",
+        "label_en": "Committee Page",
+        "png": "thesis/fduthesis/previews/02-committee.png",
+        "webp": "assets/previews/thesis--fduthesis/02-committee.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 3,
+        "label_zh": "目录页",
+        "label_en": "Table of Contents",
+        "png": "thesis/fduthesis/previews/03-toc.png",
+        "webp": "assets/previews/thesis--fduthesis/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-chapter",
+        "page": 20,
+        "label_zh": "章节排版示例",
+        "label_en": "Chapter Layout",
+        "png": "thesis/fduthesis/previews/04-chapter.png",
+        "webp": "assets/previews/thesis--fduthesis/04-chapter.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-declaration",
+        "page": 39,
+        "label_zh": "独创性声明",
+        "label_en": "Declaration",
+        "png": "thesis/fduthesis/previews/05-declaration.png",
+        "webp": "assets/previews/thesis--fduthesis/05-declaration.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/njuthesis": {
+    "pdf": "template/njuthesis-sample.pdf",
+    "total_pages": 16,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "南大学位论文封面",
+        "label_en": "Cover Page",
+        "png": "thesis/njuthesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--njuthesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-title-cn",
+        "page": 3,
+        "label_zh": "中文扉页",
+        "label_en": "Chinese Title Page",
+        "png": "thesis/njuthesis/previews/02-title-cn.png",
+        "webp": "assets/previews/thesis--njuthesis/02-title-cn.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-title-en",
+        "page": 5,
+        "label_zh": "英文扉页",
+        "label_en": "English Title Page",
+        "png": "thesis/njuthesis/previews/03-title-en.png",
+        "webp": "assets/previews/thesis--njuthesis/03-title-en.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-body",
+        "page": 9,
+        "label_zh": "正文章节与引用",
+        "label_en": "Body & Citation",
+        "png": "thesis/njuthesis/previews/04-body.png",
+        "webp": "assets/previews/thesis--njuthesis/04-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-refs",
+        "page": 11,
+        "label_zh": "参考文献",
+        "label_en": "References",
+        "png": "thesis/njuthesis/previews/05-refs.png",
+        "webp": "assets/previews/thesis--njuthesis/05-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/cambridge-phd-thesis": {
+    "pdf": "thesis.pdf",
+    "total_pages": 39,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "剑桥博士论文封面",
+        "label_en": "Cover Page",
+        "png": "thesis/cambridge-phd-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--cambridge-phd-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-dedication",
+        "page": 3,
+        "label_zh": "题献页",
+        "label_en": "Dedication",
+        "png": "thesis/cambridge-phd-thesis/previews/02-dedication.png",
+        "webp": "assets/previews/thesis--cambridge-phd-thesis/02-dedication.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-declaration",
+        "page": 5,
+        "label_zh": "声明页",
+        "label_en": "Declaration",
+        "png": "thesis/cambridge-phd-thesis/previews/03-declaration.png",
+        "webp": "assets/previews/thesis--cambridge-phd-thesis/03-declaration.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-chapter",
+        "page": 23,
+        "label_zh": "正文章节排版",
+        "label_en": "Chapter Typography",
+        "png": "thesis/cambridge-phd-thesis/previews/04-chapter.png",
+        "webp": "assets/previews/thesis--cambridge-phd-thesis/04-chapter.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-lists",
+        "page": 24,
+        "label_zh": "列表与内容块",
+        "label_en": "Lists & Content",
+        "png": "thesis/cambridge-phd-thesis/previews/05-lists.png",
+        "webp": "assets/previews/thesis--cambridge-phd-thesis/05-lists.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-index",
+        "page": 39,
+        "label_zh": "索引页",
+        "label_en": "Index",
+        "png": "thesis/cambridge-phd-thesis/previews/06-index.png",
+        "webp": "assets/previews/thesis--cambridge-phd-thesis/06-index.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/whu-thesis": {
+    "pdf": "demo.pdf",
+    "total_pages": 31,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "武汉大学论文封面",
+        "label_en": "Cover Page",
+        "png": "thesis/whu-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--whu-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-title-en",
+        "page": 3,
+        "label_zh": "英文标题页",
+        "label_en": "English Title Page",
+        "png": "thesis/whu-thesis/previews/02-title-en.png",
+        "webp": "assets/previews/thesis--whu-thesis/02-title-en.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-declaration",
+        "page": 5,
+        "label_zh": "原创性声明",
+        "label_en": "Declaration",
+        "png": "thesis/whu-thesis/previews/03-declaration.png",
+        "webp": "assets/previews/thesis--whu-thesis/03-declaration.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-abstract",
+        "page": 7,
+        "label_zh": "中文摘要",
+        "label_en": "Chinese Abstract",
+        "png": "thesis/whu-thesis/previews/04-abstract.png",
+        "webp": "assets/previews/thesis--whu-thesis/04-abstract.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/arxiv-template-pro": {
+    "pdf": "paper.pdf",
+    "total_pages": 12,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "标题、作者与资源图标栏",
+        "label_en": "Title & Resource Links",
+        "png": "papers/arxiv-template-pro/previews/01-title.png",
+        "webp": "assets/previews/papers--arxiv-template-pro/01-title.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "正文结构",
+        "label_en": "Main Body",
+        "png": "papers/arxiv-template-pro/previews/02-body.png",
+        "webp": "assets/previews/papers--arxiv-template-pro/02-body.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-mid",
+        "page": 6,
+        "label_zh": "实验与图表区",
+        "label_en": "Experiments & Figures",
+        "png": "papers/arxiv-template-pro/previews/03-mid.png",
+        "webp": "assets/previews/papers--arxiv-template-pro/03-mid.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-end",
+        "page": 12,
+        "label_zh": "附录与收尾",
+        "label_en": "Appendix",
+        "png": "papers/arxiv-template-pro/previews/04-end.png",
+        "webp": "assets/previews/papers--arxiv-template-pro/04-end.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/scientific-article": {
+    "pdf": "template/template.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "标题、摘要与正文",
+        "label_en": "Title, Abstract & Body",
+        "png": "papers/scientific-article/previews/01-page1.png",
+        "webp": "assets/previews/papers--scientific-article/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "图表与参考文献",
+        "label_en": "Figures & References",
+        "png": "papers/scientific-article/previews/02-page2.png",
+        "webp": "assets/previews/papers--scientific-article/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/simpleplus-beamer": {
+    "pdf": "sample.pdf",
+    "total_pages": 11,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "极简封面页",
+        "label_en": "Title Slide",
+        "png": "slides/simpleplus-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--simpleplus-beamer/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-blocks",
+        "page": 4,
+        "label_zh": "高亮块元素",
+        "label_en": "Highlighted Blocks",
+        "png": "slides/simpleplus-beamer/previews/02-blocks.png",
+        "webp": "assets/previews/slides--simpleplus-beamer/02-blocks.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-table",
+        "page": 6,
+        "label_zh": "三线表展示",
+        "label_en": "Table Slide",
+        "png": "slides/simpleplus-beamer/previews/03-table.png",
+        "webp": "assets/previews/slides--simpleplus-beamer/03-table.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-theorem",
+        "page": 7,
+        "label_zh": "定理框样式",
+        "label_en": "Theorem Slide",
+        "png": "slides/simpleplus-beamer/previews/04-theorem.png",
+        "webp": "assets/previews/slides--simpleplus-beamer/04-theorem.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "05-end",
+        "page": 11,
+        "label_zh": "结束页",
+        "label_en": "Ending Slide",
+        "png": "slides/simpleplus-beamer/previews/05-end.png",
+        "webp": "assets/previews/slides--simpleplus-beamer/05-end.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/simpledarkblue-beamer": {
+    "pdf": "sample.pdf",
+    "total_pages": 11,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "深蓝极简封面",
+        "label_en": "Title Slide",
+        "png": "slides/simpledarkblue-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--simpledarkblue-beamer/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-blocks",
+        "page": 4,
+        "label_zh": "高亮内容块",
+        "label_en": "Highlighted Blocks",
+        "png": "slides/simpledarkblue-beamer/previews/02-blocks.png",
+        "webp": "assets/previews/slides--simpledarkblue-beamer/02-blocks.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-table",
+        "page": 6,
+        "label_zh": "数据表格",
+        "label_en": "Table Slide",
+        "png": "slides/simpledarkblue-beamer/previews/03-table.png",
+        "webp": "assets/previews/slides--simpledarkblue-beamer/03-table.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-theorem",
+        "page": 7,
+        "label_zh": "定理环境",
+        "label_en": "Theorem Slide",
+        "png": "slides/simpledarkblue-beamer/previews/04-theorem.png",
+        "webp": "assets/previews/slides--simpledarkblue-beamer/04-theorem.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "05-end",
+        "page": 11,
+        "label_zh": "结束页",
+        "label_en": "Ending Slide",
+        "png": "slides/simpledarkblue-beamer/previews/05-end.png",
+        "webp": "assets/previews/slides--simpledarkblue-beamer/05-end.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/arguelles-beamer": {
+    "pdf": "demo-arguelles.pdf",
+    "total_pages": 7,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "排版美学封面",
+        "label_en": "Title Slide",
+        "png": "slides/arguelles-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--arguelles-beamer/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-subtitle",
+        "page": 2,
+        "label_zh": "标题与副标题帧",
+        "label_en": "Subtitle Frame",
+        "png": "slides/arguelles-beamer/previews/02-subtitle.png",
+        "webp": "assets/previews/slides--arguelles-beamer/02-subtitle.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-theorem",
+        "page": 3,
+        "label_zh": "定理公式展示",
+        "label_en": "Theorem Equation",
+        "png": "slides/arguelles-beamer/previews/03-theorem.png",
+        "webp": "assets/previews/slides--arguelles-beamer/03-theorem.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "04-bg",
+        "page": 4,
+        "label_zh": "背景图帧",
+        "label_en": "Background Image Frame",
+        "png": "slides/arguelles-beamer/previews/04-bg.png",
+        "webp": "assets/previews/slides--arguelles-beamer/04-bg.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "05-end",
+        "page": 7,
+        "label_zh": "极简致谢尾页",
+        "label_en": "Plain Thank-You Slide",
+        "png": "slides/arguelles-beamer/previews/05-end.png",
+        "webp": "assets/previews/slides--arguelles-beamer/05-end.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/execushares-beamer": {
+    "pdf": "sample.pdf",
+    "total_pages": 12,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "现代暗红封面",
+        "label_en": "Title Slide",
+        "png": "slides/execushares-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--execushares-beamer/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录页",
+        "label_en": "Table of Contents",
+        "png": "slides/execushares-beamer/previews/02-toc.png",
+        "webp": "assets/previews/slides--execushares-beamer/02-toc.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-section",
+        "page": 3,
+        "label_zh": "章节过渡页",
+        "label_en": "Section Divider",
+        "png": "slides/execushares-beamer/previews/03-section.png",
+        "webp": "assets/previews/slides--execushares-beamer/03-section.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "04-content",
+        "page": 4,
+        "label_zh": "正文要点帧",
+        "label_en": "Content Slide",
+        "png": "slides/execushares-beamer/previews/04-content.png",
+        "webp": "assets/previews/slides--execushares-beamer/04-content.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "05-backup",
+        "page": 12,
+        "label_zh": "备份页示例",
+        "label_en": "Backup Slide",
+        "png": "slides/execushares-beamer/previews/05-backup.png",
+        "webp": "assets/previews/slides--execushares-beamer/05-backup.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/ustcbeamer": {
+    "pdf": "main.pdf",
+    "total_pages": 17,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "中科大主题封面",
+        "label_en": "Cover Slide",
+        "png": "slides/ustcbeamer/previews/01-title.png",
+        "webp": "assets/previews/slides--ustcbeamer/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "大纲目录",
+        "label_en": "Outline",
+        "png": "slides/ustcbeamer/previews/02-toc.png",
+        "webp": "assets/previews/slides--ustcbeamer/02-toc.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-content",
+        "page": 4,
+        "label_zh": "内容列表页",
+        "label_en": "Bullet Slide",
+        "png": "slides/ustcbeamer/previews/03-content.png",
+        "webp": "assets/previews/slides--ustcbeamer/03-content.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-math",
+        "page": 10,
+        "label_zh": "量子公式示例",
+        "label_en": "Equation Slide",
+        "png": "slides/ustcbeamer/previews/04-math.png",
+        "webp": "assets/previews/slides--ustcbeamer/04-math.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "05-end",
+        "page": 17,
+        "label_zh": "致谢尾页",
+        "label_en": "Thank-You Slide",
+        "png": "slides/ustcbeamer/previews/05-end.png",
+        "webp": "assets/previews/slides--ustcbeamer/05-end.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/scu-beamer": {
+    "pdf": "main.pdf",
+    "total_pages": 45,
+    "previews": [
+      {
+        "stem": "01-toc",
+        "page": 2,
+        "label_zh": "川大红目录页",
+        "label_en": "Outline Slide",
+        "png": "slides/scu-beamer/previews/01-toc.png",
+        "webp": "assets/previews/slides--scu-beamer/01-toc.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-intro",
+        "page": 3,
+        "label_zh": "模板介绍页",
+        "label_en": "Intro Slide",
+        "png": "slides/scu-beamer/previews/02-intro.png",
+        "webp": "assets/previews/slides--scu-beamer/02-intro.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-math1",
+        "page": 23,
+        "label_zh": "质能方程与推导",
+        "label_en": "Equation Slide I",
+        "png": "slides/scu-beamer/previews/03-math1.png",
+        "webp": "assets/previews/slides--scu-beamer/03-math1.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-math2",
+        "page": 24,
+        "label_zh": "分段公式排版",
+        "label_en": "Equation Slide II",
+        "png": "slides/scu-beamer/previews/04-math2.png",
+        "webp": "assets/previews/slides--scu-beamer/04-math2.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "05-appendix",
+        "page": 45,
+        "label_zh": "附录与页脚样式",
+        "label_en": "Appendix Slide",
+        "png": "slides/scu-beamer/previews/05-appendix.png",
+        "webp": "assets/previews/slides--scu-beamer/05-appendix.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/thubeamer-yang": {
+    "pdf": "main.pdf",
+    "total_pages": 16,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "清华紫导航封面",
+        "label_en": "Cover Slide",
+        "png": "slides/thubeamer-yang/previews/01-title.png",
+        "webp": "assets/previews/slides--thubeamer-yang/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录页",
+        "label_en": "Outline",
+        "png": "slides/thubeamer-yang/previews/02-toc.png",
+        "webp": "assets/previews/slides--thubeamer-yang/02-toc.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-work",
+        "page": 3,
+        "label_zh": "研究内容页",
+        "label_en": "Research Content",
+        "png": "slides/thubeamer-yang/previews/03-work.png",
+        "webp": "assets/previews/slides--thubeamer-yang/03-work.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "04-progress",
+        "page": 4,
+        "label_zh": "进度与插图页",
+        "label_en": "Progress & Figure",
+        "png": "slides/thubeamer-yang/previews/04-progress.png",
+        "webp": "assets/previews/slides--thubeamer-yang/04-progress.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "05-end",
+        "page": 16,
+        "label_zh": "致谢页",
+        "label_en": "Thank-You Slide",
+        "png": "slides/thubeamer-yang/previews/05-end.png",
+        "webp": "assets/previews/slides--thubeamer-yang/05-end.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "resumes/deedy-resume": {
+    "pdf": "OpenFonts/deedy_resume-openfont.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "经典双栏单页简历",
+        "label_en": "Full Two-Column Resume",
+        "png": "resumes/deedy-resume/previews/01-full.png",
+        "webp": "assets/previews/resumes--deedy-resume/01-full.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "模块特写：头部与教育",
+        "label_en": "Module: Header & Education",
+        "png": "resumes/deedy-resume/previews/02-header.png",
+        "webp": "assets/previews/resumes--deedy-resume/02-header.webp",
+        "width": 1100,
+        "height": 484,
+        "is_crop": true
+      },
+      {
+        "stem": "03-columns",
+        "page": 1,
+        "label_zh": "模块特写：双栏经历与项目",
+        "label_en": "Module: Experience & Projects",
+        "png": "resumes/deedy-resume/previews/03-columns.png",
+        "webp": "assets/previews/resumes--deedy-resume/03-columns.webp",
+        "width": 1100,
+        "height": 912,
+        "is_crop": true
+      }
+    ]
+  },
+  "resumes/twenty-seconds-cv": {
+    "pdf": "Twenty-Seconds_cv.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "侧边栏现代单页简历",
+        "label_en": "Full Sidebar CV",
+        "png": "resumes/twenty-seconds-cv/previews/01-full.png",
+        "webp": "assets/previews/resumes--twenty-seconds-cv/01-full.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-sidebar",
+        "page": 1,
+        "label_zh": "模块特写：左侧信息与技能环",
+        "label_en": "Module: Left Sidebar",
+        "png": "resumes/twenty-seconds-cv/previews/02-sidebar.png",
+        "webp": "assets/previews/resumes--twenty-seconds-cv/02-sidebar.webp",
+        "width": 661,
+        "height": 2258,
+        "is_crop": true
+      },
+      {
+        "stem": "03-main",
+        "page": 1,
+        "label_zh": "模块特写：右侧时间线经历",
+        "label_en": "Module: Main Timeline",
+        "png": "resumes/twenty-seconds-cv/previews/03-main.png",
+        "webp": "assets/previews/resumes--twenty-seconds-cv/03-main.webp",
+        "width": 1101,
+        "height": 2019,
+        "is_crop": true
+      }
+    ]
+  },
+  "resumes/simple-resume-cv": {
+    "pdf": "CV.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "第 1 页：教育与核心经历",
+        "label_en": "Page 1: Education & Experience",
+        "png": "resumes/simple-resume-cv/previews/01-page1.png",
+        "webp": "assets/previews/resumes--simple-resume-cv/01-page1.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "第 2 页：活动与附加信息",
+        "label_en": "Page 2: Activities",
+        "png": "resumes/simple-resume-cv/previews/02-page2.png",
+        "webp": "assets/previews/resumes--simple-resume-cv/02-page2.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page3",
+        "page": 3,
+        "label_zh": "第 3 页：排版用法说明",
+        "label_en": "Page 3: Usage Notes",
+        "png": "resumes/simple-resume-cv/previews/03-page3.png",
+        "webp": "assets/previews/resumes--simple-resume-cv/03-page3.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "posters/china3dv-poster": {
+    "pdf": "main.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "完整横版会议海报",
+        "label_en": "Full Conference Poster",
+        "png": "posters/china3dv-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--china3dv-poster/01-full.webp",
+        "width": 1100,
+        "height": 660,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "模块特写：顶栏标题",
+        "label_en": "Module: Header Banner",
+        "png": "posters/china3dv-poster/previews/02-header.png",
+        "webp": "assets/previews/posters--china3dv-poster/02-header.webp",
+        "width": 1100,
+        "height": 146,
+        "is_crop": true
+      },
+      {
+        "stem": "03-left",
+        "page": 1,
+        "label_zh": "模块特写：左栏方法与图文",
+        "label_en": "Module: Left Column",
+        "png": "posters/china3dv-poster/previews/03-left.png",
+        "webp": "assets/previews/posters--china3dv-poster/03-left.webp",
+        "width": 1100,
+        "height": 978,
+        "is_crop": true
+      },
+      {
+        "stem": "04-right",
+        "page": 1,
+        "label_zh": "模块特写：右栏实验与结论",
+        "label_en": "Module: Right Column",
+        "png": "posters/china3dv-poster/previews/04-right.png",
+        "webp": "assets/previews/posters--china3dv-poster/04-right.webp",
+        "width": 1100,
+        "height": 978,
+        "is_crop": true
+      }
+    ]
+  },
+  "homework-exams/gaokaotex": {
+    "pdf": "exam-a4.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "A4 试卷卷头与选择题",
+        "label_en": "A4 Exam Header & Choices",
+        "png": "homework-exams/gaokaotex/previews/01-page1.png",
+        "webp": "assets/previews/homework-exams--gaokaotex/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "解答题与评分排版",
+        "label_en": "Problem Solving Layout",
+        "png": "homework-exams/gaokaotex/previews/02-page2.png",
+        "webp": "assets/previews/homework-exams--gaokaotex/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

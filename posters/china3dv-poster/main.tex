@@ -1,0 +1,62 @@
+\documentclass[final]{beamer}
+\usepackage[size=custom,width=100,height=60,scale=1.0]{beamerposter}
+\usepackage{china3dv_poster}
+\usepackage[T1]{fontenc}
+\usepackage[absolute,overlay]{textpos}
+
+\postertitle{Poster Title}
+\posterauthor{Author}
+\posteraffiliation{Affiliation}
+\posterlogo{assets/china3dv_2026_logo.png}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \posterheader
+  \begin{textblock*}{0.2825\paperwidth}(0.0081\paperwidth,0.1470\paperheight)
+    \parbox[c][0.026\paperheight][c]{0.2825\paperwidth}{\centering\color{postertext}\bfseries\fontsize{46}{50}\selectfont Introduction}
+  \end{textblock*}
+  \begin{textblock*}{0.2825\paperwidth}(0.0081\paperwidth,0.1858\paperheight)
+    \begin{posterbox}[height=0.4821\paperheight]
+      \input{tex/introduction.tex}
+    \end{posterbox}
+  \end{textblock*}
+
+  \begin{textblock*}{0.3330\paperwidth}(0.3079\paperwidth,0.1470\paperheight)
+    \parbox[c][0.026\paperheight][c]{0.3330\paperwidth}{\centering\color{postertext}\bfseries\fontsize{46}{50}\selectfont Method}
+  \end{textblock*}
+  \begin{textblock*}{0.3330\paperwidth}(0.3079\paperwidth,0.1858\paperheight)
+    \begin{posterbox}[height=0.7960\paperheight]
+      \input{tex/method.tex}
+    \end{posterbox}
+  \end{textblock*}
+
+  \begin{textblock*}{0.3330\paperwidth}(0.6561\paperwidth,0.1470\paperheight)
+    \parbox[c][0.026\paperheight][c]{0.3330\paperwidth}{\centering\color{postertext}\bfseries\fontsize{46}{50}\selectfont Results}
+  \end{textblock*}
+  \begin{textblock*}{0.3330\paperwidth}(0.6561\paperwidth,0.1858\paperheight)
+    \begin{posterbox}[height=0.4821\paperheight]
+      \input{tex/results.tex}
+    \end{posterbox}
+  \end{textblock*}
+
+  \begin{textblock*}{0.2825\paperwidth}(0.0113\paperwidth,0.6837\paperheight)
+    \parbox[c][0.026\paperheight][c]{0.2825\paperwidth}{\centering\color{postertext}\bfseries\fontsize{46}{50}\selectfont Acknowledgement}
+  \end{textblock*}
+  \begin{textblock*}{0.2825\paperwidth}(0.0113\paperwidth,0.7213\paperheight)
+    \begin{posterbox}[height=0.2604\paperheight]
+      \input{tex/acknowledgement.tex}
+    \end{posterbox}
+  \end{textblock*}
+
+  \begin{textblock*}{0.3330\paperwidth}(0.6575\paperwidth,0.6831\paperheight)
+    \parbox[c][0.026\paperheight][c]{0.3330\paperwidth}{\centering\color{postertext}\bfseries\fontsize{46}{50}\selectfont Conclusion}
+  \end{textblock*}
+  \begin{textblock*}{0.3330\paperwidth}(0.6575\paperwidth,0.7213\paperheight)
+    \begin{posterbox}[height=0.2604\paperheight]
+      \input{tex/conclusion.tex}
+    \end{posterbox}
+  \end{textblock*}
+\end{frame}
+
+\end{document}

@@ -1,68 +1,69 @@
 # ElegantPaper 工作论文模板 — 模块截图与特点展示
 
 > **English Title**: ElegantPaper  
-> **快速跳转**：[📖 使用与 AI 编译指南 (`README.md`)](./README.md) · [📚 返回仓库总目录](../../README.md) · [🌐 GitHub Pages 在线浏览与投票](https://suiyuemenghen.github.io/latex-templates-hub/)
+> **Navigation**: [使用与 AI 编译指南 (`README.md`)](./README.md) · [返回总目录](../../README.md) · [GitHub Pages 在线浏览](https://suiyuemenghen.github.io/latex-templates-hub/)
 
 ![封面预览](./previews/01-title.png)
 
 ---
 
-## 核心亮点与设计特点
+## 核心特点
 
 ### 中文说明
-- 同时附带中文示例 `elegantpaper-cn.tex` 与英文示例 `elegantpaper-en.tex`
-- 简洁清晰的摘要、关键词、公式、三线表与附录布局
-- 相比学位论文类模板极其轻量，几秒即可出稿
-- 内置经济/社科/理工通用的实证表格与数学定理风格
+- 附带中英文两套开箱即用示例
+- 轻量快速，适合课程报告与研究草稿
+- 内置规范的 booktabs 三线表与定理排版
 
 ### English Highlights
-- Ships with ready-to-use Chinese (`elegantpaper-cn.tex`) and English (`elegantpaper-en.tex`) demos
-- Crisp abstract, keywords, equations, regression tables, and appendix layout
-- Far lighter than full thesis classes—ideal for quick drafts and term papers
-- Fits economics, social sciences, and STEM working papers alike
+- Includes both Chinese and English starter files
+- Lightweight and ideal for term papers and working drafts
+- Clean booktabs tables and theorem environments
 
-**推荐场景**：学术论文与预印本（`论文, 工作论文, 课程论文, 双语, LPPL`） · **引擎**：`XeLaTeX` · **协议**：`LPPL-1.3c`
+- **分类**：学术论文与预印本 (Papers & Preprints)
+- **引擎 / 协议**：`XeLaTeX` / `LPPL-1.3c`
+- **原始地址**：[https://github.com/ElegantLaTeX/ElegantPaper](https://github.com/ElegantLaTeX/ElegantPaper)
+- **标签**：`论文, 工作论文, 课程论文, 双语, LPPL`
 
 ---
 
-## 各模块高清截图
+## 模块截图
 
-以下截图全部由真实编译输出的 PDF（`elegantpaper-cn.pdf`，共 5 页）通过 PyMuPDF 渲染生成：
+以下截图均由真实编译 PDF（`elegantpaper-cn.pdf`，共 5 页）通过 PyMuPDF 渲染生成：
 
-### 1. 论文标题与摘要区（Title & Abstract）
+### 1. 论文标题与摘要区 (Title & Abstract)
 
-> 对应来源：第 1 页预览 · 分辨率：1100×1556
+> 来源：第 1 页 · 尺寸：1100x1556 px
 
 ![论文标题与摘要区](./previews/01-title.png)
 
 ---
 
-### 2. 章节排版与列表（Sections & Typography）
+### 2. 章节排版与列表 (Sections & Typography)
 
-> 对应来源：第 2 页预览 · 分辨率：1100×1556
+> 来源：第 2 页 · 尺寸：1100x1556 px
 
 ![章节排版与列表](./previews/02-body.png)
 
 ---
 
-### 3. 公式与回归表格（Equations & Tables）
+### 3. 公式与回归表格 (Equations & Tables)
 
-> 对应来源：第 3 页预览 · 分辨率：1100×1556
+> 来源：第 3 页 · 尺寸：1100x1556 px
 
 ![公式与回归表格](./previews/03-math-table.png)
 
 ---
 
-### 4. 附录与参考文献（Appendix & Bibliography）
+### 4. 附录与参考文献 (Appendix & Bibliography)
 
-> 对应来源：第 5 页预览 · 分辨率：1100×1556
+> 来源：第 5 页 · 尺寸：1100x1556 px
 
 ![附录与参考文献](./previews/04-refs.png)
 
 
 ---
 
-## 如何使用本模板？
+## 下一步
 
-请前往 👉 **[`README.md`（完整编译命令、参数表与 AI 改写规范）](./README.md)**。  
-如果这个模板帮到了你，欢迎在 **[GitHub Pages 模板站](https://suiyuemenghen.github.io/latex-templates-hub/)** 为它投票点赞 👍！
+- 前往 [`README.md`](./README.md) 查看完整编译步骤、选项说明与 AI 改写规范。
+- 前往 [GitHub Pages 模板库](https://suiyuemenghen.github.io/latex-templates-hub/) 可视化对比同类模板并参与投票。

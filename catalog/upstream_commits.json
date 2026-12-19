@@ -66,5 +66,101 @@
   "homework-exams/exam-zh": {
     "url": "https://github.com/xkwxdyy/exam-zh",
     "commit": "afffaeac068a2ba2b3bb39cc8c3878840f701ea0"
+  },
+  "books/cntextbook": {
+    "url": "https://github.com/SuiYueMengHen/cntextbook",
+    "commit": "2662b44c4a3037f13ce01aea52e99a59f4079105"
+  },
+  "thesis/sjtuthesis": {
+    "url": "https://github.com/sjtug/SJTUThesis",
+    "commit": "507a8c89ce5dbf9c7784facc3061da6deb6ff054"
+  },
+  "thesis/zjuthesis": {
+    "url": "https://github.com/TheNetAdmin/zjuthesis",
+    "commit": "a2c82cbc48c115b0163ba988c84aa754bc765f28"
+  },
+  "thesis/fduthesis": {
+    "url": "https://github.com/stone-zeng/fduthesis",
+    "commit": "af18bb38a6d937e9734e9b9cf19daccd45ba4061"
+  },
+  "thesis/njuthesis": {
+    "url": "https://github.com/nju-lug/NJUThesis",
+    "commit": "d1403ec24371785a62e40e2bf63dd4f1a7ff6340"
+  },
+  "thesis/cambridge-phd-thesis": {
+    "url": "https://github.com/kks32/phd-thesis-template",
+    "commit": "8d6c2d59790d93ef58e50f908d98d49e00b4fb1d"
+  },
+  "papers/arxiv-template-pro": {
+    "url": "https://github.com/choucisan/arXiv-Template",
+    "commit": "60c79dfffab7fe54ba0d6edbc013a6d7be1f9acc"
+  },
+  "papers/scientific-article": {
+    "url": "https://github.com/davidkowalk/latex_paper_template",
+    "commit": "7e746ef301e58c9301cca0319e80bac3d993da57"
+  },
+  "slides/simpleplus-beamer": {
+    "url": "https://github.com/pm25/SimplePlus-BeamerTheme",
+    "commit": "d4134a7659515d1842e599b33aa84a82e39197d2"
+  },
+  "slides/simpledarkblue-beamer": {
+    "url": "https://github.com/pm25/SimpleDarkBlue-BeamerTheme",
+    "commit": "c87d1eda90abcb4851d830a85905e882fdce7f7e"
+  },
+  "slides/arguelles-beamer": {
+    "url": "https://github.com/piazzai/arguelles",
+    "commit": "868676d153dfb5f6a92dfe0c243135aa480d9bf8"
+  },
+  "slides/execushares-beamer": {
+    "url": "https://github.com/hamaluik/Beamer-Theme-Execushares",
+    "commit": "7e1ca2f3ed8a0e2ce583d1d8ba634b422ab32cf1"
+  },
+  "slides/awesome-beamer": {
+    "url": "https://github.com/LukasPietzschmann/awesome-beamer",
+    "commit": "72f7e499e1dd8d104dfc3d50268fe973bf9286f7"
+  },
+  "slides/ustcbeamer": {
+    "url": "https://github.com/ustctug/ustcbeamer",
+    "commit": "315cd85837074ebda261f6559bffacab6c5973ce"
+  },
+  "slides/scu-beamer": {
+    "url": "https://github.com/FvNCCR228/SCU-Beamer-Theme",
+    "commit": "dfe9dd08b7583a0612fb57dd158823cc16f0dc28"
+  },
+  "slides/thubeamer-yang": {
+    "url": "https://github.com/YangLaTeX/thubeamer",
+    "commit": "210c08e200224e73e7535bb2a450e9f390520552"
+  },
+  "resumes/deedy-resume": {
+    "url": "https://github.com/deedy/Deedy-Resume",
+    "commit": "6d06ba7d8eee5fb8870bb00cb13a777f2083aa18"
+  },
+  "resumes/twenty-seconds-cv": {
+    "url": "https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex",
+    "commit": "f7815bd4d39e39ee58648666937810eb7b4f7836"
+  },
+  "resumes/simple-resume-cv": {
+    "url": "https://github.com/zachscrivena/simple-resume-cv",
+    "commit": "23fbc6a5ea66bf1a89a93a4e5dd782eb8785b2eb"
+  },
+  "posters/a0-poster-template": {
+    "url": "https://github.com/latexstudio/A0-Poster-Template",
+    "commit": "28109bd99e692742ccf3fad1929a833f88984505"
+  },
+  "posters/china3dv-poster": {
+    "url": "https://github.com/yxlao/china3dv-poster-template",
+    "commit": "fd8d4de64e6119eec3a225838981c21addc86754"
+  },
+  "homework-exams/gaokaotex": {
+    "url": "https://github.com/SuiYueMengHen/GaokaoTeX",
+    "commit": "1f0540b588f68502fe7f6967871c31ae246ff346"
+  },
+  "thesis/whu-thesis": {
+    "url": "https://github.com/whutug/whu-thesis",
+    "commit": "4f116f00128ea19243052d9329696927a7723277"
+  },
+  "thesis/scientific-thesis": {
+    "url": "https://github.com/latextemplates/scientific-thesis-template",
+    "commit": "8def30052920417ddeccf88eb9209eb0f1e76a6e"
   }
 }

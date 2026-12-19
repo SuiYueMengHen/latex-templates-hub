@@ -201,6 +201,204 @@ SPECS = {
             ("04-page4", 4, "压轴大题与选考题", "Final Problems"),
         ],
     ),
+    # --- Expanded Collection (+21 templates) ---
+    "books/cntextbook": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "TikZ 几何封面", "TikZ Cover Page"),
+            ("02-title", 3, "内扉页", "Title Page"),
+            ("03-chapter", 7, "正文章节排版", "Chapter Opener & Body"),
+            ("04-theorem", 8, "定理与证明环境", "Theorem & Proof"),
+            ("05-refs", 13, "参考文献列表", "References"),
+        ],
+    ),
+    "thesis/sjtuthesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "中文封面", "Chinese Cover"),
+            ("02-cover-en", 3, "英文封面", "English Cover"),
+            ("03-declaration", 5, "原创性声明页", "Declaration"),
+            ("04-abstract", 7, "中文摘要", "Chinese Abstract"),
+            ("05-math", 26, "数学公式与标注", "Math Equations"),
+            ("06-cv", 47, "攻读学位期间简历", "Author Resume"),
+        ],
+    ),
+    "thesis/zjuthesis": (
+        "out/zjuthesis.pdf",
+        [
+            ("01-cover", 1, "本科毕业论文封面", "Cover Page"),
+            ("02-pledge", 3, "承诺书页", "Pledge Page"),
+            ("03-ack", 5, "致谢页", "Acknowledgements"),
+            ("04-resume", 23, "作者简历", "Author Resume"),
+            ("05-review", 47, "开题考核页", "Proposal Review"),
+        ],
+    ),
+    "thesis/fduthesis": (
+        "test/test.pdf",
+        [
+            ("01-cover", 1, "复旦学位论文封面", "Cover Page"),
+            ("02-committee", 2, "指导小组页", "Committee Page"),
+            ("03-toc", 3, "目录页", "Table of Contents"),
+            ("04-chapter", 20, "章节排版示例", "Chapter Layout"),
+            ("05-declaration", 39, "独创性声明", "Declaration"),
+        ],
+    ),
+    "thesis/njuthesis": (
+        "template/njuthesis-sample.pdf",
+        [
+            ("01-cover", 1, "南大学位论文封面", "Cover Page"),
+            ("02-title-cn", 3, "中文扉页", "Chinese Title Page"),
+            ("03-title-en", 5, "英文扉页", "English Title Page"),
+            ("04-body", 9, "正文章节与引用", "Body & Citation"),
+            ("05-refs", 11, "参考文献", "References"),
+        ],
+    ),
+    "thesis/cambridge-phd-thesis": (
+        "thesis.pdf",
+        [
+            ("01-cover", 1, "剑桥博士论文封面", "Cover Page"),
+            ("02-dedication", 3, "题献页", "Dedication"),
+            ("03-declaration", 5, "声明页", "Declaration"),
+            ("04-chapter", 23, "正文章节排版", "Chapter Typography"),
+            ("05-lists", 24, "列表与内容块", "Lists & Content"),
+            ("06-index", 39, "索引页", "Index"),
+        ],
+    ),
+    "thesis/whu-thesis": (
+        "demo.pdf",
+        [
+            ("01-cover", 1, "武汉大学论文封面", "Cover Page"),
+            ("02-title-en", 3, "英文标题页", "English Title Page"),
+            ("03-declaration", 5, "原创性声明", "Declaration"),
+            ("04-abstract", 7, "中文摘要", "Chinese Abstract"),
+        ],
+    ),
+    "papers/arxiv-template-pro": (
+        "paper.pdf",
+        [
+            ("01-title", 1, "标题、作者与资源图标栏", "Title & Resource Links"),
+            ("02-body", 2, "正文结构", "Main Body"),
+            ("03-mid", 6, "实验与图表区", "Experiments & Figures"),
+            ("04-end", 12, "附录与收尾", "Appendix"),
+        ],
+    ),
+    "papers/scientific-article": (
+        "template/template.pdf",
+        [
+            ("01-page1", 1, "标题、摘要与正文", "Title, Abstract & Body"),
+            ("02-page2", 2, "图表与参考文献", "Figures & References"),
+        ],
+    ),
+    "slides/simpleplus-beamer": (
+        "sample.pdf",
+        [
+            ("01-title", 1, "极简封面页", "Title Slide"),
+            ("02-blocks", 4, "高亮块元素", "Highlighted Blocks"),
+            ("03-table", 6, "三线表展示", "Table Slide"),
+            ("04-theorem", 7, "定理框样式", "Theorem Slide"),
+            ("05-end", 11, "结束页", "Ending Slide"),
+        ],
+    ),
+    "slides/simpledarkblue-beamer": (
+        "sample.pdf",
+        [
+            ("01-title", 1, "深蓝极简封面", "Title Slide"),
+            ("02-blocks", 4, "高亮内容块", "Highlighted Blocks"),
+            ("03-table", 6, "数据表格", "Table Slide"),
+            ("04-theorem", 7, "定理环境", "Theorem Slide"),
+            ("05-end", 11, "结束页", "Ending Slide"),
+        ],
+    ),
+    "slides/arguelles-beamer": (
+        "demo-arguelles.pdf",
+        [
+            ("01-title", 1, "排版美学封面", "Title Slide"),
+            ("02-subtitle", 2, "标题与副标题帧", "Subtitle Frame"),
+            ("03-theorem", 3, "定理公式展示", "Theorem Equation"),
+            ("04-bg", 4, "背景图帧", "Background Image Frame"),
+            ("05-end", 7, "极简致谢尾页", "Plain Thank-You Slide"),
+        ],
+    ),
+    "slides/execushares-beamer": (
+        "sample.pdf",
+        [
+            ("01-title", 1, "现代暗红封面", "Title Slide"),
+            ("02-toc", 2, "目录页", "Table of Contents"),
+            ("03-section", 3, "章节过渡页", "Section Divider"),
+            ("04-content", 4, "正文要点帧", "Content Slide"),
+            ("05-backup", 12, "备份页示例", "Backup Slide"),
+        ],
+    ),
+    "slides/ustcbeamer": (
+        "main.pdf",
+        [
+            ("01-title", 1, "中科大主题封面", "Cover Slide"),
+            ("02-toc", 2, "大纲目录", "Outline"),
+            ("03-content", 4, "内容列表页", "Bullet Slide"),
+            ("04-math", 10, "量子公式示例", "Equation Slide"),
+            ("05-end", 17, "致谢尾页", "Thank-You Slide"),
+        ],
+    ),
+    "slides/scu-beamer": (
+        "main.pdf",
+        [
+            ("01-toc", 2, "川大红目录页", "Outline Slide"),
+            ("02-intro", 3, "模板介绍页", "Intro Slide"),
+            ("03-math1", 23, "质能方程与推导", "Equation Slide I"),
+            ("04-math2", 24, "分段公式排版", "Equation Slide II"),
+            ("05-appendix", 45, "附录与页脚样式", "Appendix Slide"),
+        ],
+    ),
+    "slides/thubeamer-yang": (
+        "main.pdf",
+        [
+            ("01-title", 1, "清华紫导航封面", "Cover Slide"),
+            ("02-toc", 2, "目录页", "Outline"),
+            ("03-work", 3, "研究内容页", "Research Content"),
+            ("04-progress", 4, "进度与插图页", "Progress & Figure"),
+            ("05-end", 16, "致谢页", "Thank-You Slide"),
+        ],
+    ),
+    "resumes/deedy-resume": (
+        "OpenFonts/deedy_resume-openfont.pdf",
+        [
+            ("01-full", 1, "经典双栏单页简历", "Full Two-Column Resume"),
+            ("02-header", 1, "模块特写：头部与教育", "Module: Header & Education", (0.0, 0.0, 1.0, 0.34)),
+            ("03-columns", 1, "模块特写：双栏经历与项目", "Module: Experience & Projects", (0.0, 0.32, 1.0, 0.96)),
+        ],
+    ),
+    "resumes/twenty-seconds-cv": (
+        "Twenty-Seconds_cv.pdf",
+        [
+            ("01-full", 1, "侧边栏现代单页简历", "Full Sidebar CV"),
+            ("02-sidebar", 1, "模块特写：左侧信息与技能环", "Module: Left Sidebar", (0.0, 0.0, 0.36, 0.95)),
+            ("03-main", 1, "模块特写：右侧时间线经历", "Module: Main Timeline", (0.33, 0.0, 1.0, 0.95)),
+        ],
+    ),
+    "resumes/simple-resume-cv": (
+        "CV.pdf",
+        [
+            ("01-page1", 1, "第 1 页：教育与核心经历", "Page 1: Education & Experience"),
+            ("02-page2", 2, "第 2 页：活动与附加信息", "Page 2: Activities"),
+            ("03-page3", 3, "第 3 页：排版用法说明", "Page 3: Usage Notes"),
+        ],
+    ),
+    "posters/china3dv-poster": (
+        "main.pdf",
+        [
+            ("01-full", 1, "完整横版会议海报", "Full Conference Poster"),
+            ("02-header", 1, "模块特写：顶栏标题", "Module: Header Banner", (0.0, 0.0, 1.0, 0.22)),
+            ("03-left", 1, "模块特写：左栏方法与图文", "Module: Left Column", (0.0, 0.18, 0.50, 0.92)),
+            ("04-right", 1, "模块特写：右栏实验与结论", "Module: Right Column", (0.50, 0.18, 1.0, 0.92)),
+        ],
+    ),
+    "homework-exams/gaokaotex": (
+        "exam-a4.pdf",
+        [
+            ("01-page1", 1, "A4 试卷卷头与选择题", "A4 Exam Header & Choices"),
+            ("02-page2", 2, "解答题与评分排版", "Problem Solving Layout"),
+        ],
+    ),
 }
 
 def render_page_to_img(doc, page_1idx, target_w=1100, crop_norm=None):
