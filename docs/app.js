@@ -269,7 +269,7 @@ function applyI18n() {
   };
   fillSelect("engineFilter", [["all", t.allEngines], ["XeLaTeX", "XeLaTeX"], ["pdfLaTeX", "pdfLaTeX"], ["LuaLaTeX", "LuaLaTeX"]], state.engine);
   fillSelect("langFilter", [["all", t.allLangs], ["zh", t.langZh], ["bilingual", t.langBi], ["en", t.langEn]], state.docLang);
-  fillSelect("licenseFilter", [["all", t.allLicenses], ["MIT", "MIT"], ["LPPL-1.3c", "LPPL-1.3c"], ["Apache-2.0", "Apache-2.0"], ["Unlicense", "Unlicense"], ["CC-BY-SA-4.0", "CC-BY-SA-4.0"]], state.license);
+  fillSelect("licenseFilter", [["all", t.allLicenses], ["MIT", "MIT"], ["LPPL-1.3c", "LPPL-1.3c"], ["Apache-2.0", "Apache-2.0"], ["Unlicense", "Unlicense"], ["CC-BY-4.0", "CC-BY-4.0"], ["CC-BY-SA-4.0", "CC-BY-SA-4.0"]], state.license);
   fillSelect("sortSelect", [["votes", t.sortVotes], ["stars", t.sortStars], ["pages", t.sortPages], ["name", t.sortName]], state.sort);
 }
 

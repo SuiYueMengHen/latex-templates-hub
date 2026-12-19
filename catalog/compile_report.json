@@ -376,5 +376,203 @@
     "time_s": 1.4,
     "pdf": "exam-a4.pdf",
     "tail": ""
+  },
+  "notes/songti-morandi-note": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 0.3,
+    "pdf": "main.pdf",
+    "tail": "(That makes 100 errors; please try again.)\nNo pages of output.\nTranscript written on main.log.\nLatexmk: Getting log file 'main.log'\nLatexmk: Examining 'main.fls'\nLatexmk: Examining 'main.log'\nLatexmk: Log file says no output from latex\nLatexmk: For rule 'xelatex', no output was made\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  xelatex: Command for 'xelatex' gave return code 1\n      Refer to 'main.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "notes/traviscj-notes": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 97.2,
+    "time_s": 1.1,
+    "pdf": "latex_notes_template.pdf",
+    "tail": ""
+  },
+  "notes/thu-ama-cheatsheet": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 170.0,
+    "time_s": 2.2,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "posters/lu-tikzposter": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 0.3,
+    "pdf": "luposter.pdf",
+    "tail": " ********************************************\n * XeTeX is required to compile this document.\n * Sorry!\n ********************************************\n\nLatexmk: Getting log file 'luposter.log'\nLatexmk: Examining 'luposter.fls'\nLatexmk: Examining 'luposter.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  pdflatex: Command for 'pdflatex' gave return code 1\n      Refer to 'luposter.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "posters/inria-poster": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 0.8,
+    "pdf": "inria-poster.pdf",
+    "tail": " ********************************************\n * XeTeX is required to compile this document.\n * Sorry!\n ********************************************\n\nLatexmk: Getting log file 'inria-poster.log'\nLatexmk: Examining 'inria-poster.fls'\nLatexmk: Examining 'inria-poster.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  lualatex: Command for 'lualatex' gave return code 1\n      Refer to 'inria-poster.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "posters/tudoposter": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 65.5,
+    "time_s": 9.8,
+    "pdf": "poster.pdf",
+    "tail": ""
+  },
+  "slides/sunyancn-beamer": {
+    "status": "PDF_WITH_WARN",
+    "rc": 12,
+    "pages": 25,
+    "size_kb": 801.3,
+    "time_s": 18.8,
+    "pdf": "slides.pdf",
+    "tail": "  No file slides.toc.\nLatexmk: Missing input file 'slides.toc' (or dependence on it) from following:\n  No file slides.toc.\nLatexmk: Missing input file 'slides.toc' (or dependence on it) from following:\n  No file slides.toc.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no 答 (\"7B54) in font nullfont!\n  Missing character: There is no 辩 (\"8FA9) in font nullfont!\n  Missing character: There is no 人 (\"4EBA) in font nullfont!\n  Missing character: There is no : (\"3A) in font nullfont!\n  Missing character: There is no 李 (\"674E) in font nullfont!\n  Missing character: There is no 易 (\"6613) in font nullfont!\n  Missing character: There is no 峰 (\"5CF0) in font nullfont!\n And 2466 more --- see log file 'slides.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "slides/pku-beamer-2026": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 14,
+    "size_kb": 132.0,
+    "time_s": 5.6,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "slides/tongji-beamer": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 1.6,
+    "pdf": "main.pdf",
+    "tail": "\nLatexmk: Missing bbl file 'main.bbl' in following:\n No file main.bbl.\nLatexmk: Missing input file 'main.nav' (or dependence on it) from following:\n  No file main.nav.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no E (\"45) in font nullfont!\n  Missing character: There is no t (\"74) in font nullfont!\n  Missing character: There is no e (\"65) in font nullfont!\n  Missing character: There is no r (\"72) in font nullfont!\n  Missing character: There is no n (\"6E) in font nullfont!\n  Missing character: There is no a (\"61) in font nullfont!\n  Missing character: There is no l (\"6C) in font nullfont!\n And 1455 more --- see log file 'main.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "slides/dlut-beamer-v2": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 27,
+    "size_kb": 221.6,
+    "time_s": 7.7,
+    "pdf": "slide.pdf",
+    "tail": ""
+  },
+  "slides/ruc-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 29,
+    "size_kb": 555.3,
+    "time_s": 8.5,
+    "pdf": "slide.pdf",
+    "tail": ""
+  },
+  "thesis/tongjithesis": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 12.1,
+    "pdf": "main.pdf",
+    "tail": "mktextfm: `mf-nowin -progname=mf \\mode:=ljfour; mag:=1; ; nonstopmode; input FZFangSong-Z02' failed to make FZFangSong-Z02.tfm.\nLatexmk: Missing bbl file 'main.bbl' in following:\n No file main.bbl.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Reference `sec:graduate' on page 1 undefined on input line 3\n  Reference `chap:introduction' on page 1 undefined on input line 5\n  Reference `chap:float' on page 1 undefined on input line 5\n  Reference `chap:math' on page 1 undefined on input line 5\n  Reference `chap:reference' on page 1 undefined on input line 5\n  Reference `chap:conclusion' on page 1 undefined on input line 5\n  Reference `chap:conclusion' on page 1 undefined on input line 5\n And 108 more --- see log file 'main.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "thesis/nuaathesis": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 2.0,
+    "pdf": "demo_chs/master.pdf",
+    "tail": "  No file master.lof.\nLatexmk: Missing input file 'master.lot' (or dependence on it) from following:\n  No file master.lot.\nLatexmk: Missing bbl file 'master.bbl' in following:\n No file master.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Reference `ex:oneplus' on page 3 undefined on input line 12\n  Reference `non:dora' on page 3 undefined on input line 12\n  Reference `def:distance' on page 3 undefined on input line 15\n  Reference `assume:fail' on page 3 undefined on input line 15\n  Reference `def:distance' on page 3 undefined on input line 43\n  Reference `equ:2' on page 3 undefined on input line 43\n  Reference `equ:1' on page 3 undefined on input line 43\n And 46 more --- see log file 'master.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "thesis/hfuttug-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 26,
+    "size_kb": 383.7,
+    "time_s": 3.8,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/ecnuthesis": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 2.0,
+    "pdf": "sample/main.pdf",
+    "tail": "  No file main.toc.\nLatexmk: Missing input file 'main.lof' (or dependence on it) from following:\n  No file main.lof.\nLatexmk: Missing input file 'main.lot' (or dependence on it) from following:\n  No file main.lot.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no 届 (U+5C4A) in font Times New Roman/OT:script=lat\n  Missing character: There is no 届 (U+5C4A) in font Times New Roman/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 研 (U+7814) in font Times New Roman/OT:script=lat\n  Missing character: There is no 研 (U+7814) in font Times New Roman/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 究 (U+7A76) in font Times New Roman/OT:script=lat\n  Missing character: There is no 究 (U+7A76) in font Times New Roman/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 生 (U+751F) in font Times New Roman/OT:script=lat\n And 5621 more --- see log file 'main.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "resumes/cleancv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 169.8,
+    "time_s": 4.3,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "resumes/chinese-resume-work": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 1688.3,
+    "time_s": 3.5,
+    "pdf": "work-resume.pdf",
+    "tail": ""
+  },
+  "homework-exams/nsfc-application": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 228.7,
+    "time_s": 2.0,
+    "pdf": "nsfc-temp.pdf",
+    "tail": ""
+  },
+  "homework-exams/sysu-labreport": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 15,
+    "size_kb": 572.9,
+    "time_s": 11.3,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "homework-exams/shu-labreport": {
+    "status": "PDF_WITH_WARN",
+    "rc": 12,
+    "pages": 2,
+    "size_kb": 84.6,
+    "time_s": 36.7,
+    "pdf": "shu-lab-report.pdf",
+    "tail": "Transcript written on mfput.log.\ngrep: OT.log: No such file or directory\nmktextfm: `mf-nowin -progname=mf \\mode:=ljfour; mag:=1; ; nonstopmode; input OT' failed to make OT.tfm.\nLatexmk: Missing bbl file 'shu-lab-report.bbl' in following:\n No file shu-lab-report.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no 摸 (U+6478) in font [texgyretermes-bold.otf]/OT:s\n  Missing character: There is no 摸 (U+6478) in font [texgyretermes-bold.otf]/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 鱼 (U+9C7C) in font [texgyretermes-bold.otf]/OT:s\n  Missing character: There is no 鱼 (U+9C7C) in font [texgyretermes-bold.otf]/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 学 (U+5B66) in font [texgyretermes-bold.otf]/OT:s\n  Missing character: There is no 学 (U+5B66) in font [texgyretermes-bold.otf]/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 导 (U+5BFC) in font [texgyretermes-bold.otf]/OT:s\n And 450 more --- see log file 'shu-lab-report.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "homework-exams/nju-report": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 661.7,
+    "time_s": 2.1,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "books/ctexbook-template": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 15,
+    "size_kb": 349.0,
+    "time_s": 6.6,
+    "pdf": "book.pdf",
+    "tail": ""
   }
 }

@@ -2256,5 +2256,784 @@
         "is_crop": false
       }
     ]
+  },
+  "notes/songti-morandi-note": {
+    "pdf": "main.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "宋体莫兰迪封面与目录",
+        "label_en": "Cover & TOC",
+        "png": "notes/songti-morandi-note/previews/01-cover.png",
+        "webp": "assets/previews/notes--songti-morandi-note/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-styles",
+        "page": 2,
+        "label_zh": "莫兰迪色框与样式演示",
+        "label_en": "Morandi Callout Styles",
+        "png": "notes/songti-morandi-note/previews/02-styles.png",
+        "webp": "assets/previews/notes--songti-morandi-note/02-styles.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/traviscj-notes": {
+    "pdf": "latex_notes_template.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "极简英文笔记版式",
+        "label_en": "Single-Page Note Layout",
+        "png": "notes/traviscj-notes/previews/01-page1.png",
+        "webp": "assets/previews/notes--traviscj-notes/01-page1.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/thu-ama-cheatsheet": {
+    "pdf": "main.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "高密度代数速查表第 1 页",
+        "label_en": "Dense Cheatsheet Page 1",
+        "png": "notes/thu-ama-cheatsheet/previews/01-page1.png",
+        "webp": "assets/previews/notes--thu-ama-cheatsheet/01-page1.webp",
+        "width": 1100,
+        "height": 1554,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "群作用与引理速查第 2 页",
+        "label_en": "Dense Cheatsheet Page 2",
+        "png": "notes/thu-ama-cheatsheet/previews/02-page2.png",
+        "webp": "assets/previews/notes--thu-ama-cheatsheet/02-page2.webp",
+        "width": 1100,
+        "height": 1554,
+        "is_crop": false
+      }
+    ]
+  },
+  "posters/lu-tikzposter": {
+    "pdf": "example_landscape.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "完整 A0 横版 TikZ 海报",
+        "label_en": "Full A0 Landscape TikZ Poster",
+        "png": "posters/lu-tikzposter/previews/01-full.png",
+        "webp": "assets/previews/posters--lu-tikzposter/01-full.webp",
+        "width": 1180,
+        "height": 835,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "模块特写：海报标题栏",
+        "label_en": "Module: Header",
+        "png": "posters/lu-tikzposter/previews/02-header.png",
+        "webp": "assets/previews/posters--lu-tikzposter/02-header.webp",
+        "width": 1180,
+        "height": 184,
+        "is_crop": true
+      },
+      {
+        "stem": "03-body",
+        "page": 1,
+        "label_zh": "模块特写：多栏内容块",
+        "label_en": "Module: Content Blocks",
+        "png": "posters/lu-tikzposter/previews/03-body.png",
+        "webp": "assets/previews/posters--lu-tikzposter/03-body.webp",
+        "width": 1100,
+        "height": 1048,
+        "is_crop": true
+      }
+    ]
+  },
+  "posters/tudoposter": {
+    "pdf": "poster.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "完整 A0 竖版学术海报",
+        "label_en": "Full A0 Portrait Poster",
+        "png": "posters/tudoposter/previews/01-full.png",
+        "webp": "assets/previews/posters--tudoposter/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "模块特写：顶栏标题",
+        "label_en": "Module: Header",
+        "png": "posters/tudoposter/previews/02-header.png",
+        "webp": "assets/previews/posters--tudoposter/02-header.webp",
+        "width": 1100,
+        "height": 280,
+        "is_crop": true
+      },
+      {
+        "stem": "03-cols",
+        "page": 1,
+        "label_zh": "模块特写：正文分栏",
+        "label_en": "Module: Columns",
+        "png": "posters/tudoposter/previews/03-cols.png",
+        "webp": "assets/previews/posters--tudoposter/03-cols.webp",
+        "width": 1100,
+        "height": 763,
+        "is_crop": true
+      }
+    ]
+  },
+  "slides/sunyancn-beamer": {
+    "pdf": "slides.pdf",
+    "total_pages": 25,
+    "previews": [
+      {
+        "stem": "01-toc",
+        "page": 1,
+        "label_zh": "目录与导航栏",
+        "label_en": "Outline & Navigation",
+        "png": "slides/sunyancn-beamer/previews/01-toc.png",
+        "webp": "assets/previews/slides--sunyancn-beamer/01-toc.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-mid",
+        "page": 13,
+        "label_zh": "正文章节展示",
+        "label_en": "Content Frame",
+        "png": "slides/sunyancn-beamer/previews/02-mid.png",
+        "webp": "assets/previews/slides--sunyancn-beamer/02-mid.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-end",
+        "page": 25,
+        "label_zh": "收尾与致谢页",
+        "label_en": "Closing Slide",
+        "png": "slides/sunyancn-beamer/previews/03-end.png",
+        "webp": "assets/previews/slides--sunyancn-beamer/03-end.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/pku-beamer-2026": {
+    "pdf": "main.pdf",
+    "total_pages": 14,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "极简北大红 16:9 封面",
+        "label_en": "Minimalist PKU Cover",
+        "png": "slides/pku-beamer-2026/previews/01-title.png",
+        "webp": "assets/previews/slides--pku-beamer-2026/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录页",
+        "label_en": "Outline Slide",
+        "png": "slides/pku-beamer-2026/previews/02-toc.png",
+        "webp": "assets/previews/slides--pku-beamer-2026/02-toc.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-cn",
+        "page": 3,
+        "label_zh": "中文宋体排版示例",
+        "label_en": "Chinese Typography Frame",
+        "png": "slides/pku-beamer-2026/previews/03-cn.png",
+        "webp": "assets/previews/slides--pku-beamer-2026/03-cn.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-content",
+        "page": 8,
+        "label_zh": "内容与高亮块",
+        "label_en": "Content & Blocks",
+        "png": "slides/pku-beamer-2026/previews/04-content.png",
+        "webp": "assets/previews/slides--pku-beamer-2026/04-content.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "05-end",
+        "page": 14,
+        "label_zh": "致谢尾页",
+        "label_en": "Thank-You Slide",
+        "png": "slides/pku-beamer-2026/previews/05-end.png",
+        "webp": "assets/previews/slides--pku-beamer-2026/05-end.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/dlut-beamer-v2": {
+    "pdf": "slide.pdf",
+    "total_pages": 27,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "大连理工蓝主题封面",
+        "label_en": "DLUT Cover Slide",
+        "png": "slides/dlut-beamer-v2/previews/01-title.png",
+        "webp": "assets/previews/slides--dlut-beamer-v2/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录页",
+        "label_en": "Outline Slide",
+        "png": "slides/dlut-beamer-v2/previews/02-toc.png",
+        "webp": "assets/previews/slides--dlut-beamer-v2/02-toc.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-math",
+        "page": 14,
+        "label_zh": "无编号与多行公式",
+        "label_en": "Equations Frame",
+        "png": "slides/dlut-beamer-v2/previews/03-math.png",
+        "webp": "assets/previews/slides--dlut-beamer-v2/03-math.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "04-end",
+        "page": 27,
+        "label_zh": "致谢尾页",
+        "label_en": "Thank-You Slide",
+        "png": "slides/dlut-beamer-v2/previews/04-end.png",
+        "webp": "assets/previews/slides--dlut-beamer-v2/04-end.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/ruc-beamer": {
+    "pdf": "slide.pdf",
+    "total_pages": 29,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "人大红学术封面",
+        "label_en": "RUC Cover Slide",
+        "png": "slides/ruc-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--ruc-beamer/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录导航页",
+        "label_en": "Outline Slide",
+        "png": "slides/ruc-beamer/previews/02-toc.png",
+        "webp": "assets/previews/slides--ruc-beamer/02-toc.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-content",
+        "page": 15,
+        "label_zh": "正文要点帧",
+        "label_en": "Content Frame",
+        "png": "slides/ruc-beamer/previews/03-content.png",
+        "webp": "assets/previews/slides--ruc-beamer/03-content.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "04-end",
+        "page": 29,
+        "label_zh": "致谢结束页",
+        "label_en": "Thank-You Slide",
+        "png": "slides/ruc-beamer/previews/04-end.png",
+        "webp": "assets/previews/slides--ruc-beamer/04-end.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/tongjithesis": {
+    "pdf": "main.pdf",
+    "total_pages": 54,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "同济本科毕业论文封面",
+        "label_en": "Cover Page",
+        "png": "thesis/tongjithesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--tongjithesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-info",
+        "page": 2,
+        "label_zh": "信息说明页",
+        "label_en": "Info Page",
+        "png": "thesis/tongjithesis/previews/02-info.png",
+        "webp": "assets/previews/thesis--tongjithesis/02-info.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 6,
+        "label_zh": "带装订线目录",
+        "label_en": "Table of Contents",
+        "png": "thesis/tongjithesis/previews/03-toc.png",
+        "webp": "assets/previews/thesis--tongjithesis/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-body",
+        "page": 28,
+        "label_zh": "正文章节与样式",
+        "label_en": "Body Typography",
+        "png": "thesis/tongjithesis/previews/04-body.png",
+        "webp": "assets/previews/thesis--tongjithesis/04-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-ack",
+        "page": 54,
+        "label_zh": "谢辞页",
+        "label_en": "Acknowledgements",
+        "png": "thesis/tongjithesis/previews/05-ack.png",
+        "webp": "assets/previews/thesis--tongjithesis/05-ack.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/hfuttug-thesis": {
+    "pdf": "main.pdf",
+    "total_pages": 26,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "外封面",
+        "label_en": "Outer Cover",
+        "png": "thesis/hfuttug-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--hfuttug-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-title",
+        "page": 3,
+        "label_zh": "中文扉页",
+        "label_en": "Chinese Title Page",
+        "png": "thesis/hfuttug-thesis/previews/02-title.png",
+        "webp": "assets/previews/thesis--hfuttug-thesis/02-title.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-notation",
+        "page": 14,
+        "label_zh": "符号说明表",
+        "label_en": "Notation List",
+        "png": "thesis/hfuttug-thesis/previews/03-notation.png",
+        "webp": "assets/previews/thesis--hfuttug-thesis/03-notation.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-appendix",
+        "page": 26,
+        "label_zh": "附录页",
+        "label_en": "Appendix",
+        "png": "thesis/hfuttug-thesis/previews/04-appendix.png",
+        "webp": "assets/previews/thesis--hfuttug-thesis/04-appendix.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "resumes/cleancv": {
+    "pdf": "main.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "第 1 页：头部与经历",
+        "label_en": "Page 1: Header & Experience",
+        "png": "resumes/cleancv/previews/01-page1.png",
+        "webp": "assets/previews/resumes--cleancv/01-page1.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "第 2 页：学术论文列表",
+        "label_en": "Page 2: Publications",
+        "png": "resumes/cleancv/previews/02-page2.png",
+        "webp": "assets/previews/resumes--cleancv/02-page2.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page3",
+        "page": 3,
+        "label_zh": "第 3 页：报告与授课",
+        "label_en": "Page 3: Talks & Teaching",
+        "png": "resumes/cleancv/previews/03-page3.png",
+        "webp": "assets/previews/resumes--cleancv/03-page3.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "resumes/chinese-resume-work": {
+    "pdf": "work-resume.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "完整单页中文求职简历",
+        "label_en": "Full Chinese Work Resume",
+        "png": "resumes/chinese-resume-work/previews/01-full.png",
+        "webp": "assets/previews/resumes--chinese-resume-work/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "模块特写：个人信息与意向",
+        "label_en": "Module: Header",
+        "png": "resumes/chinese-resume-work/previews/02-header.png",
+        "webp": "assets/previews/resumes--chinese-resume-work/02-header.webp",
+        "width": 1100,
+        "height": 467,
+        "is_crop": true
+      },
+      {
+        "stem": "03-body",
+        "page": 1,
+        "label_zh": "模块特写：经历与项目",
+        "label_en": "Module: Body",
+        "png": "resumes/chinese-resume-work/previews/03-body.png",
+        "webp": "assets/previews/resumes--chinese-resume-work/03-body.webp",
+        "width": 1100,
+        "height": 1043,
+        "is_crop": true
+      }
+    ]
+  },
+  "homework-exams/nsfc-application": {
+    "pdf": "nsfc-temp.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "国自然 2026 报告正文提纲",
+        "label_en": "NSFC 2026 Header & Outline",
+        "png": "homework-exams/nsfc-application/previews/01-page1.png",
+        "webp": "assets/previews/homework-exams--nsfc-application/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "立项依据与说明",
+        "label_en": "Rationale & Usage",
+        "png": "homework-exams/nsfc-application/previews/02-page2.png",
+        "webp": "assets/previews/homework-exams--nsfc-application/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page3",
+        "page": 3,
+        "label_zh": "研究内容与创新点",
+        "label_en": "Research Plan",
+        "png": "homework-exams/nsfc-application/previews/03-page3.png",
+        "webp": "assets/previews/homework-exams--nsfc-application/03-page3.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-page4",
+        "page": 4,
+        "label_zh": "完成项目情况",
+        "label_en": "Prior Projects",
+        "png": "homework-exams/nsfc-application/previews/04-page4.png",
+        "webp": "assets/previews/homework-exams--nsfc-application/04-page4.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/sysu-labreport": {
+    "pdf": "main.pdf",
+    "total_pages": 15,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "中大物天实验报告封面",
+        "label_en": "Lab Report Cover",
+        "png": "homework-exams/sysu-labreport/previews/01-cover.png",
+        "webp": "assets/previews/homework-exams--sysu-labreport/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "实验报告目录",
+        "label_en": "Table of Contents",
+        "png": "homework-exams/sysu-labreport/previews/02-toc.png",
+        "webp": "assets/previews/homework-exams--sysu-labreport/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-body",
+        "page": 3,
+        "label_zh": "预习报告与公式",
+        "label_en": "Prelab & Theory",
+        "png": "homework-exams/sysu-labreport/previews/03-body.png",
+        "webp": "assets/previews/homework-exams--sysu-labreport/03-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-refs",
+        "page": 8,
+        "label_zh": "参考文献",
+        "label_en": "References",
+        "png": "homework-exams/sysu-labreport/previews/04-refs.png",
+        "webp": "assets/previews/homework-exams--sysu-labreport/04-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-plot",
+        "page": 15,
+        "label_zh": "物理势能示意图",
+        "label_en": "Physics Diagram",
+        "png": "homework-exams/sysu-labreport/previews/05-plot.png",
+        "webp": "assets/previews/homework-exams--sysu-labreport/05-plot.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/shu-labreport": {
+    "pdf": "shu-lab-report.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "上大实验报告封面",
+        "label_en": "Lab Report Cover",
+        "png": "homework-exams/shu-labreport/previews/01-cover.png",
+        "webp": "assets/previews/homework-exams--shu-labreport/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "实验内容与步骤框架",
+        "label_en": "Report Sections",
+        "png": "homework-exams/shu-labreport/previews/02-body.png",
+        "webp": "assets/previews/homework-exams--shu-labreport/02-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/nju-report": {
+    "pdf": "main.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "南大课程作业封面",
+        "label_en": "Report Cover",
+        "png": "homework-exams/nju-report/previews/01-cover.png",
+        "webp": "assets/previews/homework-exams--nju-report/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "正文与分节",
+        "label_en": "Body Content",
+        "png": "homework-exams/nju-report/previews/02-body.png",
+        "webp": "assets/previews/homework-exams--nju-report/02-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-refs",
+        "page": 3,
+        "label_zh": "参考文献",
+        "label_en": "References",
+        "png": "homework-exams/nju-report/previews/03-refs.png",
+        "webp": "assets/previews/homework-exams--nju-report/03-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "books/ctexbook-template": {
+    "pdf": "book.pdf",
+    "total_pages": 15,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "中文书籍封面",
+        "label_en": "Book Cover",
+        "png": "books/ctexbook-template/previews/01-cover.png",
+        "webp": "assets/previews/books--ctexbook-template/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录",
+        "label_en": "Table of Contents",
+        "png": "books/ctexbook-template/previews/02-toc.png",
+        "webp": "assets/previews/books--ctexbook-template/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-preface",
+        "page": 3,
+        "label_zh": "前言",
+        "label_en": "Preface",
+        "png": "books/ctexbook-template/previews/03-preface.png",
+        "webp": "assets/previews/books--ctexbook-template/03-preface.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-figure",
+        "page": 8,
+        "label_zh": "插图与 Transformer 示例",
+        "label_en": "Figure Example",
+        "png": "books/ctexbook-template/previews/04-figure.png",
+        "webp": "assets/previews/books--ctexbook-template/04-figure.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-index",
+        "page": 15,
+        "label_zh": "书末索引",
+        "label_en": "Back Index",
+        "png": "books/ctexbook-template/previews/05-index.png",
+        "webp": "assets/previews/books--ctexbook-template/05-index.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

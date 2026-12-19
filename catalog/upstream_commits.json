@@ -162,5 +162,97 @@
   "thesis/scientific-thesis": {
     "url": "https://github.com/latextemplates/scientific-thesis-template",
     "commit": "8def30052920417ddeccf88eb9209eb0f1e76a6e"
+  },
+  "notes/songti-morandi-note": {
+    "url": "https://github.com/hongyulyu714-prog/LaTeX-Songti-Morandi-Template",
+    "commit": "42b543ed9d02da3a41423db10c489c1edfe328dc"
+  },
+  "notes/fancynote": {
+    "url": "https://github.com/YangLaTeX/fancynote",
+    "commit": "4f6693ba3bfdcf0e4045b3ecaa26430e0bc1dc6d"
+  },
+  "notes/traviscj-notes": {
+    "url": "https://github.com/traviscj/latex-notes-template",
+    "commit": "6a2d80b3ca21dda47b9f7ccd9a392a56eb026520"
+  },
+  "notes/thu-ama-cheatsheet": {
+    "url": "https://github.com/duskmoon314/thu-ama-cheatsheet",
+    "commit": "91ff25a17c780490c6d24b1e5d5b11f644de61bc"
+  },
+  "posters/lu-tikzposter": {
+    "url": "https://github.com/DavidGillsjo/LU-tikzposter",
+    "commit": "673e89c78f3e8d8bfcccbaf1781a5b02f7786b16"
+  },
+  "posters/inria-poster": {
+    "url": "https://github.com/Inria-Chile/inria-latex-poster",
+    "commit": "135d3fad7e96c162b14ae1d10b1573e1da35b8c2"
+  },
+  "posters/tudoposter": {
+    "url": "https://github.com/maxnoe/tudoposter",
+    "commit": "11e9b19ac7629b8c2db73a6151ebb0c62dc3501c"
+  },
+  "slides/sunyancn-beamer": {
+    "url": "https://github.com/SunYanCN/Latex-Beamer-Template",
+    "commit": "241613926b9f5966de37911104bfd1255f902f66"
+  },
+  "slides/pku-beamer-2026": {
+    "url": "https://github.com/rexera/minimalist-pku-beamer-2026",
+    "commit": "0d8daf5e9ff3022bb7933e4d07ce9205532749d7"
+  },
+  "slides/tongji-beamer": {
+    "url": "https://github.com/TJ-CSCCG/Tongji-Beamer",
+    "commit": "11785fd272d101f01ba1f7b764d29d02b2e6a338"
+  },
+  "slides/dlut-beamer-v2": {
+    "url": "https://github.com/iamjarryfeng/DLUT-Beamer-Slide-V2",
+    "commit": "c926c8602cadb37505ce28c6ae2013ee6290c7f9"
+  },
+  "slides/ruc-beamer": {
+    "url": "https://github.com/GohUnTsuan/RUC-Beamer-Theme",
+    "commit": "cb04e44c9f66ba000a63615993d052ed389200ea"
+  },
+  "thesis/tongjithesis": {
+    "url": "https://github.com/TJ-CSCCG/TongjiThesis",
+    "commit": "3ddd1b07d4d0cc19aa3769b7368b9036e52fc56d"
+  },
+  "thesis/nuaathesis": {
+    "url": "https://github.com/nuaatug/nuaathesis",
+    "commit": "2220a5ee0480e4bfa3de439819ea4e17bf6e6690"
+  },
+  "thesis/hfuttug-thesis": {
+    "url": "https://github.com/HFUTTUG/HFUT_Thesis",
+    "commit": "41ee328def4bf8ee34503cb90ad92e3b17b06c5d"
+  },
+  "thesis/ecnuthesis": {
+    "url": "https://github.com/Koyamin/ecnuthesis",
+    "commit": "c2736261dbdb0731d1523115db41d72c588a707a"
+  },
+  "resumes/cleancv": {
+    "url": "https://github.com/giladturok/CleanCV",
+    "commit": "35ace22943278e05767dea7405ceaa9825732209"
+  },
+  "resumes/chinese-resume-work": {
+    "url": "https://github.com/kody1126/Chinese-resume-template-work",
+    "commit": "be6468cb9c1ac4f15c443006d30d8d012d65e16a"
+  },
+  "homework-exams/nsfc-application": {
+    "url": "https://github.com/Ruzim/NSFC-application-template-latex",
+    "commit": "be13f110f65c3ba95b3b9897748af8f4679a3a02"
+  },
+  "homework-exams/sysu-labreport": {
+    "url": "https://github.com/huanyushi/SYSU-SPA-Labreport-Template",
+    "commit": "7439ec0bf5299292039618cafe26feab1fb43e4e"
+  },
+  "homework-exams/shu-labreport": {
+    "url": "https://github.com/LuminolT/SHU-Lab-Report-Template",
+    "commit": "22f4b1864e17532b7ef8fdf6ff7115f32384cff5"
+  },
+  "homework-exams/nju-report": {
+    "url": "https://github.com/Sensente/NJU_LaTex_Template",
+    "commit": "07a61df4a6101cbbb174f3dc1fbc888c067e7d2d"
+  },
+  "books/ctexbook-template": {
+    "url": "https://github.com/shenxiangzhuang/ctexbook-template",
+    "commit": "4e858d8ccccea6d453f24f54d8d76452a733bc35"
   }
 }

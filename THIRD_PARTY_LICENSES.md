@@ -45,3 +45,21 @@ All non-original templates remain licensed under their respective upstream open-
 | `homework-exams/latex-homework` | Josh Davis (jdavis) | `MIT` | `e13596d5ae` | [https://github.com/jdavis/latex-homework-template](https://github.com/jdavis/latex-homework-template) |
 | `homework-exams/exam-zh` | xkwxdyy | `LPPL-1.3c` | `afffaeac06` | [https://github.com/xkwxdyy/exam-zh](https://github.com/xkwxdyy/exam-zh) |
 | `homework-exams/gaokaotex` | SuiYueMengHen | `MIT` | `1f0540b588` | [https://github.com/SuiYueMengHen/GaokaoTeX](https://github.com/SuiYueMengHen/GaokaoTeX) |
+| `notes/songti-morandi-note` | hongyulyu714-prog | `MIT` | `42b543ed9d` | [https://github.com/hongyulyu714-prog/LaTeX-Songti-Morandi-Template](https://github.com/hongyulyu714-prog/LaTeX-Songti-Morandi-Template) |
+| `notes/traviscj-notes` | Travis C. Johnson | `Unlicense` | `6a2d80b3ca` | [https://github.com/traviscj/latex-notes-template](https://github.com/traviscj/latex-notes-template) |
+| `notes/thu-ama-cheatsheet` | duskmoon314 | `CC-BY-4.0` | `91ff25a17c` | [https://github.com/duskmoon314/thu-ama-cheatsheet](https://github.com/duskmoon314/thu-ama-cheatsheet) |
+| `posters/lu-tikzposter` | David Gillsjo | `MIT` | `673e89c78f` | [https://github.com/DavidGillsjo/LU-tikzposter](https://github.com/DavidGillsjo/LU-tikzposter) |
+| `posters/tudoposter` | Maximilian Noethe | `MIT` | `11e9b19ac7` | [https://github.com/maxnoe/tudoposter](https://github.com/maxnoe/tudoposter) |
+| `slides/sunyancn-beamer` | SunYanCN | `MIT` | `241613926b` | [https://github.com/SunYanCN/Latex-Beamer-Template](https://github.com/SunYanCN/Latex-Beamer-Template) |
+| `slides/pku-beamer-2026` | rexera | `MIT` | `0d8daf5e9f` | [https://github.com/rexera/minimalist-pku-beamer-2026](https://github.com/rexera/minimalist-pku-beamer-2026) |
+| `slides/dlut-beamer-v2` | iamjarryfeng | `LPPL-1.3c` | `c926c8602c` | [https://github.com/iamjarryfeng/DLUT-Beamer-Slide-V2](https://github.com/iamjarryfeng/DLUT-Beamer-Slide-V2) |
+| `slides/ruc-beamer` | GohUnTsuan | `MIT` | `cb04e44c9f` | [https://github.com/GohUnTsuan/RUC-Beamer-Theme](https://github.com/GohUnTsuan/RUC-Beamer-Theme) |
+| `thesis/tongjithesis` | TJ-CSCCG | `LPPL-1.3c` | `3ddd1b07d4` | [https://github.com/TJ-CSCCG/TongjiThesis](https://github.com/TJ-CSCCG/TongjiThesis) |
+| `thesis/hfuttug-thesis` | HFUTTUG | `LPPL-1.3c` | `41ee328def` | [https://github.com/HFUTTUG/HFUT_Thesis](https://github.com/HFUTTUG/HFUT_Thesis) |
+| `resumes/cleancv` | Gilad Turok | `MIT` | `35ace22943` | [https://github.com/giladturok/CleanCV](https://github.com/giladturok/CleanCV) |
+| `resumes/chinese-resume-work` | kody1126 | `MIT` | `be6468cb9c` | [https://github.com/kody1126/Chinese-resume-template-work](https://github.com/kody1126/Chinese-resume-template-work) |
+| `homework-exams/nsfc-application` | Ruzim | `MIT` | `be13f110f6` | [https://github.com/Ruzim/NSFC-application-template-latex](https://github.com/Ruzim/NSFC-application-template-latex) |
+| `homework-exams/sysu-labreport` | huanyushi | `MIT` | `7439ec0bf5` | [https://github.com/huanyushi/SYSU-SPA-Labreport-Template](https://github.com/huanyushi/SYSU-SPA-Labreport-Template) |
+| `homework-exams/shu-labreport` | LuminolT | `LPPL-1.3c` | `22f4b1864e` | [https://github.com/LuminolT/SHU-Lab-Report-Template](https://github.com/LuminolT/SHU-Lab-Report-Template) |
+| `homework-exams/nju-report` | Sensente | `Apache-2.0` | `07a61df4a6` | [https://github.com/Sensente/NJU_LaTex_Template](https://github.com/Sensente/NJU_LaTex_Template) |
+| `books/ctexbook-template` | Mathew Shen | `MIT` | `4e858d8ccc` | [https://github.com/shenxiangzhuang/ctexbook-template](https://github.com/shenxiangzhuang/ctexbook-template) |

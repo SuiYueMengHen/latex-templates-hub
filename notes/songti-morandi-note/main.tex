@@ -1,0 +1,131 @@
+% ---------------------------------------------------------
+% KouKou Aesthetic Note Template (宋体高颜值复习笔记模版)
+% Author: kou kou
+% Description: A colorful, aesthetic LaTeX template for study notes using Songti.
+% ---------------------------------------------------------
+
+% --- UNIVERSAL PREAMBLE BLOCK ---
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, top=2.5cm, bottom=2.5cm, left=2cm, right=2cm]{geometry}
+\usepackage{fontspec}
+
+% 配置语言支持
+\usepackage[chinese, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{chinese}
+\babelprovide[import, onchar=ids fonts]{english}
+
+% --- 字体设置 ---
+% 英文使用 Noto Serif
+\IfFontExistsTF{Noto Serif}{\babelfont{rm}{Noto Serif}}{\babelfont{rm}{Georgia}}
+% 中文使用 Noto Serif CJK SC (宋体风格)
+\IfFontExistsTF{Noto Serif CJK SC}{\babelfont[chinese]{rm}{Noto Serif CJK SC}}{\babelfont[chinese]{rm}{Songti SC}}
+
+% 列表优化
+\usepackage{enumitem}
+\setlist[itemize]{label=$\bullet$, leftmargin=2em}
+\setlist[enumerate]{leftmargin=2em}
+
+% 数学包
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{mathdots} 
+
+% 美化框包
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+
+% --- 配色方案 (Morandi Colors) ---
+\definecolor{conceptColor}{RGB}{0, 128, 128}      % 青黛
+\definecolor{conceptBack}{RGB}{240, 255, 255}
+\definecolor{formulaColor}{RGB}{178, 34, 34}      % 朱砂
+\definecolor{formulaBack}{RGB}{255, 245, 245}
+\definecolor{methodColor}{RGB}{75, 0, 130}        % 紫藤
+\definecolor{methodBack}{RGB}{248, 248, 255}
+\definecolor{sectionColor}{RGB}{25, 25, 112}      % 深蓝
+
+% --- 标题样式 ---
+\titleformat{\section}
+{\color{sectionColor}\normalfont\Large\bfseries}
+{\color{sectionColor}\thesection}{1em}{}
+
+\titleformat{\subsection}
+{\color{conceptColor}\normalfont\large\bfseries}
+{\color{conceptColor}\thesubsection}{1em}{}
+
+% --- 自定义文本框 ---
+
+% 1. 概念框 (Concept Box)
+\newtcolorbox{conceptbox}[1]{
+  enhanced, breakable,
+  colback=conceptBack, colframe=conceptColor, coltitle=white,
+  title={#1}, fonttitle=\bfseries,
+  boxrule=0.5mm, drop shadow,
+  attach boxed title to top left={xshift=0.5cm, yshift*=-3mm},
+  boxed title style={colback=conceptColor, rounded corners, boxrule=0pt}
+}
+
+% 2. 公式框 (Formula Box)
+\newtcolorbox{formulabox}[1][]{
+  enhanced,
+  colback=formulaBack, colframe=formulaColor, coltitle=white,
+  boxrule=0.5mm, fonttitle=\bfseries,
+  title={#1}, drop shadow,
+  attach boxed title to top left={xshift=0.5cm, yshift*=-3mm},
+  boxed title style={colback=formulaColor, rounded corners, boxrule=0pt}
+}
+
+% 3. 方法框 (Method Box)
+\newtcolorbox{methodbox}[1]{
+  enhanced, breakable,
+  colback=methodBack, colframe=methodColor, coltitle=white,
+  title={#1}, fonttitle=\bfseries,
+  leftrule=1mm, rightrule=0.2mm, toprule=0.2mm, bottomrule=0.2mm,
+  drop shadow,
+  attach boxed title to top left={xshift=0cm, yshift*=0mm},
+  sharp corners=south, rounded corners=north
+}
+
+\linespread{1.6}
+
+% --- 信息区 ---
+\title{\color{sectionColor}\textbf{\Huge 课程名称/笔记标题}\\ \Large \textit{副标题或章节信息}}
+\author{\textbf{\large 由 kou kou 整理}} 
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+% --- 模版演示开始 ---
+
+\section{第一章：样式演示}
+
+这是一个基于宋体（Noto Serif CJK SC）和莫兰迪配色的 LaTeX 笔记模版。
+
+\subsection{功能框演示}
+
+\begin{conceptbox}{定义 1.1：概念框 (Concept Box)}
+    这里用于放置定义、定理或核心概念。
+    \begin{itemize}
+        \item 颜色：青黛色系 (Teal)
+        \item 特点：清新、醒目，适合长段文字。
+    \end{itemize}
+\end{conceptbox}
+
+\begin{formulabox}[核心公式 (Formula Box)]
+    这里用于放置重要的数学公式，红色系起到警示和强调作用。
+    \[ E = mc^2 \]
+\end{formulabox}
+
+\begin{methodbox}{解题策略 (Method Box)}
+    这里用于放置解题步骤、算法或方法论。
+    \tcblower
+    \textbf{步骤 1}：第一步做什么...
+    
+    \textbf{步骤 2}：第二步做什么...
+\end{methodbox}
+
+\end{document}

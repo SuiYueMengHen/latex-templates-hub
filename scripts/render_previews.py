@@ -399,6 +399,158 @@ SPECS = {
             ("02-page2", 2, "解答题与评分排版", "Problem Solving Layout"),
         ],
     ),
+    # --- Expanded Wave 3 (+18 templates -> 57 total) ---
+    "notes/songti-morandi-note": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "宋体莫兰迪封面与目录", "Cover & TOC"),
+            ("02-styles", 2, "莫兰迪色框与样式演示", "Morandi Callout Styles"),
+        ],
+    ),
+    "notes/traviscj-notes": (
+        "latex_notes_template.pdf",
+        [
+            ("01-page1", 1, "极简英文笔记版式", "Single-Page Note Layout"),
+        ],
+    ),
+    "notes/thu-ama-cheatsheet": (
+        "main.pdf",
+        [
+            ("01-page1", 1, "高密度代数速查表第 1 页", "Dense Cheatsheet Page 1"),
+            ("02-page2", 2, "群作用与引理速查第 2 页", "Dense Cheatsheet Page 2"),
+        ],
+    ),
+    "posters/lu-tikzposter": (
+        "example_landscape.pdf",
+        [
+            ("01-full", 1, "完整 A0 横版 TikZ 海报", "Full A0 Landscape TikZ Poster"),
+            ("02-header", 1, "模块特写：海报标题栏", "Module: Header", (0.0, 0.0, 1.0, 0.22)),
+            ("03-body", 1, "模块特写：多栏内容块", "Module: Content Blocks", (0.0, 0.20, 0.52, 0.90)),
+        ],
+    ),
+    "posters/tudoposter": (
+        "poster.pdf",
+        [
+            ("01-full", 1, "完整 A0 竖版学术海报", "Full A0 Portrait Poster"),
+            ("02-header", 1, "模块特写：顶栏标题", "Module: Header", (0.0, 0.0, 1.0, 0.18)),
+            ("03-cols", 1, "模块特写：正文分栏", "Module: Columns", (0.0, 0.16, 1.0, 0.65)),
+        ],
+    ),
+    "slides/sunyancn-beamer": (
+        "slides.pdf",
+        [
+            ("01-toc", 1, "目录与导航栏", "Outline & Navigation"),
+            ("02-mid", 13, "正文章节展示", "Content Frame"),
+            ("03-end", 25, "收尾与致谢页", "Closing Slide"),
+        ],
+    ),
+    "slides/pku-beamer-2026": (
+        "main.pdf",
+        [
+            ("01-title", 1, "极简北大红 16:9 封面", "Minimalist PKU Cover"),
+            ("02-toc", 2, "目录页", "Outline Slide"),
+            ("03-cn", 3, "中文宋体排版示例", "Chinese Typography Frame"),
+            ("04-content", 8, "内容与高亮块", "Content & Blocks"),
+            ("05-end", 14, "致谢尾页", "Thank-You Slide"),
+        ],
+    ),
+    "slides/dlut-beamer-v2": (
+        "slide.pdf",
+        [
+            ("01-title", 1, "大连理工蓝主题封面", "DLUT Cover Slide"),
+            ("02-toc", 2, "目录页", "Outline Slide"),
+            ("03-math", 14, "无编号与多行公式", "Equations Frame"),
+            ("04-end", 27, "致谢尾页", "Thank-You Slide"),
+        ],
+    ),
+    "slides/ruc-beamer": (
+        "slide.pdf",
+        [
+            ("01-title", 1, "人大红学术封面", "RUC Cover Slide"),
+            ("02-toc", 2, "目录导航页", "Outline Slide"),
+            ("03-content", 15, "正文要点帧", "Content Frame"),
+            ("04-end", 29, "致谢结束页", "Thank-You Slide"),
+        ],
+    ),
+    "thesis/tongjithesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "同济本科毕业论文封面", "Cover Page"),
+            ("02-info", 2, "信息说明页", "Info Page"),
+            ("03-toc", 6, "带装订线目录", "Table of Contents"),
+            ("04-body", 28, "正文章节与样式", "Body Typography"),
+            ("05-ack", 54, "谢辞页", "Acknowledgements"),
+        ],
+    ),
+    "thesis/hfuttug-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "外封面", "Outer Cover"),
+            ("02-title", 3, "中文扉页", "Chinese Title Page"),
+            ("03-notation", 14, "符号说明表", "Notation List"),
+            ("04-appendix", 26, "附录页", "Appendix"),
+        ],
+    ),
+    "resumes/cleancv": (
+        "main.pdf",
+        [
+            ("01-page1", 1, "第 1 页：头部与经历", "Page 1: Header & Experience"),
+            ("02-page2", 2, "第 2 页：学术论文列表", "Page 2: Publications"),
+            ("03-page3", 3, "第 3 页：报告与授课", "Page 3: Talks & Teaching"),
+        ],
+    ),
+    "resumes/chinese-resume-work": (
+        "work-resume.pdf",
+        [
+            ("01-full", 1, "完整单页中文求职简历", "Full Chinese Work Resume"),
+            ("02-header", 1, "模块特写：个人信息与意向", "Module: Header", (0.0, 0.0, 1.0, 0.30)),
+            ("03-body", 1, "模块特写：经历与项目", "Module: Body", (0.0, 0.28, 1.0, 0.95)),
+        ],
+    ),
+    "homework-exams/nsfc-application": (
+        "nsfc-temp.pdf",
+        [
+            ("01-page1", 1, "国自然 2026 报告正文提纲", "NSFC 2026 Header & Outline"),
+            ("02-page2", 2, "立项依据与说明", "Rationale & Usage"),
+            ("03-page3", 3, "研究内容与创新点", "Research Plan"),
+            ("04-page4", 4, "完成项目情况", "Prior Projects"),
+        ],
+    ),
+    "homework-exams/sysu-labreport": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "中大物天实验报告封面", "Lab Report Cover"),
+            ("02-toc", 2, "实验报告目录", "Table of Contents"),
+            ("03-body", 3, "预习报告与公式", "Prelab & Theory"),
+            ("04-refs", 8, "参考文献", "References"),
+            ("05-plot", 15, "物理势能示意图", "Physics Diagram"),
+        ],
+    ),
+    "homework-exams/shu-labreport": (
+        "shu-lab-report.pdf",
+        [
+            ("01-cover", 1, "上大实验报告封面", "Lab Report Cover"),
+            ("02-body", 2, "实验内容与步骤框架", "Report Sections"),
+        ],
+    ),
+    "homework-exams/nju-report": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "南大课程作业封面", "Report Cover"),
+            ("02-body", 2, "正文与分节", "Body Content"),
+            ("03-refs", 3, "参考文献", "References"),
+        ],
+    ),
+    "books/ctexbook-template": (
+        "book.pdf",
+        [
+            ("01-cover", 1, "中文书籍封面", "Book Cover"),
+            ("02-toc", 2, "目录", "Table of Contents"),
+            ("03-preface", 3, "前言", "Preface"),
+            ("04-figure", 8, "插图与 Transformer 示例", "Figure Example"),
+            ("05-index", 15, "书末索引", "Back Index"),
+        ],
+    ),
 }
 
 def render_page_to_img(doc, page_1idx, target_w=1100, crop_norm=None):
