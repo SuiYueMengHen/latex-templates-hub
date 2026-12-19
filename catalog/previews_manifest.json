@@ -3435,5 +3435,437 @@
         "is_crop": false
       }
     ]
+  },
+  "slides/unipi-beamer": {
+    "pdf": "main.pdf",
+    "total_pages": 61,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "主标题页（深蓝+暖金视觉风格）",
+        "label_en": "Title Slide (Navy & Gold)",
+        "png": "slides/unipi-beamer/previews/01-cover.png",
+        "webp": "assets/previews/slides--unipi-beamer/01-cover.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-section",
+        "page": 10,
+        "label_zh": "分节过渡页（分栏色块）",
+        "label_en": "Section Divider",
+        "png": "slides/unipi-beamer/previews/02-section.png",
+        "webp": "assets/previews/slides--unipi-beamer/02-section.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-theorem",
+        "page": 15,
+        "label_zh": "定理、证明与开放问题块",
+        "label_en": "Theorem, Proof & Open Problem Blocks",
+        "png": "slides/unipi-beamer/previews/03-theorem.png",
+        "webp": "assets/previews/slides--unipi-beamer/03-theorem.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-columns",
+        "page": 19,
+        "label_zh": "双栏对比与全宽总结框",
+        "label_en": "Two-Column Comparison & Fullwidth Box",
+        "png": "slides/unipi-beamer/previews/04-columns.png",
+        "webp": "assets/previews/slides--unipi-beamer/04-columns.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "05-soft-blocks",
+        "page": 35,
+        "label_zh": "Soft2 无边栏着色卡片样式",
+        "label_en": "Soft2 Tinted Card Blocks",
+        "png": "slides/unipi-beamer/previews/05-soft-blocks.png",
+        "webp": "assets/previews/slides--unipi-beamer/05-soft-blocks.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "06-code-slide",
+        "page": 44,
+        "label_zh": "深色代码高亮专属页面",
+        "label_en": "Dark Code Frame (unipicodeframe)",
+        "png": "slides/unipi-beamer/previews/06-code-slide.png",
+        "webp": "assets/previews/slides--unipi-beamer/06-code-slide.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "07-pseudocode",
+        "page": 46,
+        "label_zh": "算法伪代码环境（pseudoblock）",
+        "label_en": "Pseudocode Block Environment",
+        "png": "slides/unipi-beamer/previews/07-pseudocode.png",
+        "webp": "assets/previews/slides--unipi-beamer/07-pseudocode.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "08-footcite",
+        "page": 56,
+        "label_zh": "biblatex 脚注完整引用",
+        "label_en": "Footnote Full Citation (biblatex)",
+        "png": "slides/unipi-beamer/previews/08-footcite.png",
+        "webp": "assets/previews/slides--unipi-beamer/08-footcite.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "09-references",
+        "page": 58,
+        "label_zh": "参考文献页",
+        "label_en": "References Slide",
+        "png": "slides/unipi-beamer/previews/09-references.png",
+        "webp": "assets/previews/slides--unipi-beamer/09-references.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/review-response": {
+    "pdf": "review_response.pdf",
+    "total_pages": 8,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "审稿回复封面（稿件号与作者）",
+        "label_en": "Response Cover Page",
+        "png": "papers/review-response/previews/01-title.png",
+        "webp": "assets/previews/papers--review-response/01-title.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-cover-letter",
+        "page": 2,
+        "label_zh": "致编辑说明信（Cover Letter）",
+        "label_en": "Cover Letter to Editor",
+        "png": "papers/review-response/previews/02-cover-letter.png",
+        "webp": "assets/previews/papers--review-response/02-cover-letter.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-editor",
+        "page": 3,
+        "label_zh": "编辑意见与回复区块",
+        "label_en": "Editor Comments & Response",
+        "png": "papers/review-response/previews/03-editor.png",
+        "webp": "assets/previews/papers--review-response/03-editor.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-reviewer1",
+        "page": 4,
+        "label_zh": "审稿人 1 逐点意见与修订高亮框",
+        "label_en": "Reviewer 1 Point-by-Point & Changes",
+        "png": "papers/review-response/previews/04-reviewer1.png",
+        "webp": "assets/previews/papers--review-response/04-reviewer1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-reviewer2",
+        "page": 6,
+        "label_zh": "审稿人 2 总体与分条回复",
+        "label_en": "Reviewer 2 Response & Running Header",
+        "png": "papers/review-response/previews/05-reviewer2.png",
+        "webp": "assets/previews/papers--review-response/05-reviewer2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-partbib",
+        "page": 8,
+        "label_zh": "分条参考文献（printpartbibliography）",
+        "label_en": "Per-Comment Bibliography",
+        "png": "papers/review-response/previews/06-partbib.png",
+        "webp": "assets/previews/papers--review-response/06-partbib.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/plotneuralnet": {
+    "pdf": "examples/Unet/Unet.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-unet",
+        "page": 1,
+        "label_zh": "U-Net 编码器-解码器结构图",
+        "label_en": "U-Net Encoder-Decoder Diagram",
+        "png": "diagrams/plotneuralnet/previews/01-unet.png",
+        "webp": "assets/previews/diagrams--plotneuralnet/01-unet.webp",
+        "width": 1100,
+        "height": 412,
+        "is_crop": false
+      },
+      {
+        "stem": "02-unet-ushape",
+        "page": 1,
+        "label_zh": "U-Net U 型跳跃连接图",
+        "label_en": "U-Net U-Shape Skip Connections",
+        "png": "diagrams/plotneuralnet/previews/02-unet-ushape.png",
+        "webp": "assets/previews/diagrams--plotneuralnet/02-unet-ushape.webp",
+        "width": 1100,
+        "height": 1043,
+        "is_crop": false
+      },
+      {
+        "stem": "03-vgg16",
+        "page": 1,
+        "label_zh": "VGG-16 卷积与全连接网络图",
+        "label_en": "VGG-16 CNN Architecture",
+        "png": "diagrams/plotneuralnet/previews/03-vgg16.png",
+        "webp": "assets/previews/diagrams--plotneuralnet/03-vgg16.webp",
+        "width": 1100,
+        "height": 466,
+        "is_crop": false
+      },
+      {
+        "stem": "04-hed",
+        "page": 1,
+        "label_zh": "HED 多尺度边缘检测网络图",
+        "label_en": "HED Multi-Scale Edge Network",
+        "png": "diagrams/plotneuralnet/previews/04-hed.png",
+        "webp": "assets/previews/diagrams--plotneuralnet/04-hed.webp",
+        "width": 1100,
+        "height": 669,
+        "is_crop": false
+      },
+      {
+        "stem": "05-fcn32",
+        "page": 1,
+        "label_zh": "FCN-32s 全卷积语义分割图",
+        "label_en": "FCN-32s Segmentation Network",
+        "png": "diagrams/plotneuralnet/previews/05-fcn32.png",
+        "webp": "assets/previews/diagrams--plotneuralnet/05-fcn32.webp",
+        "width": 1100,
+        "height": 418,
+        "is_crop": false
+      },
+      {
+        "stem": "06-softmax",
+        "page": 1,
+        "label_zh": "SoftmaxLoss 反向传播示意图",
+        "label_en": "SoftmaxLoss Forward/Backward Block",
+        "png": "diagrams/plotneuralnet/previews/06-softmax.png",
+        "webp": "assets/previews/diagrams--plotneuralnet/06-softmax.webp",
+        "width": 1028,
+        "height": 659,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/fau-book": {
+    "pdf": "thesis.pdf",
+    "total_pages": 15,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "德语数学学位论文封面",
+        "label_en": "German Math Thesis Title Page",
+        "png": "thesis/fau-book/previews/01-cover.png",
+        "webp": "assets/previews/thesis--fau-book/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 4,
+        "label_zh": "目录结构",
+        "label_en": "Table of Contents",
+        "png": "thesis/fau-book/previews/02-toc.png",
+        "webp": "assets/previews/thesis--fau-book/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-chapter",
+        "page": 7,
+        "label_zh": "细线章标题与正文排版",
+        "label_en": "Chapter Opener & Typography",
+        "png": "thesis/fau-book/previews/03-chapter.png",
+        "webp": "assets/previews/thesis--fau-book/03-chapter.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-bibliography",
+        "page": 12,
+        "label_zh": "参考文献页",
+        "label_en": "Bibliography",
+        "png": "thesis/fau-book/previews/04-bibliography.png",
+        "webp": "assets/previews/thesis--fau-book/04-bibliography.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-index",
+        "page": 13,
+        "label_zh": "主题索引页",
+        "label_en": "Subject Index",
+        "png": "thesis/fau-book/previews/05-index.png",
+        "webp": "assets/previews/thesis--fau-book/05-index.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/snu-ece-thesis": {
+    "pdf": "main.pdf",
+    "total_pages": 12,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "韩语学士学位论文封面",
+        "label_en": "Korean BSc Thesis Cover",
+        "png": "thesis/snu-ece-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--snu-ece-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-approval",
+        "page": 2,
+        "label_zh": "导师与委员会签署页",
+        "label_en": "Approval Page",
+        "png": "thesis/snu-ece-thesis/previews/02-approval.png",
+        "webp": "assets/previews/thesis--snu-ece-thesis/02-approval.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 4,
+        "label_zh": "韩语目录",
+        "label_en": "Table of Contents",
+        "png": "thesis/snu-ece-thesis/previews/03-toc.png",
+        "webp": "assets/previews/thesis--snu-ece-thesis/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-chapter",
+        "page": 8,
+        "label_zh": "公式与双语图注（占位框）",
+        "label_en": "Equations & Bilingual Subfigure Captions",
+        "png": "thesis/snu-ece-thesis/previews/04-chapter.png",
+        "webp": "assets/previews/thesis--snu-ece-thesis/04-chapter.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-table",
+        "page": 9,
+        "label_zh": "双语三线表与物理常数",
+        "label_en": "Bilingual Table & Physical Constants",
+        "png": "thesis/snu-ece-thesis/previews/05-table.png",
+        "webp": "assets/previews/thesis--snu-ece-thesis/05-table.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/annotate-equations": {
+    "pdf": "annotate-equations.pdf",
+    "total_pages": 7,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "薛定谔方程标注总览与目录",
+        "label_en": "Schrödinger Equation Overview & TOC",
+        "png": "diagrams/annotate-equations/previews/01-cover.png",
+        "webp": "assets/previews/diagrams--annotate-equations/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-simple",
+        "page": 3,
+        "label_zh": "双变量标注与高亮高度控制",
+        "label_en": "Double Annotations & Highlight Height",
+        "png": "diagrams/annotate-equations/previews/02-simple.png",
+        "webp": "assets/previews/diagrams--annotate-equations/02-simple.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-options",
+        "page": 4,
+        "label_zh": "透明度与标注字体定制",
+        "label_en": "Highlight Shade & Font Options",
+        "png": "diagrams/annotate-equations/previews/03-options.png",
+        "webp": "assets/previews/diagrams--annotate-equations/03-options.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-styles",
+        "page": 5,
+        "label_zh": "TikZ 样式与箭头自定义",
+        "label_en": "Custom TikZ Styles & Arrows",
+        "png": "diagrams/annotate-equations/previews/04-styles.png",
+        "webp": "assets/previews/diagrams--annotate-equations/04-styles.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-examples",
+        "page": 7,
+        "label_zh": "多方程变量跟踪示例",
+        "label_en": "Multi-Equation Tracking Example",
+        "png": "diagrams/annotate-equations/previews/05-examples.png",
+        "webp": "assets/previews/diagrams--annotate-equations/05-examples.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

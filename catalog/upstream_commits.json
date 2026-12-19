@@ -286,5 +286,29 @@
   "thesis/oxford-engsci-thesis": {
     "url": "https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template",
     "commit": "f5229a02d3020bd3edbd3b23c758775315f0cbee"
+  },
+  "slides/unipi-beamer": {
+    "url": "https://github.com/Angelido/beamer-template",
+    "commit": "c9b73d6541e52ee6c270f71d9dd8960abab0bcea"
+  },
+  "papers/review-response": {
+    "url": "https://github.com/klb2/review-response-template",
+    "commit": "c445eedf93047579c810c4c25bd871bbbcda2890"
+  },
+  "diagrams/plotneuralnet": {
+    "url": "https://github.com/HarisIqbal88/PlotNeuralNet",
+    "commit": "e96bc852189c2089dd500527a0a01a5a36e8977e"
+  },
+  "thesis/fau-book": {
+    "url": "https://github.com/FAU-AMMN/fau-book",
+    "commit": "5d708da902185743a1c0dae00a3da7a6fc61190d"
+  },
+  "thesis/snu-ece-thesis": {
+    "url": "https://github.com/ylemkimon/SNU-ECE-BSc-thesis-LaTeX-template",
+    "commit": "e84b04b34a361edaa893da620ff57c8455c20594"
+  },
+  "diagrams/annotate-equations": {
+    "url": "https://github.com/st--/annotate-equations",
+    "commit": "ff0d770b55d53142613b8001c21c7ed9b8361edc"
   }
 }

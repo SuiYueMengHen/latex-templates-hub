@@ -1,0 +1,904 @@
+% =============================================================================
+% beamerthemeunipi.sty
+% Beamer theme inspired by the University of Pisa (unofficial).
+% Author: Angelo Nardone - License: MIT
+%
+% Requires the companion file beamercolorthemeunipi.sty (loaded automatically).
+% Engine: pdfLaTeX (Fira Sans / Fira Mono).
+%
+% QUICK START
+%   \makeatletter
+%   \def\input@path{{theme/}}
+%   \makeatother
+%   \usetheme{unipi}
+%
+% METADATA (preamble, before \maketitle)
+%   \course{...}  \footercourse{...}  \affiliation{...}  \closinginfo{...}
+%   \titlelogo{path} | \titlelogo{}   \secondlogo{path}
+%   \showsectionoverview{false}
+%   \titlealign{left|center}        (default left)
+%   \titleaccent{left|top|none}     gold tick next to the title (default left)
+%   \slidebackground{white|tinted}  slide background (default white)
+%   \titlestyle{classic|kicker}     frame title: bold, or small caps + italic subtitle
+%   \footerstyle{full|page|empty}   footer: course+page, page only, none (default full)
+%   \blockstyle{soft|soft2|card|tab|line}  look of the blocks (default soft)
+%
+% BLOCKS
+%   highlightblock, definitionblock, goldblock, resultblock, noteblock,
+%   warningblock, exampleblockunipi, theoremblock, lemmablock,
+%   corollaryblock, openproblemblock, pseudoblock       (all take {Title})
+%
+% SPECIAL SLIDES
+%   \maketitle   \sectiondivider[subtitle]{Title}   \appendixframe
+%   \referenceframe{bib commands}   \thankframe[message]   \sectionoverviewframe
+%
+% UTILITIES
+%   \keypoint{}  \highlight{}  \code{}  \sourcenote{}  \slidecite{}
+%   \framesubtitletext{}  \begin{twocols}[frac] ... \colbreak ... \end{twocols}
+%   \begin{fullwidth}[center|left] ... \end{fullwidth}   full slide width; fullwidth* adds a tinted band
+%
+% CODE
+%   \unipicodeset{lang}   \begin{unipicodeframe}[subtitle]{Title}{lang}
+%   Use only plain ASCII inside lstlisting bodies.
+% =============================================================================
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemeunipi}[2026/03/29 Beamer theme -- UniPi identity]
+
+% -----------------------------------------------------------------------------
+% Dependencies
+% -----------------------------------------------------------------------------
+\RequirePackage{etoolbox}
+\RequirePackage{tikz}
+\RequirePackage{ragged2e}
+\RequirePackage{graphicx}
+\RequirePackage{trimclip}             % \clipbox, used to cut footnotes to one line
+\RequirePackage[skins]{tcolorbox}      % flat block cards
+\RequirePackage{array}
+\RequirePackage{booktabs}
+\RequirePackage{soul}                 % \hl used by \highlight
+\RequirePackage{listings}
+\RequirePackage{appendixnumberbeamer} % appendix slides excluded from total
+
+% -----------------------------------------------------------------------------
+% Fonts (pdfLaTeX): Fira Sans + Fira Mono
+% -----------------------------------------------------------------------------
+\RequirePackage[T1]{fontenc}
+\RequirePackage[sfdefault,scaled=.95]{FiraSans}
+\RequirePackage[scaled=.85]{FiraMono}
+\RequirePackage[italic]{mathastext}
+
+\pdfstringdefDisableCommands{%
+  \def\translate#1{#1}%
+}
+
+\RequirePackage{beamercolorthemeunipi}
+
+% -----------------------------------------------------------------------------
+% Base Beamer configuration
+% -----------------------------------------------------------------------------
+\mode<presentation>{
+  \usetheme{default}
+  \useinnertheme{rounded}
+  \useoutertheme{default}
+  \usefonttheme{professionalfonts}
+  \setbeamertemplate{navigation symbols}{}
+}
+
+% -----------------------------------------------------------------------------
+% Typography
+% -----------------------------------------------------------------------------
+\setbeamerfont{title}         {size=\LARGE,        series=\bfseries}
+\setbeamerfont{subtitle}      {size=\large,        series=\mdseries}
+\setbeamerfont{author}        {size=\large,        series=\mdseries}
+\setbeamerfont{date}          {size=\normalsize}
+\setbeamerfont{frametitle}    {size=\Large,        series=\bfseries}
+\setbeamerfont{framesubtitle} {size=\normalsize,   series=\mdseries}
+\setbeamerfont{section title} {size=\Large,        series=\bfseries}
+\setbeamerfont{footline}      {size=\scriptsize}
+\setbeamerfont{block title}   {size=\small,        series=\bfseries}
+
+\setlength{\parskip}{0.18em}
+
+% -----------------------------------------------------------------------------
+% Metadata commands (all optional)
+% -----------------------------------------------------------------------------
+\newcommand{\course}[1]{\def\insertcourse{#1}}
+\newcommand{\insertcourse}{}
+
+% Footer course (defaults to \insertcourse)
+\newcommand{\footercourse}[1]{\def\insertfootercourse{#1}}
+\newcommand{\insertfootercourse}{\insertcourse}
+
+\newcommand{\affiliation}[1]{\def\insertaffiliation{#1}}
+\newcommand{\insertaffiliation}{}
+
+\newcommand{\closinginfo}[1]{\def\insertclosinginfo{#1}}
+\newcommand{\insertclosinginfo}{}
+
+% Compatibility no-ops: the footer no longer shows author or title.
+% Safe to delete, together with any call in your .tex files.
+\newcommand{\footerpresentationtitle}[1]{}
+\newcommand{\footerauthor}[1]{}
+
+% Automatic outline slide at each \section
+\newif\ifunipi@sectionoverview
+\unipi@sectionoverviewtrue
+\newcommand{\showsectionoverview}[1]{%
+  \csname unipi@sectionoverview#1\endcsname
+}
+
+% Title-page logos (default left empty in this curated copy; upstream emblem omitted)
+\newif\ifunipi@hastitlelogo
+\unipi@hastitlelogofalse
+\newcommand{\insertitlelogo}{}
+\newcommand{\titlelogo}[1]{%
+  \ifstrempty{#1}%
+    {\unipi@hastitlelogofalse}%
+    {\def\insertitlelogo{#1}\unipi@hastitlelogotrue}%
+}
+
+\newif\ifunipi@hassecondlogo
+\unipi@hassecondlogofalse
+\newcommand{\insertsecondlogo}{}
+\newcommand{\secondlogo}[1]{%
+  \ifstrempty{#1}%
+    {\unipi@hassecondlogofalse}%
+    {\def\insertsecondlogo{#1}\unipi@hassecondlogotrue}%
+}
+
+% Appendix flag: hides the page number after \appendix
+\newif\ifunipi@appendix
+\unipi@appendixfalse
+\let\unipi@oldappendix\appendix
+\renewcommand{\appendix}{%
+  \unipi@appendixtrue
+  \unipi@oldappendix
+}
+
+% -----------------------------------------------------------------------------
+% Footer geometry
+% The footer is a fixed-height strip.  \unipi@footerht must stay equal to the
+% height+depth of the strut used in the footline below (11pt + 7pt).
+% \unipi@citeshift is where \slidecite sits: footer height + a small gap.
+% -----------------------------------------------------------------------------
+\def\unipi@footerht{18pt}
+\def\unipi@citeshift{22pt}
+
+% Footer style, set with \footerstyle{full|page|empty}
+%   full  - course (left) and page number (right)            [default]
+%   page  - page number only, pushed closer to the right edge
+%   empty - no footer; footnotes and \slidecite sit lower
+% \unipi@pagemargin is the distance of the number from the right edge in
+% the "page" style.
+\def\unipi@footerstyle{full}
+\def\unipi@pagemargin{0.7cm}
+\newcommand{\footerstyle}[1]{%
+  \def\unipi@footerstyle{#1}%
+  \ifstrequal{#1}{empty}
+    {\def\unipi@footerht{8pt}\def\unipi@citeshift{12pt}}
+    {\def\unipi@footerht{18pt}\def\unipi@citeshift{22pt}}%
+}
+
+% -----------------------------------------------------------------------------
+% Page margins
+% One margin shared by body text, frame title, footer and \slidecite, so all
+% elements line up on the same left edge.
+% -----------------------------------------------------------------------------
+\def\unipi@margin{1.2cm}
+\setbeamersize{text margin left=\unipi@margin, text margin right=\unipi@margin}
+
+% Frame-title alignment, set with \titlealign{left} (default) or \titlealign{center}.
+\newcommand{\unipi@titlealign}{\raggedright}
+\newcommand{\titlealign}[1]{%
+  \ifstrequal{#1}{center}
+    {\renewcommand{\unipi@titlealign}{\centering}}
+    {\renewcommand{\unipi@titlealign}{\raggedright}}%
+}
+
+% Slide background, set with \slidebackground{white} (default) or
+% \slidebackground{tinted} (very light grey-blue, cards become white).
+% On a white slide the cards are slightly tinted so that they stand out.
+\newcommand{\slidebackground}[1]{%
+  \ifstrequal{#1}{tinted}
+    {\setbeamercolor{normal text}{fg=UniPiText,bg=UniPiBg}%
+     \setbeamercolor{background canvas}{bg=UniPiBg}%
+     \colorlet{UniPiCard}{white}}
+    {\setbeamercolor{normal text}{fg=UniPiText,bg=white}%
+     \setbeamercolor{background canvas}{bg=white}%
+     \colorlet{UniPiCard}{UniPiCardTint}}%
+}
+
+% -----------------------------------------------------------------------------
+% Utility commands
+% -----------------------------------------------------------------------------
+\newcommand{\keypoint}[1]{\textcolor{UniPiBlueDark}{\textbf{#1}}}
+
+\sethlcolor{UniPiGoldSoft}
+\newcommand{\highlight}[1]{\textcolor{UniPiText}{\hl{#1}}}
+
+\newcommand{\sourcenote}[1]{%
+  \vspace{0.35em}%
+  {\centering\footnotesize\color{UniPiMuted}Source:~#1\par}%
+}
+
+% \slidecite{text} - small muted citation just above the footer, preceded by a
+% thin gold vertical tick (no rule, no italics).  The text block is aligned to
+% the page margin; the tick hangs in the margin.  Text grows upward, so
+% multi-line citations never collide with the footer.  Uses a TikZ overlay:
+% compile twice.  Use \textit{...} inside the argument for venue names.
+\newcommand{\slidecite}[1]{%
+  \begin{tikzpicture}[remember picture, overlay]
+    \node[anchor=south west, inner sep=0pt, outer sep=0pt] (unipicite)
+      at ([yshift=\unipi@citeshift, xshift=\unipi@margin]current page.south west) {%
+        \begin{minipage}[b]{\dimexpr\paperwidth-\unipi@margin-\unipi@margin\relax}
+          \raggedright{\tiny\color{UniPiMuted}#1\par}%
+        \end{minipage}%
+      };
+    \fill[UniPiGold]
+      ([xshift=-6pt] unipicite.south west) rectangle
+      ([xshift=-4.5pt] unipicite.north west);
+  \end{tikzpicture}%
+}
+
+\newcommand{\framesubtitletext}[1]{\framesubtitle{#1}}
+
+% -----------------------------------------------------------------------------
+% List markers
+% -----------------------------------------------------------------------------
+\setbeamertemplate{itemize item}{%
+  \raise0.2ex\hbox{\tikz\fill[UniPiBlue] (0,0) circle (0.55ex);}%
+}
+\setbeamertemplate{itemize subitem}{%
+  \raise0.25ex\hbox{\color{UniPiBlueMid}\rule{0.95ex}{0.18ex}}%
+}
+\setbeamertemplate{itemize subsubitem}{%
+  \raise0.2ex\hbox{\tikz\draw[UniPiMuted,line width=0.12ex] (0,0) circle (0.38ex);}%
+}
+\setbeamertemplate{enumerate item}[default]
+
+\addtobeamertemplate{itemize/enumerate body begin}   {}{\setlength{\itemsep}{0.22em}\setlength{\topsep}{0pt}}
+\addtobeamertemplate{itemize/enumerate subbody begin}{}{\setlength{\itemsep}{0.10em}\setlength{\topsep}{0pt}}
+
+% -----------------------------------------------------------------------------
+% Frame title
+% -----------------------------------------------------------------------------
+% Classic title: title only (\framesubtitle is not rendered in this style).
+% Gold accent, set with \titleaccent{left|top|none}:
+%   left - thin vertical tick hanging in the margin (default, echoes \slidecite)
+%   top  - short dash above the title
+%   none - no accent
+\newcommand{\unipi@accentpos}{left}
+\newcommand{\titleaccent}[1]{\renewcommand{\unipi@accentpos}{#1}}
+
+\def\unipi@titletop{1.0em}   % space above the title (classic style)
+\newcommand{\unipi@frametitle@classic}{%
+  \vspace*{\unipi@titletop}%
+  \begin{beamercolorbox}[wd=\paperwidth,sep=0pt]{frametitle}
+    \hspace*{\unipi@margin}%
+    \ifdefstring{\unipi@accentpos}{left}{%
+      \llap{\usebeamerfont{frametitle}\color{UniPiGold}%
+        \rule[-0.3em]{3pt}{1.15em}\hspace{0.55em}}%
+    }{}%
+    \begin{minipage}[t]{\dimexpr\paperwidth-\unipi@margin-\unipi@margin\relax}
+      \unipi@titlealign
+      \ifdefstring{\unipi@accentpos}{top}{%
+        {\color{UniPiGold}\rule{2em}{3pt}}\par\vspace{0.45em}%
+      }{}%
+      \usebeamerfont{frametitle}\strut\insertframetitle\strut\par
+    \end{minipage}%
+  \end{beamercolorbox}%
+  \vspace{0.5em}%
+}
+
+% Title style, set with \titlestyle{classic|kicker}  (default: classic)
+%   classic - bold title (with the accent set by \titleaccent); subtitle hidden
+%   kicker  - small UPPERCASE title on top, bold condensed subtitle below, in
+%             two colours and without accent bar.  Slides without
+%             \framesubtitle fall back to a bold title (no bar).
+% Tuning of the kicker style (edit here):
+%   \unipi@kickertop    space above the first line (negative = higher)
+%   \unipi@kickergap    space between the two lines (negative = closer)
+%   \unipi@subpct       subtitle width in percent of normal (100 = normal)
+%   \unipi@kickercolor / \unipi@subcolor   colours of title / subtitle
+\def\unipi@titlestyle{classic}
+\newcommand{\titlestyle}[1]{\def\unipi@titlestyle{#1}}
+\def\unipi@kickertop{0.2em}
+\def\unipi@kickergap{-1.0em}
+\def\unipi@subpct{88}
+\def\unipi@kickercolor{UniPiGoldDark}
+\def\unipi@subcolor{UniPiBlueDark}
+
+\newlength{\unipi@subw}
+\newcommand{\unipi@kickersubtitle}{%
+  % The subtitle paragraph is typeset (100/pct) times wider and then scaled
+  % horizontally to the text width: a condensed look with any font.
+  \pgfmathsetmacro{\unipi@subscale}{\unipi@subpct/100}%
+  \setlength{\unipi@subw}{\dimexpr(\paperwidth-\unipi@margin-\unipi@margin)*100/\unipi@subpct\relax}%
+  \scalebox{\unipi@subscale}[1]{%
+    \begin{minipage}[t]{\unipi@subw}%
+      \unipi@titlealign
+      \Large\bfseries\color{\unipi@subcolor}\insertframesubtitle\strut\par
+    \end{minipage}%
+  }%
+}
+
+\newcommand{\unipi@frametitle@kicker}{%
+  \ifx\insertframesubtitle\@empty
+    {\def\unipi@accentpos{none}\edef\unipi@titletop{\the\dimexpr\unipi@kickertop+0.6em\relax}%
+     \unipi@frametitle@classic}%
+  \else
+    \vspace*{\unipi@kickertop}%
+    \begin{beamercolorbox}[wd=\paperwidth,sep=0pt]{frametitle}
+      \hspace*{\unipi@margin}%
+      \begin{minipage}[t]{\dimexpr\paperwidth-\unipi@margin-\unipi@margin\relax}
+        \unipi@titlealign
+        {\footnotesize\bfseries\color{\unipi@kickercolor}%
+          \expandafter\MakeUppercase\expandafter{\insertframetitle}\strut\par}%
+        \vspace{\unipi@kickergap}%
+        \unipi@kickersubtitle\par
+      \end{minipage}%
+    \end{beamercolorbox}%
+    \vspace{0.5em}%
+  \fi
+}
+
+\setbeamertemplate{frametitle}{%
+  \csname unipi@frametitle@\unipi@titlestyle\endcsname
+}
+
+% -----------------------------------------------------------------------------
+% Footnotes (\footnote, biblatex \footcite / \footfullcite)
+% Tiny muted text aligned to the page margin, blue number, no rule above.
+% -----------------------------------------------------------------------------
+\setbeamerfont{footnote}{size=\tiny}
+\setbeamercolor{footnote}{fg=UniPiMuted}
+\setbeamercolor{footnote mark}{fg=UniPiBlue}
+\def\footnoterule{\vskip 0.5em}
+% Each note is forced onto ONE line: if it is wider than the text block, the
+% overflow is clipped and replaced by an ellipsis.
+\newsavebox{\unipi@fnbox}
+\newlength{\unipi@fntrim}
+\setbeamertemplate{footnote}{%
+  \parindent 0pt\noindent
+  \sbox{\unipi@fnbox}{%
+    {\color{UniPiBlue}\bfseries\insertfootnotemark}\hspace{0.7em}%
+    \insertfootnotetext\unskip}%
+  \ifdim\wd\unipi@fnbox>\linewidth
+    \setlength{\unipi@fntrim}{\dimexpr\wd\unipi@fnbox-\linewidth+1.5em\relax}%
+    \clipbox{0pt 0pt {\unipi@fntrim} 0pt}{\usebox{\unipi@fnbox}}%
+    \makebox[1.5em][l]{\,\textellipsis}%
+  \else
+    \usebox{\unipi@fnbox}%
+  \fi
+  \par
+}
+
+% -----------------------------------------------------------------------------
+% Footer
+% White, minimal: course (left) and page number (right) in muted colour.
+% The \vrule strut fixes the height (11pt + 7pt = \unipi@footerht).
+% -----------------------------------------------------------------------------
+\newcommand{\unipi@pagenumber}{%
+  {\usebeamerfont{footline}\color{UniPiMuted}%
+    \ifunipi@appendix\else
+      \insertframenumber\,/\,\inserttotalframenumber
+    \fi}%
+}
+
+\newcommand{\unipi@footline@full}{%
+  \hbox to \paperwidth{%
+    \vrule width 0pt height 11pt depth 7pt%
+    \hspace{\unipi@margin}%
+    {\usebeamerfont{footline}\color{UniPiMuted}\insertfootercourse}%
+    \hfill
+    \unipi@pagenumber
+    \hspace{\unipi@margin}%
+  }%
+}
+
+\newcommand{\unipi@footline@page}{%
+  \hbox to \paperwidth{%
+    \vrule width 0pt height 11pt depth 7pt%
+    \hfill
+    \unipi@pagenumber
+    \hspace{\unipi@pagemargin}%
+  }%
+}
+
+% empty: nothing is drawn, but a small strut keeps notes off the page edge
+\newcommand{\unipi@footline@empty}{%
+  \hbox to \paperwidth{\vrule width 0pt height 4pt depth 4pt\hfil}%
+}
+
+\setbeamertemplate{footline}{%
+  \ifnum\value{framenumber}>0\relax
+    \csname unipi@footline@\unipi@footerstyle\endcsname
+  \fi
+}
+
+% -----------------------------------------------------------------------------
+% Title page
+% -----------------------------------------------------------------------------
+\defbeamertemplate*{title page}{unipi}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    % Top bar, gold accent square, soft separator strip
+    \fill[UniPiBlue]
+      (current page.north west)
+      rectangle ([yshift=-0.9cm]current page.north east);
+    \fill[UniPiGold]
+      ([xshift=-1.1cm, yshift=-0.9cm] current page.north east)
+      rectangle ([xshift=-0.75cm,yshift=-1.22cm]current page.north east);
+    \fill[UniPiBlueSoft]
+      ([yshift=-0.9cm] current page.north west)
+      rectangle ([yshift=-1.22cm]current page.north east);
+    % Gold accent square, bottom-left
+    \fill[UniPiGold]
+      ([xshift=0.75cm, yshift=0.30cm]current page.south west)
+      rectangle ([xshift=1.10cm, yshift=0.65cm]current page.south west);
+
+    % Logos: scaled to fill a fixed square box and clipped
+    \def\unipi@logoboxlen{1.55cm}%
+    \def\unipi@logogap{0.15cm}%
+    \ifunipi@hassecondlogo
+      \node[anchor=south east, inner sep=0pt]
+        (unipisecondlogo) at ([xshift=-1.0cm, yshift=0.6cm]current page.south east)
+        {\begin{tikzpicture}
+           \clip (0,0) rectangle (\unipi@logoboxlen,\unipi@logoboxlen);
+           \node[anchor=center] at (0.5*\unipi@logoboxlen,0.5*\unipi@logoboxlen)
+             {\includegraphics[height=\unipi@logoboxlen]{\insertsecondlogo}};
+         \end{tikzpicture}};
+      \ifunipi@hastitlelogo
+        \node[anchor=south east, inner sep=0pt]
+          at ([xshift=-\unipi@logogap] unipisecondlogo.south west)
+          {\begin{tikzpicture}
+             \clip (0,0) rectangle (\unipi@logoboxlen,\unipi@logoboxlen);
+             \node[anchor=center] at (0.5*\unipi@logoboxlen,0.5*\unipi@logoboxlen)
+               {\includegraphics[height=\unipi@logoboxlen]{\insertitlelogo}};
+           \end{tikzpicture}};
+      \fi
+    \else
+      \ifunipi@hastitlelogo
+        \node[anchor=south east, inner sep=0pt]
+          at ([xshift=-1.0cm, yshift=0.6cm]current page.south east)
+          {\begin{tikzpicture}
+             \clip (0,0) rectangle (\unipi@logoboxlen,\unipi@logoboxlen);
+             \node[anchor=center] at (0.5*\unipi@logoboxlen,0.5*\unipi@logoboxlen)
+               {\includegraphics[height=\unipi@logoboxlen]{\insertitlelogo}};
+           \end{tikzpicture}};
+      \fi
+    \fi
+  \end{tikzpicture}
+
+  \vfill
+
+  \begin{center}
+    {\usebeamerfont{title}\usebeamercolor[fg]{title}\inserttitle\par}
+    \vspace{0.12cm}
+    \ifstrempty{\insertsubtitle}{}{%
+      {\usebeamerfont{subtitle}\usebeamercolor[fg]{subtitle}\insertsubtitle\par}%
+      \vspace{0.12cm}%
+    }%
+    {\color{UniPiBlue}\rule{0.45\textwidth}{0.8pt}\par}
+    \vspace{0.30cm}
+
+    \begin{minipage}{0.84\textwidth}
+      \centering
+      \ifstrempty{\insertcourse}{}{%
+        {\small\color{UniPiMuted}\insertcourse\par}\vspace{0.10cm}%
+      }%
+      \ifstrempty{\insertauthor}{}{%
+        \vspace{0.20cm}%
+        {\usebeamerfont{author}\usebeamercolor[fg]{author}\insertauthor\par}%
+      }%
+      \ifstrempty{\insertaffiliation}{}{%
+        \vspace{0.20cm}%
+        {\small\color{UniPiMuted}\insertaffiliation\par}\vspace{0.04cm}%
+      }%
+    \end{minipage}
+
+    \vspace{0.35cm}
+    \ifstrempty{\insertdate}{}{%
+      {\scriptsize\color{UniPiMuted}\insertdate\par}%
+    }%
+  \end{center}
+
+  \vfill
+}
+
+\renewcommand{\maketitle}{%
+  \begingroup
+    \setbeamertemplate{footline}{}%
+    \setbeamertemplate{headline}{}%
+    \begin{frame}[noframenumbering,plain]%
+      \titlepage%
+    \end{frame}%
+  \endgroup
+}
+
+\setbeamertemplate{title page}[unipi]
+
+% -----------------------------------------------------------------------------
+% Table of contents and section overview
+% -----------------------------------------------------------------------------
+\setbeamertemplate{section in toc}{%
+  \leavevmode\leftskip=0.2em
+  \llap{\textcolor{UniPiBlue}{\rule{0.7em}{0.7em}}\hspace{0.7em}}%
+  \inserttocsection\par
+}
+\setbeamertemplate{subsection in toc}{%
+  \leavevmode\leftskip=2.1em
+  \textcolor{UniPiMuted}{\rule{0.42em}{0.42em}}\hspace{0.6em}%
+  \inserttocsubsection\par
+}
+
+\newcommand{\sectionoverviewframe}{%
+  \begin{frame}[c]
+    \frametitle{Outline}
+    \vspace{0.2em}
+    {\footnotesize
+      \tableofcontents[currentsection,hideothersubsections]
+    }
+  \end{frame}
+}
+
+\AtBeginSection[]{%
+  \ifunipi@sectionoverview
+    \sectionoverviewframe
+  \fi
+}
+
+% -----------------------------------------------------------------------------
+% Section divider and appendix divider
+% -----------------------------------------------------------------------------
+\newcommand{\sectiondivider}[2][]{%
+  \begingroup
+    \setbeamertemplate{footline}{}%
+    \setbeamertemplate{headline}{}%
+    \begin{frame}[plain,noframenumbering]
+      \begin{tikzpicture}[remember picture,overlay]
+        \fill[UniPiBlue]
+          (current page.south west)
+          rectangle ([xshift=0.38\paperwidth]current page.north west);
+        \fill[UniPiGold]
+          ([xshift=0.38\paperwidth] current page.south west)
+          rectangle ([xshift=0.395\paperwidth]current page.north west);
+        \node[anchor=west, text width=0.52\paperwidth, inner sep=0pt]
+          at ([xshift=0.43\paperwidth]current page.west) {%
+            \raggedright
+            {\usebeamerfont{section title}\color{UniPiBlueDark}#2\par}%
+            \ifstrempty{#1}{}{%
+              \vspace{0.30cm}%
+              {\small\color{UniPiMuted}#1\par}%
+            }%
+            \vspace{0.32cm}%
+            {\color{UniPiBlue}\rule{0.36\paperwidth}{1pt}\par}%
+          };
+      \end{tikzpicture}
+    \end{frame}
+  \endgroup
+}
+
+\newcommand{\appendixframe}{%
+  \sectiondivider[Supplementary material]{Appendix}%
+}
+
+% -----------------------------------------------------------------------------
+% Blocks: flat "cards"
+% A card with a thin border and a coloured bar on the left; the title is the
+% first line, in bold colour (no filled title bar).  Every semantic
+% environment sets three macros through \unipi@setcard{bar}{title}{background}.
+% Plain beamer block / alertblock / exampleblock use the defaults below.
+% -----------------------------------------------------------------------------
+\newcommand{\unipi@setcard}[3]{%
+  \def\unipi@accent{#1}\def\unipi@titlec{#2}\def\unipi@cardbg{#3}%
+}
+\unipi@setcard{UniPiBlue}{UniPiBlue}{UniPiCard}
+
+% Block style, set with \blockstyle{soft|soft2|card|tab|line}  (default: soft)
+%   soft - rounded tinted card with a floating accent bar inside
+%   soft2- like soft, no bar: each block type has its own tint
+%   card - sharp card, thin border, accent bar on the left edge
+%   tab  - rounded tinted card, title as a small coloured label on the top edge
+%   line - no box: just a thin accent line on the left (lightest)
+\def\unipi@blockstyle{soft}
+\newcommand{\blockstyle}[1]{\def\unipi@blockstyle{#1}}
+
+% Title as first line of the card body (soft, card, line)
+\newcommand{\unipi@boxtitle}{%
+  \ifdefempty{\insertblocktitle}{}{%
+    {\usebeamerfont{block title}\color{\unipi@titlec}\insertblocktitle\par}%
+    \vspace{0.3em}%
+  }%
+}
+
+\newcommand{\unipi@begin@soft}{%
+  \begin{tcolorbox}[enhanced, arc=4pt, outer arc=4pt,
+      frame hidden, boxrule=0pt, boxsep=0pt,
+      colback=\unipi@cardbg, colupper=UniPiText,
+      left=1.5em, right=1em, top=0.6em, bottom=0.6em,
+      before skip=0.6em, after skip=0.6em,
+      overlay={\fill[fill=\unipi@accent, rounded corners=1.25pt]
+        ([xshift=7pt,yshift=-7pt]frame.north west) rectangle
+        ([xshift=9.5pt,yshift=7pt]frame.south west);}]%
+  \unipi@boxtitle
+}
+
+% soft2: like soft but WITHOUT the bar.  The block type is told apart by the
+% tint of the card (derived from the accent colour) and by the title colour.
+\expandafter\newcommand\csname unipi@begin@soft2\endcsname{%
+  \ifdefstring{\unipi@cardbg}{UniPiCard}%
+    {\colorlet{unipi@tint}{\unipi@accent!10!white}}%
+    {\colorlet{unipi@tint}{\unipi@cardbg}}%
+  \begin{tcolorbox}[enhanced, arc=4pt, outer arc=4pt,
+      frame hidden, boxrule=0pt, boxsep=0pt,
+      colback=unipi@tint, colupper=UniPiText,
+      left=1em, right=1em, top=0.6em, bottom=0.6em,
+      before skip=0.6em, after skip=0.6em]%
+  \unipi@boxtitle
+}
+
+\newcommand{\unipi@begin@card}{%
+  \begin{tcolorbox}[enhanced, sharp corners,
+      colback=\unipi@cardbg, colframe=UniPiRule, colupper=UniPiText,
+      boxrule=0.4pt, boxsep=0pt,
+      left=0.9em, right=0.9em, top=0.55em, bottom=0.55em,
+      before skip=0.55em, after skip=0.55em,
+      borderline west={3pt}{0pt}{\unipi@accent}]%
+  \unipi@boxtitle
+}
+
+\newcommand{\unipi@begin@line}{%
+  \begin{tcolorbox}[enhanced, sharp corners, frame hidden, interior hidden,
+      boxrule=0pt, boxsep=0pt, colupper=UniPiText,
+      left=0.9em, right=0pt, top=0.3em, bottom=0.3em,
+      before skip=0.5em, after skip=0.5em,
+      borderline west={2.5pt}{0pt}{\unipi@accent}]%
+  \unipi@boxtitle
+}
+
+% tab: the title is a small label sitting on the top edge (falls back to
+% "soft" for blocks without a title).
+\newcommand{\unipi@begin@tab}{%
+  \ifdefempty{\insertblocktitle}{\unipi@begin@soft}{%
+    \begin{tcolorbox}[enhanced, arc=4pt, outer arc=4pt,
+        frame hidden, boxrule=0pt, boxsep=0pt,
+        colback=\unipi@cardbg, colupper=UniPiText,
+        left=0.9em, right=0.9em, top=1.1em, bottom=0.6em,
+        before skip=1.2em, after skip=0.6em,
+        title=\insertblocktitle, coltitle=white,
+        fonttitle=\usebeamerfont{block title},
+        attach boxed title to top left={xshift=0.8em,yshift=-\tcboxedtitleheight/2},
+        boxed title style={colback=\unipi@titlec, boxrule=0pt, arc=3pt,
+          outer arc=3pt, left=0.6em, right=0.6em, top=0.2em, bottom=0.2em}]%
+  }%
+}
+
+\defbeamertemplate*{block begin}{unipi}{%
+  \par
+  \csname unipi@begin@\unipi@blockstyle\endcsname
+}
+\defbeamertemplate*{block end}{unipi}{%
+  \end{tcolorbox}%
+}
+
+% name                 bar            title text      background
+\newenvironment{highlightblock}[1]{%
+  \unipi@setcard{UniPiBlueDark}{UniPiBlueDark}{UniPiBlueSoft}%
+  \begin{block}{#1}}{\end{block}}
+
+\newenvironment{definitionblock}[1]{%
+  \unipi@setcard{UniPiBlue}{UniPiBlue}{UniPiCard}%
+  \begin{block}{#1}}{\end{block}}
+
+\newenvironment{goldblock}[1]{%
+  \unipi@setcard{UniPiGold}{UniPiGoldDark}{UniPiCard}%
+  \begin{block}{#1}}{\end{block}}
+
+\newenvironment{resultblock}[1]{%
+  \unipi@setcard{UniPiBlueDark}{UniPiBlueDark}{UniPiCard}%
+  \begin{block}{#1}}{\end{block}}
+
+\newenvironment{noteblock}[1]{%
+  \unipi@setcard{UniPiMuted}{UniPiMuted}{UniPiCard}%
+  \begin{block}{#1}}{\end{block}}
+
+\newenvironment{warningblock}[1]{%
+  \unipi@setcard{UniPiGold}{UniPiGoldDark}{UniPiGoldSoft}%
+  \begin{block}{#1}}{\end{block}}
+
+\newenvironment{exampleblockunipi}[1]{%
+  \unipi@setcard{UniPiBlueMid}{UniPiMuted}{UniPiCard}%
+  \begin{block}{#1}}{\end{block}}
+
+% Shorthands for mathematical writing (\texorpdfstring avoids hyperref warnings)
+\newenvironment{theoremblock}[1]{%
+  \begin{goldblock}{\texorpdfstring{Theorem~---~#1}{Theorem - #1}}%
+}{\end{goldblock}}
+
+\newenvironment{lemmablock}[1]{%
+  \begin{definitionblock}{\texorpdfstring{Lemma~---~#1}{Lemma - #1}}%
+}{\end{definitionblock}}
+
+\newenvironment{corollaryblock}[1]{%
+  \begin{resultblock}{\texorpdfstring{Corollary~---~#1}{Corollary - #1}}%
+}{\end{resultblock}}
+
+\newenvironment{openproblemblock}[1]{%
+  \unipi@setcard{UniPiGoldDark}{UniPiGoldDark}{UniPiCard}%
+  \begin{block}{\texorpdfstring{Open problem~---~#1}{Open problem - #1}}%
+}{\end{block}}
+
+\newenvironment{pseudoblock}[1]{%
+  \unipi@setcard{UniPiBlueMid}{UniPiMuted}{UniPiCard}%
+  \begin{block}{#1}%
+  \ttfamily\small
+}{\end{block}}
+
+% -----------------------------------------------------------------------------
+% Code listings (dark palette defined in beamercolorthemeunipi.sty)
+% IMPORTANT: use only plain ASCII inside lstlisting bodies.
+% -----------------------------------------------------------------------------
+\lstdefinestyle{unipistyle}{%
+  backgroundcolor   = \color{UniPiCodeBg},
+  basicstyle        = \ttfamily\scriptsize\color{UniPiCodeFg},
+  keywordstyle      = \color{UniPiCodeKw}\bfseries,
+  commentstyle      = \color{UniPiCodeCmt}\itshape,
+  stringstyle       = \color{UniPiCodeStr},
+  identifierstyle   = \color{UniPiCodeFg},
+  numberstyle       = \ttfamily\tiny\color{UniPiCodeNum},
+  numbers           = left,
+  numbersep         = 8pt,
+  xleftmargin       = 2.0em,
+  framexleftmargin  = 2.0em,
+  aboveskip         = 0.4em,
+  belowskip         = 0.4em,
+  frame             = none,
+  framerule         = 0pt,
+  rulecolor         = \color{UniPiCodeBg},
+  showstringspaces  = false,
+  showspaces        = false,
+  showtabs          = false,
+  keepspaces        = true,
+  columns           = fixed,
+  basewidth         = 0.6em,        % Fira Mono advance width
+  breaklines        = true,
+  breakatwhitespace = false,
+  breakautoindent   = true,
+  tabsize           = 2,
+  upquote           = true,
+  extendedchars     = false,
+  inputencoding     = utf8,
+  captionpos        = b,
+  belowcaptionskip  = 0.5em,
+  emphstyle         = \color{UniPiCodeFn}\bfseries,
+}
+
+\lstset{style=unipistyle}
+
+\newcommand{\code}[1]{{\ttfamily\color{UniPiCodeKw}#1}}
+
+\newcommand{\unipicodeset}[1]{%
+  \lstset{style=unipistyle, language={#1}}%
+}
+
+% Self-contained code frame: [fragile,t,environment=...] is set automatically.
+\newenvironment{unipicodeframe}[3][]{%
+  \begin{frame}[fragile,t,environment=unipicodeframe]%
+    \frametitle{#2}%
+    \ifstrempty{#1}{}{\framesubtitle{#1}}%
+    \unipicodeset{#3}%
+}{%
+  \end{frame}%
+}
+
+% -----------------------------------------------------------------------------
+% Two-column layout: \begin{twocols}[left fraction] ... \colbreak ... \end{twocols}
+% -----------------------------------------------------------------------------
+\newenvironment{twocols}[1][0.48]{%
+  \def\unipi@leftfrac{#1}%
+  \begin{columns}[T,onlytextwidth]
+  \begin{column}{#1\textwidth}%
+}{%
+  \end{column}
+  \end{columns}
+}
+\newcommand{\colbreak}{%
+  \end{column}%
+  \pgfmathsetmacro{\unipi@rightfrac}{1.0 - \unipi@leftfrac - 0.04}%
+  \begin{column}{\unipi@rightfrac\textwidth}%
+}
+
+% -----------------------------------------------------------------------------
+% Full-width content
+%   \begin{fullwidth}[center]  ... \end{fullwidth}   use the whole slide width
+%   \begin{fullwidth}[left]    ... \end{fullwidth}   same, text starts at the
+%                                                    left margin and may run to
+%                                                    the right edge
+%   fullwidth*  : same, on a full-bleed tinted band (background UniPiCard).
+% The content escapes the page margins; \unipi@widepad is the small distance
+% kept from the slide edge.  Overlays (\only, \uncover, ...) work inside.
+% In [left] mode display math ($$ / \[ \]) is still centred in the wide area;
+% use \noindent$\displaystyle ...$ for left-aligned formulas.
+% -----------------------------------------------------------------------------
+\def\unipi@widepad{0.5cm}
+\newlength{\unipi@wideW}
+
+\newenvironment{fullwidth}[1][center]{%
+  \par\vskip 0.3em
+  \ifstrequal{#1}{left}
+    {\setlength{\unipi@wideW}{\dimexpr\paperwidth-\unipi@margin-\unipi@widepad\relax}%
+     \hbox to \linewidth\bgroup
+     \begin{minipage}[t]{\unipi@wideW}\raggedright}
+    {\setlength{\unipi@wideW}{\dimexpr\paperwidth-\unipi@widepad-\unipi@widepad\relax}%
+     \hbox to \linewidth\bgroup\hss
+     \begin{minipage}[t]{\unipi@wideW}\centering}%
+}{%
+  \end{minipage}\hss\egroup\par\vskip 0.3em
+}
+
+\newenvironment{fullwidth*}[1][center]{%
+  \par\vskip 0.3em
+  \ifstrequal{#1}{left}
+    {\def\unipi@wl{\unipi@margin}\def\unipi@wr{\unipi@widepad}\def\unipi@wa{flush left}}
+    {\def\unipi@wl{\unipi@widepad}\def\unipi@wr{\unipi@widepad}\def\unipi@wa{center}}%
+  \hbox to \linewidth\bgroup\hss
+  \begin{tcolorbox}[enhanced, width=\paperwidth, sharp corners,
+      frame hidden, boxrule=0pt, boxsep=0pt,
+      colback=UniPiCard, colupper=UniPiText,
+      left=\unipi@wl, right=\unipi@wr, top=0.5em, bottom=0.5em,
+      before skip=0pt, after skip=0pt, halign=\unipi@wa]%
+}{%
+  \end{tcolorbox}\hss\egroup\par\vskip 0.3em
+}
+
+% -----------------------------------------------------------------------------
+% Reference slide
+% -----------------------------------------------------------------------------
+\newcommand{\referenceframe}[1]{%
+  \begin{frame}[allowframebreaks,noframenumbering]
+    \frametitle{\texorpdfstring{References}{References}}
+    #1
+  \end{frame}
+}
+
+% -----------------------------------------------------------------------------
+% Closing slide
+% -----------------------------------------------------------------------------
+\newcommand{\thankframe}[1][Thank you for your attention]{%
+  \begingroup
+    \setbeamertemplate{footline}{}%
+    \setbeamertemplate{headline}{}%
+    \begin{frame}[plain,noframenumbering]
+      \begin{tikzpicture}[remember picture,overlay]
+        \fill[UniPiBlue]
+          (current page.north west) rectangle (current page.south east);
+        \fill[UniPiGold]
+          ([xshift=-1.1cm, yshift=-0.9cm] current page.north east)
+          rectangle ([xshift=-0.75cm,yshift=-1.22cm]current page.north east);
+      \end{tikzpicture}
+
+      \vfill
+      \begin{center}
+        {\usebeamerfont{title}\color{UniPiWhite}#1\par}
+        \vspace{0.55cm}
+        {\color{UniPiGold}\rule{0.22\paperwidth}{0.9pt}\par}
+        \vspace{0.65cm}
+        \ifstrempty{\insertauthor}{}{%
+          {\normalsize\color{UniPiBlueSoft}\insertauthor\par}%
+        }%
+        \ifstrempty{\insertaffiliation}{}{%
+          \vspace{0.13cm}%
+          {\small\color{UniPiBlueMid}\insertaffiliation\par}%
+        }%
+        \ifstrempty{\insertclosinginfo}{}{%
+          \vspace{0.13cm}%
+          {\small\color{UniPiBlueMid}\insertclosinginfo\par}%
+        }%
+      \end{center}
+      \vfill
+    \end{frame}
+  \endgroup
+}
+
+\endinput

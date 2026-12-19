@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**65 套精选开源 LaTeX 模板 · 9 大分类 · 277 张真实编译截图 · 含 15 套 Beamer 主题与国内外高校汇总**
+**71 套精选开源 LaTeX 模板 · 9 大分类 · 313 张真实编译截图 · 含 16 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-65-334155?style=flat-square)](#模板总目录)
-[![Beamer](https://img.shields.io/badge/Beamer_Themes-15-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-277-64748b?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-71-334155?style=flat-square)](#模板总目录)
+[![Beamer](https://img.shields.io/badge/Beamer_Themes-16-475569?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-313-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -32,15 +32,15 @@
 
 ```text
 latex-templates-hub/
-|-- slides/              # 演示文稿 Beamer（15 套，含 Urinx 7 色合集）
-|-- thesis/              # 学位论文（13 套：国内 11 所 + 剑桥 + 牛津）
-|-- books/               # 书籍与教材（6 套：含原创「经典力学（高显）风格教材模板」）
-|-- papers/              # 学术论文与预印本（4 套）
-|-- resumes/             # 简历与 CV（11 套，含 latexcv 5 合 1 合集）
+|-- slides/              # 演示文稿 Beamer（16 套）
+|-- thesis/              # 学位论文（15 套）
+|-- books/               # 书籍与教材（6 套）
+|-- papers/              # 学术论文与预印本（5 套）
+|-- resumes/             # 简历与 CV（11 套）
 |-- posters/             # 学术海报（4 套）
 |-- notes/               # 笔记与速查表（4 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（7 套）
-|-- diagrams/            # 科研绘图与 TikZ（1 套：awesome-latex-drawing 合集）
+|-- diagrams/            # 科研绘图与 TikZ（3 套）
 |-- catalog/             # 结构化 JSON 数据清单
 |-- docs/                # GitHub Pages 静态站点
 |-- scripts/             # 截图渲染、文档生成与投票同步脚本
@@ -53,7 +53,7 @@ latex-templates-hub/
 
 > 状态说明：`Verified` 表示本地 TeX Live 2025 编译通过；`Extra Pkg` 表示上游需要额外安装 `fontawesome6`（已保留上游编译 PDF 供预览）。
 
-### 演示文稿 (Beamer) (15)
+### 演示文稿 (Beamer) (16)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -72,8 +72,9 @@ latex-templates-hub/
 | <img src="slides/dlut-beamer-v2/previews/01-title.png" width="104" alt="DLUT-Beamer-Slide-V2 大连理工简约现代 Beamer"/> | **DLUT-Beamer-Slide-V2 大连理工简约现代 Beamer**<br/><sub>清爽蓝色系、适合开题与答辩的现代高校 Beamer 主题</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/iamjarryfeng/DLUT-Beamer-Slide-V2) | [使用/AI指南](./slides/dlut-beamer-v2/README.md)<br/>[模块截图](./slides/dlut-beamer-v2/README_SHOWCASE.md) |
 | <img src="slides/ruc-beamer/previews/01-title.png" width="104" alt="RUC-Beamer-Theme 中国人民大学 Beamer 主题"/> | **RUC-Beamer-Theme 中国人民大学 Beamer 主题**<br/><sub>人大红风格、结构清晰的毕业开题与课程汇报 Beamer</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/GohUnTsuan/RUC-Beamer-Theme) | [使用/AI指南](./slides/ruc-beamer/README.md)<br/>[模块截图](./slides/ruc-beamer/README_SHOWCASE.md) |
 | <img src="slides/urinx-latex-ppt/previews/01-blood-red.png" width="104" alt="Urinx/LaTeX-PPT-Template 七色学术 PPT 合集"/> | **Urinx/LaTeX-PPT-Template 七色学术 PPT 合集**<br/><sub>一套仓库打包血红/暮投蓝/帝王金/紫晶等 7 套大气学术 PPT 主题</sub> | `XeLaTeX` | `Apache-2.0` | `Verified` | [上游仓库](https://github.com/Urinx/LaTeX-PPT-Template) | [使用/AI指南](./slides/urinx-latex-ppt/README.md)<br/>[模块截图](./slides/urinx-latex-ppt/README_SHOWCASE.md) |
+| <img src="slides/unipi-beamer/previews/01-cover.png" width="104" alt="UniPi Beamer 学术演示主题（非官方）"/> | **UniPi Beamer 学术演示主题（非官方）**<br/><sub>受比萨大学视觉风格启发的深蓝+暖金 16:9 学术幻灯片主题，含 61 页完整示例文档</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Angelido/beamer-template) | [使用/AI指南](./slides/unipi-beamer/README.md)<br/>[模块截图](./slides/unipi-beamer/README_SHOWCASE.md) |
 
-### 学位论文 (13)
+### 学位论文 (15)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -90,6 +91,8 @@ latex-templates-hub/
 | <img src="thesis/bupt-bachelor-thesis/previews/01-cover.png" width="104" alt="BUPTBachelorThesis 北京邮电大学本科论文模板"/> | **BUPTBachelorThesis 北京邮电大学本科论文模板**<br/><sub>MIT 协议 550+ 星北邮本科毕业设计模板，含任务书与成绩评定表</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/sheng-qiang/BUPTBachelorThesis) | [使用/AI指南](./thesis/bupt-bachelor-thesis/README.md)<br/>[模块截图](./thesis/bupt-bachelor-thesis/README_SHOWCASE.md) |
 | <img src="thesis/hnuthesis/previews/01-cover.png" width="104" alt="hnuthesis 湖南大学硕士学位论文模板"/> | **hnuthesis 湖南大学硕士学位论文模板**<br/><sub>MIT 协议湖南大学硕博学位论文模板，已替换为开源/系统字体回退</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/hnuthesis/hnuthesis) | [使用/AI指南](./thesis/hnuthesis/README.md)<br/>[模块截图](./thesis/hnuthesis/README_SHOWCASE.md) |
 | <img src="thesis/oxford-engsci-thesis/previews/01-cover.png" width="104" alt="Oxford EngSci 牛津大学工程科学系论文模板"/> | **Oxford EngSci 牛津大学工程科学系论文模板**<br/><sub>MIT 协议牛津大学工程科学系学位论文与报告模板（DPhil / Transfer / Confirmation）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template) | [使用/AI指南](./thesis/oxford-engsci-thesis/README.md)<br/>[模块截图](./thesis/oxford-engsci-thesis/README_SHOWCASE.md) |
+| <img src="thesis/fau-book/previews/01-cover.png" width="104" alt="FAU-Book 德国埃尔朗根大学数学学位论文/讲义类"/> | **FAU-Book 德国埃尔朗根大学数学学位论文/讲义类**<br/><sub>MIT 协议德国 FAU 数学系学位论文与课程讲义文档类（含参考文献与主题索引）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/FAU-AMMN/fau-book) | [使用/AI指南](./thesis/fau-book/README.md)<br/>[模块截图](./thesis/fau-book/README_SHOWCASE.md) |
+| <img src="thesis/snu-ece-thesis/previews/01-cover.png" width="104" alt="SNU ECE 韩国首尔大学学士学位论文模板（非官方）"/> | **SNU ECE 韩国首尔大学学士学位论文模板（非官方）**<br/><sub>Unlicense 协议韩国首尔大学电气信息工程学士论文模板（韩英双语图注与目录）</sub> | `XeLaTeX` | `Unlicense` | `Verified` | [上游仓库](https://github.com/ylemkimon/SNU-ECE-BSc-thesis-LaTeX-template) | [使用/AI指南](./thesis/snu-ece-thesis/README.md)<br/>[模块截图](./thesis/snu-ece-thesis/README_SHOWCASE.md) |
 
 ### 书籍与教材 (6)
 
@@ -102,7 +105,7 @@ latex-templates-hub/
 | <img src="books/latex-mimosis/previews/01-cover.png" width="104" alt="latex-mimosis 极简现代专著模板"/> | **latex-mimosis 极简现代专著模板**<br/><sub>受排版圣经启发、极简优雅的 LuaLaTeX 专著与博士论文模板</sub> | `LuaLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Pseudomanifold/latex-mimosis) | [使用/AI指南](./books/latex-mimosis/README.md)<br/>[模块截图](./books/latex-mimosis/README_SHOWCASE.md) |
 | <img src="books/ctexbook-template/previews/01-cover.png" width="104" alt="ctexbook-template 极简中文书籍模板"/> | **ctexbook-template 极简中文书籍模板**<br/><sub>MIT 协议单文件中文书籍入门范本（含前言、代码、定理框与索引）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/shenxiangzhuang/ctexbook-template) | [使用/AI指南](./books/ctexbook-template/README.md)<br/>[模块截图](./books/ctexbook-template/README_SHOWCASE.md) |
 
-### 学术论文与预印本 (4)
+### 学术论文与预印本 (5)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -110,6 +113,7 @@ latex-templates-hub/
 | <img src="papers/arxiv-template-pro/previews/01-title.png" width="104" alt="arXiv-Template 现代资源栏论文模板"/> | **arXiv-Template 现代资源栏论文模板**<br/><sub>带 GitHub/HuggingFace/主页资源徽标与 Teaser 图的现代 AI 论文模板</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/choucisan/arXiv-Template) | [使用/AI指南](./papers/arxiv-template-pro/README.md)<br/>[模块截图](./papers/arxiv-template-pro/README_SHOWCASE.md) |
 | <img src="papers/elegantpaper/previews/01-title.png" width="104" alt="ElegantPaper 工作论文模板"/> | **ElegantPaper 工作论文模板**<br/><sub>优雅的中英文学术工作论文、课程论文与技术报告模板</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/ElegantLaTeX/ElegantPaper) | [使用/AI指南](./papers/elegantpaper/README.md)<br/>[模块截图](./papers/elegantpaper/README_SHOWCASE.md) |
 | <img src="papers/scientific-article/previews/01-page1.png" width="104" alt="scientific-article 极简科学文章模板"/> | **scientific-article 极简科学文章模板**<br/><sub>轻量干净的英文期刊/实验文章双页即用模板</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/davidkowalk/latex_paper_template) | [使用/AI指南](./papers/scientific-article/README.md)<br/>[模块截图](./papers/scientific-article/README_SHOWCASE.md) |
+| <img src="papers/review-response/previews/01-title.png" width="104" alt="Review Response 期刊审稿逐点回复模板"/> | **Review Response 期刊审稿逐点回复模板**<br/><sub>LPPL-1.3c 开源审稿意见逐点回复与修改高亮文档类（含 Cover Letter 与分条引用）</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/klb2/review-response-template) | [使用/AI指南](./papers/review-response/README.md)<br/>[模块截图](./papers/review-response/README_SHOWCASE.md) |
 
 ### 简历与 CV (11)
 
@@ -157,11 +161,13 @@ latex-templates-hub/
 | <img src="homework-exams/shu-labreport/previews/01-cover.png" width="104" alt="上海大学课程实验报告模板"/> | **上海大学课程实验报告模板**<br/><sub>轻量简洁的计算机/操作系统实验报告封面与正文类</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/LuminolT/SHU-Lab-Report-Template) | [使用/AI指南](./homework-exams/shu-labreport/README.md)<br/>[模块截图](./homework-exams/shu-labreport/README_SHOWCASE.md) |
 | <img src="homework-exams/nju-report/previews/01-cover.png" width="104" alt="NJUReport 南京大学通用课程作业报告模板"/> | **NJUReport 南京大学通用课程作业报告模板**<br/><sub>Apache-2.0 协议、2 秒出稿的清爽中文课程报告封面模板</sub> | `XeLaTeX` | `Apache-2.0` | `Verified` | [上游仓库](https://github.com/Sensente/NJU_LaTex_Template) | [使用/AI指南](./homework-exams/nju-report/README.md)<br/>[模块截图](./homework-exams/nju-report/README_SHOWCASE.md) |
 
-### 科研绘图与 TikZ (1)
+### 科研绘图与 TikZ (3)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
 | <img src="diagrams/awesome-latex-drawing/previews/01-bayesnet.png" width="104" alt="awesome-latex-drawing 科研绘图与 TikZ 合集"/> | **awesome-latex-drawing 科研绘图与 TikZ 合集**<br/><sub>2000+ 星 MIT 协议科研矢量绘图宝库：贝叶斯网、张量分解、架构图与 pgfplots</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/xinychen/awesome-latex-drawing) | [使用/AI指南](./diagrams/awesome-latex-drawing/README.md)<br/>[模块截图](./diagrams/awesome-latex-drawing/README_SHOWCASE.md) |
+| <img src="diagrams/plotneuralnet/previews/01-unet.png" width="104" alt="PlotNeuralNet 神经网络结构矢量绘图库"/> | **PlotNeuralNet 神经网络结构矢量绘图库**<br/><sub>25k 星标 MIT 协议 LaTeX/TikZ 深度学习网络结构图工具包（含 6 套纯矢量范例）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/HarisIqbal88/PlotNeuralNet) | [使用/AI指南](./diagrams/plotneuralnet/README.md)<br/>[模块截图](./diagrams/plotneuralnet/README_SHOWCASE.md) |
+| <img src="diagrams/annotate-equations/previews/01-cover.png" width="104" alt="Annotate Equations TikZ 公式高亮标注宏包"/> | **Annotate Equations TikZ 公式高亮标注宏包**<br/><sub>MIT 协议 CTAN 公式彩色高亮与箭头注释宏包（含 7 页完整文档与多组示例）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/st--/annotate-equations) | [使用/AI指南](./diagrams/annotate-equations/README.md)<br/>[模块截图](./diagrams/annotate-equations/README_SHOWCASE.md) |
 
 ### 超大 LaTeX 集合仓库导航（Mega Collections）
 
@@ -219,7 +225,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **65 open-source LaTeX templates** across **9 categories** (including **14 Beamer presentation themes** and **10 university thesis classes**), verified locally with **277 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **71 open-source LaTeX templates** across **9 categories** (including **16 Beamer presentation themes** and **15 university thesis classes**), verified locally with **313 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -230,7 +236,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 
 ### Template Directory
 
-### Beamer Slides (15)
+### Beamer Slides (16)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -249,8 +255,9 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="slides/dlut-beamer-v2/previews/01-title.png" width="104" alt="DLUT Beamer Slide V2"/> | **DLUT Beamer Slide V2**<br/><sub>Clean modern Dalian University of Technology Beamer theme</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/iamjarryfeng/DLUT-Beamer-Slide-V2) | [Guide](./slides/dlut-beamer-v2/README.md)<br/>[Showcase](./slides/dlut-beamer-v2/README_SHOWCASE.md) |
 | <img src="slides/ruc-beamer/previews/01-title.png" width="104" alt="RUC Beamer Theme"/> | **RUC Beamer Theme**<br/><sub>Renmin University of China red Beamer theme</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/GohUnTsuan/RUC-Beamer-Theme) | [Guide](./slides/ruc-beamer/README.md)<br/>[Showcase](./slides/ruc-beamer/README_SHOWCASE.md) |
 | <img src="slides/urinx-latex-ppt/previews/01-blood-red.png" width="104" alt="Urinx 7-Theme LaTeX PPT Collection"/> | **Urinx 7-Theme LaTeX PPT Collection**<br/><sub>Apache-2.0 collection of 7 color-coded academic Beamer PPT themes</sub> | `XeLaTeX` | `Apache-2.0` | `Verified` | [Upstream](https://github.com/Urinx/LaTeX-PPT-Template) | [Guide](./slides/urinx-latex-ppt/README.md)<br/>[Showcase](./slides/urinx-latex-ppt/README_SHOWCASE.md) |
+| <img src="slides/unipi-beamer/previews/01-cover.png" width="104" alt="UniPi-Inspired Academic Beamer Theme"/> | **UniPi-Inspired Academic Beamer Theme**<br/><sub>Unofficial MIT-licensed academic Beamer theme inspired by University of Pisa colors (61-page guide)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Angelido/beamer-template) | [Guide](./slides/unipi-beamer/README.md)<br/>[Showcase](./slides/unipi-beamer/README_SHOWCASE.md) |
 
-### Theses & Dissertations (13)
+### Theses & Dissertations (15)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -267,6 +274,8 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="thesis/bupt-bachelor-thesis/previews/01-cover.png" width="104" alt="BUPT Bachelor Thesis Template"/> | **BUPT Bachelor Thesis Template**<br/><sub>MIT-licensed 550+ star BUPT undergraduate thesis template</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/sheng-qiang/BUPTBachelorThesis) | [Guide](./thesis/bupt-bachelor-thesis/README.md)<br/>[Showcase](./thesis/bupt-bachelor-thesis/README_SHOWCASE.md) |
 | <img src="thesis/hnuthesis/previews/01-cover.png" width="104" alt="hnuthesis (Hunan University)"/> | **hnuthesis (Hunan University)**<br/><sub>MIT-licensed Hunan University master's thesis template</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/hnuthesis/hnuthesis) | [Guide](./thesis/hnuthesis/README.md)<br/>[Showcase](./thesis/hnuthesis/README_SHOWCASE.md) |
 | <img src="thesis/oxford-engsci-thesis/previews/01-cover.png" width="104" alt="Oxford Engineering Science Thesis"/> | **Oxford Engineering Science Thesis**<br/><sub>MIT-licensed University of Oxford Engineering Science thesis template</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template) | [Guide](./thesis/oxford-engsci-thesis/README.md)<br/>[Showcase](./thesis/oxford-engsci-thesis/README_SHOWCASE.md) |
+| <img src="thesis/fau-book/previews/01-cover.png" width="104" alt="FAU-Book Mathematics Thesis & Lecture Notes Class"/> | **FAU-Book Mathematics Thesis & Lecture Notes Class**<br/><sub>MIT-licensed FAU Erlangen-Nürnberg mathematics thesis and lecture notes class</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/FAU-AMMN/fau-book) | [Guide](./thesis/fau-book/README.md)<br/>[Showcase](./thesis/fau-book/README_SHOWCASE.md) |
+| <img src="thesis/snu-ece-thesis/previews/01-cover.png" width="104" alt="SNU ECE Bachelor's Thesis Template (Unofficial)"/> | **SNU ECE Bachelor's Thesis Template (Unofficial)**<br/><sub>Unlicense Korean/English Seoul National University ECE BSc thesis template</sub> | `XeLaTeX` | `Unlicense` | `Verified` | [Upstream](https://github.com/ylemkimon/SNU-ECE-BSc-thesis-LaTeX-template) | [Guide](./thesis/snu-ece-thesis/README.md)<br/>[Showcase](./thesis/snu-ece-thesis/README_SHOWCASE.md) |
 
 ### Books & Textbooks (6)
 
@@ -279,7 +288,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="books/latex-mimosis/previews/01-cover.png" width="104" alt="latex-mimosis"/> | **latex-mimosis**<br/><sub>Minimal, modern LuaLaTeX package for books and dissertations</sub> | `LuaLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Pseudomanifold/latex-mimosis) | [Guide](./books/latex-mimosis/README.md)<br/>[Showcase](./books/latex-mimosis/README_SHOWCASE.md) |
 | <img src="books/ctexbook-template/previews/01-cover.png" width="104" alt="Minimal ctexbook Chinese Book"/> | **Minimal ctexbook Chinese Book**<br/><sub>Minimal MIT-licensed Chinese book starter built on ctexbook</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/shenxiangzhuang/ctexbook-template) | [Guide](./books/ctexbook-template/README.md)<br/>[Showcase](./books/ctexbook-template/README_SHOWCASE.md) |
 
-### Papers & Preprints (4)
+### Papers & Preprints (5)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -287,6 +296,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="papers/arxiv-template-pro/previews/01-title.png" width="104" alt="arXiv Template (with Resource Links)"/> | **arXiv Template (with Resource Links)**<br/><sub>Modern AI/ML arXiv preprint with GitHub/HF links and teaser figure</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/choucisan/arXiv-Template) | [Guide](./papers/arxiv-template-pro/README.md)<br/>[Showcase](./papers/arxiv-template-pro/README_SHOWCASE.md) |
 | <img src="papers/elegantpaper/previews/01-title.png" width="104" alt="ElegantPaper"/> | **ElegantPaper**<br/><sub>Refined bilingual working paper and term-paper template</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/ElegantLaTeX/ElegantPaper) | [Guide](./papers/elegantpaper/README.md)<br/>[Showcase](./papers/elegantpaper/README_SHOWCASE.md) |
 | <img src="papers/scientific-article/previews/01-page1.png" width="104" alt="Scientific Article Template"/> | **Scientific Article Template**<br/><sub>Compact, MIT-licensed scientific article template</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/davidkowalk/latex_paper_template) | [Guide](./papers/scientific-article/README.md)<br/>[Showcase](./papers/scientific-article/README_SHOWCASE.md) |
+| <img src="papers/review-response/previews/01-title.png" width="104" alt="Review Response to Reviewers Template"/> | **Review Response to Reviewers Template**<br/><sub>LPPL-1.3c KOMA-Script class for point-by-point peer-review response letters</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/klb2/review-response-template) | [Guide](./papers/review-response/README.md)<br/>[Showcase](./papers/review-response/README_SHOWCASE.md) |
 
 ### Resumes & CVs (11)
 
@@ -334,11 +344,13 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="homework-exams/shu-labreport/previews/01-cover.png" width="104" alt="SHU Course Lab Report Template"/> | **SHU Course Lab Report Template**<br/><sub>Compact Chinese course lab report class</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/LuminolT/SHU-Lab-Report-Template) | [Guide](./homework-exams/shu-labreport/README.md)<br/>[Showcase](./homework-exams/shu-labreport/README_SHOWCASE.md) |
 | <img src="homework-exams/nju-report/previews/01-cover.png" width="104" alt="NJU Course Report Template"/> | **NJU Course Report Template**<br/><sub>Apache-2.0 lightweight Chinese university course report template</sub> | `XeLaTeX` | `Apache-2.0` | `Verified` | [Upstream](https://github.com/Sensente/NJU_LaTex_Template) | [Guide](./homework-exams/nju-report/README.md)<br/>[Showcase](./homework-exams/nju-report/README_SHOWCASE.md) |
 
-### Diagrams & TikZ (1)
+### Diagrams & TikZ (3)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
 | <img src="diagrams/awesome-latex-drawing/previews/01-bayesnet.png" width="104" alt="Awesome LaTeX Drawing (TikZ)"/> | **Awesome LaTeX Drawing (TikZ)**<br/><sub>2k+ star MIT library of TikZ Bayesian nets, tensors, and ML diagrams</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/xinychen/awesome-latex-drawing) | [Guide](./diagrams/awesome-latex-drawing/README.md)<br/>[Showcase](./diagrams/awesome-latex-drawing/README_SHOWCASE.md) |
+| <img src="diagrams/plotneuralnet/previews/01-unet.png" width="104" alt="PlotNeuralNet TikZ Architecture Diagrams"/> | **PlotNeuralNet TikZ Architecture Diagrams**<br/><sub>MIT-licensed TikZ toolkit for drawing 3D neural network architectures (6 pure-vector examples)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/HarisIqbal88/PlotNeuralNet) | [Guide](./diagrams/plotneuralnet/README.md)<br/>[Showcase](./diagrams/plotneuralnet/README_SHOWCASE.md) |
+| <img src="diagrams/annotate-equations/previews/01-cover.png" width="104" alt="Annotate Equations TikZ Package & Examples"/> | **Annotate Equations TikZ Package & Examples**<br/><sub>MIT-licensed TikZ package for colorful annotated equations in papers and slides</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/st--/annotate-equations) | [Guide](./diagrams/annotate-equations/README.md)<br/>[Showcase](./diagrams/annotate-equations/README_SHOWCASE.md) |
 
 ### Quick Start
 

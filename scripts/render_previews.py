@@ -6,6 +6,7 @@ Outputs:
   - docs/assets/previews/<id>/*.webp  (lightweight assets for GitHub Pages)
   - catalog/previews_manifest.json
 """
+import argparse
 import json
 import os
 import fitz  # PyMuPDF
@@ -615,6 +616,84 @@ SPECS = {
             ("04-bib", 29, "参考文献", "Bibliography"),
         ],
     ),
+    "slides/unipi-beamer": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "主标题页（深蓝+暖金视觉风格）", "Title Slide (Navy & Gold)"),
+            ("02-section", 10, "分节过渡页（分栏色块）", "Section Divider"),
+            ("03-theorem", 15, "定理、证明与开放问题块", "Theorem, Proof & Open Problem Blocks"),
+            ("04-columns", 19, "双栏对比与全宽总结框", "Two-Column Comparison & Fullwidth Box"),
+            ("05-soft-blocks", 35, "Soft2 无边栏着色卡片样式", "Soft2 Tinted Card Blocks"),
+            ("06-code-slide", 44, "深色代码高亮专属页面", "Dark Code Frame (unipicodeframe)"),
+            ("07-pseudocode", 46, "算法伪代码环境（pseudoblock）", "Pseudocode Block Environment"),
+            ("08-footcite", 56, "biblatex 脚注完整引用", "Footnote Full Citation (biblatex)"),
+            ("09-references", 58, "参考文献页", "References Slide"),
+        ],
+    ),
+    "papers/review-response": (
+        "review_response.pdf",
+        [
+            ("01-title", 1, "审稿回复封面（稿件号与作者）", "Response Cover Page"),
+            ("02-cover-letter", 2, "致编辑说明信（Cover Letter）", "Cover Letter to Editor"),
+            ("03-editor", 3, "编辑意见与回复区块", "Editor Comments & Response"),
+            ("04-reviewer1", 4, "审稿人 1 逐点意见与修订高亮框", "Reviewer 1 Point-by-Point & Changes"),
+            ("05-reviewer2", 6, "审稿人 2 总体与分条回复", "Reviewer 2 Response & Running Header"),
+            ("06-partbib", 8, "分条参考文献（printpartbibliography）", "Per-Comment Bibliography"),
+        ],
+    ),
+    "diagrams/plotneuralnet": (
+        "examples/Unet/Unet.pdf",
+        [
+            ("01-unet", 1, "U-Net 编码器-解码器结构图", "U-Net Encoder-Decoder Diagram"),
+            ("02-unet-ushape", 1, "U-Net U 型跳跃连接图", "U-Net U-Shape Skip Connections"),
+            ("03-vgg16", 1, "VGG-16 卷积与全连接网络图", "VGG-16 CNN Architecture"),
+            ("04-hed", 1, "HED 多尺度边缘检测网络图", "HED Multi-Scale Edge Network"),
+            ("05-fcn32", 1, "FCN-32s 全卷积语义分割图", "FCN-32s Segmentation Network"),
+            ("06-softmax", 1, "SoftmaxLoss 反向传播示意图", "SoftmaxLoss Forward/Backward Block"),
+        ],
+    ),
+    "thesis/fau-book": (
+        "thesis.pdf",
+        [
+            ("01-cover", 1, "德语数学学位论文封面", "German Math Thesis Title Page"),
+            ("02-toc", 4, "目录结构", "Table of Contents"),
+            ("03-chapter", 7, "细线章标题与正文排版", "Chapter Opener & Typography"),
+            ("04-bibliography", 12, "参考文献页", "Bibliography"),
+            ("05-index", 13, "主题索引页", "Subject Index"),
+        ],
+    ),
+    "thesis/snu-ece-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "韩语学士学位论文封面", "Korean BSc Thesis Cover"),
+            ("02-approval", 2, "导师与委员会签署页", "Approval Page"),
+            ("03-toc", 4, "韩语目录", "Table of Contents"),
+            ("04-chapter", 8, "公式与双语图注（占位框）", "Equations & Bilingual Subfigure Captions"),
+            ("05-table", 9, "双语三线表与物理常数", "Bilingual Table & Physical Constants"),
+        ],
+    ),
+    "diagrams/annotate-equations": (
+        "annotate-equations.pdf",
+        [
+            ("01-cover", 1, "薛定谔方程标注总览与目录", "Schrödinger Equation Overview & TOC"),
+            ("02-simple", 3, "双变量标注与高亮高度控制", "Double Annotations & Highlight Height"),
+            ("03-options", 4, "透明度与标注字体定制", "Highlight Shade & Font Options"),
+            ("04-styles", 5, "TikZ 样式与箭头自定义", "Custom TikZ Styles & Arrows"),
+            ("05-examples", 7, "多方程变量跟踪示例", "Multi-Equation Tracking Example"),
+        ],
+    ),
+}
+
+# Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
+MODULE_PDFS = {
+    "diagrams/plotneuralnet": {
+        "01-unet": "examples/Unet/Unet.pdf",
+        "02-unet-ushape": "examples/Unet_Ushape/Unet_ushape.pdf",
+        "03-vgg16": "examples/VGG16/vgg16.pdf",
+        "04-hed": "examples/HED/HED.pdf",
+        "05-fcn32": "examples/fcn32s/fcn32.pdf",
+        "06-softmax": "examples/SoftmaxLoss/SoftmaxLoss.pdf",
+    },
 }
 
 def render_page_to_img(doc, page_1idx, target_w=1100, crop_norm=None):
@@ -638,17 +717,49 @@ def render_page_to_img(doc, page_1idx, target_w=1100, crop_norm=None):
     return img
 
 def main():
-    manifest = {}
-    for key, (pdf_rel, modules) in SPECS.items():
-        pdf_path = os.path.join(BASE, key, pdf_rel)
+    parser = argparse.ArgumentParser(description="Render template preview PNG/WebP screenshots.")
+    parser.add_argument("--only", action="append", help="Render only specified template ID(s) and merge into manifest.")
+    parser.add_argument("--pdf-override", action="append", help="Override PDF path as id=abs_or_rel_path (e.g. from build/ dir).")
+    args = parser.parse_args()
+
+    out_path = os.path.join(BASE, "catalog", "previews_manifest.json")
+    if args.only and os.path.exists(out_path):
+        manifest = json.load(open(out_path, encoding="utf-8"))
+    else:
+        manifest = {}
+
+    overrides = {}
+    for ov in (args.pdf_override or []):
+        k, v = ov.split("=", 1)
+        overrides[k] = v
+
+    targets = [k for k in SPECS if k in args.only] if args.only else list(SPECS.keys())
+    if args.only:
+        missing = set(args.only) - set(SPECS.keys())
+        if missing:
+            raise SystemExit(f"Unknown template ID(s): {sorted(missing)}")
+
+    for key in targets:
+        pdf_rel, modules = SPECS[key]
+        base_override = overrides.get(key)
+        mod_map = MODULE_PDFS.get(key, {})
         prev_dir = os.path.join(BASE, key, "previews")
         os.makedirs(prev_dir, exist_ok=True)
         web_id = key.replace("/", "--")
         web_dir = os.path.join(DOCS_PREV, web_id)
         os.makedirs(web_dir, exist_ok=True)
 
-        doc = fitz.open(pdf_path)
-        total_pages = len(doc)
+        default_pdf = base_override if (base_override and os.path.isfile(base_override)) else os.path.join(BASE, key, pdf_rel)
+        if mod_map and base_override and os.path.isdir(base_override):
+            default_pdf = os.path.join(base_override, pdf_rel)
+
+        doc_cache = {}
+        def get_doc(p):
+            if p not in doc_cache:
+                doc_cache[p] = fitz.open(p)
+            return doc_cache[p]
+
+        total_pages = len(get_doc(default_pdf))
         items = []
         for mod in modules:
             if len(mod) == 4:
@@ -656,8 +767,17 @@ def main():
                 crop = None
             else:
                 stem, pnum, label_zh, label_en, crop = mod
-            if pnum > total_pages:
-                pnum = total_pages
+            if stem in mod_map:
+                if base_override and os.path.isdir(base_override):
+                    mod_pdf = os.path.join(base_override, mod_map[stem])
+                else:
+                    mod_pdf = os.path.join(BASE, key, mod_map[stem])
+            else:
+                mod_pdf = default_pdf
+            doc = get_doc(mod_pdf)
+            mpages = len(doc)
+            if pnum > mpages:
+                pnum = mpages
             # Higher width for poster/wide slides
             tw = 1400 if (key == "posters/gemini-poster" and stem == "01-full") else 1100
             img = render_page_to_img(doc, pnum, target_w=tw, crop_norm=crop)
@@ -683,11 +803,11 @@ def main():
                 "height": img.height,
                 "is_crop": crop is not None,
             })
-        doc.close()
+        for d in doc_cache.values():
+            d.close()
         manifest[key] = {"pdf": pdf_rel, "total_pages": total_pages, "previews": items}
         print(f"OK {key:36s} {len(items)} screenshots ({total_pages}p PDF)")
 
-    out_path = os.path.join(BASE, "catalog", "previews_manifest.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=2, ensure_ascii=False)
     print(f"Saved manifest -> {out_path}")

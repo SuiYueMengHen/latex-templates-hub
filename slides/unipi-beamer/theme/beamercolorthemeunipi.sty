@@ -1,0 +1,81 @@
+% =============================================================================
+% beamercolorthemeunipi.sty
+% Colour theme inspired by the visual identity of the University of Pisa
+% (unofficial).  Author: Angelo Nardone - License: MIT
+%
+% This is the only file to edit to adapt the palette to another institution.
+% =============================================================================
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesFile{beamercolorthemeunipi.sty}[2026/03/29 Colour theme -- UniPi identity]
+
+\RequirePackage{xcolor}
+
+% -----------------------------------------------------------------------------
+% Raw colours
+% -----------------------------------------------------------------------------
+
+% Primary blues
+\definecolor{UniPiBlue}    {HTML}{003B5C}   % main brand colour
+\definecolor{UniPiBlueDark}{HTML}{002A43}   % headings
+\definecolor{UniPiBlueMid} {HTML}{7A97AD}   % mid-tone, secondary accents
+\definecolor{UniPiBlueSoft}{HTML}{EAF1F6}   % very light tint
+
+% Gold accent
+\definecolor{UniPiGold}    {HTML}{B89A5D}   % decorative accents (bars, dashes)
+\definecolor{UniPiGoldDark}{HTML}{8C6F34}   % gold for TEXT (readable on white)
+\definecolor{UniPiGoldSoft}{HTML}{F3EBDD}   % warm tint, card background
+
+% Neutrals
+\definecolor{UniPiBg}      {HTML}{F7F9FB}   % optional tinted slide background
+\definecolor{UniPiCardTint}{HTML}{F3F7FA}   % card background on a white slide
+\colorlet{UniPiCard}{UniPiCardTint}         % card background (see \slidebackground)
+\definecolor{UniPiLight}   {HTML}{F7F9FB}   % legacy alias of UniPiBg
+\definecolor{UniPiText}    {HTML}{163042}   % body text
+\definecolor{UniPiMuted}   {HTML}{5E7385}   % secondary text, captions
+\definecolor{UniPiRule}    {HTML}{C6D2DC}   % thin borders
+\definecolor{UniPiWhite}   {HTML}{FFFFFF}
+
+% Code listings (dark palette)
+\definecolor{UniPiCodeBg}  {HTML}{0D2233}
+\definecolor{UniPiCodeFg}  {HTML}{D4E4F0}
+\definecolor{UniPiCodeKw}  {HTML}{7AB8D9}
+\definecolor{UniPiCodeCmt} {HTML}{5E8099}
+\definecolor{UniPiCodeStr} {HTML}{C8A96E}
+\definecolor{UniPiCodeNum} {HTML}{A3C4D8}
+\definecolor{UniPiCodeFn}  {HTML}{9EC8E0}
+
+% -----------------------------------------------------------------------------
+% Beamer colour assignments
+% -----------------------------------------------------------------------------
+
+% General.  The slide background is white; for a very light tinted background
+% use \slidebackground{tinted} in the preamble.
+\setbeamercolor{normal text}      {fg=UniPiText, bg=white}
+\setbeamercolor{background canvas}{bg=white}
+\setbeamercolor{structure}        {fg=UniPiBlue}
+\setbeamercolor{alerted text}     {fg=UniPiBlueDark}
+
+% Title page
+\setbeamercolor{title}   {fg=UniPiBlueDark}
+\setbeamercolor{subtitle}{fg=UniPiMuted}
+\setbeamercolor{author}  {fg=UniPiText}
+\setbeamercolor{date}    {fg=UniPiMuted}
+
+% Frame title (no background box, so it blends with any slide background)
+\setbeamercolor{frametitle}   {fg=UniPiBlueDark}
+\setbeamercolor{framesubtitle}{fg=UniPiMuted}
+
+% Table of contents
+\setbeamercolor{section in toc}   {fg=UniPiBlueDark}
+\setbeamercolor{subsection in toc}{fg=UniPiMuted}
+
+% Lists
+\setbeamercolor{item}{fg=UniPiBlue}
+
+% Blocks: defaults for plain beamer blocks.  The semantic block environments
+% of the theme set their own accent/title/background (see beamerthemeunipi.sty).
+\setbeamercolor{block title}{fg=UniPiBlue, bg=UniPiBlue}
+\setbeamercolor{block body} {fg=UniPiText, bg=UniPiCard}
+
+\endinput

@@ -71,3 +71,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `thesis/bupt-bachelor-thesis` | sheng-qiang | `MIT` | `1b707b92c6` | [https://github.com/sheng-qiang/BUPTBachelorThesis](https://github.com/sheng-qiang/BUPTBachelorThesis) |
 | `thesis/hnuthesis` | hnuthesis | `MIT` | `1fab80fdaf` | [https://github.com/hnuthesis/hnuthesis](https://github.com/hnuthesis/hnuthesis) |
 | `thesis/oxford-engsci-thesis` | Tinyblack | `MIT` | `f5229a02d3` | [https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template](https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template) |
+| `slides/unipi-beamer` | Angelo Nardone | `MIT` | `c9b73d6541` | [https://github.com/Angelido/beamer-template](https://github.com/Angelido/beamer-template) |
+| `papers/review-response` | Karl-Ludwig Besser (klb2) | `LPPL-1.3c` | `c445eedf93` | [https://github.com/klb2/review-response-template](https://github.com/klb2/review-response-template) |
+| `diagrams/plotneuralnet` | Haris Iqbal (HarisIqbal88) | `MIT` | `e96bc85218` | [https://github.com/HarisIqbal88/PlotNeuralNet](https://github.com/HarisIqbal88/PlotNeuralNet) |
+| `thesis/fau-book` | Tim Roith (FAU-AMMN) | `MIT` | `5d708da902` | [https://github.com/FAU-AMMN/fau-book](https://github.com/FAU-AMMN/fau-book) |
+| `thesis/snu-ece-thesis` | ylemkimon | `Unlicense` | `e84b04b34a` | [https://github.com/ylemkimon/SNU-ECE-BSc-thesis-LaTeX-template](https://github.com/ylemkimon/SNU-ECE-BSc-thesis-LaTeX-template) |
+| `diagrams/annotate-equations` | ST John (st--) | `MIT` | `ff0d770b55` | [https://github.com/st--/annotate-equations](https://github.com/st--/annotate-equations) |

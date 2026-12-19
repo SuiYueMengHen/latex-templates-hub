@@ -2074,6 +2074,271 @@ TEMPLATES = [
         "ai_tips_zh": ["请务必使用 XeLaTeX（不要用 pdfLaTeX）编译 ThesisMain.tex。"],
         "troubleshooting_zh": ["pdfLaTeX 下会因 fontspec 报错，切换到 xelatex 即可。"],
     },
+    {
+        "id": "slides/unipi-beamer",
+        "category": "slides", "slug": "unipi-beamer",
+        "name_zh": "UniPi Beamer 学术演示主题（非官方）",
+        "name_en": "UniPi-Inspired Academic Beamer Theme",
+        "tagline_zh": "受比萨大学视觉风格启发的深蓝+暖金 16:9 学术幻灯片主题，含 61 页完整示例文档",
+        "tagline_en": "Unofficial MIT-licensed academic Beamer theme inspired by University of Pisa colors (61-page guide)",
+        "description_zh": "由 Angelo Nardone 编写的非官方个人 Beamer 主题（MIT 协议），并非比萨大学官方模板。主题采用深海军蓝与暖金色系，提供定理/证明/开放问题/伪代码等多种卡片样式、深色代码页、双栏对比、biblatex 脚注引用与附录无页码模式。本收录副本已移除上游校徽文件 `assets/cherubino.pdf` 并将默认徽标置空，同时将示例邮箱替换为占位符。",
+        "description_en": "An unofficial personal MIT-licensed Beamer theme by Angelo Nardone inspired by University of Pisa visual identity (not officially endorsed). Features navy-and-gold typography with Fira Sans/Mono, theorem/proof/pseudocode blocks, dark code frames, two-column helpers, biblatex footnote citations, and appendix numbering control. The curated copy omits the upstream `assets/cherubino.pdf` crest (default logo empty) and replaces the example email with a placeholder.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Angelo Nardone", "upstream_url": "https://github.com/Angelido/beamer-template", "stars": 2,
+        "entry": "main.tex", "cls_file": "theme/beamerthemeunipi.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && biber main && pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "欧洲", "比萨大学风格", "非官方", "biblatex", "代码高亮", "MIT"],
+        "highlights_zh": [
+            "61 页实用手册式示例，完整展示所有命令、卡片风格与版式开关",
+            "深蓝+暖金高对比度配色集中于 beamercolorthemeunipi.sty，可一键换肤",
+            "内置 theoremblock / pseudoblock / unipicodeframe 与双栏布局工具",
+            "已清理校徽与示例个人邮箱，仅依赖 TeX Live 内置 Fira Sans/Mono 与 biber"
+        ],
+        "highlights_en": [
+            "61-page practical user-guide demo covering every command and layout switch",
+            "Navy-and-gold palette isolated in beamercolorthemeunipi.sty for easy re-skinning",
+            "Built-in theoremblock, pseudoblock, dark unipicodeframe, and two-column helpers",
+            "Omitted university crest and example email; uses TeX Live Fira Sans/Mono and biber"
+        ],
+        "options_table": [
+            ("\\blockstyle{...}", "卡片样式", "default", "支持 soft / soft2 / bar / card 等多种块样式"),
+            ("\\footerstyle{...}", "页脚样式", "full", "支持 full / page / empty 三档页脚"),
+            ("\\titlestyle{...}", "标题页样式", "classic", "配合 \\titleaccent（left / top / none）与 \\titlealign"),
+            ("\\titlelogo{...}", "主徽标路径", "空（已移除默认校徽）", "可按需传入自有合规徽标 PDF/PNG"),
+            ("\\showsectionoverview{true|false}", "自动目录页", "true", "控制每个 \\section 前是否插入章节导航页"),
+            ("theme/beamercolorthemeunipi.sty", "配色文件", "-", "集中定义 UniPi* 主辅色，改一处即可换主题")
+        ],
+        "ai_tips_zh": [
+            "入口文件为 main.tex（位于当前目录），theme/ 位于同级，编译需使用 pdfLaTeX + biber（勿用 XeLaTeX，上游仅针对 pdfLaTeX 加载 Fira）。",
+            "本仓库副本默认不加载校徽且已删除 assets/cherubino.pdf，改写时保持 \\titlelogo{} 为空或指向用户自有授权徽标。",
+            "代码演示页使用 unipicodeframe（基于 listings，无需 shell-escape）；修改后请检查 main.log 是否仍有 0 个未定义引用。"
+        ],
+        "troubleshooting_zh": [
+            "若参考文献显示为 [knuth] 等键名或为空，请确保已运行 biber main 后再二次编译 pdflatex。",
+            "部分轻量 PDF 阅读器可能渲染深色 listings 代码块背景不一致，建议使用 Chrome / Acrobat / Preview 核验。",
+            "若提示缺少 Fira 字体，请在 TeX Live 中安装 fira 宏包（TeX Live 2025 完整版已内置）。",
+            "上游示例中存在 2 处轻微 Overfull hbox（6pt 与 68pt，见示例源码第 209/390 行），无缺字或严重裁剪，可按实际文本微调。"
+        ],
+    },
+    {
+        "id": "papers/review-response",
+        "category": "papers", "slug": "review-response",
+        "name_zh": "Review Response 期刊审稿逐点回复模板",
+        "name_en": "Review Response to Reviewers Template",
+        "tagline_zh": "LPPL-1.3c 开源审稿意见逐点回复与修改高亮文档类（含 Cover Letter 与分条引用）",
+        "tagline_en": "LPPL-1.3c KOMA-Script class for point-by-point peer-review response letters",
+        "description_zh": "由 Karl-Ludwig Besser 维护的高星期刊审稿回复模板（reviewresponse.cls，基于 scrartcl 与 tcolorbox）。自带致编辑信、编辑与多位审稿人分节、自动编号评论框（revcomment）、修订高亮框（changes）、总结回复框（concludingresponse）以及 biblatex 分条参考文献（\\printpartbibliography）。",
+        "description_en": "Popular LPPL-1.3c LaTeX class (reviewresponse.cls) built on scrartcl and tcolorbox for responding to journal editors and reviewers. Includes cover letter integration, auto-numbered comment boxes, highlighted manuscript-change blocks, concluding responses, and per-comment bibliographies via biblatex.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Karl-Ludwig Besser (klb2)", "upstream_url": "https://github.com/klb2/review-response-template", "stars": 153,
+        "entry": "review_response.tex", "cls_file": "reviewresponse.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf review_response.tex", "manual_cmd": "pdflatex review_response.tex && biber review_response && pdflatex review_response.tex && pdflatex review_response.tex",
+        "compile_status": "verified",
+        "tags": ["审稿回复", "期刊投稿", "Rebuttal", "tcolorbox", "biblatex", "LPPL-1.3c"],
+        "highlights_zh": [
+            "独立 reviewresponse.cls 文档类，结构清晰且零外部图片依赖",
+            "自动编号 revcomment + breakable 跨页支持 + changes 修订高亮框",
+            "支持 \\printpartbibliography 在每条回复下方单独列出参考文献",
+            "配色与边框粗细可在主文件直接重定义，无需改动 .cls"
+        ],
+        "highlights_en": [
+            "Self-contained reviewresponse.cls with zero external image dependencies",
+            "Auto-numbered revcomment boxes, breakable overflow, and changes highlight blocks",
+            "Supports \\printpartbibliography for localized references under individual replies",
+            "Customizable colors and border widths directly in the main .tex file"
+        ],
+        "options_table": [
+            ("revnumtocomment", "审稿人编号前缀", "true", "控制评论编号显示为 Comment 2.3 等分级格式"),
+            ("revnumtoheader", "页眉审稿人提示", "true", "长回复文档中在页眉显示当前审稿人"),
+            ("\\journal{...} / \\manuscript{...}", "稿件元数据", "-", "设置目标期刊名与稿件编号"),
+            ("\\begin{revcomment} / \\begin{revresponse}", "意见与回复", "-", "自动编号审稿意见与作者回复"),
+            ("\\begin{changes}", "修订对照框", "-", "绿色左边框高亮展示论文修改段落"),
+            ("\\printpartbibliography{keys}", "分条文献", "-", "在当前回复后仅打印指定 bibkey")
+        ],
+        "ai_tips_zh": [
+            "保持 reviewresponse.cls 原样不变（遵循 LPPL-1.3c）；所有稿件信息、颜色覆盖与回复内容均写在 review_response.tex 与 cover_letter.tex 中。",
+            "使用 pdfLaTeX + biber 编译，确保 \\printpartbibliography 正常输出。",
+            "若审稿意见较长，请使用 \\begin{revcomment}[breakable] 避免框体溢出页面底部。"
+        ],
+        "troubleshooting_zh": [
+            "若参考文献显示为未解析引用，请先运行 biber review_response 再重跑两次 pdflatex。",
+            "如需中文回复，可将引擎切换为 LuaLaTeX 或 XeLaTeX 并加载 ctex/fontspec（勿删 reviewresponse.cls 原版权头）。",
+            "cover_letter.tex 由主文件直接引用，请从项目根目录编译 review_response.tex。"
+        ],
+    },
+    {
+        "id": "diagrams/plotneuralnet",
+        "category": "diagrams", "slug": "plotneuralnet",
+        "name_zh": "PlotNeuralNet 神经网络结构矢量绘图库",
+        "name_en": "PlotNeuralNet TikZ Architecture Diagrams",
+        "tagline_zh": "25k 星标 MIT 协议 LaTeX/TikZ 深度学习网络结构图工具包（含 6 套纯矢量范例）",
+        "tagline_en": "MIT-licensed TikZ toolkit for drawing 3D neural network architectures (6 pure-vector examples)",
+        "description_zh": "GitHub 25k+ 星标的科研绘图经典项目（HarisIqbal88/PlotNeuralNet），提供 Box、RightBandedBox、Ball 等 3D 透视神经网络层样式（layers/*.sty）与可选 Python 脚本接口（pycore/）。本收录副本精选 6 套完全不依赖外部位图的纯 TikZ 矢量示例（U-Net、U-Net U 型、VGG-16、HED、FCN-32s、SoftmaxLoss），已清理未标明来源的示例照片与 .pyc/.idea 文件。",
+        "description_en": "Widely adopted MIT-licensed TikZ toolkit (25k+ stars) for publication-quality 3D neural network diagrams. Includes modular layer styles (layers/*.sty), optional Python generators (pycore/), and 6 pure-vector LaTeX examples (U-Net, U-Net U-shape, VGG-16, HED, FCN-32s, SoftmaxLoss) with external unverified photos and IDE artifacts omitted.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Haris Iqbal (HarisIqbal88)", "upstream_url": "https://github.com/HarisIqbal88/PlotNeuralNet", "stars": 25149,
+        "entry": "examples/Unet/Unet.tex", "cls_file": "layers/init.tex", "work_dir": "examples/Unet",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf Unet.tex", "manual_cmd": "pdflatex Unet.tex",
+        "compile_status": "verified",
+        "tags": ["科研绘图", "TikZ", "神经网络", "深度学习", "U-Net", "VGG", "MIT"],
+        "highlights_zh": [
+            "6 套经典网络纯矢量 TikZ 示例全部本地 rc=0 编译通过，无位图依赖",
+            "模块化 layers/Box.sty、RightBandedBox.sty、Ball.sty 可自由组合任意 CNN/分割网络",
+            "附带 pycore/tikzeng.py Python 生成接口，方便参数化批量绘制网络结构",
+            "已移除来源不明的 cats.jpg/data 示例图、预编译 PDF 与 .pyc/.idea 杂项"
+        ],
+        "highlights_en": [
+            "All 6 included pure-TikZ classic architectures compile cleanly (rc=0) with zero raster dependencies",
+            "Reusable Box, RightBandedBox, and Ball layer styles for custom CNN and segmentation figures",
+            "Includes pycore/tikzeng.py Python helper for programmatic TikZ generation",
+            "Omitted unverified sample photos, prebuilt PDFs, .pyc, and IDE files"
+        ],
+        "options_table": [
+            ("examples/Unet/Unet.tex", "U-Net 示例", "-", "编码器-解码器跳跃连接图（主入口）"),
+            ("examples/Unet_Ushape/Unet_ushape.tex", "U 型 U-Net", "-", "经典 U 型对称排布视图"),
+            ("examples/VGG16/vgg16.tex", "VGG-16 示例", "-", "多层卷积、池化与全连接向量"),
+            ("examples/HED/HED.tex", "HED 示例", "-", "多尺度侧输出边缘检测结构"),
+            ("examples/fcn32s/fcn32.tex", "FCN-32s 示例", "-", "全卷积语义分割结构"),
+            ("examples/SoftmaxLoss/SoftmaxLoss.tex", "SoftmaxLoss 块", "-", "含前后向梯度数学公式的算子示意图"),
+            ("layers/*.sty", "核心层样式", "-", "Box / RightBandedBox / Ball 3D 透视绘制宏")
+        ],
+        "ai_tips_zh": [
+            "必须进入对应子目录（如 examples/Unet）编译，因为 .tex 使用相对路径 \\subimport{../../layers/}{init}。",
+            "调整网络颜色直接修改文件头部的 \\def\\ConvColor 等颜色定义即可。",
+            "未收录的 AlexNet/LeNet/fcn8s 在上游包含缺失宏定义或来源不明照片，如需使用请参考上游仓库并自行替换输入图。"
+        ],
+        "troubleshooting_zh": [
+            "若提示 layers/init.tex 找不到，请确认当前工作目录是 examples/<网络名>/ 而非仓库根目录。",
+            "若在论文中嵌入生成结果，建议使用 standalone 文档类直接 \\includegraphics{Unet.pdf} 以保持无损矢量清晰度。"
+        ],
+    },
+    {
+        "id": "thesis/fau-book",
+        "category": "thesis", "slug": "fau-book",
+        "name_zh": "FAU-Book 德国埃尔朗根大学数学学位论文/讲义类",
+        "name_en": "FAU-Book Mathematics Thesis & Lecture Notes Class",
+        "tagline_zh": "MIT 协议德国 FAU 数学系学位论文与课程讲义文档类（含参考文献与主题索引）",
+        "tagline_en": "MIT-licensed FAU Erlangen-Nürnberg mathematics thesis and lecture notes class",
+        "description_zh": "由德国埃尔朗根-纽伦堡大学（FAU）应用数学团队（FAU-AMMN）开源的学位论文与课程讲义文档类（fau-book.cls，MIT 协议）。结构清晰分离 frontmatter / mainmatter / backmatter / styles，内置清爽的薄荷绿细线章标题、参考文献（biblatex）、主题索引与德国高校声明页。已将示例正文脚注中的个人邮箱替换为占位符。",
+        "description_en": "Clean MIT-licensed mathematics thesis and lecture-notes class (fau-book.cls) by FAU-AMMN (Friedrich-Alexander-Universität Erlangen-Nürnberg). Separates frontmatter, mainmatter, backmatter, and styles with minimalist teal-rule chapter openers, biblatex bibliography, subject index, and declaration page. Example email in introduction footnote replaced with a placeholder.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Tim Roith (FAU-AMMN)", "upstream_url": "https://github.com/FAU-AMMN/fau-book", "stars": 18,
+        "entry": "thesis.tex", "cls_file": "fau-book.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf thesis.tex", "manual_cmd": "pdflatex thesis.tex && biber thesis && makeindex thesis && pdflatex thesis.tex && pdflatex thesis.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "讲义", "德国", "欧洲", "数学", "索引", "MIT"],
+        "highlights_zh": [
+            "德国高校经典数学排版风格，薄荷绿细线章标题与留白比例克制",
+            "模块化目录结构（frontmatter/mainmatter/backmatter/styles）",
+            "自带 biblatex 参考文献、主题索引与德英双语声明示例",
+            "零校徽、零专有字体依赖，pdfLaTeX 直接 rc=0 构建（15 页）"
+        ],
+        "highlights_en": [
+            "Refined German mathematics typesetting with thin teal chapter rules",
+            "Modular frontmatter, mainmatter, backmatter, and styles layout",
+            "Built-in biblatex bibliography, subject index, and declaration page",
+            "Zero university logos or proprietary fonts; builds cleanly with pdfLaTeX (15p)"
+        ],
+        "options_table": [
+            ("thesis.tex", "主入口", "-", "组织前置页、正文章节与后置索引"),
+            ("styles/fau-colors.sty", "配色定义", "-", "集中管理 FAU 主题配色变量"),
+            ("styles/fau-appearence.sty", "版式外观", "-", "控制章标题、页眉页脚与定理样式"),
+            ("styles/fau-symbols.sty", "数学宏", "-", "常用数学分析与泛函算子简写"),
+            ("backmatter/thesis-bibliography.bib", "文献库", "-", "biblatex 参考文献数据")
+        ],
+        "ai_tips_zh": [
+            "入口文件为 thesis.tex，编译使用 pdfLaTeX + biber（可搭配 makeindex 生成主题索引）。",
+            "修改颜色与章节外观仅需编辑 styles/ 下对应 .sty 文件，无需改动 fau-book.cls。"
+        ],
+        "troubleshooting_zh": [
+            "若日志提示 thesis.nls 缺失，属于未使用 nomencl 缩略语表时的正常提示，不影响 PDF 输出。",
+            "如需修改为英文标题页与声明，直接编辑 frontmatter/00_preamble.tex 与对应正文。"
+        ],
+    },
+    {
+        "id": "thesis/snu-ece-thesis",
+        "category": "thesis", "slug": "snu-ece-thesis",
+        "name_zh": "SNU ECE 韩国首尔大学学士学位论文模板（非官方）",
+        "name_en": "SNU ECE Bachelor's Thesis Template (Unofficial)",
+        "tagline_zh": "Unlicense 协议韩国首尔大学电气信息工程学士论文模板（韩英双语图注与目录）",
+        "tagline_en": "Unlicense Korean/English Seoul National University ECE BSc thesis template",
+        "description_zh": "首尔大学电气·信息工学部的非官方学士学位论文模板（Unlicense 公共领域许可）。完整覆盖韩语封面、导师与委员会签署页、韩语摘要、目录/表目录/图目录、韩英双语图注与三线表（物理常数示例）、BibTeX 文献与英文摘要。本收录副本已移除上游校徽文件 logo1.pdf / logo2.pdf 并替换为简洁的矢量占位框。",
+        "description_en": "Unofficial Unlicense-dedicated BSc thesis template for Seoul National University ECE. Includes Korean cover, approval page, abstract, TOC/LOT/LOF, bilingual Korean/English captions and three-line tables, BibTeX references, and English abstract. Upstream logo PDFs were omitted and replaced with clean framed placeholder boxes.",
+        "lang": "en", "engine": "XeLaTeX", "license": "Unlicense", "origin": "github",
+        "author": "ylemkimon", "upstream_url": "https://github.com/ylemkimon/SNU-ECE-BSc-thesis-LaTeX-template", "stars": 21,
+        "entry": "main.tex", "cls_file": "main.tex", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "韩国", "首尔大学", "韩英双语", "非官方", "Unlicense"],
+        "highlights_zh": [
+            "本仓库首套韩国高校学位论文模板，填补东亚非中文语种空白",
+            "完整支持韩语排版、kotex 与韩英双语图表标题（bicaption）",
+            "Unlicense 公共领域协议，已移除上游校徽并改为干净占位框",
+            "XeLaTeX 本地 clean build 通过（rc=0，12 页）"
+        ],
+        "highlights_en": [
+            "First Korean university thesis template in this hub, expanding East Asian coverage",
+            "Full Korean typesetting (kotex) with bilingual Korean/English captions",
+            "Unlicense public domain; upstream logos replaced with clean placeholder boxes",
+            "Verified clean XeLaTeX build (rc=0, 12 pages)"
+        ],
+        "options_table": [
+            ("main.tex", "主文件与样式", "-", "含韩文/英文封面、字体配置、章节与示例"),
+            ("bib.bib", "参考文献", "-", "BibTeX 引用数据库")
+        ],
+        "ai_tips_zh": [
+            "必须使用 XeLaTeX 编译（支持韩文字体与 kotex），不要使用 pdfLaTeX。",
+            "如需插入学校或实验图，请替换第 2.1 节的占位框为自有授权图片。"
+        ],
+        "troubleshooting_zh": [
+            "若韩文字体未安装，请在 TeX Live 中安装 collection-langkorean（包含 UnDotum/UnBatang 等开源韩文字体）。",
+            "修改参考文献后需执行 bibtex main 再二次编译 xelatex。"
+        ],
+    },
+    {
+        "id": "diagrams/annotate-equations",
+        "category": "diagrams", "slug": "annotate-equations",
+        "name_zh": "Annotate Equations TikZ 公式高亮标注宏包",
+        "name_en": "Annotate Equations TikZ Package & Examples",
+        "tagline_zh": "MIT 协议 CTAN 公式彩色高亮与箭头注释宏包（含 7 页完整文档与多组示例）",
+        "tagline_en": "MIT-licensed TikZ package for colorful annotated equations in papers and slides",
+        "description_zh": "由 ST John 开发的流行 LaTeX 宏包（st--/annotate-equations，MIT 协议），基于 TikZ remember picture 提供 \\eqnmarkbox、\\eqnmark、\\annotate 与 \\annotatetwo 等简洁命令，可在学术论文和 Beamer 幻灯片中为方程变量添加彩色底纹与指向箭头标注。附带 7 页完整使用手册及文章/Beamer 示例代码。",
+        "description_en": "Popular MIT-licensed LaTeX package (st--/annotate-equations) built on TikZ remember picture for clean, colorful equation annotations in papers and Beamer decks. Includes \\eqnmarkbox, \\eqnmark, \\annotate, and \\annotatetwo macros, a 7-page manual, and standalone article/Beamer examples.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "ST John (st--)", "upstream_url": "https://github.com/st--/annotate-equations", "stars": 582,
+        "entry": "annotate-equations.tex", "cls_file": "annotate-equations.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf annotate-equations.tex", "manual_cmd": "pdflatex annotate-equations.tex && pdflatex annotate-equations.tex",
+        "compile_status": "verified",
+        "tags": ["科研绘图", "公式标注", "TikZ", "CTAN", "MIT"],
+        "highlights_zh": [
+            "单文件 annotate-equations.sty 即插即用，零外部图片依赖",
+            "支持单变量、双变量跨项箭头与多行方程高亮标注",
+            "可灵活控制高亮高度、透明度（shade）、标注字体与 TikZ 箭头样式",
+            "7 页完整英文手册式源码本地 rc=0 通过，含 article/Beamer 独立示例"
+        ],
+        "highlights_en": [
+            "Drop-in single-file annotate-equations.sty with zero raster dependencies",
+            "Single-term, paired-term, and multi-equation annotation arrows",
+            "Configurable highlight height, shade opacity, label fonts, and TikZ arrow styles",
+            "7-page documentation PDF compiles cleanly (rc=0) plus article and Beamer examples"
+        ],
+        "options_table": [
+            ("\\eqnmarkbox[color]{id}{expr}", "高亮框标记", "-", "给公式项添加半透明背景框并定义 TikZ 节点"),
+            ("\\eqnmark[color]{id}{expr}", "文字着色标记", "-", "仅着色文字并定义标注节点"),
+            ("\\annotate[opts]{pos}{id}{text}", "单点标注", "-", "从节点引出箭头与说明文字"),
+            ("\\annotatetwo[opts]{pos}{id1}{id2}{text}", "双点标注", "-", "同时指向公式中两个对应变量"),
+            ("\\eqnhighlightshade", "底纹浓度", "17", "0 为纯白，100 为纯色底纹")
+        ],
+        "ai_tips_zh": [
+            "因依赖 TikZ remember picture，必须至少编译两次（推荐使用 latexmk -norc -no-shell-escape -pdf），否则箭头位置会偏移。",
+            "在方程前后预留 \\vspace（例如 3em/1em）以防止上下标注箭头与正文重叠。"
+        ],
+        "troubleshooting_zh": [
+            "若箭头跑偏到页面左上角，通常是因为只编译了一遍；再运行一次 pdflatex 或改用 latexmk 即可对齐。",
+            "如需在 Beamer 中复用，请参考 examples/demo_manual_annotate_beamer.tex。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):
@@ -2250,6 +2515,9 @@ def build_root_readme(catalog, collections):
     total_tpl = len(catalog)
     total_cats = len(CATEGORIES)
     total_shots = sum(len(t["previews"]) for t in catalog)
+    cat_counts = {c["id"]: sum(1 for t in catalog if t["category"] == c["id"]) for c in CATEGORIES}
+    total_slides = cat_counts.get("slides", 0)
+    total_thesis = cat_counts.get("thesis", 0)
 
     mega_rows = "\n".join(
         f"| **{c['name']}** | `{c['license']}` | `{c['stars']}` | `{c['size_mb']} MB` | {c['desc_zh']} | [{c['repo']}]({c['url']}) |"
@@ -2303,12 +2571,12 @@ def build_root_readme(catalog, collections):
 
 <div align="center">
 
-**{total_tpl} 套精选开源 LaTeX 模板 · {total_cats} 大分类 · {total_shots} 张真实编译截图 · 含 15 套 Beamer 主题与国内外高校汇总**
+**{total_tpl} 套精选开源 LaTeX 模板 · {total_cats} 大分类 · {total_shots} 张真实编译截图 · 含 {total_slides} 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)]({PAGES_URL})
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
 [![Templates](https://img.shields.io/badge/Templates-{total_tpl}-334155?style=flat-square)](#模板总目录)
-[![Beamer](https://img.shields.io/badge/Beamer_Themes-15-475569?style=flat-square)](#模板总目录)
+[![Beamer](https://img.shields.io/badge/Beamer_Themes-{total_slides}-475569?style=flat-square)](#模板总目录)
 [![Previews](https://img.shields.io/badge/Screenshots-{total_shots}-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点]({PAGES_URL})** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
@@ -2333,15 +2601,15 @@ def build_root_readme(catalog, collections):
 
 ```text
 latex-templates-hub/
-|-- slides/              # 演示文稿 Beamer（15 套，含 Urinx 7 色合集）
-|-- thesis/              # 学位论文（13 套：国内 11 所 + 剑桥 + 牛津）
-|-- books/               # 书籍与教材（6 套：含原创「经典力学（高显）风格教材模板」）
-|-- papers/              # 学术论文与预印本（4 套）
-|-- resumes/             # 简历与 CV（11 套，含 latexcv 5 合 1 合集）
-|-- posters/             # 学术海报（4 套）
-|-- notes/               # 笔记与速查表（4 套）
-|-- homework-exams/      # 作业、实验报告、试卷与基金申请（7 套）
-|-- diagrams/            # 科研绘图与 TikZ（1 套：awesome-latex-drawing 合集）
+|-- slides/              # 演示文稿 Beamer（{total_slides} 套）
+|-- thesis/              # 学位论文（{total_thesis} 套）
+|-- books/               # 书籍与教材（{cat_counts.get('books', 0)} 套）
+|-- papers/              # 学术论文与预印本（{cat_counts.get('papers', 0)} 套）
+|-- resumes/             # 简历与 CV（{cat_counts.get('resumes', 0)} 套）
+|-- posters/             # 学术海报（{cat_counts.get('posters', 0)} 套）
+|-- notes/               # 笔记与速查表（{cat_counts.get('notes', 0)} 套）
+|-- homework-exams/      # 作业、实验报告、试卷与基金申请（{cat_counts.get('homework-exams', 0)} 套）
+|-- diagrams/            # 科研绘图与 TikZ（{cat_counts.get('diagrams', 0)} 套）
 |-- catalog/             # 结构化 JSON 数据清单
 |-- docs/                # GitHub Pages 静态站点
 |-- scripts/             # 截图渲染、文档生成与投票同步脚本
@@ -2390,7 +2658,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **{total_tpl} open-source LaTeX templates** across **{total_cats} categories** (including **14 Beamer presentation themes** and **10 university thesis classes**), verified locally with **{total_shots} rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **{total_tpl} open-source LaTeX templates** across **{total_cats} categories** (including **{total_slides} Beamer presentation themes** and **{total_thesis} university thesis classes**), verified locally with **{total_shots} rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 

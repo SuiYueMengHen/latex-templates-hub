@@ -1,0 +1,901 @@
+% =============================================================================
+% main.tex -- demo and user guide of the `unipi' Beamer theme
+% Engine: pdfLaTeX.   Build: pdflatex -> biber -> pdflatex -> pdflatex
+% Folder: theme/beamerthemeunipi.sty, theme/beamercolorthemeunipi.sty, refs.bib
+% (the theme already loads Fira Sans/Mono, tikz, tcolorbox, listings, ...)
+% =============================================================================
+\documentclass[aspectratio=169,t]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+
+\usepackage[backend=biber, style=numeric, citestyle=numeric, giveninits=true]{biblatex}
+\addbibresource{refs.bib}
+
+% The .sty files live in theme/
+\makeatletter
+\def\input@path{{theme/}}
+\makeatother
+\usetheme{unipi}
+
+\usetikzlibrary{trees}
+
+% Global style (each of them can be changed again later, see "Style options")
+\blockstyle{soft2}
+\footerstyle{page}
+\titlestyle{kicker}
+
+\hfuzz=2pt
+\vfuzz=2pt
+
+% Automatic outline slide at each \section (switch off with {false})
+\showsectionoverview{true}
+
+% The theme's \code is light blue (made for the dark listing background) and is
+% hard to read on white slides: use the institutional blue here.
+\renewcommand{\code}[1]{{\ttfamily\color{UniPiBlue}#1}}
+
+% Helper used in this guide only: typeset a command name
+\newcommand{\cs}[1]{\code{\textbackslash #1}}
+
+% -----------------------------------------------------------------------------
+% Metadata -- all fields are optional; an empty field is simply not shown
+% -----------------------------------------------------------------------------
+\title{UniPi Beamer Theme}
+\subtitle{A practical user guide}
+\author{Angelo Nardone}
+\date{}
+\course{Theme documentation}
+\affiliation{Department of Computer Science -- University of Pisa}
+\footercourse{Documentation}      % shown in the footer with \footerstyle{full}
+\closinginfo{speaker@university.example}
+\titlelogo{}                      % or \titlelogo{path/to/your-logo.pdf}
+
+\begin{document}
+
+\maketitle
+
+% =============================================================================
+\section{Introduction}
+% =============================================================================
+
+\begin{frame}
+  \frametitle{Purpose of this file}
+  \framesubtitle{A guide, not only a demo}
+
+  This document is a \keypoint{practical guide} to the UniPi Beamer theme.
+  Each feature comes with a short academic example: copy what you need and
+  discard the rest.
+
+  \medskip
+  \begin{twocols}
+    \begin{itemize}
+      \item Inline commands
+      \item Blocks and theorem blocks
+      \item Two columns, figures, full width
+      \item Style options
+    \end{itemize}
+  \colbreak
+    \begin{itemize}
+      \item Code and pseudocode
+      \item Special slides
+      \item Citations and references
+      \item Appendix
+    \end{itemize}
+  \end{twocols}
+
+  \begin{noteblock}{How to use this file}
+    The header of \texttt{beamerthemeunipi.sty} lists every command.
+  \end{noteblock}
+\end{frame}
+
+\begin{frame}
+  \frametitle{File structure}
+  \framesubtitle{What the theme consists of}
+
+  \begin{center}
+    \begin{tabular}{ll}
+      \toprule
+      File & Role \\
+      \midrule
+      \texttt{beamerthemeunipi.sty}      & layout, fonts, blocks, commands \\
+      \texttt{beamercolorthemeunipi.sty} & colours only: edit it to create a variant \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+
+  \begin{twocols}
+    \begin{highlightblock}{Load the theme}
+      \cs{usetheme\{unipi\}}
+
+      \smallskip
+      The colour file is loaded automatically.
+    \end{highlightblock}
+  \colbreak
+    \begin{noteblock}{Files in a subfolder}
+      If the files are in \texttt{theme/}, add before \cs{usetheme}:
+
+      \smallskip
+      \code{\textbackslash makeatletter}\\
+      \code{\textbackslash def\textbackslash input@path\{\{theme/\}\}}\\
+      \code{\textbackslash makeatother}
+    \end{noteblock}
+  \end{twocols}
+\end{frame}
+
+% =============================================================================
+\section{Inline Commands}
+% =============================================================================
+
+\sectiondivider[Small commands for everyday text]{Inline Commands}
+
+\begin{frame}
+  \frametitle{Inline commands}
+  \framesubtitle{When to use each one}
+
+  \begin{itemize}
+    \item \cs{keypoint\{...\}}: \keypoint{bold dark-blue emphasis}, for a key concept.
+    \item \cs{highlight\{...\}}: \highlight{gold background}, for a value or a result.
+    \item \cs{code\{...\}}: \code{monospaced blue}, for \code{identifiers} and snippets.
+    \item \cs{sourcenote\{...\}}: centred muted attribution below a figure or a table.
+  \end{itemize}
+
+  \vspace{2em}
+
+  \begin{noteblock}{Quick rule}
+    None of these replaces a block when the content needs a heading.
+  \end{noteblock}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Inline commands in context}
+  \framesubtitle{An example}
+
+  In algorithm analysis, \keypoint{Merge Sort} runs in
+  \highlight{$O(n\log n)$} time and uses \highlight{$O(n)$} extra space.
+  It can be implemented by a function such as \code{merge\_sort(A, lo, hi)}.
+
+  \medskip
+  \begin{center}
+    \begin{tabular}{lcc}
+      \toprule
+      Algorithm & Worst-case time & Extra space \\
+      \midrule
+      Merge Sort & $O(n\log n)$ & $O(n)$ \\
+      Heap Sort  & $O(n\log n)$ & $O(1)$ \\
+      Quick Sort & $O(n^2)$ (average $O(n\log n)$) & $O(\log n)$ \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+  \sourcenote{Adapted from Cormen et al., \emph{Introduction to Algorithms}, 2022.}
+\end{frame}
+
+% =============================================================================
+\section{Blocks}
+% =============================================================================
+
+\sectiondivider[Blocks for structured academic content]{Blocks}
+
+\begin{frame}
+  \frametitle{Which block for what}
+  \framesubtitle{Each block has a colour and an intended use}
+
+  \begin{twocols}[0.55]
+    {\small
+    \begin{tabular}{ll}
+      \toprule
+      Environment & Intended use \\
+      \midrule
+      \texttt{definitionblock}   & definitions \\
+      \texttt{highlightblock}    & key takeaways \\
+      \texttt{goldblock}         & ideas, goals, main results \\
+      \texttt{resultblock}       & derived results \\
+      \texttt{noteblock}         & remarks, asides \\
+      \texttt{warningblock}      & caveats, edge cases \\
+      \texttt{exampleblockunipi} & worked examples \\
+      \texttt{pseudoblock}       & pseudocode \\
+      \bottomrule
+    \end{tabular}}
+  \colbreak
+  \vspace{1em}
+\begin{noteblock}{Naming}
+  \texttt{exampleblockunipi} has a \texttt{unipi} suffix because Beamer
+  already defines \texttt{exampleblock}.
+\end{noteblock}
+  \end{twocols}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Definition, note and warning}
+  \framesubtitle{The three most common blocks}
+
+  \begin{definitionblock}{Definition: comparison sort}
+    A \keypoint{comparison sort} determines the order of the input
+    \emph{only} through pairwise comparisons.
+  \end{definitionblock}
+
+  \begin{noteblock}{Remark}
+    Merge Sort, Heap Sort and Quick Sort are comparison sorts; Counting Sort
+    and Radix Sort are not.
+  \end{noteblock}
+
+  \begin{warningblock}{Warning}
+    With integer keys in a small range, a non-comparison sort may be far faster.
+  \end{warningblock}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Highlight, result and example}
+  \framesubtitle{Key statements and their consequences}
+
+  \begin{highlightblock}{Main idea}
+    In the comparison model, sorting needs \keypoint{$\Omega(n\log n)$}
+    comparisons in the worst case.
+  \end{highlightblock}
+
+  \begin{resultblock}{Consequence}
+    Merge Sort runs in $O(n\log n)$, so it is \keypoint{asymptotically optimal}
+    among comparison sorts.
+  \end{resultblock}
+
+  \begin{exampleblockunipi}{Example}
+    On $\langle 5,3,8,1,4\rangle$ Merge Sort returns $\langle 1,3,4,5,8\rangle$.
+  \end{exampleblockunipi}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Theorem-style blocks}
+  \framesubtitle{Theorem, lemma and corollary add their label to the title}
+
+  \begin{theoremblock}{Lower bound for comparison sorting}
+    Every deterministic comparison sort performs $\Omega(n\log n)$
+    comparisons in the worst case.
+  \end{theoremblock}
+
+  \begin{lemmablock}{Stirling estimate}
+    $\log_2(n!) = \Theta(n\log n)$.
+  \end{lemmablock}
+
+  \begin{corollaryblock}{Optimality of Merge Sort}
+    Merge Sort is asymptotically optimal among comparison sorts.
+  \end{corollaryblock}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Presenting a proof}
+  \framesubtitle{Theorem, proof sketch, open problem}
+
+  \begin{goldblock}{Theorem: lower bound}
+    Every deterministic comparison sort performs $\Omega(n\log n)$
+    comparisons in the worst case.
+  \end{goldblock}
+
+  \begin{resultblock}{Proof sketch}
+    The decision tree has at least $n!$ leaves and at most $2^h$, so
+    $h \ge \log_2(n!) = \Omega(n\log n)$. \hfill\qed
+  \end{resultblock}
+
+  \begin{openproblemblock}{Practical integer sorting}
+    Can $O(n\sqrt{\log\log n})$ sorts compete on real hardware?
+  \end{openproblemblock}
+\end{frame}
+
+% =============================================================================
+\section{Columns and Layout}
+% =============================================================================
+
+\sectiondivider[How to organise content on a slide]{Columns and Layout}
+
+\begin{frame}
+  \frametitle{Two columns}
+  \framesubtitle{The twocols environment}
+
+  \texttt{twocols} wraps Beamer's \texttt{columns}. The optional argument is
+  the \keypoint{left width} as a fraction of the text width
+  (default \highlight{0.48}).
+
+  \medskip
+  \begin{center}
+    \cs{begin\{twocols\}} \quad equal split\\[2pt]
+    \cs{begin\{twocols\}[0.60]} \quad wider left column\\[2pt]
+    \cs{colbreak} \quad separates the two columns\\[2pt]
+    \cs{end\{twocols\}}
+  \end{center}
+
+  \begin{noteblock}{Right column}
+    It is computed as $1-\text{left}-0.04$ (a small gutter).
+  \end{noteblock}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Equal split}
+  \framesubtitle{Both columns have the same weight}
+
+  \begin{twocols}
+    \begin{definitionblock}{Merge Sort}
+      Split in half, sort each half recursively, merge.
+      Time $O(n\log n)$, space $O(n)$.
+    \end{definitionblock}
+  \colbreak
+    \begin{definitionblock}{Heap Sort}
+      Build a max-heap, extract the max $n$ times.
+      Time $O(n\log n)$, space $O(1)$.
+    \end{definitionblock}
+  \end{twocols}
+
+  \begin{noteblock}{Properties}
+    Merge Sort is stable and needs auxiliary space; Heap Sort is in place but
+    not stable.
+  \end{noteblock}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Asymmetric split}
+  \framesubtitle{A wider left column for the main content}
+
+  \begin{twocols}[0.60]
+    \begin{goldblock}{When to use it}
+      When the left side holds the main argument, a theorem or a figure, and
+      the right side holds short remarks.
+    \end{goldblock}
+    \begin{noteblock}{Tip}
+      Left fractions between $0.55$ and $0.65$ work well.
+    \end{noteblock}
+  \colbreak
+  \vspace{5em}
+    \begin{itemize}
+      \item Merge Sort: $a{=}2,b{=}2$
+      \item Binary search: $a{=}1,b{=}2$
+      \item Strassen: $a{=}7,b{=}2$
+    \end{itemize}
+  \end{twocols}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Figures and captions}
+  \framesubtitle{A vector figure drawn with TikZ}
+
+  \begin{twocols}[0.40]
+    Use \code{\textbackslash includegraphics[width=\textbackslash linewidth]\{file\}}
+    for external images, and prefer \highlight{vector formats} (PDF).
+
+    \medskip
+    Here a drawing in TikZ, using the theme colours
+    (\code{UniPiBlue}, \code{UniPiBlueSoft}).
+  \colbreak
+    \begin{center}
+      \begin{tikzpicture}[level distance=0.95cm,
+        level 1/.style={sibling distance=3.4cm},
+        level 2/.style={sibling distance=1.6cm},
+        every node/.style={font=\scriptsize},
+        leaf/.style={draw=UniPiBlue,fill=UniPiBlueSoft,rounded corners=2pt,inner sep=2pt},
+        int/.style={draw=UniPiBlue,fill=white,rounded corners=2pt,inner sep=2pt}]
+        \node[int]{$a<b$?}
+          child{node[int]{$b<c$?}
+            child{node[leaf]{$abc$}}
+            child{node[int]{$a<c$?}
+              child{node[leaf]{$acb$}} child{node[leaf]{$cab$}}}}
+          child{node[int]{$a<c$?}
+            child{node[leaf]{$bac$}}
+            child{node[int]{$b<c$?}
+              child{node[leaf]{$bca$}} child{node[leaf]{$cba$}}}};
+      \end{tikzpicture}
+    \end{center}
+  \end{twocols}
+  \vspace{1em}
+  \sourcenote{Decision tree of a comparison sort on three elements: $3!=6$ leaves.}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Full-width content}
+  \framesubtitle{The fullwidth and fullwidth* environments}
+
+  Normal text stays inside the margins. \texttt{fullwidth} lets wide content use
+  the whole slide width; \texttt{fullwidth*} adds a tinted band.
+
+    \vspace{1em}
+  \begin{fullwidth*}[center]
+    \small
+    \begin{tabular}{@{}lcccc@{}}
+      \toprule
+      Algorithm & Best & Average & Worst & Stable \\
+      \midrule
+      Merge Sort & $O(n\log n)$ & $O(n\log n)$ & $O(n\log n)$ & yes \\
+      Quick Sort & $O(n\log n)$ & $O(n\log n)$ & $O(n^2)$ & no \\
+      \bottomrule
+    \end{tabular}
+  \end{fullwidth*}
+
+  \smallskip
+  \cs{begin\{fullwidth\}[center|left]} \quad or \quad \cs{begin\{fullwidth*\}[center|left]}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Nested lists}
+  \framesubtitle{Three marker levels}
+
+  \begin{twocols}
+    \begin{itemize}
+      \item Comparison sorts
+        \begin{itemize}
+          \item Merge Sort
+            \begin{itemize}
+              \item stable
+              \item $O(n)$ space
+            \end{itemize}
+          \item Heap Sort
+        \end{itemize}
+      \item Non-comparison sorts
+    \end{itemize}
+  \colbreak
+    \begin{enumerate}
+      \item Divide the input
+      \item Sort each half
+      \item Merge
+    \end{enumerate}
+    \begin{noteblock}{Markers}
+      Filled circle, mid-blue dash, open circle.
+    \end{noteblock}
+  \end{twocols}
+\end{frame}
+
+% =============================================================================
+\section{Style Options}
+% =============================================================================
+
+\sectiondivider[Title, footer, blocks and background]{Style Options}
+
+\begin{frame}
+  \frametitle{Style options}
+  \framesubtitle{Set once in the preamble, or change them for a single slide}
+
+  \begin{center}
+    \small
+    \begin{tabular}{ll}
+      \toprule
+      Command & Values \\
+      \midrule
+      \cs{titlestyle}      & \texttt{classic} | \texttt{kicker} \\
+      \cs{titleaccent}     & \texttt{left} | \texttt{top} | \texttt{none} \\
+      \cs{titlealign}      & \texttt{left} | \texttt{center} \\
+      \cs{footerstyle}     & \texttt{full} | \texttt{page} | \texttt{empty} \\
+      \cs{blockstyle}      & \texttt{soft} | \texttt{soft2} | \texttt{card} | \texttt{tab} | \texttt{line} \\
+      \cs{slidebackground} & \texttt{white} | \texttt{tinted} \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+
+  \begin{noteblock}{For a single slide}
+    Wrap the frame in a group: \code{\textbackslash begingroup} \cs{footerstyle\{full\}}
+    \ldots\ \code{\textbackslash endgroup}. The next slides do exactly that.
+  \end{noteblock}
+\end{frame}
+
+% --- title styles ------------------------------------------------------------
+\begin{frame}
+  \frametitle{Kicker title}
+  \framesubtitle{Small title on top, bold subtitle below}
+
+  This is \cs{titlestyle\{kicker\}}: the frame title is a small uppercase
+  label, the \cs{framesubtitle} is the headline. A slide without subtitle falls
+  back to a plain bold title.
+\end{frame}
+
+\begingroup\titlestyle{classic}
+\begin{frame}
+  \frametitle{Classic title, gold tick on the left}
+  \framesubtitle{Not shown in the classic style}
+
+  \cs{titlestyle\{classic\}}: bold title with the accent set by
+  \cs{titleaccent} (default \texttt{left}). The subtitle is not displayed.
+\end{frame}
+\endgroup
+
+\begingroup\titlestyle{classic}\titleaccent{top}\titlealign{center}
+\begin{frame}
+  \frametitle{Classic title, top accent, centred}
+
+  \cs{titleaccent\{top\}} and \cs{titlealign\{center\}}.
+\end{frame}
+\endgroup
+
+\begingroup\titlestyle{classic}\titleaccent{none}
+\begin{frame}
+  \frametitle{Classic title, no accent}
+
+  \cs{titleaccent\{none\}}.
+\end{frame}
+\endgroup
+
+% --- footer styles -----------------------------------------------------------
+\begingroup\footerstyle{full}
+\begin{frame}
+  \frametitle{Footer: full}
+  \framesubtitle{Course on the left, page number on the right}
+
+  \cs{footerstyle\{full\}}. The course comes from \cs{course} or
+  \cs{footercourse}.
+\end{frame}
+\endgroup
+
+\begingroup\footerstyle{page}
+\begin{frame}
+  \frametitle{Footer: page}
+  \framesubtitle{Page number only}
+
+  \cs{footerstyle\{page\}}: the number sits close to the right edge.
+\end{frame}
+\endgroup
+
+\begingroup\footerstyle{empty}
+\begin{frame}
+  \frametitle{Footer: empty}
+  \framesubtitle{No footer at all}
+
+  \cs{footerstyle\{empty\}}: footnotes and \cs{slidecite} move down.
+  \slidecite{Source line placed low, because there is no footer.}
+\end{frame}
+\endgroup
+
+% --- block styles ------------------------------------------------------------
+\newcommand{\blockdemo}{%
+  \begin{definitionblock}{Definition}
+    A \keypoint{comparison sort} uses only pairwise comparisons.
+  \end{definitionblock}
+  \begin{goldblock}{Idea}
+    Count the leaves of the decision tree.
+  \end{goldblock}
+  \begin{warningblock}{Warning}
+    The bound does not apply to non-comparison sorts.
+  \end{warningblock}}
+
+\begingroup\blockstyle{soft}
+\begin{frame}
+  \frametitle{Block style: soft}
+  \framesubtitle{Rounded tinted card with a floating accent bar}
+  \blockdemo
+\end{frame}
+\endgroup
+
+\begingroup\blockstyle{soft2}
+\begin{frame}
+  \frametitle{Block style: soft2}
+  \framesubtitle{Like soft, without the bar: one tint per block type}
+  \blockdemo
+\end{frame}
+\endgroup
+
+\begingroup\blockstyle{card}
+\begin{frame}
+  \frametitle{Block style: card}
+  \framesubtitle{Sharp card with a thin border and an accent bar}
+  \blockdemo
+\end{frame}
+\endgroup
+
+\begingroup\blockstyle{tab}
+\begin{frame}
+  \frametitle{Block style: tab}
+  \framesubtitle{The title is a small label on the top edge}
+  \blockdemo
+\end{frame}
+\endgroup
+
+\begingroup\blockstyle{line}
+\begin{frame}
+  \frametitle{Block style: line}
+  \framesubtitle{No box: only a thin accent line (the lightest)}
+  \blockdemo
+\end{frame}
+\endgroup
+
+% --- background --------------------------------------------------------------
+\begingroup\slidebackground{tinted}
+\begin{frame}
+  \frametitle{Tinted background}
+  \framesubtitle{A very light grey-blue instead of white}
+
+  \cs{slidebackground\{tinted\}} changes the slide background from white to a
+  very light grey-blue (\texttt{F7F9FB}): the difference is subtle, by design.
+
+  \medskip
+  \begin{center}
+    \setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0.4pt}
+    {\color{UniPiRule}\fbox{\colorbox{white}{\parbox[c][1.1cm][c]{3.2cm}{%
+      \centering\color{UniPiText}\small white (default)}}}}
+    \hspace{1.5em}
+    {\color{UniPiRule}\fbox{\colorbox{UniPiBg}{\parbox[c][1.1cm][c]{3.2cm}{%
+      \centering\color{UniPiText}\small tinted (this slide)}}}}
+  \end{center}
+
+  \begin{noteblock}{Cards}
+    With \texttt{soft}, \texttt{card}, \texttt{tab} and \texttt{line} the cards
+    become white on a tinted slide; with \texttt{soft2} each block keeps its tint.
+  \end{noteblock}
+\end{frame}
+\endgroup
+
+% =============================================================================
+\section{Code and Pseudocode}
+% =============================================================================
+
+\sectiondivider[Real code vs algorithmic logic]{Code and Pseudocode}
+
+\begin{frame}
+  \frametitle{Two tools, two purposes}
+  \framesubtitle{Choose what you want to communicate}
+
+  \begin{twocols}
+    \begin{highlightblock}{Listings}
+      \raggedright
+      \keypoint{Real source code}, with \cs{unipicodeset\{lang\}} and
+      \texttt{lstlisting}. The frame needs \texttt{[fragile]}; the
+      environment \texttt{unipicodeframe} does it for you.
+    \end{highlightblock}
+  \colbreak
+    \begin{highlightblock}{Pseudocode}
+      \raggedright
+      \keypoint{Algorithmic logic}, with \texttt{pseudoblock}. No
+      \texttt{[fragile]} needed; full \LaTeX\ math is available.
+    \end{highlightblock}
+  \end{twocols}
+
+  \begin{warningblock}{ASCII only}
+    Use only plain ASCII inside \texttt{lstlisting} bodies.
+  \end{warningblock}
+\end{frame}
+
+\begin{frame}[fragile]
+  \frametitle{Listing in a regular frame}
+  \framesubtitle{[fragile], then \texttt{\textbackslash unipicodeset}}
+
+  \unipicodeset{python}
+\begin{lstlisting}
+def binary_search(A, x):
+    lo, hi = 0, len(A) - 1
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        if A[mid] == x:   return mid
+        elif A[mid] < x:  lo = mid + 1
+        else:             hi = mid - 1
+    return -1
+\end{lstlisting}
+
+  \begin{noteblock}{Language}
+    \cs{unipicodeset\{python\}} turns Python highlighting on; empty braces give
+    plain monospaced text.
+  \end{noteblock}
+\end{frame}
+
+% \end{unipicodeframe} and \end{lstlisting} must never appear as text inside a
+% listing body: the parser treats them as real end markers.
+\begin{unipicodeframe}[\texttt{[fragile,t]} is set automatically]{Dedicated code slide}{c}
+\begin{lstlisting}
+int binary_search(int *A, int n, int x) {
+    int lo = 0, hi = n - 1;
+    while (lo <= hi) {
+        int mid = lo + (hi - lo) / 2;
+        if (A[mid] == x) return mid;
+        if (A[mid]  < x) lo = mid + 1;
+        else             hi = mid - 1;
+    }
+    return -1;
+}
+\end{lstlisting}
+\end{unipicodeframe}
+
+\begin{frame}
+  \frametitle{The code-frame environment}
+  \framesubtitle{unipicodeframe takes three arguments}
+
+  \begin{center}
+    \begin{tabular}{lll}
+      \toprule
+      Argument & Position & Example \\
+      \midrule
+      Optional subtitle & \texttt{[...]}  & \texttt{[Iterative version]} \\
+      Frame title       & \texttt{\{...\}} & \texttt{\{Binary Search\}} \\
+      Language          & \texttt{\{...\}} & \texttt{\{c\}} or \texttt{\{\}} \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Pseudocode}
+  \framesubtitle{The pseudoblock environment}
+
+  \begin{pseudoblock}{Binary Search}
+    \textbf{Input:} sorted array $A[0..n{-}1]$, target $x$ \\
+    $lo \leftarrow 0$;\enspace $hi \leftarrow n-1$ \\
+    \textbf{while} $lo \leq hi$ \textbf{do} \\
+    \quad $mid \leftarrow \lfloor(lo+hi)/2\rfloor$ \\
+    \quad \textbf{if} $A[mid] = x$: \textbf{return} $mid$ \\
+    \quad \textbf{if} $A[mid] < x$: $lo \leftarrow mid+1$ \textbf{else}: $hi \leftarrow mid-1$ \\
+    \textbf{return} $-1$
+  \end{pseudoblock}
+\end{frame}
+
+% =============================================================================
+\section{Special Slides}
+% =============================================================================
+
+\sectiondivider[Structural slides and metadata]{Special Slides}
+
+\begin{frame}
+  \frametitle{Section overview}
+  \framesubtitle{An outline slide at each section}
+
+  \begin{twocols}
+    \begin{highlightblock}{Automatic}
+      \cs{showsectionoverview\{true\}} (default)\\
+      \cs{showsectionoverview\{false\}}
+
+      \smallskip
+      An outline slide is inserted at each \cs{section}.
+    \end{highlightblock}
+  \colbreak
+    \begin{highlightblock}{Manual}
+      \cs{sectionoverviewframe}
+
+      \smallskip
+      Inserts the outline of the current section wherever you want.
+    \end{highlightblock}
+  \end{twocols}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Metadata and logos}
+  \framesubtitle{All fields are optional}
+
+  \begin{twocols}
+    \begin{highlightblock}{Title page}
+      \raggedright
+      \cs{title}, \cs{subtitle}, \cs{author}, \cs{date}\\
+      \cs{course}, \cs{affiliation}, \cs{closinginfo}\\
+      \cs{titlelogo\{path\}}, \cs{secondlogo\{path\}}\\
+      \cs{titlelogo\{\}} hides the default logo
+    \end{highlightblock}
+  \colbreak
+    \begin{noteblock}{Footer}
+      The footer shows only the course (\cs{footercourse}, default
+      \cs{course}) and the page number. The title and the author are
+      \emph{not} shown.
+    \end{noteblock}
+  \end{twocols}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Special slide commands}
+  \framesubtitle{Structural slides: plain and unnumbered}
+
+  \begin{center}
+    \small
+    \begin{tabular}{ll}
+      \toprule
+      Command & What it produces \\
+      \midrule
+      \cs{maketitle} & title page \\
+      \cs{sectiondivider[subtitle]\{Title\}} & blue panel and gold stripe \\
+      \cs{sectionoverviewframe} & outline of the current section \\
+      \cs{referenceframe\{...\}} & bibliography slides (\texttt{allowframebreaks}) \\
+      \cs{thankframe[message]} & closing slide \\
+      \cs{appendixframe} & divider ``Appendix'' (put it before \cs{appendix}) \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+
+  \begin{noteblock}{Numbering}
+    Special slides are \texttt{noframenumbering}. After \cs{appendix} the page
+    number is hidden and the slides are excluded from the total.
+  \end{noteblock}
+\end{frame}
+
+% =============================================================================
+\section{Citations}
+% =============================================================================
+
+\sectiondivider[Three ways to credit your sources]{Citations and References}
+
+\begin{frame}
+  \frametitle{Three citation mechanisms}
+  \framesubtitle{From the lightest to the heaviest}
+
+  \begin{center}
+    \small
+    \begin{tabular}{lll}
+      \toprule
+      Mechanism & Where it appears & Best for \\
+      \midrule
+      \cs{slidecite}        & just above the footer & one quiet source line \\
+      \cs{footfullcite}     & slide footnote        & a claim with its source \\
+      \cs{printbibliography} & dedicated slide      & the full reference list \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Theme-native citation}
+  \framesubtitle{\texttt{\textbackslash slidecite}: free text, no .bib needed}
+
+  \begin{highlightblock}{Main result}
+    In the comparison model, sorting needs \keypoint{$\Omega(n\log n)$}
+    comparisons in the worst case.
+  \end{highlightblock}
+
+  \begin{noteblock}{Usage}
+    A small muted line with a gold tick, pinned above the footer:\\
+    \code{\textbackslash slidecite\{Author (Year). Title. \textbackslash textit\{Venue\}.\}}\\
+    It uses a TikZ overlay: compile twice.
+  \end{noteblock}
+
+  \slidecite{Cormen, Leiserson, Rivest \& Stein (2022). \textit{Introduction to Algorithms}, 4th ed.\ MIT Press.}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Footnote citation}
+  \framesubtitle{\texttt{\textbackslash footfullcite}: a source for a specific claim}
+
+  With \texttt{biblatex}, \cs{footfullcite\{key\}} attaches a full citation to a
+  sentence.\footfullcite{knuth} Each claim can carry its own source: the
+  optimality of Merge Sort is a classic result,\footfullcite{cormen} and the
+  theme builds on Beamer.\footfullcite{tantau}
+
+  \begin{warningblock}{footcite vs footfullcite}
+    With \texttt{style=numeric}, \cs{footcite} prints only the label;
+    \cs{footfullcite} prints the full reference. Each note is clipped to one
+    line, with an ellipsis if it is too long.
+  \end{warningblock}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Final bibliography}
+  \framesubtitle{Keep the sources in refs.bib}
+
+  \begin{center}
+    \cs{referenceframe\{\textbackslash printbibliography\}}
+  \end{center}
+
+  \begin{twocols}
+    \begin{definitionblock}{Preamble}
+      \code{\textbackslash usepackage[backend=biber,}\\
+      \code{\ \ style=numeric]\{biblatex\}}\\
+      \code{\textbackslash addbibresource\{refs.bib\}}
+    \end{definitionblock}
+  \colbreak
+    \begin{noteblock}{Compilation}
+      \code{pdflatex} $\rightarrow$ \code{biber} $\rightarrow$
+      \code{pdflatex} $\rightarrow$ \code{pdflatex}. Overleaf does it
+      automatically.
+    \end{noteblock}
+  \end{twocols}
+\end{frame}
+
+\referenceframe{\printbibliography}
+
+\thankframe[That's all, folks!]
+
+% =============================================================================
+\appendixframe
+\appendix
+% =============================================================================
+
+\begin{frame}
+  \frametitle{Master Theorem}
+  \framesubtitle{Supplementary material, not counted in the total}
+
+  \begin{theoremblock}{Master Theorem (simplified)}
+    Let $T(n) = aT(n/b) + f(n)$ and $c^* = \log_b a$. If
+    $f(n) = \Theta(n^{c^*})$ then $T(n) = \Theta(n^{c^*}\log n)$.
+  \end{theoremblock}
+
+  \begin{resultblock}{Merge Sort}
+    With $a=2$, $b=2$, $f(n)=n$ we get $c^*=1$ and $T(n)=\Theta(n\log n)$.
+  \end{resultblock}
+\end{frame}
+
+\end{document}

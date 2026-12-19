@@ -18,13 +18,13 @@
     "tail": ""
   },
   "books/kaobook": {
-    "status": "PDF_WITH_WARN",
-    "rc": 1,
+    "status": "OK",
+    "rc": 0,
     "pages": 10,
-    "size_kb": 103.9,
-    "time_s": 2.9,
+    "size_kb": 105.5,
+    "time_s": 26.0,
     "pdf": "examples/minimal_book/main.pdf",
-    "tail": "This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(./main.tex\nLaTeX2e <2024-11-01> patch level 2\nL3 programming layer <2025-01-18>\n\n! LaTeX Error: File `kaobook.cls' not found.\n\nType X to quit or <RETURN> to proceed,\nor enter new name. (Default extension: cls)\n\nEnter file name: \n! Emergency stop.\n<read *> \n         \nl.8 ^^M\n       \n!  ==> Fatal error occurred, no output PDF file produced!\nTranscript written on main.log.\n\nThis is makeindex, version 2.17 [TeX Live 2025] (kpathsea + Thai support).\nScanning input file main.idx...done (0 entries accepted, 0 rejected).\nNothing written in main.ind.\nTranscript written in main.ilg."
+    "tail": ""
   },
   "books/latex-mimosis": {
     "status": "OK",
@@ -180,13 +180,13 @@
     "tail": ""
   },
   "thesis/zjuthesis": {
-    "status": "FAIL",
+    "status": "OK",
     "rc": 0,
-    "pages": null,
-    "size_kb": null,
-    "time_s": 7.0,
+    "pages": 47,
+    "size_kb": 557.7,
+    "time_s": 18.0,
     "pdf": "zjuthesis.pdf",
-    "tail": "Changed files or newly in use/created:\n  out/zjuthesis.xdv\nCategory 'changed_source_rules':\n  xelatex\nCategory 'no_dest':\n  xdvipdfmx\n\n------------\nRun number 1 of rule 'xdvipdfmx'\n------------\n------------\nRunning 'xdvipdfmx -q -E -o \"out/zjuthesis.pdf\"  \"out/zjuthesis.xdv\"'\n------------\nLatexmk: All targets (out/zjuthesis.xdv out/zjuthesis.pdf) are up-to-date\n\n\nLatexmk: Missing bbl file 'out/zjuthesis.bbl' in following:\n No file zjuthesis.bbl.\nLatexmk: Missing input file 'zjuthesis.toc' (or dependence on it) from following:\n  No file zjuthesis.toc."
+    "tail": ""
   },
   "thesis/fduthesis": {
     "status": "FAIL",
@@ -243,13 +243,13 @@
     "tail": "  LaTeX Warning: File `pngs/image3.png' not found on input line 9.\nLatexmk: Missing input file 'pngs/image4.png' (or dependence on it) from following:\n  LaTeX Warning: File `pngs/image4.png' not found on input line 10.\nLatexmk: Missing bbl file 'paper.bbl' in following:\n No file paper.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Reference `fig:teaser' on page 4 undefined on input line 13\n  Reference `fig:method_overview' on page 5 undefined on input line 21\n  Reference `fig:data_pipeline' on page 5 undefined on input line 20\n  Citation `sample_reference' on page 5 undefined on input line 28\n  Reference `sec:evaluation' on page 6 undefined on input line 20\n  Reference `sec:evaluation' on page 6 undefined on input line 20\n  Reference `fig:application_example' on page 7 undefined on input line 16\n And 2 more --- see log file 'paper.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
   },
   "papers/scientific-article": {
-    "status": "FAIL",
-    "rc": 11,
-    "pages": null,
-    "size_kb": null,
-    "time_s": 0.1,
-    "pdf": "template/main.pdf",
-    "tail": "Rc files read:\n  NONE\nLatexmk: This is Latexmk, John Collins, 27 Dec. 2024. Version 4.86a.\n\n\n------------\nLatexmk: Could not find file 'main.tex'.\n-- Use the -f option to force complete processing."
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 132.4,
+    "time_s": 8.0,
+    "pdf": "template/template.pdf",
+    "tail": ""
   },
   "slides/simpleplus-beamer": {
     "status": "OK",
@@ -279,13 +279,13 @@
     "tail": ""
   },
   "slides/execushares-beamer": {
-    "status": "PDF_WITH_WARN",
-    "rc": 12,
-    "pages": 11,
-    "size_kb": 20.4,
-    "time_s": 0.8,
+    "status": "OK",
+    "rc": 0,
+    "pages": 12,
+    "size_kb": 30.8,
+    "time_s": 8.0,
     "pdf": "sample.pdf",
-    "tail": "      Refer to 'sample.log' and/or above output for details\n\n\nLatexmk: Missing input file 'sample.nav' (or dependence on it) from following:\n  No file sample.nav.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no A (\"41) in font nullfont!\n  Missing character: There is no N (\"4E) in font nullfont!\n  Missing character: There is no e (\"65) in font nullfont!\n  Missing character: There is no w (\"77) in font nullfont!\n  Missing character: There is no B (\"42) in font nullfont!\n  Missing character: There is no e (\"65) in font nullfont!\n  Missing character: There is no a (\"61) in font nullfont!\n And 3382 more --- see log file 'sample.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
   },
   "slides/awesome-beamer": {
     "status": "FAIL",
@@ -324,13 +324,13 @@
     "tail": ""
   },
   "resumes/deedy-resume": {
-    "status": "PDF_WITH_WARN",
-    "rc": 11,
+    "status": "OK",
+    "rc": 0,
     "pages": 1,
-    "size_kb": 66.0,
-    "time_s": 0.1,
+    "size_kb": 67.0,
+    "time_s": 3.0,
     "pdf": "OpenFonts/deedy_resume-openfont.pdf",
-    "tail": "Rc files read:\n  NONE\nLatexmk: This is Latexmk, John Collins, 27 Dec. 2024. Version 4.86a.\n\n\n------------\nLatexmk: Could not find file 'deedy_resume-openfont.tex'.\n-- Use the -f option to force complete processing."
+    "tail": ""
   },
   "resumes/twenty-seconds-cv": {
     "status": "OK",
@@ -378,13 +378,13 @@
     "tail": ""
   },
   "notes/songti-morandi-note": {
-    "status": "FAIL",
-    "rc": 12,
-    "pages": null,
-    "size_kb": null,
-    "time_s": 0.3,
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 51.8,
+    "time_s": 6.0,
     "pdf": "main.pdf",
-    "tail": "(That makes 100 errors; please try again.)\nNo pages of output.\nTranscript written on main.log.\nLatexmk: Getting log file 'main.log'\nLatexmk: Examining 'main.fls'\nLatexmk: Examining 'main.log'\nLatexmk: Log file says no output from latex\nLatexmk: For rule 'xelatex', no output was made\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  xelatex: Command for 'xelatex' gave return code 1\n      Refer to 'main.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
   },
   "notes/traviscj-notes": {
     "status": "OK",
@@ -621,21 +621,84 @@
     "tail": ""
   },
   "thesis/hnuthesis": {
-    "status": "FAIL",
-    "rc": 12,
-    "pages": null,
-    "size_kb": null,
-    "time_s": 1.2,
+    "status": "OK",
+    "rc": 0,
+    "pages": 20,
+    "size_kb": 482.4,
+    "time_s": 12.0,
     "pdf": "main.pdf",
-    "tail": "  No file main.lof.\nLatexmk: Missing input file 'main.lot' (or dependence on it) from following:\n  No file main.lot.\nLatexmk: Missing bbl file 'main.bbl' in following:\n No file main.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no 硕 (U+7855) in font Times New Roman Bold/OT:scrip\n  Missing character: There is no 硕 (U+7855) in font Times New Roman Bold/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 士 (U+58EB) in font Times New Roman Bold/OT:scrip\n  Missing character: There is no 士 (U+58EB) in font Times New Roman Bold/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 学 (U+5B66) in font Times New Roman Bold/OT:scrip\n  Missing character: There is no 学 (U+5B66) in font Times New Roman Bold/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 位 (U+4F4D) in font Times New Roman Bold/OT:scrip\n And 3748 more --- see log file 'main.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
   },
   "thesis/oxford-engsci-thesis": {
-    "status": "FAIL",
-    "rc": 12,
-    "pages": null,
-    "size_kb": null,
-    "time_s": 0.2,
+    "status": "OK",
+    "rc": 0,
+    "pages": 29,
+    "size_kb": 126.9,
+    "time_s": 10.0,
     "pdf": "ThesisMain.pdf",
-    "tail": " ...                                              \n                                                  \nl.101 \\msg_fatal:nn {fontspec} {cannot-use-pdftex}\n                                                  \n\nLatexmk: Getting log file 'ThesisMain.log'\nLatexmk: Examining 'ThesisMain.fls'\nLatexmk: Examining 'ThesisMain.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  pdflatex: Command for 'pdflatex' gave return code 1\n      Refer to 'ThesisMain.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
+  },
+  "slides/unipi-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 61,
+    "size_kb": 333.0,
+    "time_s": 34.1,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "papers/review-response": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 8,
+    "size_kb": 253.3,
+    "time_s": 25.8,
+    "pdf": "review_response.pdf",
+    "tail": ""
+  },
+  "diagrams/plotneuralnet": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 40.2,
+    "time_s": 5.5,
+    "pdf": "examples/Unet/Unet.pdf",
+    "tail": ""
+  },
+  "diagrams/awesome-latex-drawing": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 78.2,
+    "time_s": 2.5,
+    "pdf": "BayesNet/BATF.pdf",
+    "tail": ""
+  },
+  "thesis/fau-book": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 15,
+    "size_kb": 401.3,
+    "time_s": 32.0,
+    "pdf": "thesis.pdf",
+    "tail": ""
+  },
+  "thesis/snu-ece-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 12,
+    "size_kb": 101.6,
+    "time_s": 20.2,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "diagrams/annotate-equations": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 7,
+    "size_kb": 258.9,
+    "time_s": 16.0,
+    "pdf": "annotate-equations.pdf",
+    "tail": ""
   }
 }
