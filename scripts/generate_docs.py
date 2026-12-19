@@ -2446,11 +2446,14 @@ def main():
 
     # Preserve existing vote issue numbers if already assigned
     existing_issues = {}
+    existing_comments = {}
     old_cat_path = os.path.join(BASE, "catalog", "templates.json")
     if os.path.exists(old_cat_path):
         old_cat = json.load(open(old_cat_path, encoding="utf-8"))
         for ot in old_cat.get("templates", []):
-            if ot.get("vote_issue_number"):
+            if ot.get("vote_comment_id"):
+                existing_comments[ot["id"]] = ot["vote_comment_id"]
+            elif ot.get("vote_issue_number"):
                 existing_issues[ot["id"]] = ot["vote_issue_number"]
 
     catalog = []
@@ -2478,6 +2481,8 @@ def main():
         entry["upstream_commit"] = commit_info.get("commit", "") if commit_info else ""
         entry["build_time_s"] = build_info.get("time_s")
         entry["vote_issue_number"] = existing_issues.get(tid)
+        if tid in existing_comments:
+            entry["vote_comment_id"] = existing_comments[tid]
         catalog.append(entry)
 
     payload = {

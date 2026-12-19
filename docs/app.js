@@ -87,7 +87,7 @@ const I18N = {
     voteTip: "前往 GitHub Issue 投票",
     lbEyebrow: "Community Ranking · GitHub Issues Reactions",
     lbTitle: "模板人气投票榜单",
-    lbDesc: "票数实时读取自 GitHub 公开 Issues 的 +1 Reaction 计数。点击任意行预览模块截图或前往投票。",
+    lbDesc: "点击投票，给跳转到的模板评论或原投票帖添加 +1 反应。专帖顶楼不计票。",
     lbPanelTitle: "综合排名",
     catPanelTitle: "分类分布",
     srcEyebrow: "Attribution & Open-Source Compliance",
@@ -156,7 +156,7 @@ const I18N = {
     kpiVotes: "Total Votes",
     showing: (n, t) => `Showing ${n} of ${t} templates`,
     syncing: "Syncing",
-    synced: (n) => `${n} issues synced`,
+    synced: (n) => `${n} templates synced`,
     syncFail: "Offline",
     empty: "No templates match your current filters. Try clearing your query or resetting filters.",
     shots: (n) => `${n} shots`,
@@ -168,7 +168,7 @@ const I18N = {
     voteTip: "Vote via GitHub Issue reaction",
     lbEyebrow: "Community Ranking · GitHub Issues Reactions",
     lbTitle: "Community Vote Leaderboard",
-    lbDesc: "Live vote counts synced directly from GitHub Issues +1 reactions. Click any row to inspect or vote.",
+    lbDesc: "Add a +1 reaction to the linked template comment or legacy issue. Reactions on the board itself do not count.",
     lbPanelTitle: "Ranking",
     catPanelTitle: "Category Breakdown",
     srcEyebrow: "Attribution & Open-Source Compliance",
@@ -299,7 +299,7 @@ function voteInfo(tpl) {
   return {
     count: 0,
     issueNumber: n,
-    issueUrl: n ? `${repo}/issues/${n}` : `${repo}/issues?q=is%3Aissue+label%3Atemplate-vote+${encodeURIComponent(tpl.id)}`,
+    issueUrl: tpl.vote_comment_id ? `${repo}/issues/66#issuecomment-${tpl.vote_comment_id}` : n ? `${repo}/issues/${n}` : `${repo}/issues?q=is%3Aissue+label%3Atemplate-vote+${encodeURIComponent(tpl.id)}`,
   };
 }
 
@@ -737,24 +737,40 @@ async function fetchLiveVotes() {
   $("syncDot").classList.remove("live");
   $("syncText").textContent = t.syncing;
   try {
-    const res = await fetch(
-      `https://api.github.com/repos/${state.data.repo_owner}/${state.data.repo_name}/issues?labels=template-vote&state=all&per_page=100`,
-      { headers: { Accept: "application/vnd.github+json" } }
-    );
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const issues = await res.json();
-    let count = 0;
-    for (const iss of issues) {
-      const m = iss.title.match(/\[Vote\]\s*([a-z0-9-]+\/[a-z0-9-]+)/i);
-      if (m) {
-        state.votes[m[1]] = {
-          count: (iss.reactions && iss.reactions["+1"]) || 0,
-          issueNumber: iss.number,
-          issueUrl: iss.html_url,
-        };
-        count++;
+    const votes = {};
+    const endpoint = `https://api.github.com/repos/${state.data.repo_owner}/${state.data.repo_name}/issues`;
+    const readPages = async (path, field, key) => {
+      const pending = new Map(state.data.templates.filter(t => Number.isInteger(t[field]))
+        .map(t => [t[field], t]));
+      for (let page = 1; pending.size; page++) {
+        const res = await fetch(`${endpoint}${path}per_page=100&page=${page}`,
+          { headers: { Accept: "application/vnd.github+json" } });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const items = await res.json();
+        if (!Array.isArray(items)) throw new Error("Invalid vote data");
+        for (const item of items) {
+          const tpl = pending.get(item[key]);
+          if (!tpl || item.pull_request) continue;
+          const comment = field === "vote_comment_id";
+          const number = comment ? 66 : item.number;
+          const anchor = comment ? `#issuecomment-${item.id}` : "";
+          votes[tpl.id] = {
+            count: item.reactions?.["+1"] || 0, issueNumber: number,
+            issueUrl: `https://github.com/${state.data.repo_owner}/${state.data.repo_name}/issues/${number}${anchor}`,
+          };
+          pending.delete(item[key]);
+        }
+        if (items.length < 100) break;
       }
-    }
+      if (pending.size) throw new Error("Incomplete vote data");
+    };
+    await Promise.all([
+      readPages("?labels=template-vote&state=all&", "vote_issue_number", "number"),
+      readPages("/66/comments?", "vote_comment_id", "id"),
+    ]);
+    // A failed later page must never replace a complete leaderboard with partial data.
+    state.votes = votes;
+    const count = Object.keys(votes).length;
     $("syncDot").classList.add("live");
     $("syncText").textContent = t.synced(count);
     renderKPIs();
