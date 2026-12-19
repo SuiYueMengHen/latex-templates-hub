@@ -1,0 +1,1122 @@
+{
+  "books/gaoxian-classical-mechanics": {
+    "pdf": "main.pdf",
+    "total_pages": 18,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "扉页 / 书名页",
+        "label_en": "Title Page",
+        "png": "books/gaoxian-classical-mechanics/previews/01-cover.png",
+        "webp": "assets/previews/books--gaoxian-classical-mechanics/01-cover.webp",
+        "width": 1100,
+        "height": 1585,
+        "is_crop": false
+      },
+      {
+        "stem": "02-preface",
+        "page": 3,
+        "label_zh": "前言（罗马页码）",
+        "label_en": "Preface (Roman Numerals)",
+        "png": "books/gaoxian-classical-mechanics/previews/02-preface.png",
+        "webp": "assets/previews/books--gaoxian-classical-mechanics/02-preface.webp",
+        "width": 1100,
+        "height": 1585,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 5,
+        "label_zh": "目录层次与引导点",
+        "label_en": "Table of Contents",
+        "png": "books/gaoxian-classical-mechanics/previews/03-toc.png",
+        "webp": "assets/previews/books--gaoxian-classical-mechanics/03-toc.webp",
+        "width": 1100,
+        "height": 1585,
+        "is_crop": false
+      },
+      {
+        "stem": "04-intro-table",
+        "page": 8,
+        "label_zh": "绪论与三线表对比",
+        "label_en": "Introduction & Three-Line Table",
+        "png": "books/gaoxian-classical-mechanics/previews/04-intro-table.png",
+        "webp": "assets/previews/books--gaoxian-classical-mechanics/04-intro-table.webp",
+        "width": 1100,
+        "height": 1585,
+        "is_crop": false
+      },
+      {
+        "stem": "05-chapter",
+        "page": 9,
+        "label_zh": "正文章节与小节",
+        "label_en": "Chapter & Section Layout",
+        "png": "books/gaoxian-classical-mechanics/previews/05-chapter.png",
+        "webp": "assets/previews/books--gaoxian-classical-mechanics/05-chapter.webp",
+        "width": 1100,
+        "height": 1585,
+        "is_crop": false
+      },
+      {
+        "stem": "06-example-box",
+        "page": 12,
+        "label_zh": "浅灰徽章例题框",
+        "label_en": "Example Box",
+        "png": "books/gaoxian-classical-mechanics/previews/06-example-box.png",
+        "webp": "assets/previews/books--gaoxian-classical-mechanics/06-example-box.webp",
+        "width": 1100,
+        "height": 1585,
+        "is_crop": false
+      },
+      {
+        "stem": "07-appendix",
+        "page": 17,
+        "label_zh": "数学附录与公式编号",
+        "label_en": "Appendix & Numbering",
+        "png": "books/gaoxian-classical-mechanics/previews/07-appendix.png",
+        "webp": "assets/previews/books--gaoxian-classical-mechanics/07-appendix.webp",
+        "width": 1100,
+        "height": 1585,
+        "is_crop": false
+      }
+    ]
+  },
+  "books/elegantbook": {
+    "pdf": "elegantbook-cn.pdf",
+    "total_pages": 29,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "现代彩色封面",
+        "label_en": "Modern Cover",
+        "png": "books/elegantbook/previews/01-cover.png",
+        "webp": "assets/previews/books--elegantbook/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "双栏/精致目录",
+        "label_en": "Table of Contents",
+        "png": "books/elegantbook/previews/02-toc.png",
+        "webp": "assets/previews/books--elegantbook/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-chapter",
+        "page": 4,
+        "label_zh": "章标题与正文排版",
+        "label_en": "Chapter Opener & Body",
+        "png": "books/elegantbook/previews/03-chapter.png",
+        "webp": "assets/previews/books--elegantbook/03-chapter.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-table",
+        "page": 7,
+        "label_zh": "主题配色与三线表",
+        "label_en": "Themes & Table",
+        "png": "books/elegantbook/previews/04-table.png",
+        "webp": "assets/previews/books--elegantbook/04-table.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-theorem",
+        "page": 10,
+        "label_zh": "定理环境对照表",
+        "label_en": "Theorem Environments",
+        "png": "books/elegantbook/previews/05-theorem.png",
+        "webp": "assets/previews/books--elegantbook/05-theorem.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-code-box",
+        "page": 12,
+        "label_zh": "示例框与排版细节",
+        "label_en": "Example Box & Typography",
+        "png": "books/elegantbook/previews/06-code-box.png",
+        "webp": "assets/previews/books--elegantbook/06-code-box.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "books/kaobook": {
+    "pdf": "examples/documentation/main.pdf",
+    "total_pages": 42,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "极简学术书封面",
+        "label_en": "Book Cover",
+        "png": "books/kaobook/previews/01-cover.png",
+        "webp": "assets/previews/books--kaobook/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 4,
+        "label_zh": "目录结构",
+        "label_en": "Table of Contents",
+        "png": "books/kaobook/previews/02-toc.png",
+        "webp": "assets/previews/books--kaobook/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-part-opener",
+        "page": 10,
+        "label_zh": "部分页（Part）设计",
+        "label_en": "Part Opener",
+        "png": "books/kaobook/previews/03-part-opener.png",
+        "webp": "assets/previews/books--kaobook/03-part-opener.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-margin",
+        "page": 14,
+        "label_zh": "特色旁注栏（Margin Notes）",
+        "label_en": "Margin Notes Layout",
+        "png": "books/kaobook/previews/04-margin.png",
+        "webp": "assets/previews/books--kaobook/04-margin.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-figures",
+        "page": 16,
+        "label_zh": "图表与旁注图表",
+        "label_en": "Figures & Margin Floats",
+        "png": "books/kaobook/previews/05-figures.png",
+        "webp": "assets/previews/books--kaobook/05-figures.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-design",
+        "page": 30,
+        "label_zh": "版面几何与索引",
+        "label_en": "Page Geometry & Design",
+        "png": "books/kaobook/previews/06-design.png",
+        "webp": "assets/previews/books--kaobook/06-design.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "books/latex-mimosis": {
+    "pdf": "Thesis.pdf",
+    "total_pages": 17,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "极简现代标题页",
+        "label_en": "Minimalist Title Page",
+        "png": "books/latex-mimosis/previews/01-cover.png",
+        "webp": "assets/previews/books--latex-mimosis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-abstract",
+        "page": 3,
+        "label_zh": "摘要排版",
+        "label_en": "Abstract",
+        "png": "books/latex-mimosis/previews/02-abstract.png",
+        "webp": "assets/previews/books--latex-mimosis/02-abstract.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 5,
+        "label_zh": "目录层次",
+        "label_en": "Table of Contents",
+        "png": "books/latex-mimosis/previews/03-toc.png",
+        "webp": "assets/previews/books--latex-mimosis/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-code",
+        "page": 10,
+        "label_zh": "正文与字体代码配置",
+        "label_en": "Body & Code Listing",
+        "png": "books/latex-mimosis/previews/04-code.png",
+        "webp": "assets/previews/books--latex-mimosis/04-code.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-typography",
+        "page": 12,
+        "label_zh": "数学算子与排版细节",
+        "label_en": "Math Operators & Typography",
+        "png": "books/latex-mimosis/previews/05-typography.png",
+        "webp": "assets/previews/books--latex-mimosis/05-typography.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-bibliography",
+        "page": 17,
+        "label_zh": "参考文献列表",
+        "label_en": "Bibliography",
+        "png": "books/latex-mimosis/previews/06-bibliography.png",
+        "webp": "assets/previews/books--latex-mimosis/06-bibliography.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/thuthesis": {
+    "pdf": "thuthesis-example.pdf",
+    "total_pages": 34,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "中文封面（校徽与字段）",
+        "label_en": "Chinese Cover Page",
+        "png": "thesis/thuthesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--thuthesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-cover-en",
+        "page": 3,
+        "label_zh": "英文封面",
+        "label_en": "English Cover Page",
+        "png": "thesis/thuthesis/previews/02-cover-en.png",
+        "webp": "assets/previews/thesis--thuthesis/02-cover-en.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-committee",
+        "page": 5,
+        "label_zh": "指导小组与答辩委员会页",
+        "label_en": "Committee Page",
+        "png": "thesis/thuthesis/previews/03-committee.png",
+        "webp": "assets/previews/thesis--thuthesis/03-committee.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-toc",
+        "page": 12,
+        "label_zh": "目录页",
+        "label_en": "Table of Contents",
+        "png": "thesis/thuthesis/previews/04-toc.png",
+        "webp": "assets/previews/thesis--thuthesis/04-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-notation",
+        "page": 16,
+        "label_zh": "符号与缩略语表",
+        "label_en": "Notation & Abbreviations",
+        "png": "thesis/thuthesis/previews/05-notation.png",
+        "webp": "assets/previews/thesis--thuthesis/05-notation.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-figures",
+        "page": 20,
+        "label_zh": "图表示例与三线表",
+        "label_en": "Figures & Tables",
+        "png": "thesis/thuthesis/previews/06-figures.png",
+        "webp": "assets/previews/thesis--thuthesis/06-figures.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "07-citations",
+        "page": 25,
+        "label_zh": "参考文献引用规范",
+        "label_en": "Citations & BibTeX",
+        "png": "thesis/thuthesis/previews/07-citations.png",
+        "webp": "assets/previews/thesis--thuthesis/07-citations.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/ustcthesis": {
+    "pdf": "main.pdf",
+    "total_pages": 33,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "外封面（学位类型）",
+        "label_en": "Outer Cover Page",
+        "png": "thesis/ustcthesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--ustcthesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-title-cn",
+        "page": 3,
+        "label_zh": "中文扉页（分类号/密级）",
+        "label_en": "Chinese Title Page",
+        "png": "thesis/ustcthesis/previews/02-title-cn.png",
+        "webp": "assets/previews/thesis--ustcthesis/02-title-cn.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-title-en",
+        "page": 5,
+        "label_zh": "英文扉页",
+        "label_en": "English Title Page",
+        "png": "thesis/ustcthesis/previews/03-title-en.png",
+        "webp": "assets/previews/thesis--ustcthesis/03-title-en.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-abstract-en",
+        "page": 14,
+        "label_zh": "英文摘要",
+        "label_en": "English Abstract",
+        "png": "thesis/ustcthesis/previews/04-abstract-en.png",
+        "webp": "assets/previews/thesis--ustcthesis/04-abstract-en.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-lof",
+        "page": 16,
+        "label_zh": "插图清单",
+        "label_en": "List of Figures",
+        "png": "thesis/ustcthesis/previews/05-lof.png",
+        "webp": "assets/previews/thesis--ustcthesis/05-lof.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-math",
+        "page": 25,
+        "label_zh": "unicode-math 数学公式",
+        "label_en": "Math Typography",
+        "png": "thesis/ustcthesis/previews/06-math.png",
+        "webp": "assets/previews/thesis--ustcthesis/06-math.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "07-references",
+        "page": 30,
+        "label_zh": "参考文献列表",
+        "label_en": "References",
+        "png": "thesis/ustcthesis/previews/07-references.png",
+        "webp": "assets/previews/thesis--ustcthesis/07-references.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/arxiv-style": {
+    "pdf": "template.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-title-abstract",
+        "page": 1,
+        "label_zh": "标题区、作者与摘要",
+        "label_en": "Title, Authors & Abstract",
+        "png": "papers/arxiv-style/previews/01-title-abstract.png",
+        "webp": "assets/previews/papers--arxiv-style/01-title-abstract.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body-math",
+        "page": 2,
+        "label_zh": "正文、公式与图表",
+        "label_en": "Body, Math & Figures",
+        "png": "papers/arxiv-style/previews/02-body-math.png",
+        "webp": "assets/previews/papers--arxiv-style/02-body-math.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-tables-refs",
+        "page": 3,
+        "label_zh": "表格与参考文献",
+        "label_en": "Tables & References",
+        "png": "papers/arxiv-style/previews/03-tables-refs.png",
+        "webp": "assets/previews/papers--arxiv-style/03-tables-refs.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/elegantpaper": {
+    "pdf": "elegantpaper-cn.pdf",
+    "total_pages": 5,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "论文标题与摘要区",
+        "label_en": "Title & Abstract",
+        "png": "papers/elegantpaper/previews/01-title.png",
+        "webp": "assets/previews/papers--elegantpaper/01-title.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "章节排版与列表",
+        "label_en": "Sections & Typography",
+        "png": "papers/elegantpaper/previews/02-body.png",
+        "webp": "assets/previews/papers--elegantpaper/02-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-math-table",
+        "page": 3,
+        "label_zh": "公式与回归表格",
+        "label_en": "Equations & Tables",
+        "png": "papers/elegantpaper/previews/03-math-table.png",
+        "webp": "assets/previews/papers--elegantpaper/03-math-table.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-refs",
+        "page": 5,
+        "label_zh": "附录与参考文献",
+        "label_en": "Appendix & Bibliography",
+        "png": "papers/elegantpaper/previews/04-refs.png",
+        "webp": "assets/previews/papers--elegantpaper/04-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/moloch": {
+    "pdf": "examples/demo.pdf",
+    "total_pages": 33,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "标题页",
+        "label_en": "Title Slide",
+        "png": "slides/moloch/previews/01-title.png",
+        "webp": "assets/previews/slides--moloch/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录页",
+        "label_en": "Table of Contents",
+        "png": "slides/moloch/previews/02-toc.png",
+        "webp": "assets/previews/slides--moloch/02-toc.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-section",
+        "page": 3,
+        "label_zh": "章节过渡页（带进度条）",
+        "label_en": "Section Divider",
+        "png": "slides/moloch/previews/03-section.png",
+        "webp": "assets/previews/slides--moloch/03-section.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "04-content",
+        "page": 8,
+        "label_zh": "正文与元素排版",
+        "label_en": "Content Slide",
+        "png": "slides/moloch/previews/04-content.png",
+        "webp": "assets/previews/slides--moloch/04-content.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "05-title-opts",
+        "page": 25,
+        "label_zh": "标题页变体说明",
+        "label_en": "Title Variants",
+        "png": "slides/moloch/previews/05-title-opts.png",
+        "webp": "assets/previews/slides--moloch/05-title-opts.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "06-refs",
+        "page": 33,
+        "label_zh": "参考文献页",
+        "label_en": "References Slide",
+        "png": "slides/moloch/previews/06-refs.png",
+        "webp": "assets/previews/slides--moloch/06-refs.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/sjtubeamer": {
+    "pdf": "main.pdf",
+    "total_pages": 66,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "交大主题封面",
+        "label_en": "Cover Slide",
+        "png": "slides/sjtubeamer/previews/01-cover.png",
+        "webp": "assets/previews/slides--sjtubeamer/01-cover.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 3,
+        "label_zh": "章节目录",
+        "label_en": "Table of Contents",
+        "png": "slides/sjtubeamer/previews/02-toc.png",
+        "webp": "assets/previews/slides--sjtubeamer/02-toc.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-math",
+        "page": 8,
+        "label_zh": "数学公式排版示例",
+        "label_en": "Math Equations Slide",
+        "png": "slides/sjtubeamer/previews/03-math.png",
+        "webp": "assets/previews/slides--sjtubeamer/03-math.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-graphics",
+        "page": 10,
+        "label_zh": "TikZ 矢量图形示例",
+        "label_en": "TikZ Graphics Slide",
+        "png": "slides/sjtubeamer/previews/04-graphics.png",
+        "webp": "assets/previews/slides--sjtubeamer/04-graphics.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "05-section",
+        "page": 20,
+        "label_zh": "章节过渡页",
+        "label_en": "Section Transition",
+        "png": "slides/sjtubeamer/previews/05-section.png",
+        "webp": "assets/previews/slides--sjtubeamer/05-section.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "06-end",
+        "page": 66,
+        "label_zh": "致谢尾页",
+        "label_en": "Ending Slide",
+        "png": "slides/sjtubeamer/previews/06-end.png",
+        "webp": "assets/previews/slides--sjtubeamer/06-end.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/thu-beamer-theme": {
+    "pdf": "slide.pdf",
+    "total_pages": 29,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "清华紫主题封面",
+        "label_en": "Cover Slide",
+        "png": "slides/thu-beamer-theme/previews/01-cover.png",
+        "webp": "assets/previews/slides--thu-beamer-theme/01-cover.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "顶部导航与目录",
+        "label_en": "Navigation & Outline",
+        "png": "slides/thu-beamer-theme/previews/02-toc.png",
+        "webp": "assets/previews/slides--thu-beamer-theme/02-toc.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-content",
+        "page": 6,
+        "label_zh": "要点列表与配色",
+        "label_en": "Bullet Content Slide",
+        "png": "slides/thu-beamer-theme/previews/03-content.png",
+        "webp": "assets/previews/slides--thu-beamer-theme/03-content.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "04-math",
+        "page": 16,
+        "label_zh": "多行公式排版",
+        "label_en": "Math Equations Slide",
+        "png": "slides/thu-beamer-theme/previews/04-math.png",
+        "webp": "assets/previews/slides--thu-beamer-theme/04-math.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "05-code",
+        "page": 21,
+        "label_zh": "代码环境展示",
+        "label_en": "Code Listing Slide",
+        "png": "slides/thu-beamer-theme/previews/05-code.png",
+        "webp": "assets/previews/slides--thu-beamer-theme/05-code.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "06-end",
+        "page": 29,
+        "label_zh": "致谢结束页",
+        "label_en": "Thank You Slide",
+        "png": "slides/thu-beamer-theme/previews/06-end.png",
+        "webp": "assets/previews/slides--thu-beamer-theme/06-end.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/elegantnote": {
+    "pdf": "elegantnote-cn.pdf",
+    "total_pages": 12,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "横版标题页（Pad 友好）",
+        "label_en": "Title Page (Pad-Friendly)",
+        "png": "notes/elegantnote/previews/01-cover.png",
+        "webp": "assets/previews/notes--elegantnote/01-cover.webp",
+        "width": 1100,
+        "height": 825,
+        "is_crop": false
+      },
+      {
+        "stem": "02-options",
+        "page": 3,
+        "label_zh": "护眼模式与外观设置",
+        "label_en": "Color Modes & Options",
+        "png": "notes/elegantnote/previews/02-options.png",
+        "webp": "assets/previews/notes--elegantnote/02-options.webp",
+        "width": 1100,
+        "height": 825,
+        "is_crop": false
+      },
+      {
+        "stem": "03-fonts",
+        "page": 5,
+        "label_zh": "中文字体选项说明",
+        "label_en": "CJK Font Configuration",
+        "png": "notes/elegantnote/previews/03-fonts.png",
+        "webp": "assets/previews/notes--elegantnote/03-fonts.webp",
+        "width": 1100,
+        "height": 825,
+        "is_crop": false
+      },
+      {
+        "stem": "04-writing",
+        "page": 9,
+        "label_zh": "数学写作示例",
+        "label_en": "Math Writing Example",
+        "png": "notes/elegantnote/previews/04-writing.png",
+        "webp": "assets/previews/notes--elegantnote/04-writing.webp",
+        "width": 1100,
+        "height": 825,
+        "is_crop": false
+      },
+      {
+        "stem": "05-table",
+        "page": 10,
+        "label_zh": "三线表与回归结果",
+        "label_en": "Regression Table",
+        "png": "notes/elegantnote/previews/05-table.png",
+        "webp": "assets/previews/notes--elegantnote/05-table.webp",
+        "width": 1100,
+        "height": 825,
+        "is_crop": false
+      }
+    ]
+  },
+  "resumes/awesome-cv": {
+    "pdf": "examples/resume.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "第 1 页：头部与工作经历",
+        "label_en": "Page 1: Header & Experience",
+        "png": "resumes/awesome-cv/previews/01-page1.png",
+        "webp": "assets/previews/resumes--awesome-cv/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "第 2 页：项目与技能经历",
+        "label_en": "Page 2: Projects & Experience",
+        "png": "resumes/awesome-cv/previews/02-page2.png",
+        "webp": "assets/previews/resumes--awesome-cv/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page3",
+        "page": 3,
+        "label_zh": "第 3 页：荣誉与附加模块",
+        "label_en": "Page 3: Honors & Extras",
+        "png": "resumes/awesome-cv/previews/03-page3.png",
+        "webp": "assets/previews/resumes--awesome-cv/03-page3.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "resumes/billryan-resume": {
+    "pdf": "resume_photo.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "完整单页简历（含照片位）",
+        "label_en": "Full Single-Page Resume",
+        "png": "resumes/billryan-resume/previews/01-full.png",
+        "webp": "assets/previews/resumes--billryan-resume/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "模块特写：个人信息与教育",
+        "label_en": "Module: Header & Education",
+        "png": "resumes/billryan-resume/previews/02-header.png",
+        "webp": "assets/previews/resumes--billryan-resume/02-header.webp",
+        "width": 1100,
+        "height": 561,
+        "is_crop": true
+      },
+      {
+        "stem": "03-experience",
+        "page": 1,
+        "label_zh": "模块特写：经历与技能",
+        "label_en": "Module: Experience & Skills",
+        "png": "resumes/billryan-resume/previews/03-experience.png",
+        "webp": "assets/previews/resumes--billryan-resume/03-experience.webp",
+        "width": 1100,
+        "height": 935,
+        "is_crop": true
+      }
+    ]
+  },
+  "resumes/sb2nov-resume": {
+    "pdf": "sourabh_bajaj_resume.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "完整单页工程师简历",
+        "label_en": "Full Single-Page Resume",
+        "png": "resumes/sb2nov-resume/previews/01-full.png",
+        "webp": "assets/previews/resumes--sb2nov-resume/01-full.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header-edu",
+        "page": 1,
+        "label_zh": "模块特写：头部与教育背景",
+        "label_en": "Module: Header & Education",
+        "png": "resumes/sb2nov-resume/previews/02-header-edu.png",
+        "webp": "assets/previews/resumes--sb2nov-resume/02-header-edu.webp",
+        "width": 1100,
+        "height": 428,
+        "is_crop": true
+      },
+      {
+        "stem": "03-exp-proj",
+        "page": 1,
+        "label_zh": "模块特写：工作与项目经历",
+        "label_en": "Module: Experience & Projects",
+        "png": "resumes/sb2nov-resume/previews/03-exp-proj.png",
+        "webp": "assets/previews/resumes--sb2nov-resume/03-exp-proj.webp",
+        "width": 1100,
+        "height": 713,
+        "is_crop": true
+      },
+      {
+        "stem": "04-skills",
+        "page": 1,
+        "label_zh": "模块特写：技能栈列表",
+        "label_en": "Module: Technical Skills",
+        "png": "resumes/sb2nov-resume/previews/04-skills.png",
+        "webp": "assets/previews/resumes--sb2nov-resume/04-skills.webp",
+        "width": 1100,
+        "height": 357,
+        "is_crop": true
+      }
+    ]
+  },
+  "posters/gemini-poster": {
+    "pdf": "poster.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "完整 A0 横版学术海报",
+        "label_en": "Full A0 Landscape Poster",
+        "png": "posters/gemini-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--gemini-poster/01-full.webp",
+        "width": 1400,
+        "height": 991,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "模块特写：海报标题栏与徽标",
+        "label_en": "Module: Header Banner",
+        "png": "posters/gemini-poster/previews/02-header.png",
+        "webp": "assets/previews/posters--gemini-poster/02-header.webp",
+        "width": 1180,
+        "height": 184,
+        "is_crop": true
+      },
+      {
+        "stem": "03-col-left",
+        "page": 1,
+        "label_zh": "模块特写：左栏正文与高亮框",
+        "label_en": "Module: Left Column & Alert",
+        "png": "posters/gemini-poster/previews/03-col-left.png",
+        "webp": "assets/previews/posters--gemini-poster/03-col-left.webp",
+        "width": 1100,
+        "height": 1449,
+        "is_crop": true
+      },
+      {
+        "stem": "04-col-mid",
+        "page": 1,
+        "label_zh": "模块特写：中栏表格与图表",
+        "label_en": "Module: Middle Column & Tables",
+        "png": "posters/gemini-poster/previews/04-col-mid.png",
+        "webp": "assets/previews/posters--gemini-poster/04-col-mid.webp",
+        "width": 1101,
+        "height": 1535,
+        "is_crop": true
+      },
+      {
+        "stem": "05-col-right",
+        "page": 1,
+        "label_zh": "模块特写：右栏结论与参考文献",
+        "label_en": "Module: Right Column & Refs",
+        "png": "posters/gemini-poster/previews/05-col-right.png",
+        "webp": "assets/previews/posters--gemini-poster/05-col-right.webp",
+        "width": 1101,
+        "height": 1449,
+        "is_crop": true
+      }
+    ]
+  },
+  "homework-exams/latex-homework": {
+    "pdf": "homework.pdf",
+    "total_pages": 7,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "课程作业封面页",
+        "label_en": "Homework Cover Page",
+        "png": "homework-exams/latex-homework/previews/01-cover.png",
+        "webp": "assets/previews/homework-exams--latex-homework/01-cover.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-problem1",
+        "page": 2,
+        "label_zh": "题目与解答环境",
+        "label_en": "Problem & Solution",
+        "png": "homework-exams/latex-homework/previews/02-problem1.png",
+        "webp": "assets/previews/homework-exams--latex-homework/02-problem1.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-math",
+        "page": 4,
+        "label_zh": "公式推导与排版",
+        "label_en": "Math Derivation",
+        "png": "homework-exams/latex-homework/previews/03-math.png",
+        "webp": "assets/previews/homework-exams--latex-homework/03-math.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-end",
+        "page": 7,
+        "label_zh": "复杂习题与图形",
+        "label_en": "Advanced Problem",
+        "png": "homework-exams/latex-homework/previews/04-end.png",
+        "webp": "assets/previews/homework-exams--latex-homework/04-end.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/exam-zh": {
+    "pdf": "example-single.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "卷头、注意事项与选择题",
+        "label_en": "Header & Multiple Choice",
+        "png": "homework-exams/exam-zh/previews/01-page1.png",
+        "webp": "assets/previews/homework-exams--exam-zh/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "选择与填空题排版",
+        "label_en": "Fill-in-the-Blank Section",
+        "png": "homework-exams/exam-zh/previews/02-page2.png",
+        "webp": "assets/previews/homework-exams--exam-zh/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page3",
+        "page": 3,
+        "label_zh": "解答题与分值标注",
+        "label_en": "Problem Solving & Scoring",
+        "png": "homework-exams/exam-zh/previews/03-page3.png",
+        "webp": "assets/previews/homework-exams--exam-zh/03-page3.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-page4",
+        "page": 4,
+        "label_zh": "压轴大题与选考题",
+        "label_en": "Final Problems",
+        "png": "homework-exams/exam-zh/previews/04-page4.png",
+        "webp": "assets/previews/homework-exams--exam-zh/04-page4.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,420 @@
+\documentclass{gaoxian-cm}
+%% 可选参数示例：
+%% \documentclass[fontset=mac, period=dot, openany]{gaoxian-cm}
+%% \documentclass[fontset=fandol, period=circle, colorlinks=true]{gaoxian-cm}
+
+\bookseries{科学出版社“十四五”普通高等教育本科规划教材}
+\title{经\hspace{0.5em}典\hspace{0.5em}力\hspace{0.5em}学}
+\author{高\hspace{1em}显}
+\authorrole{编著}
+\bookpublisher{科学出版社}{北\hspace{1em}京}
+
+\begin{document}
+
+%% ============================================================================
+%% 扉页与内容简介
+%% ============================================================================
+\maketitlepage
+
+\begin{bookinfopage}
+本书是以分析力学为主要内容的经典力学入门教材，是作者在中山大学讲授“理论力学”课程自编讲义的基础上，进一步梳理、凝练而成的。
+
+全书共分 17 章。其中第 1～7 章为拉格朗日力学，包括变分法、位形空间、相对论时空观、最小作用量原理、对称性与守恒律、辅助变量和微分变分原理；第 8～12 章讨论了经典力学的一些重要应用，包括两体问题、微扰展开、小振动、转动理论和刚体；第 13～17 章为哈密顿力学，包括哈密顿正则方程、泊松括号、正则变换、哈密顿–雅可比理论和可积系统。书中包含丰富的例题和图表，每章后配有习题。本书内容新颖，主线清晰，坚持从基本原理出发构建经典力学理论体系，并努力突出物理图像。书中还引入了初步的相对论和张量语言，同时尽可能地展示经典力学与后续课程和现代物理的联系。
+
+本书可作为综合性大学、师范院校物理学及相关专业理论力学课程的教材，也可供物理工作者参考。
+
+\cipblock{%
+  经典力学 / 高显编著. —北京：科学出版社，2023.9\\
+  科学出版社“十四五”普通高等教育本科规划教材\\
+  ISBN 978-7-03-076315-0\\[4pt]
+  Ⅰ. ①经…\quad Ⅱ. ①高…\quad Ⅲ. ①牛顿力学–高等学校–教材\quad Ⅳ. ①O3\\[4pt]
+  中国国家版本馆 CIP 数据核字(2023)第 170732 号
+}{%
+  责任编辑：窦京涛\quad 杨\hspace{0.8em}探 / 责任校对：杨聪敏\\
+  责任印制：师艳茹 / 封面设计：有道文化\\[6pt]
+  {\fontsize{10pt}{14pt}\selectfont\kaishu 科学出版社} 出版\\
+  北京东黄城根北街 16 号 \quad 邮政编码：100717\\
+  http://www.sciencep.com\\[4pt]
+  2023 年 9 月第 一 版 \qquad 开本：720 $\times$ 1000 \quad 1/16
+}
+\end{bookinfopage}
+
+%% ============================================================================
+%% 前言
+%% ============================================================================
+\begin{preface}
+经典力学是理论物理基础课（所谓四大力学）中的第一门，也是物理学三大“美”——经典力学、统计力学、广义相对论之一。这里的“美”首先指的是简洁，即在极少数基本原理的基础上，靠逻辑演绎而建立整个理论体系。其次，这也决定了理论体系的优美，即体系的非此不可和独一无二，这是更高层次的“美”。本书则尽可能突出这种美，即强调第一原理。
+
+将经典力学特别是分析力学，仅局限于作为小球、弹簧、滑块、刚体等“机械”系统求解的“奇技淫巧”，无疑是远远不够的。这不仅会使学生对“又学了一遍力学”感到困惑，进而对以分析力学为主体的经典力学的重要性体会不足，还会在后续的学习中，面对运用经典力学的概念、方法处理大量非机械系统时感到割裂和跳跃。某种程度上，机械系统之于经典力学，正如热机之于热力学，基本粒子之于场论，是从中孕育和发展所借助的对象，而远非理论体系本身。时至今日，经典力学早已不是物理学研究某一类具体对象的分支，而是作为一种观念和框架，融入了物理学的方方面面。站在现代物理学的角度，本书努力贯彻的精神是：经典力学是经典物理系统（拉格朗日量和哈密顿量所描述的系统）一套通用且普适的描述和分析方法。正是在这个意义上，经典力学才担当得起现代物理学的基础。
+
+整个经典力学的第一原理是最小作用量原理。因此，本书从一开始即引入变分法，并直接从最小作用量原理导出拉格朗日方程。较为传统的方式是从牛顿力学出发，通过达朗贝尔原理将牛顿第二定律改造成拉格朗日方程的形式。这或许更接近历史发展的顺序，但是对于整个理论体系的理解，则显得得不偿失。而且这也完全不是经典力学在实际应用中的真实场景。实际上，最小作用量原理才是关键，而拉格朗日方程的数学形式只是一个必然的技术性结论而已。
+
+相对性原理是整个物理学的最高原理之一，经典力学没有理由置身于外。本书直接从相对性原理出发，讨论了相对论性粒子的作用量，并由此解释了非相对论极限下粒子系统的拉格朗日量“动能减去势能”形式的来源。这一点如果只是通过将拉格朗日方程和牛顿第二定律比较，则只能归结为“凑”，并且也无法体现分析力学的独立地位。而站在最小作用量原理和相对性原理的高度，则一目了然。
+
+\newpage
+同时，本书也引入了度规的概念，以及指标升降、收缩等基本的矢量、张量运算规则，这不仅因为本书经常使用这些符号和运算，也为后续课程的学习做了铺垫。
+
+本书在编写和出版的过程中，得到了中山大学物理与天文学院领导的关心和支持，以及中山大学教务部的资助。相较于传统的理论力学教材，本书在内容和讲述上都是一次新的尝试。限于笔者的学识和时间的仓促，本书一定有不足之处，恳请广大读者和同仁批评指正。
+
+\prefacesignature{高\hspace{1em}显}{2022 年 10 月}
+\end{preface}
+
+%% ============================================================================
+%% 目录
+%% ============================================================================
+\tableofcontents
+
+%% ============================================================================
+%% 绪论
+%% ============================================================================
+\introchapter[绪论]
+
+1687 年牛顿发表了《自然哲学的数学原理》，一手创立了作为物理学基础的力学。一百年后的 1788 年，拉格朗日发表了《分析力学》，采用分析方法重构了整个力学体系。半个世纪后的 1834—1835 年，哈密顿、雅可比等又创立了哈密顿力学，将经典力学在 19 世纪的发展推向了顶峰，并孕育了 20 世纪物理学的萌芽。
+
+拉格朗日力学和哈密顿力学也被称为“分析力学”。一个问题是，为什么在牛顿力学之后还要发展分析力学？
+
+以牛顿第二定律“$\vv{F} = m\vv{a}$”为标志的牛顿力学，关注的是位移、速度、加速度、力、力矩、角位移、角速度、角动量等“矢量”之间的关系，这在处理点粒子、刚体等简单的机械系统时是有效的。但是，当系统变得复杂，特别是存在“约束”时，牛顿力学需要将约束力、约束方程和牛顿运动方程联合求解，使得问题的处理变得棘手。更重要地，在 19 世纪随着热学、电磁学的建立，“机械”运动的中心地位被打破。当面对更一般的“非机械”系统时，以“力”为代表的“矢量”式的对象和处理方式显得捉襟见肘，甚至变得无从下手。此时，以“能量”为代表的“标量”就登上舞台，其不仅比矢量更简单，而且更加普适。拉格朗日力学和哈密顿力学中处于核心地位的，正是两个“标量”，分别是拉格朗日量和哈密顿量。现代物理学的出发点，通常就是系统的拉格朗日量和哈密顿量，而不是“力”。
+
+从牛顿力学到分析力学的发展，也是物理系统“空间”的进化。牛顿力学所关注的主要是粒子、刚体等在普通的三维空间中的位置，所采用的也是普通的空间坐标。在拉格朗日力学中，通过引入广义坐标和“位形空间”，得以描述更复杂、更一般的物理系统。哈密顿力学则进一步采用广义坐标和广义动量共同构成的、描述系统状态的“相空间”，其不仅是“空间”概念的质的飞跃，而且得以在前所未有的深度描述系统的演化规律。
+
+在分析力学中，物理系统的演化规律有多种表述形式。在拉格朗日力学中，牛顿定律被更一般的拉格朗日方程所取代。在哈密顿力学中，运动规律体现为哈密顿正则方程、泊松括号和哈密顿–雅可比方程这三种等价的表述形式。后两者则在 20 世纪量子力学的建立过程中起到了关键作用。
+
+以上关于牛顿力学和分析力学的对比可以总结如下：
+
+\begin{center}
+\gxtablefont
+\begin{tabularx}{\textwidth}{@{} >{\centering\arraybackslash}p{28mm} >{\centering\arraybackslash}X >{\centering\arraybackslash}p{22mm} >{\centering\arraybackslash}p{38mm} @{}}
+  \toprule
+  \gxth{体系} & \gxth{对象} & \gxth{空间} & \gxth{规律} \\
+  \midrule
+  牛顿力学 & 力（矢量） & 三维空间 & 牛顿定律 \\
+  拉格朗日力学 & 拉格朗日量（标量） & 位形空间 & 拉格朗日方程 \\
+  哈密顿力学 & 哈密顿量（标量） & 相空间 & \shortstack{哈密顿正则方程、\\泊松括号、\\哈密顿–雅可比方程} \\
+  \bottomrule
+\end{tabularx}
+\end{center}
+
+分析力学体系还得以从新的角度看待物理规律。伴随分析力学的发展而建立起来的“最小作用量原理”，不仅在分析力学框架中处于核心地位，而且实际上也成了整个物理学的“第一原理”。基于拉格朗日量和哈密顿量的分析力学体系，揭示了物理系统的对称性和守恒律之间的深刻联系。由此建立的诺特定理，更被誉为经典物理中最优美的结论之一。在哈密顿力学和相空间中，物理系统的动力学体现为相空间的几何性质。在这里，物理与数学融为一体，浑然天成。
+
+接下来，就让我们开始这激动人心的经典力学探索之旅。
+
+%% ============================================================================
+%% 第 1 章 变分法
+%% ============================================================================
+\chapter{变分法}
+
+\section{泛函}
+
+物理学的发展常伴随着新的数学形式的产生。对于经典力学来说，新的数学工具之一即变分法。为此，先来回顾一下函数的概念。什么是函数？形象点说，函数就像图~\ref{fig:func-functional}(a) 所示的机器，输入一个数，输出另一个数。当然，这里的“数”未必就是指实数，也可以是复数、数组、矢量、矩阵，等等。例如，线性代数中的行列式，就是方阵的函数。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[b]{0.44\textwidth}
+    \centering
+    \begin{tikzpicture}[>=stealth, line width=0.65pt]
+      \draw (0,0.26) -- (0.85,0.26) -- (0.85,0.48) -- (1.28,0) -- (0.85,-0.48) -- (0.85,-0.26) -- (0,-0.26) -- cycle;
+      \node at (0.50,0) {数};
+      \draw[rounded corners=4pt, fill=white] (1.28,-0.54) rectangle (2.62,0.54);
+      \node at (1.95,0) {函数};
+      \draw (2.62,0.26) -- (3.47,0.26) -- (3.47,0.48) -- (3.90,0) -- (3.47,-0.48) -- (3.47,-0.26) -- (2.62,-0.26) -- cycle;
+      \node at (3.12,0) {数};
+    \end{tikzpicture}
+    \caption{}
+  \end{subfigure}
+  \hspace{3mm}
+  \begin{subfigure}[b]{0.46\textwidth}
+    \centering
+    \begin{tikzpicture}[>=stealth, line width=0.65pt]
+      \draw (0,0.26) -- (1.02,0.26) -- (1.02,0.48) -- (1.45,0) -- (1.02,-0.48) -- (1.02,-0.26) -- (0,-0.26) -- cycle;
+      \node at (0.58,0) {函数};
+      \draw[rounded corners=4pt, fill=white] (1.45,-0.54) rectangle (2.79,0.54);
+      \node at (2.12,0) {泛函};
+      \draw (2.79,0.26) -- (3.64,0.26) -- (3.64,0.48) -- (4.07,0) -- (3.64,-0.48) -- (3.64,-0.26) -- (2.79,-0.26) -- cycle;
+      \node at (3.29,0) {数};
+    \end{tikzpicture}
+    \caption{}
+  \end{subfigure}
+  \caption{函数与泛函}
+  \label{fig:func-functional}
+\end{figure}
+
+换成稍微数学点的说法，函数就是具体的映射关系。给两个集合 $X$ 和 $Y$，在两个集合的元素 $t \in X$ 和 $y \in Y$ 之间建立一个对应关系即映射，
+\begin{equation}
+  f:\quad t \mapsto y = f(t),
+\end{equation}
+而这个映射关系的具体形式就是函数。集合和映射可以说是整个数学中最基本的概念。随着后续的学习，我们会发现大量的概念——无论它们看上去多么千差万别，其实都是某种映射。
+
+\subsection{泛函的概念}
+
+从映射（或者说“输入/输出”）的角度，很多时候普通函数的概念显得不太够用。例如，空间（平面、球面等）中两点用任一曲线连接，给定曲线的形状（输入），就可以计算出曲线的长度（输出）。又比如，小球从两端固定的光滑轨道滚下，不同的轨道形状（输入），所需的下落时间（输出）不同。而这产生了一个自然的问题，什么形状的轨道，小球下落的时间最短？历史上，变分法的提出就是为了解决\textbf{最速下降曲线} (brachistochrone curve) 问题\footnote{这一问题最早是由伽利略在其 1638 年出版的划时代巨著《关于两门新科学的对话》一书中提出的。伽利略本人当时错误地认为是圆弧。直到 1696 年，瑞士数学家、物理学家约翰$\cdot$伯努利 (Johann Bernoulli, 1667—1748) 再次就这个问题公开征解，随后很快牛顿、莱布尼茨、洛必达、伯努利等都得到了正确的结果。}。
+
+上面的例子有个共同的特点，“输出”是“数”，但是“输入”——曲线、曲面、轨道的形状、准静态过程等，并不是普通意义上的“数”。至此，\textbf{泛函} (functional) 的概念已经呼之欲出。形象点说，泛函也像一台机器，输入一个函数，输出一个数，如图~\ref{fig:func-functional}(b) 所示。用数学语言来说，所谓泛函，即函数到数的映射。因此，函数 $f$ 的泛函记作 $S[f]$，即
+\begin{equation}
+  f \mapsto S = S[f], \quad \mathcal{F} \to \mathbf{C},
+\end{equation}
+这里 $\mathbf{C}$ 代表复数集合（自然也包括实数）。这也解释了“泛函”这个名词的由来\footnote{从这个意义上，中文将英文的“functional”翻译成“泛函”可谓精辟。}。
+
+\subsection{泛函的具体形式}
+
+根据泛函的定义——输入函数，输出数，就可以写出很多泛函的具体例子来。例如，平面上曲线方程记为 $y = f(x)$，则两点之间的曲线长度 $S$ 为曲线方程 $f(x)$ 的泛函
+\[
+  S = S[f] = \int_{\text{曲线}} \dd x \sqrt{1 + \bigl(f'(x)\bigr)^2}.
+\]
+三维空间中曲面方程记为 $z = \phi(x,y)$，则曲面面积 $A$ 为二元函数 $\phi(x,y)$ 的泛函
+\[
+  A = A[\phi] = \iint_{\text{区域}} \dd x\dd y \sqrt{1 + \left(\pdv{\phi}{x}\right)^2 + \left(\pdv{\phi}{y}\right)^2}.
+\]
+
+经典力学中所遇到的泛函通常可以写成积分形式：
+\begin{equation}
+  \keyeq{S[f] = \int_{t_1}^{t_2} \dd t\, L\bigl(t, f(t), f'(t), f''(t), \cdots\bigr)},
+  \label{eq:action-general}
+\end{equation}
+这里被积函数 $L = L(t, f(t), f'(t), f''(t), \cdots)$ 是函数 $f(t)$ 及其导数的一般函数。
+
+\section{变分}
+
+\subsection{变分的概念}
+
+函数和泛函同为映射，“输入/输出”的无穷小变化，对函数而言即微分，对泛函而言即\textbf{变分} (variation)。简言之，泛函为函数到数的映射，函数本身的无穷小变化，以及由之引起的泛函的变化即变分。若函数 $f(t)$ 变成了另外一个函数 $\tilde{f}(t)$，且假设两者相差无穷小，则函数 $f(t)$ 的变分 $\var f$ 定义为
+\begin{equation}
+  \var f(t) := \tilde{f}(t) - f(t).
+\end{equation}
+
+\subsection{变分的运算规则}
+
+变分和微分具有几乎相同的运算规则，特别是变分和微分可以交换顺序，即“微分的变分等于变分的微分”：
+\begin{equation}
+  \var(\dd f) = \dd(\var f).
+  \label{eq:var-diff-commute}
+\end{equation}
+这里的关键在于，变分所变化的是函数 $f$ 本身，和函数的自变量 $t$ 无关。
+
+\section{泛函导数}
+
+\subsection{泛函导数的概念}
+
+首先回顾一下普通函数的导数。函数 $f(t)$ 的微分是由自变量 $t$ 的微分引起的：
+\begin{align*}
+  f(t) \xrightarrow{\;t \to \tilde{t}\;} f(\tilde{t}) &= f(t + \epsilon \dd t) \\
+  &= f(t) + \epsilon \dd f(t) + \frac{\epsilon^2}{2}\dd^2 f(t) + \frac{\epsilon^3}{3!}\dd^3 f(t) + \cdots,
+\end{align*}
+其中 $\epsilon$ 是无穷小参数，$\epsilon^n$ 项即函数的 $n$ 阶微分。泛函导数从形式上完全是对普通函数导数的类比。对于泛函 $S[f]$，其变分是由函数的变分引起的：
+\begin{align}
+  S[f] \xrightarrow{\;f \to \tilde{f}\;} S[\tilde{f}] &= S[f + \epsilon \var f] \notag \\
+  &= S[f] + \epsilon \var S[f] + \frac{\epsilon^2}{2}\var^2 S[f] + \frac{\epsilon^3}{3!}\var^3 S[f] + \cdots,
+\end{align}
+仿照普通函数的微分，定义
+\begin{equation}
+  \keyeq{\var S[f] := \int \dd t \fdv{S}{f(t)} \var f(t)}.
+  \label{eq:func-deriv-def}
+\end{equation}
+这里 $\var S$ 是泛函的一阶变分，$\fdv{S}{f(t)}$ 即\textbf{一阶泛函导数} (the first order functional derivative)。
+
+\begin{example}[一阶泛函导数]
+考虑泛函 $S[f] = \displaystyle\int \dd t \bigl[(f'(t))^2 - (f(t))^2\bigr]$，有
+\begin{align*}
+  \var S[f] &= \int \dd t\, \var\bigl(f'^2 - f^2\bigr) = \int \dd t\, (2f'\var f' - 2f\var f) \\
+            &\simeq \int \dd t\, (-2f''\var f - 2f\var f) = \int \dd t\, (-2f'' - 2f)\var f(t),
+\end{align*}
+因此一阶泛函导数为
+\[
+  \fdv{S}{f(t)} = -2f''(t) - 2f(t).
+\]
+\end{example}
+
+\begin{example}[一阶泛函导数与全导数]
+考虑泛函 $S[f] = \displaystyle\int \dd t \bigl[f(t)f'(t) + f'(t)f''(t)\bigr]$，有
+\begin{align*}
+  \var S[f] &= \int \dd t\, \var(ff' + f'f'') = \int \dd t\, (\var f f' + f\var f' + \var f' f'' + f'\var f'') \\
+            &\simeq \int \dd t\, (f'\var f - f'\var f - f'''\var f + f'''\var f) = 0.
+\end{align*}
+因此一阶泛函导数为零。在这个例子中，出现了泛函导数为零的情况。实际上，观察泛函中的被积函数，$ff' + f'f'' = \dv{}{t}\left(\frac{1}{2}f^2 + \frac{1}{2}f'^2\right) \equiv \dv{F}{t}$，其自身就是个全导数。而根据上面的讨论，被积函数中的全导数可以自然舍去，所以 $ff' + f'f'' \simeq 0$，难怪其对应的泛函导数为零了。
+\end{example}
+
+\section{泛函极值}
+
+\subsection{泛函极值的必要条件}
+
+现在我们可以尝试回答 1.1 节中泛函例子中的问题：为何两点之间直线距离最短？轨道形状如何小球下落时间最短？等等。有了泛函的概念，这些问题可以归结为当函数（输入）取什么形式时，泛函的值（输出）取极值。
+
+假设泛函 $S[f]$ 在 $f = \bar{f}(t)$ 时取极小（大）值，即要求泛函的一阶变分为零：
+\begin{equation}
+  \keyeq{\var S[\bar{f}] = 0},
+\end{equation}
+等价地，这意味着泛函在 $\bar{f}(t)$ 处的一阶泛函导数为零：
+\begin{equation}
+  \keyeq{\left.\fdv{S[f]}{f}\right|_{\bar{f}} = 0}.
+\end{equation}
+
+作为变分法到目前的小结，可将多元函数与泛函做一对比，如表~\ref{tab:func-vs-functional} 所示。
+
+\begin{table}[htbp]
+  \centering
+  \caption{多元函数与泛函的对比}
+  \label{tab:func-vs-functional}
+  \gxtablefont
+  \begin{tabularx}{\textwidth}{@{} >{\centering\arraybackslash}p{20mm} >{\centering\arraybackslash}p{20mm} >{\centering\arraybackslash}p{24mm} >{\centering\arraybackslash}X @{}}
+    \toprule
+    & \gxth{输入} & \gxth{输出} & \gxth{极值} \\
+    \midrule
+    函数 & $x_n$ & $F(x_n)$ & $\dd F = 0 \;\Leftrightarrow\; \left.\dfrac{\partial F}{\partial x_n}\right|_{\bar{x}_n} = 0$ \\[12pt]
+    泛函 & $f(t)$ & $S[f]$ & $\var S = 0 \;\Leftrightarrow\; \left.\dfrac{\var S}{\var f}\right|_{\bar{f}} = 0$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{欧拉–拉格朗日方程}
+
+一类常见的泛函具有如下形式（即式~(\ref{eq:action-general}) 的特殊情况）：
+\begin{equation}
+  S[f] = \int \dd t\, L\bigl(t, f(t), f'(t)\bigr).
+\end{equation}
+其特点是，泛函的被积函数 $L$ 最高包含 $f$ 的一阶导数。物理中大部分感兴趣的系统都是这种情形。泛函取极值的必要条件是
+\begin{equation}
+  -\fdv{S}{f} \equiv \keyeq{\dv{}{t}\left(\pdv{L}{f'}\right) - \pdv{L}{f} = 0}.
+  \label{eq:euler-lagrange}
+\end{equation}
+
+\begin{example}[多个函数的泛函（演示跨页例题框）]
+考虑依赖于两个函数 $f(t)$ 和 $n(t)$ 的泛函
+\[
+  S[f, n] = \int \dd t\, \frac{1}{2}\left[\frac{1}{n(t)}\bigl(f'(t)\bigr)^2 - n(t)\bigl(f(t)\bigr)^2\right].
+\]
+
+因为 $f(t)$ 和 $n(t)$ 是两个独立的函数，我们可以对其分别做变分。首先对 $f(t)$ 做变分，得到
+\[
+  \var S = \int \dd t\, \frac{1}{2}\left(\frac{1}{n}2f'\var f' - n\cdot 2f\var f\right) \simeq \int \dd t\left[-\dv{}{t}\left(\frac{f'}{n}\right) - nf\right]\var f,
+\]
+因此 $\var S = 0$，要求
+\begin{equation}
+  -\fdv{S}{f} = \dv{}{t}\left(\frac{f'}{n}\right) + nf = 0.
+  \label{eq:ex-multi-1}
+\end{equation}
+
+对 $n(t)$ 做变分，得到
+\[
+  \var S = \int \dd t\, \frac{1}{2}\left(-\frac{1}{n^2}\var n f'^2 - \var n f^2\right),
+\]
+因此 $\var S = 0$，要求
+\begin{equation}
+  -\fdv{S}{n} = \frac{1}{2}\left[\left(\frac{f'}{n}\right)^2 + f^2\right] = 0.
+  \label{eq:ex-multi-2}
+\end{equation}
+
+泛函 $S[f, n]$ 取极值的必要条件即 $f(t)$ 和 $n(t)$ 满足微分方程~(\ref{eq:ex-multi-1}) 和~(\ref{eq:ex-multi-2})。当例题内容较长时，浅灰底纹框可自然跨页续排，并在末页底部以细灰线收束，与原书版式完全一致。
+\end{example}
+
+%% 章末习题
+\begin{exercises}
+\exitem 给定 $f(t)$ 的泛函 $S[f] = -\displaystyle\int \dd t\, \ee^{-\Phi(f)}\sqrt{1 - f'^2}$，其中 $\Phi$ 是 $f$ 的任意函数。求 $S[f]$ 取极值时，$f(t)$ 的欧拉–拉格朗日方程。
+
+\exitem 给定 $f(t)$ 的泛函 $S[f] = \displaystyle\int \dd t\, L$，其中 $L = f'^2 + f^2 f'' + f f'^2 f''$。
+\begin{subex}
+  \item 求一阶泛函导数 $\fdv{S}{f}$；
+  \item 将 $L$ 改写成 $L = \tilde{L} + \dv{F}{t}$ 的形式，其中 $F$ 是 $f$ 和 $f'$ 的函数，使得 $\tilde{L}$ 中不包含 $f''$，求 $\tilde{L}$ 和 $F$；
+  \item 求泛函 $\tilde{S}[f] = \displaystyle\int \dd t\, \tilde{L}$ 的一阶泛函导数 $\fdv{\tilde{S}}{f}$，并比较其和 $\fdv{S}{f}$ 的异同。
+\end{subex}
+
+\exitem 假设地球质量均匀分布，密度为 $\rho$，半径为 $R$。如图~\ref{fig:ex-tunnel} 所示，在地球内部钻一个光滑隧道，隧道处于过球心的平面内。一个物体从 $A$ 点静止滑入，最终将由 $B$ 点滑出。在轨道平面取极坐标 $\{r, \phi\}$，求轨道形状 $r(\phi)$ 满足什么方程时物体穿过隧道的时间最短。（提示：地球内部距离中心 $r$ 处，质量为 $m$ 的粒子的牛顿引力势能为 $V(r) = \dfrac{2}{3}\upi G m \rho r^2$，其中 $G$ 为牛顿引力常量。）
+
+\begin{center}
+  \begin{tikzpicture}[line width=0.65pt, >=stealth]
+    \draw (0,0) circle (1.45cm);
+    \fill (0,0) circle (1.5pt);
+    \coordinate (A) at (130:1.45cm);
+    \coordinate (B) at (30:1.45cm);
+    \draw[line width=1.1pt] (A) .. controls (105:0.50cm) and (60:0.50cm) .. (B);
+    \draw[->] (0,0) -- (62:0.95cm) node[midway, left=1pt] {$r$};
+    \draw[dashed] (0,0) -- (B);
+    \draw[->] (30:0.50cm) arc (30:62:0.50cm);
+    \node at (46:0.74cm) {$\phi$};
+    \node[above left] at (A) {$A$};
+    \node[above right] at (B) {$B$};
+  \end{tikzpicture}
+  \captionof{figure}{题 1.3 用图}
+  \label{fig:ex-tunnel}
+\end{center}
+
+\exitem 并不是所有的微分方程都是欧拉–拉格朗日方程。
+\begin{subex}
+  \item 证明 $f''(t) + 2\lambda f'(t) + \omega^2 f(t) = 0$（$\lambda,\omega$ 为常数）在 $\lambda \neq 0$ 时不是欧拉–拉格朗日方程，即不存在泛函 $S[f]$，使得 $\fdv{S}{f}$ 等于方程左边；
+  \item 引入新变量 $q = \ee^{\lambda t} f$，求 $q$ 所满足的方程；
+  \item 求 $q$ 的方程作为欧拉–拉格朗日方程所对应的泛函 $\tilde{S}[q]$。
+\end{subex}
+\end{exercises}
+
+%% ============================================================================
+%% 第 2 章 位形空间（演示 openany 起章及多行加框公式）
+%% ============================================================================
+\chapter{位形空间}
+
+\section{位形与时间演化}
+
+\subsection{位形}
+
+力学研究的基本问题是物理系统的时间演化。具体而言，即是要研究物理系统的“位形”随时间的演化。位形是粒子在空间中的位置这一概念的推广。简言之，\textbf{位形} (configuration) 即粒子系统中各个粒子的空间位置，或者更一般的物理系统在空间中的形状、分布。例如，考虑 $N$ 个粒子构成的粒子系，给出 $N$ 个粒子的空间坐标 $\{\vv{x}_1, \vv{x}_2, \cdots, \vv{x}_N\}$ 即给出粒子系的一个位形。
+
+\subsection{位形空间与流形}
+
+系统所有可能位形的集合，就构成\textbf{位形空间} (configuration space)。位形空间中的一点，即代表系统的一种可能的位形。数学上对于这种一般的空间的描述，即所谓\textbf{流形} (manifold) 理论\footnote{中文中“流形”一词起源很早。《周易$\cdot$彖传》有“云行雨施，品物流形。”文天祥的《正气歌》中开篇即有“天地有正气，杂然赋流形。下则为河岳，上则为日星。”}。
+
+当作用量在参数变换下发生改变时，多行核心公式也可整体加框表示（模仿原书式~(5.62)）：
+\begin{keyalign}
+  \Delta S &:= \tilde{S}[\tilde{\vv{q}}] - S[\vv{q}] \notag \\
+           &= \int_{\tilde{t}_1}^{\tilde{t}_2} \dd\tilde{t}\, L\!\left(\tilde{t}, \tilde{\vv{q}}(\tilde{t}), \dv{\tilde{\vv{q}}(\tilde{t})}{\tilde{t}}\right) - \int_{t_1}^{t_2} \dd t\, L\bigl(t, \vv{q}(t), \dot{\vv{q}}(t)\bigr).
+\end{keyalign}
+
+%% ============================================================================
+%% 附录 A 数学附录
+%% ============================================================================
+\startappendix
+\chapter{数学附录}
+
+\section{\texorpdfstring{$\epsilon$}{ε}-符号}
+
+\subsection{\texorpdfstring{$\epsilon$}{ε}-符号的定义}
+
+所谓“$\epsilon$-符号”，也称作\textbf{列维–奇维塔符号} (Levi-Civita symbol)，定义为
+\begin{equation}
+  \epsilon_{ijk} = \begin{cases}
+    +1, & \{i,j,k\} = \{1,2,3\}, \{2,3,1\}, \{3,1,2\}, \\
+    -1, & \{i,j,k\} = \{1,3,2\}, \{2,1,3\}, \{3,2,1\}, \\
+    0,  & \text{其他情况}.
+  \end{cases}
+\end{equation}
+
+$\epsilon_{ijk}$ 的取值规律如图~\ref{fig:levi-civita} 所示，顺时针顺序转一圈为 $+1$，逆时针顺序转一圈为 $-1$，其他情况为 $0$。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[>=stealth, line width=0.65pt]
+    \node (n1) at (90:0.85cm) {$1$};
+    \node (n2) at (-30:0.85cm) {$2$};
+    \node (n3) at (210:0.85cm) {$3$};
+    \draw[->] (72:0.85cm) arc (72:-12:0.85cm);
+    \draw[->] (-48:0.85cm) arc (-48:-132:0.85cm);
+    \draw[->] (192:0.85cm) arc (192:108:0.85cm);
+  \end{tikzpicture}
+  \caption{$\epsilon$-符号的取值}
+  \label{fig:levi-civita}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{拉格朗日力学与哈密顿力学的对比与总结}
+  \gxtablefont
+  \begin{tabularx}{\textwidth}{@{} >{\centering\arraybackslash}p{32mm} >{\centering\arraybackslash}X >{\centering\arraybackslash}X @{}}
+    \toprule
+    & \gxth{拉格朗日力学} & \gxth{哈密顿力学} \\
+    \midrule
+    \gxth{物理空间} & 位形空间 & 相空间 \\
+    \gxth{数学对象} & 位形流形 & 位形流形的余切丛 \\
+    \gxth{流形类型} & 黎曼流形 & 辛流形 \\
+    \gxth{几何结构} & 度规（对称） & 辛形式（反对称） \\
+    \gxth{标准坐标} & 直角坐标 & 正则变量 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\end{document}

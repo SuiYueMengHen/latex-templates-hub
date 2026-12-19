@@ -1,0 +1,70 @@
+{
+  "books/elegantbook": {
+    "url": "https://github.com/ElegantLaTeX/ElegantBook",
+    "commit": "8b90c11e4a5ffd9d1e07174011303c133093d09c"
+  },
+  "books/kaobook": {
+    "url": "https://github.com/fmarotta/kaobook",
+    "commit": "22225a174f1b667a50c0a80afb48c498e8126dc1"
+  },
+  "books/latex-mimosis": {
+    "url": "https://github.com/Pseudomanifold/latex-mimosis",
+    "commit": "54e43088a06a1808c7914540a7b7cd9f38fad326"
+  },
+  "thesis/thuthesis": {
+    "url": "https://github.com/tuna/thuthesis",
+    "commit": "fd3be474b1e66be85bcf286ea4be524b26c7e512"
+  },
+  "thesis/ustcthesis": {
+    "url": "https://github.com/ustctug/ustcthesis",
+    "commit": "6e442dca24e755aee15d6daa13c10d2ff5067276"
+  },
+  "papers/arxiv-style": {
+    "url": "https://github.com/kourgeorge/arxiv-style",
+    "commit": "920514696f6e7270cab0558fd97c44515c63b4c4"
+  },
+  "papers/elegantpaper": {
+    "url": "https://github.com/ElegantLaTeX/ElegantPaper",
+    "commit": "40275032d6e3073e658038de30a98e1b4785f052"
+  },
+  "slides/moloch": {
+    "url": "https://github.com/jolars/moloch",
+    "commit": "3927fdd5458f179394d42bf157ef0c31baafcd97"
+  },
+  "slides/sjtubeamer": {
+    "url": "https://github.com/sjtug/SJTUBeamer",
+    "commit": "525aa1dfd8eed1955e55c2897ed0c84aaab8f7a4"
+  },
+  "slides/thu-beamer-theme": {
+    "url": "https://github.com/tuna/THU-Beamer-Theme",
+    "commit": "061f088d1c7e4b2d2f1f581f3745945ecbb63f25"
+  },
+  "notes/elegantnote": {
+    "url": "https://github.com/ElegantLaTeX/ElegantNote",
+    "commit": "e45cde75e4d265f72042097cd10be03a961440c3"
+  },
+  "resumes/awesome-cv": {
+    "url": "https://github.com/posquit0/Awesome-CV",
+    "commit": "dfe863541ccc6ea624c48338a7ce550494530b31"
+  },
+  "resumes/billryan-resume": {
+    "url": "https://github.com/billryan/resume",
+    "commit": "eadc3955cf006254dc8f2419e971fbe3f5bab413"
+  },
+  "resumes/sb2nov-resume": {
+    "url": "https://github.com/sb2nov/resume",
+    "commit": "7b70fe14876f97180034787f2a7f661597416a17"
+  },
+  "posters/gemini-poster": {
+    "url": "https://github.com/anishathalye/gemini",
+    "commit": "8a8d4d40765d60ff2f2a9b98c7d9211b8ac8b46b"
+  },
+  "homework-exams/latex-homework": {
+    "url": "https://github.com/jdavis/latex-homework-template",
+    "commit": "e13596d5ae99c932d003208ec869245583108350"
+  },
+  "homework-exams/exam-zh": {
+    "url": "https://github.com/xkwxdyy/exam-zh",
+    "commit": "afffaeac068a2ba2b3bb39cc8c3878840f701ea0"
+  }
+}

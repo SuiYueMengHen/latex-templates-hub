@@ -1,0 +1,164 @@
+{
+  "books/gaoxian-classical-mechanics": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 18,
+    "size_kb": 348.4,
+    "time_s": 2.4,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "books/elegantbook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 29,
+    "size_kb": 1144.6,
+    "time_s": 29.4,
+    "pdf": "elegantbook-cn.pdf",
+    "tail": ""
+  },
+  "books/kaobook": {
+    "status": "PDF_WITH_WARN",
+    "rc": 1,
+    "pages": 10,
+    "size_kb": 103.9,
+    "time_s": 2.9,
+    "pdf": "examples/minimal_book/main.pdf",
+    "tail": "This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex)\n restricted \\write18 enabled.\nentering extended mode\n(./main.tex\nLaTeX2e <2024-11-01> patch level 2\nL3 programming layer <2025-01-18>\n\n! LaTeX Error: File `kaobook.cls' not found.\n\nType X to quit or <RETURN> to proceed,\nor enter new name. (Default extension: cls)\n\nEnter file name: \n! Emergency stop.\n<read *> \n         \nl.8 ^^M\n       \n!  ==> Fatal error occurred, no output PDF file produced!\nTranscript written on main.log.\n\nThis is makeindex, version 2.17 [TeX Live 2025] (kpathsea + Thai support).\nScanning input file main.idx...done (0 entries accepted, 0 rejected).\nNothing written in main.ind.\nTranscript written in main.ilg."
+  },
+  "books/latex-mimosis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 17,
+    "size_kb": 69.8,
+    "time_s": 21.2,
+    "pdf": "Thesis.pdf",
+    "tail": ""
+  },
+  "thesis/thuthesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 34,
+    "size_kb": 431.3,
+    "time_s": 10.9,
+    "pdf": "thuthesis-example.pdf",
+    "tail": ""
+  },
+  "thesis/ustcthesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 33,
+    "size_kb": 507.3,
+    "time_s": 7.9,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "papers/arxiv-style": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 182.4,
+    "time_s": 1.9,
+    "pdf": "template.pdf",
+    "tail": ""
+  },
+  "papers/elegantpaper": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 271.7,
+    "time_s": 5.6,
+    "pdf": "elegantpaper-cn.pdf",
+    "tail": ""
+  },
+  "slides/moloch": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 33,
+    "size_kb": 98.7,
+    "time_s": 21.6,
+    "pdf": "examples/demo.pdf",
+    "tail": ""
+  },
+  "slides/sjtubeamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 66,
+    "size_kb": 2066.5,
+    "time_s": 48.2,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "slides/thu-beamer-theme": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 29,
+    "size_kb": 363.4,
+    "time_s": 8.3,
+    "pdf": "slide.pdf",
+    "tail": ""
+  },
+  "notes/elegantnote": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 12,
+    "size_kb": 365.0,
+    "time_s": 3.7,
+    "pdf": "elegantnote-cn.pdf",
+    "tail": ""
+  },
+  "resumes/awesome-cv": {
+    "status": "PDF_WITH_WARN",
+    "rc": 1,
+    "pages": 1,
+    "size_kb": 20.4,
+    "time_s": 0.3,
+    "pdf": "examples/resume.pdf",
+    "tail": " ...                                              \n                                                  \nl.25 \\end{cventries}\n                    \n)\n\n! LaTeX Error: The font size command \\normalsize is not defined:\n               there is probably something wrong with the class file.\n\nSee the LaTeX manual or LaTeX Companion for explanation.\nType  H <return>  for immediate help.\n ...                                              \n                                                  \nl.115 \\end{document}\n                    \n[1] (./resume.aux) )\n(\\end occurred inside a group at level 2)\n\n### simple group (level 2) entered at line 56 ({)\n### simple group (level 1) entered at line 56 ({)\n### bottom level\n(see the transcript file for additional information)\nOutput written on resume.pdf (1 page).\nTranscript written on resume.log.\n"
+  },
+  "resumes/billryan-resume": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 28.1,
+    "time_s": 1.2,
+    "pdf": "resume_photo.pdf",
+    "tail": ""
+  },
+  "resumes/sb2nov-resume": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 108.8,
+    "time_s": 0.7,
+    "pdf": "sourabh_bajaj_resume.pdf",
+    "tail": ""
+  },
+  "posters/gemini-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 143.3,
+    "time_s": 7.7,
+    "pdf": "poster.pdf",
+    "tail": ""
+  },
+  "homework-exams/latex-homework": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 7,
+    "size_kb": 199.7,
+    "time_s": 0.8,
+    "pdf": "homework.pdf",
+    "tail": ""
+  },
+  "homework-exams/exam-zh": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 134.2,
+    "time_s": 3.3,
+    "pdf": "example-single.pdf",
+    "tail": ""
+  }
+}

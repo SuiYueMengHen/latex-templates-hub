@@ -1,0 +1,48 @@
+\input regression-test
+
+\molochset{sectionpage=progressbar}
+\molochset{subsectionpage=progressbar}
+
+\begin{document}
+
+\maketitle
+
+\START
+\showoutput
+
+\begin{frame}[c]
+  Sections: progressbar, subsections: progressbar
+\end{frame}
+
+\section[Short section]{Section}
+\subsection[Short subsection]{Subsection}
+
+\begin{frame}[c]
+  Sections: progressbar, subsections: simple
+\end{frame}
+
+\molochset{sectionpage=progressbar}
+
+\section[Short section]{Section}
+
+\molochset{subsectionpage=simple}
+
+\subsection[Short subsection]{Subsection}
+
+\molochset{subsectionpage=progressbar}
+\molochset{sectionpage=progressbar}
+
+\section[Short section]{Section}
+\subsection[Short subsection]{Subsection}
+
+\begin{frame}[c]
+  Sections: simple, subsections: simple
+\end{frame}
+
+\molochset{sectionpage=simple}
+\molochset{subsectionpage=simple}
+
+\section[Short section]{Section}
+\subsection[Short subsection]{Subsection}
+
+\end{document}

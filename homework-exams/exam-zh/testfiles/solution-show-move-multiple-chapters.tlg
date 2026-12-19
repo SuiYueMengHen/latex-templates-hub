@@ -1,0 +1,35 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+\l__list_leftmargin_i_dim=\dimen...
+\g__write_soltion_to_auxfile=\write...
+LaTeX Warning: Reference `LastPage' on page 1 undefined on input line ....
+[1
+]
+question-index=2
+solution-index=2
+solution-file-1=exists
+solution-file-2=exists
+(solution-show-move-multiple-chapters.examzh-solution-1.solution)
+first-solution=preserved
+(solution-show-move-multiple-chapters.examzh-solution-2.solution)
+second-solution=preserved
+LaTeX Warning: Reference `LastPage' on page 2 undefined on input line ....
+[2
+]
+Underfull \hbox (badness 10000) detected at line 67
+\TU/HeitiSCLight(0)/m/n/18.06749 参 考 答 案
+\hbox(14.97795+1.93321)x90.33745, glue set 7.15927
+.\TU/HeitiSCLight(0)/m/n/18.06749 参
+.\glue 0.0 plus 0.84122
+.\TU/HeitiSCLight(0)/m/n/18.06749 考
+.\glue 0.0 plus 0.84122
+.\TU/HeitiSCLight(0)/m/n/18.06749 答
+.\glue 0.0 plus 0.84122
+.\TU/HeitiSCLight(0)/m/n/18.06749 案
+.\kern -0.00017
+.\kern 0.00017
+(solution-show-move-multiple-chapters.examzh-solution-1.solution
+first-answer=rendered
+) (solution-show-move-multiple-chapters.examzh-solution-2.solution
+second-answer=rendered
+)

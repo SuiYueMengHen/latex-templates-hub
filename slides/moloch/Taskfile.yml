@@ -1,0 +1,160 @@
+version: "3"
+
+tasks:
+  install:
+    desc: Install the latex package locally
+    cmds:
+      - l3build install
+
+  extract-dtx-docs:
+    desc: Extract and convert DTX documentation to Markdown
+    cmds:
+      - texlua scripts/extract-dtx-docs.lua
+
+  test:
+    desc: Run the test suite, checking package functionality
+    deps:
+      - generate-example-images
+    cmds:
+      - l3build-wrapped check
+
+  docs:
+    desc: Build the documentation site (Quarto)
+    dir: docs
+    deps:
+      - extract-dtx-docs
+      - generate-example-images
+    cmds:
+      - quarto render
+
+  docs-preview:
+    desc: Preview the generated documentation in a web browser
+    dir: docs
+    cmds:
+      - quarto preview
+
+  build-manual:
+    desc: Build the PDF manual
+    deps:
+      - extract-dtx-docs
+      - generate-example-images
+    cmds:
+      - cd docs && quarto render --to pdf
+
+  ctan:
+    desc: Prepare the package for CTAN submission
+    deps:
+      - build-manual
+    cmds:
+      - l3build-wrapped ctan
+
+  save-tests:
+    desc: Save test expectations (fixtures) for all test files
+    cmds:
+      - l3build-wrapped save backgroundcolors
+      - l3build-wrapped save sectionpagenumbering
+      - l3build-wrapped save sectionpages
+      - l3build-wrapped save separation
+      - l3build-wrapped save standoutnumbering
+      - l3build-wrapped save test
+      # The ltx-talk tests live in another config, and naming tests explicitly
+      # resets the config list, so -c is required here.
+      - l3build-wrapped save -c config-talk colors layout lists structure tagging
+
+  generate-example-images:
+    desc: Compile examples and generate grid images
+    cmds:
+      # Generate colortheme examples from template
+      - |
+        cd examples
+        for theme in default tomorrow paper catppuccin highcontrast; do
+          for variant in light dark; do
+            pdflatex -jobname="colortheme-${theme}-${variant}" \
+                     -interaction=nonstopmode \
+                     colortheme-template.tex
+          done
+        done
+      # Compile other standalone examples (skip template and generated files)
+      - |
+        for file in examples/*.tex; do
+          basename=$(basename "$file")
+          if [ "$basename" != "colortheme-template.tex" ] && [ ! -f "examples/colortheme-${basename%.tex}.pdf" ]; then
+            latexmk -pdf -interaction=nonstopmode -cd "$file"
+          fi
+        done
+      # Compile the ltx-talk examples. They live in a subdirectory so that the
+      # globs above leave them alone. pdflatex rather than lualatex: with
+      # lualatex the class selects a font with no bold face registered, which
+      # would make the screenshots misrepresent the design.
+      - |
+        for file in examples/talk/*.tex; do
+          latexmk -pdf -interaction=nonstopmode -cd "$file"
+        done
+      # Generate grid images
+      - mkdir -p docs/images
+      - |
+        for pdf in examples/*.pdf; do
+          basename="${pdf##*/}"
+          basename="${basename%.pdf}"
+          ./scripts/pdf-to-grid.sh "$pdf" "docs/images/example-${basename}.png" 2 150
+        done
+      - |
+        for pdf in examples/talk/*.pdf; do
+          basename="${pdf##*/}"
+          basename="${basename%.pdf}"
+          ./scripts/pdf-to-grid.sh "$pdf" "docs/images/example-talk-${basename}.png" 2 150
+        done
+
+  tugboat-submission:
+    desc: Generate TUGboat article submission package
+    dir: papers
+    cmds:
+      # Clean any previous build artifacts first
+      - |
+        echo "Cleaning previous build artifacts..."
+        latexmk -C moloch-tugboat.tex
+        cd images && latexmk -C && cd ..
+        rm -f moloch-tugboat.aux moloch-tugboat.bbl moloch-tugboat.blg
+
+      # Compile image .tex files to PDFs
+      - |
+        echo "Compiling image files..."
+        cd images
+        for tex_file in *.tex; do
+          if [ -f "$tex_file" ]; then
+            echo "  Processing $tex_file..."
+            latexmk -pdf -interaction=nonstopmode "$tex_file"
+          fi
+        done
+        cd ..
+
+      # Compile the main tugboat article (multiple passes for references)
+      - |
+        echo "Compiling moloch-tugboat.tex..."
+        latexmk -pdf -interaction=nonstopmode moloch-tugboat.tex
+
+      # Create build directory and submission tar
+      - |
+        echo "Creating submission package..."
+        mkdir -p ../build/moloch-tugboat
+
+        # Copy source files
+        cp moloch-tugboat.tex ../build/moloch-tugboat/
+        cp bibliography.bib ../build/moloch-tugboat/
+        cp moloch-tugboat.pdf ../build/moloch-tugboat/
+
+        # Copy images (PDFs only, not .tex sources)
+        mkdir -p ../build/moloch-tugboat/images
+        cp images/*.pdf ../build/moloch-tugboat/images/
+
+        # Create tar archive
+        cd ../build
+        tar czf moloch-tugboat.tar.gz moloch-tugboat/*
+        cd ..
+
+        echo "Submission package created: build/moloch-tugboat.tar.gz"
+
+      # Clean auxiliary files
+      - |
+        latexmk -c moloch-tugboat.tex
+        cd images && latexmk -c && cd ..

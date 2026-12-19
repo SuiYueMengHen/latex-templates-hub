@@ -1,0 +1,773 @@
+This is a generated file for the l3build validation system.
+Don't change this file in any respect.
+Completed box being shipped out [1]
+\vbox(633.0+0.0)x407.0
+.\hbox(0.0+0.0)x0.0
+..\kern -72.26999
+..\vbox(0.0+0.0)x0.0, glue set 72.26999fil
+...\kern -72.26999
+...\hbox(0.0+0.0)x0.0
+....\hbox(0.0+0.0)x0.0, glue set 72.26999fil, shifted 72.26999
+.....\kern -72.26999
+.....\special{pdf:obj @pgfcolorspaces <<>>}
+.....\special{pdf:put @resources << /ColorSpace @pgfcolorspaces >>}
+.....\special{pdf:put @pgfcolorspaces <<  /pgfprgb [/Pattern /DeviceRGB]  >>}
+.....\glue 0.0 plus 1.0fil minus 1.0fil
+....\glue 0.0 plus 1.0fil minus 1.0fil
+...\glue 0.0 plus 1.0fil minus 1.0fil
+.\glue 16.0
+.\vbox(617.0+0.0)x345.0, shifted 62.0
+..\vbox(12.0+0.0)x345.0, glue set 12.0fil
+...\glue 0.0 plus 1.0fil
+...\hbox(0.0+0.0)x345.0
+....\special{color push gray 0}
+....\hbox(0.0+0.0)x345.0
+....\special{color pop}
+..\glue 25.0
+..\glue(\lineskip) 0.0
+..\vbox(550.0+0.0)x345.0, glue set 476.34909fil
+...\write-{}
+...\special{color push gray 0}
+...\glue(\topskip) 10.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 3.60004
+...\hbox(8.39996+3.60004)x345.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x7.78
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x7.78, glue set 7.78fil
+........\hbox(6.66+0.0)x0.0, glue set - 7.78fil
+.........\TU/lmr/m/n/10 1.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -7.78
+......\kern 12.78
+......\hbox(8.39996+3.60004)x65.97
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x65.97
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x65.97
+.........\hbox(8.39996+3.60004)x65.97, glue set 38.03fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x7.78
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x7.78, glue set 7.78fil
+........\hbox(6.66+0.0)x0.0, glue set - 7.78fil
+.........\TU/lmr/m/n/10 2.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -7.78
+......\kern 12.78
+......\hbox(8.39996+3.60004)x65.97
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x65.97
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x65.97
+.........\hbox(8.39996+3.60004)x65.97, glue set 38.03fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x7.78
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x7.78, glue set 7.78fil
+........\hbox(6.66+0.21999)x0.0, glue set - 7.78fil
+.........\TU/lmr/m/n/10 3.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -7.78
+......\kern 12.78
+......\hbox(8.39996+3.60004)x65.97
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x65.97
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x65.97
+.........\hbox(8.39996+3.60004)x65.97, glue set 38.03fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x7.78
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x7.78, glue set 7.78fil
+........\hbox(6.77+0.0)x0.0, glue set - 7.78fil
+.........\TU/lmr/m/n/10 4.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -7.78
+......\kern 12.78
+......\hbox(8.39996+3.60004)x65.97
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x65.97
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x65.97
+.........\hbox(8.39996+3.60004)x65.97, glue set 38.03fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\penalty 10000
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 0.0
+...\hbox(8.39996+3.60004)x345.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x11.12
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x11.12, glue set 11.12fil
+........\hbox(6.57+0.0)x0.0, glue set - 5.56fil
+.........\TU/lmr/m/n/10 i.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -11.12
+......\kern 16.12
+......\hbox(8.39996+3.60004)x62.63
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x62.63
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x62.63
+.........\hbox(8.39996+3.60004)x62.63, glue set 34.69fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x11.12
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x11.12, glue set 11.12fil
+........\hbox(6.57+0.0)x0.0, glue set - 8.34fil
+.........\TU/lmr/m/n/10 ii.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -11.12
+......\kern 16.12
+......\hbox(8.39996+3.60004)x62.63
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x62.63
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x62.63
+.........\hbox(8.39996+3.60004)x62.63, glue set 34.69fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x11.12
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x11.12, glue set 11.12fil
+........\hbox(6.57+0.0)x0.0, glue set - 11.12fil
+.........\TU/lmr/m/n/10 iii.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -11.12
+......\kern 16.12
+......\hbox(8.39996+3.60004)x62.63
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x62.63
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x62.63
+.........\hbox(8.39996+3.60004)x62.63, glue set 34.69fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x11.12
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x11.12, glue set 11.12fil
+........\hbox(6.57+0.10999)x0.0, glue set - 10.84fil
+.........\TU/lmr/m/n/10 iv.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -11.12
+......\kern 16.12
+......\hbox(8.39996+3.60004)x62.63
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x62.63
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x62.63
+.........\hbox(8.39996+3.60004)x62.63, glue set 34.69fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\penalty 10000
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 0.0
+...\hbox(8.39996+3.60004)x345.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x14.17
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x14.17, glue set 14.17fil
+........\hbox(6.83+0.0)x0.0, glue set - 6.39fil
+.........\TU/lmr/m/n/10 I.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -14.17
+......\kern 19.17
+......\hbox(8.39996+3.60004)x59.58
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x59.58
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x59.58
+.........\hbox(8.39996+3.60004)x59.58, glue set 31.64fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x14.17
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x14.17, glue set 14.17fil
+........\hbox(6.83+0.0)x0.0, glue set - 10.28fil
+.........\TU/lmr/m/n/10 II.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -14.17
+......\kern 19.17
+......\hbox(8.39996+3.60004)x59.58
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x59.58
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x59.58
+.........\hbox(8.39996+3.60004)x59.58, glue set 31.64fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x14.17
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x14.17, glue set 14.17fil
+........\hbox(6.83+0.0)x0.0, glue set - 14.17fil
+.........\TU/lmr/m/n/10 III.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -14.17
+......\kern 19.17
+......\hbox(8.39996+3.60004)x59.58
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x59.58
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x59.58
+.........\hbox(8.39996+3.60004)x59.58, glue set 31.64fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x14.17
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x14.17, glue set 14.17fil
+........\hbox(6.83+0.21999)x0.0, glue set - 13.89fil
+.........\TU/lmr/m/n/10 IV.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -14.17
+......\kern 19.17
+......\hbox(8.39996+3.60004)x59.58
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x59.58
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x59.58
+.........\hbox(8.39996+3.60004)x59.58, glue set 31.64fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\penalty 10000
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 0.0
+...\hbox(8.39996+3.60004)x345.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x8.34
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x8.34, glue set 8.34fil
+........\hbox(4.48+0.10999)x0.0, glue set - 7.78fil
+.........\TU/lmr/m/n/10 a.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -8.34
+......\kern 13.34
+......\hbox(8.39996+3.60004)x65.41
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x65.41
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x65.41
+.........\hbox(8.39996+3.60004)x65.41, glue set 37.47fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x8.34
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x8.34, glue set 8.34fil
+........\hbox(6.94+0.10999)x0.0, glue set - 8.34fil
+.........\TU/lmr/m/n/10 b.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -8.34
+......\kern 13.34
+......\hbox(8.39996+3.60004)x65.41
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x65.41
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x65.41
+.........\hbox(8.39996+3.60004)x65.41, glue set 37.47fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x8.34
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x8.34, glue set 8.34fil
+........\hbox(4.48+0.10999)x0.0, glue set - 7.22fil
+.........\TU/lmr/m/n/10 c.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -8.34
+......\kern 13.34
+......\hbox(8.39996+3.60004)x65.41
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x65.41
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x65.41
+.........\hbox(8.39996+3.60004)x65.41, glue set 37.47fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x8.34
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x8.34, glue set 8.34fil
+........\hbox(6.94+0.10999)x0.0, glue set - 8.34fil
+.........\TU/lmr/m/n/10 d.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -8.34
+......\kern 13.34
+......\hbox(8.39996+3.60004)x65.41
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x65.41
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x65.41
+.........\hbox(8.39996+3.60004)x65.41, glue set 37.47fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\penalty 10000
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\glue(\parskip) 0.0 plus 1.0
+...\glue(\parskip) 0.0
+...\glue(\baselineskip) 0.0
+...\hbox(8.39996+3.60004)x345.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x10.42
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x10.42, glue set 10.42fil
+........\hbox(7.16+0.0)x0.0, glue set - 10.28fil
+.........\TU/lmr/m/n/10 A.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -10.42
+......\kern 15.42
+......\hbox(8.39996+3.60004)x63.33
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x63.33
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x63.33
+.........\hbox(8.39996+3.60004)x63.33, glue set 35.39fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x10.42
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x10.42, glue set 10.42fil
+........\hbox(6.83+0.0)x0.0, glue set - 9.86fil
+.........\TU/lmr/m/n/10 B.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -10.42
+......\kern 15.42
+......\hbox(8.39996+3.60004)x63.33
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x63.33
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x63.33
+.........\hbox(8.39996+3.60004)x63.33, glue set 35.39fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x10.42
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x10.42, glue set 10.42fil
+........\hbox(7.05+0.21999)x0.0, glue set - 10.0fil
+.........\TU/lmr/m/n/10 C.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -10.42
+......\kern 15.42
+......\hbox(8.39996+3.60004)x63.33
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x63.33
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x63.33
+.........\hbox(8.39996+3.60004)x63.33, glue set 35.39fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\glue 10.0
+....\glue 0.0 plus 1.0 minus 1.0
+....\hbox(8.39996+3.60004)x78.75
+.....\hbox(0.0+0.0)x0.0
+.....\kern 0.0
+.....\kern 0.0
+.....\hbox(8.39996+3.60004)x78.75
+......\hbox(8.39996+3.60004)x10.42
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x10.42, glue set 10.42fil
+........\hbox(6.83+0.0)x0.0, glue set - 10.42fil
+.........\TU/lmr/m/n/10 D.
+.........\glue 0.0 plus 1.0fil minus 1.0fil
+........\glue 0.0 plus 1.0fil minus 1.0fil
+........\rule(8.39996+3.60004)x0.0
+.......\special{pdf:ec}
+......\kern -10.42
+......\kern 15.42
+......\hbox(8.39996+3.60004)x63.33
+.......\special{pdf:bc [0]}
+.......\hbox(8.39996+3.60004)x63.33
+........\hbox(0.0+0.0)x0.0
+........\kern 0.0
+........\kern 0.0
+........\vbox(8.39996+3.60004)x63.33
+.........\hbox(8.39996+3.60004)x63.33, glue set 35.39fil
+..........\hbox(6.83+0.10999)x27.94
+...........\TU/lmr/m/n/10 Lorem
+..........\rule(8.39996+3.60004)x0.0
+..........\penalty 10000
+..........\glue(\parfillskip) 0.0 plus 1.0fil
+..........\glue(\rightskip) 0.0
+.......\special{pdf:ec}
+....\penalty 10000
+....\glue(\parfillskip) 0.0 plus 1.0fil
+....\glue(\rightskip) 0.0
+...\rule(0.0+0.0)x*
+...\penalty 10000
+...\glue 0.0
+...\glue 0.0
+...\glue 0.0 plus 1.0fil
+...\glue 0.0
+...\glue 0.0 plus 0.0001fil
+..\glue(\baselineskip) 23.34
+..\hbox(6.66+0.0)x345.0
+...\special{color push gray 0}
+...\hbox(6.66+0.0)x345.0, glue set 170.0fil
+....\glue 0.0 plus 1.0fil
+....\TU/lmr/m/n/10 1
+....\glue 0.0 plus 1.0fil
+...\special{color pop}
+.\kern 0.0
+(choices-label.aux)

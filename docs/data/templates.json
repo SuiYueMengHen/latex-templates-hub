@@ -1,0 +1,2603 @@
+{
+  "repo_owner": "SuiYueMengHen",
+  "repo_name": "latex-templates-hub",
+  "repo_url": "https://github.com/SuiYueMengHen/latex-templates-hub",
+  "pages_url": "https://suiyuemenghen.github.io/latex-templates-hub/",
+  "categories": [
+    {
+      "id": "books",
+      "name_zh": "书籍与教材",
+      "name_en": "Books & Textbooks",
+      "icon": "📘"
+    },
+    {
+      "id": "thesis",
+      "name_zh": "学位论文",
+      "name_en": "Theses & Dissertations",
+      "icon": "🎓"
+    },
+    {
+      "id": "papers",
+      "name_zh": "学术论文与预印本",
+      "name_en": "Papers & Preprints",
+      "icon": "📄"
+    },
+    {
+      "id": "slides",
+      "name_zh": "演示文稿",
+      "name_en": "Beamer Slides",
+      "icon": "🎞️"
+    },
+    {
+      "id": "notes",
+      "name_zh": "笔记与讲义",
+      "name_en": "Notes & Handouts",
+      "icon": "📝"
+    },
+    {
+      "id": "resumes",
+      "name_zh": "简历",
+      "name_en": "Resumes & CVs",
+      "icon": "👤"
+    },
+    {
+      "id": "posters",
+      "name_zh": "学术海报",
+      "name_en": "Academic Posters",
+      "icon": "🖼️"
+    },
+    {
+      "id": "homework-exams",
+      "name_zh": "作业与试卷",
+      "name_en": "Homework & Exams",
+      "icon": "📐"
+    }
+  ],
+  "templates": [
+    {
+      "id": "books/gaoxian-classical-mechanics",
+      "category": "books",
+      "slug": "gaoxian-classical-mechanics",
+      "name_zh": "经典力学（高显）风格教材模板",
+      "name_en": "Gaoxian Classical Mechanics Textbook",
+      "tagline_zh": "严格还原科学出版社《经典力学》版面风格的物理/理工教材模板",
+      "tagline_en": "Science Press style Chinese physics textbook class based on ctexbook",
+      "description_zh": "基于 ctexbook 原创制作的中文科技教材模板（gaoxian-cm.cls），复刻科学出版社《经典力学》的版面几何、字体体系、页眉页码、章节层次、浅灰徽章跨页例题框、框选核心公式、按页带圈脚注与章末习题排版。",
+      "description_en": "An original Chinese STEM textbook class (gaoxian-cm.cls) built on ctexbook, recreating the layout geometry, typography, headers, gray-badge breakable example boxes, boxed key equations, circled footnotes, and chapter-end exercises of Science Press textbooks.",
+      "lang": "zh",
+      "engine": "XeLaTeX",
+      "license": "MIT",
+      "origin": "original",
+      "author": "SuiYueMengHen (Original Local Template)",
+      "upstream_url": "https://github.com/SuiYueMengHen/latex-templates-hub",
+      "stars": 0,
+      "entry": "main.tex",
+      "cls_file": "gaoxian-cm.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk",
+      "manual_cmd": "xelatex main.tex && xelatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "教材",
+        "物理",
+        "科学出版社",
+        "中文",
+        "ctexbook",
+        "原创"
+      ],
+      "highlights_zh": [
+        "严格复刻科学出版社科技教材版心、页眉页脚与章节标题层次",
+        "内置 `example` 浅灰徽章跨页例题框、`exercises` 章末习题环境与 `\\keyeq` 框选核心公式",
+        "符合 GB/T 3102 物理量符号规范：提供 `\\dd`、`\\ee`、`\\ii`、`\\vv`、`\\dv`、`\\pdv`、`\\fdv`",
+        "支持 `fontset=auto/mac/fandol` 自动回退，macOS 使用 Songti SC / Heiti SC，其他系统回退 Fandol",
+        "支持 `period=dot/circle` 切换中文句号为科技书实心圆点 `.` 或空心句号 `。`"
+      ],
+      "highlights_en": [
+        "Faithfully reproduces Science Press textbook margins, headers, footers, and heading hierarchy",
+        "Includes breakable `example` boxes, `exercises` lists, and boxed core equations (`\\keyeq`, `keyalign`)",
+        "GB/T 3102 compliant physics macros: `\\dd`, `\\ee`, `\\ii`, `\\vv`, `\\dv`, `\\pdv`, `\\fdv`",
+        "Automatic font fallback via `fontset=auto/mac/fandol` (macOS Songti/Heiti SC or Fandol)",
+        "Toggle Chinese period style between dot `.` and circle `。` via `period=dot/circle`"
+      ],
+      "options_table": [
+        [
+          "`fontset`",
+          "`auto` / `mac` / `fandol`",
+          "`auto`",
+          "自动选择 macOS 原生宋黑体或 TeX Live Fandol 字体"
+        ],
+        [
+          "`period`",
+          "`dot` / `circle`",
+          "`dot`",
+          "科技书实心圆点句号或标准空心句号"
+        ],
+        [
+          "`openany` / `openright`",
+          "—",
+          "`openany`",
+          "章可起于奇/偶页，或仅起于奇数页"
+        ],
+        [
+          "`colorlinks`",
+          "`false` / `true`",
+          "`false`",
+          "纯黑印刷风（保留超链接）或彩色超链接"
+        ]
+      ],
+      "ai_tips_zh": [
+        "必须使用 **XeLaTeX** 编译，切勿切换到 pdfLaTeX。",
+        "保留 `gaoxian-cm.cls` 中的物理宏，正文中微分算子用 `\\dd`、自然底数用 `\\ee`、虚数单位用 `\\ii`、矢量用 `\\vv{F}`。",
+        "扉页、版权页、前言、绪论、附录分别使用 `\\maketitlepage`、`bookinfopage`、`preface`、`\\introchapter`、`\\startappendix`。",
+        "三线表表头统一用 `\\gxth{列名}`，表身建议开启 `\\gxtablefont`（10pt 宋体）。",
+        "在 Linux / CI 环境若无 macOS 字体，请传 `\\documentclass[fontset=fandol]{gaoxian-cm}`。"
+      ],
+      "troubleshooting_zh": [
+        "**字体报错**：非 macOS 系统改为 `\\documentclass[fontset=fandol]{gaoxian-cm}`。",
+        "**目录或公式编号未更新**：运行两遍 `xelatex main.tex` 或直接使用 `latexmk`。"
+      ],
+      "pages": 18,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "扉页 / 书名页",
+          "label_en": "Title Page",
+          "png": "books/gaoxian-classical-mechanics/previews/01-cover.png",
+          "webp": "assets/previews/books--gaoxian-classical-mechanics/01-cover.webp",
+          "width": 1100,
+          "height": 1585,
+          "is_crop": false
+        },
+        {
+          "stem": "02-preface",
+          "page": 3,
+          "label_zh": "前言（罗马页码）",
+          "label_en": "Preface (Roman Numerals)",
+          "png": "books/gaoxian-classical-mechanics/previews/02-preface.png",
+          "webp": "assets/previews/books--gaoxian-classical-mechanics/02-preface.webp",
+          "width": 1100,
+          "height": 1585,
+          "is_crop": false
+        },
+        {
+          "stem": "03-toc",
+          "page": 5,
+          "label_zh": "目录层次与引导点",
+          "label_en": "Table of Contents",
+          "png": "books/gaoxian-classical-mechanics/previews/03-toc.png",
+          "webp": "assets/previews/books--gaoxian-classical-mechanics/03-toc.webp",
+          "width": 1100,
+          "height": 1585,
+          "is_crop": false
+        },
+        {
+          "stem": "04-intro-table",
+          "page": 8,
+          "label_zh": "绪论与三线表对比",
+          "label_en": "Introduction & Three-Line Table",
+          "png": "books/gaoxian-classical-mechanics/previews/04-intro-table.png",
+          "webp": "assets/previews/books--gaoxian-classical-mechanics/04-intro-table.webp",
+          "width": 1100,
+          "height": 1585,
+          "is_crop": false
+        },
+        {
+          "stem": "05-chapter",
+          "page": 9,
+          "label_zh": "正文章节与小节",
+          "label_en": "Chapter & Section Layout",
+          "png": "books/gaoxian-classical-mechanics/previews/05-chapter.png",
+          "webp": "assets/previews/books--gaoxian-classical-mechanics/05-chapter.webp",
+          "width": 1100,
+          "height": 1585,
+          "is_crop": false
+        },
+        {
+          "stem": "06-example-box",
+          "page": 12,
+          "label_zh": "浅灰徽章例题框",
+          "label_en": "Example Box",
+          "png": "books/gaoxian-classical-mechanics/previews/06-example-box.png",
+          "webp": "assets/previews/books--gaoxian-classical-mechanics/06-example-box.webp",
+          "width": 1100,
+          "height": 1585,
+          "is_crop": false
+        },
+        {
+          "stem": "07-appendix",
+          "page": 17,
+          "label_zh": "数学附录与公式编号",
+          "label_en": "Appendix & Numbering",
+          "png": "books/gaoxian-classical-mechanics/previews/07-appendix.png",
+          "webp": "assets/previews/books--gaoxian-classical-mechanics/07-appendix.webp",
+          "width": 1100,
+          "height": 1585,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/books--gaoxian-classical-mechanics/01-cover.webp",
+      "cover_png": "books/gaoxian-classical-mechanics/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/gaoxian-classical-mechanics/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/gaoxian-classical-mechanics/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/gaoxian-classical-mechanics",
+      "upstream_commit": "",
+      "build_time_s": 2.4,
+      "vote_issue_number": null
+    },
+    {
+      "id": "books/elegantbook",
+      "category": "books",
+      "slug": "elegantbook",
+      "name_zh": "ElegantBook 优雅书籍模板",
+      "name_en": "ElegantBook",
+      "tagline_zh": "中文社区极具代表性的中英双语书籍与讲义模板",
+      "tagline_en": "A refined bilingual LaTeX book template for textbooks and notes",
+      "description_zh": "由 ElegantLaTeX 团队维护的经典书籍模板，内置多套配色主题（green/cyan/blue/gray/black）、fancy/simple 两种定理框模式、代码高亮、封面定制及中英文双模式切换。",
+      "description_en": "One of the most popular Chinese/English book templates maintained by ElegantLaTeX, featuring 5 built-in color themes, fancy/simple theorem boxes, cover customization, and seamless CN/EN mode switching.",
+      "lang": "bilingual",
+      "engine": "XeLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "ElegantLaTeX",
+      "upstream_url": "https://github.com/ElegantLaTeX/ElegantBook",
+      "stars": 2665,
+      "entry": "elegantbook-cn.tex",
+      "cls_file": "elegantbook.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -xelatex elegantbook-cn.tex",
+      "manual_cmd": "xelatex elegantbook-cn.tex && biber elegantbook-cn && xelatex elegantbook-cn.tex && xelatex elegantbook-cn.tex",
+      "compile_status": "verified",
+      "tags": [
+        "书籍",
+        "教材",
+        "双语",
+        "多主题",
+        "定理框",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "提供 `green` / `cyan` / `blue` / `gray` / `black` 五套精致主题配色",
+        "内置 `theorem`、`definition`、`lemma`、`corollary`、`example`、`exercise`、`remark` 等完整数学环境",
+        "同时附带 `elegantbook-cn.tex`（中文）与 `elegantbook-en.tex`（英文）两套开箱即用示例",
+        "支持 `pad` / `normal` 纸张尺寸选项与 `biblatex` 参考文献管理"
+      ],
+      "highlights_en": [
+        "Five curated color themes: `green`, `cyan`, `blue`, `gray`, and `black`",
+        "Rich theorem/definition/example/exercise environments powered by `tcolorbox`",
+        "Ships with both `elegantbook-cn.tex` (Chinese) and `elegantbook-en.tex` (English)",
+        "Supports `pad`/`normal` device sizing and `biblatex` citations"
+      ],
+      "options_table": [
+        [
+          "`lang`",
+          "`cn` / `en`",
+          "`en`",
+          "切换中英文引导词与标点规范"
+        ],
+        [
+          "`color`",
+          "`green`/`cyan`/`blue`/`gray`/`black`",
+          "`green`",
+          "全局主色调主题"
+        ],
+        [
+          "`mode`",
+          "`fancy` / `simple`",
+          "`fancy`",
+          "彩框定理模式或简洁排版模式"
+        ],
+        [
+          "`device`",
+          "`normal` / `pad`",
+          "`normal`",
+          "普通印刷纸张或平板阅读比例"
+        ],
+        [
+          "`chinesefont`",
+          "`ctexfont` / `founder` / `nofont`",
+          "`ctexfont`",
+          "中文字体方案"
+        ]
+      ],
+      "ai_tips_zh": [
+        "中文版入口为 `elegantbook-cn.tex`，务必使用 **XeLaTeX** 编译，英文版 `elegantbook-en.tex` 亦可用 pdfLaTeX。",
+        "定理类环境默认采用 `\\begin{theorem}{标题}{标签}` 语法（注意标签参数不是 `\\label{}`）。",
+        "引用参考文献需配合 `biber`（如无参考文献变更可直接用 `latexmk -xelatex`）。",
+        "本模板使用 LPPL-1.3c 协议，若大幅修改 `elegantbook.cls` 后再分发请按协议重命名。"
+      ],
+      "troubleshooting_zh": [
+        "**中文字体缺失**：尝试设置 `chinesefont=ctexfont` 或检查系统字体。",
+        "**引用显示 `[?]`**：确认已运行 `biber elegantbook-cn` 后再次运行 XeLaTeX。"
+      ],
+      "pages": 29,
+      "pdf": "elegantbook-cn.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "现代彩色封面",
+          "label_en": "Modern Cover",
+          "png": "books/elegantbook/previews/01-cover.png",
+          "webp": "assets/previews/books--elegantbook/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-toc",
+          "page": 2,
+          "label_zh": "双栏/精致目录",
+          "label_en": "Table of Contents",
+          "png": "books/elegantbook/previews/02-toc.png",
+          "webp": "assets/previews/books--elegantbook/02-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-chapter",
+          "page": 4,
+          "label_zh": "章标题与正文排版",
+          "label_en": "Chapter Opener & Body",
+          "png": "books/elegantbook/previews/03-chapter.png",
+          "webp": "assets/previews/books--elegantbook/03-chapter.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-table",
+          "page": 7,
+          "label_zh": "主题配色与三线表",
+          "label_en": "Themes & Table",
+          "png": "books/elegantbook/previews/04-table.png",
+          "webp": "assets/previews/books--elegantbook/04-table.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "05-theorem",
+          "page": 10,
+          "label_zh": "定理环境对照表",
+          "label_en": "Theorem Environments",
+          "png": "books/elegantbook/previews/05-theorem.png",
+          "webp": "assets/previews/books--elegantbook/05-theorem.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "06-code-box",
+          "page": 12,
+          "label_zh": "示例框与排版细节",
+          "label_en": "Example Box & Typography",
+          "png": "books/elegantbook/previews/06-code-box.png",
+          "webp": "assets/previews/books--elegantbook/06-code-box.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/books--elegantbook/01-cover.webp",
+      "cover_png": "books/elegantbook/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/elegantbook/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/elegantbook/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/elegantbook",
+      "upstream_commit": "8b90c11e4a5ffd9d1e07174011303c133093d09c",
+      "build_time_s": 29.4,
+      "vote_issue_number": null
+    },
+    {
+      "id": "books/kaobook",
+      "category": "books",
+      "slug": "kaobook",
+      "name_zh": "kaobook 旁注风格学术书籍模板",
+      "name_en": "kaobook",
+      "tagline_zh": "融合 Tufte 风格旁注栏与现代排版美学的多功能学术书/讲义模板",
+      "tagline_en": "A modern Tufte-inspired LaTeX book & report class with rich margin notes",
+      "description_zh": "基于 KOMA-Script 打造的高级英文书籍与报告模板，主打宽边栏旁注（marginnote）、旁注图表（marginfigure/margintable）、侧边引用（sidecite）、章节目录与精美的 Part 扉页。",
+      "description_en": "An advanced KOMA-Script based class ideal for textbooks, theses, and lecture notes, featuring wide margins for side notes, margin figures/tables, side citations, glossary, and alphabetical index.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "Federico Marotta",
+      "upstream_url": "https://github.com/fmarotta/kaobook",
+      "stars": 1132,
+      "entry": "examples/documentation/main.tex",
+      "cls_file": "kaobook.cls",
+      "work_dir": "examples/documentation",
+      "compile_cmd": "TEXINPUTS=\"$(pwd)/../..//:\" latexmk -pdf main.tex",
+      "manual_cmd": "export TEXINPUTS=\"$(pwd)/../..//:\" && pdflatex main.tex && biber main && makeindex main && pdflatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "书籍",
+        "Tufte",
+        "旁注",
+        "英文",
+        "讲义",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "极具辨识度的 **Tufte 风格宽边栏**：正文旁直接放批注、小图、小表与参考文献",
+        "同时附带 `minimal_book`、`minimal_report`、`machine_learning_project`、`documentation` 多个示例",
+        "内置 `kaotheorems` 定理环境、`kaobiblio` 侧边引用、`glossary` 术语表与索引支持",
+        "章节开头支持自动迷你目录（Mini-TOC），阅读长篇技术书非常友好"
+      ],
+      "highlights_en": [
+        "Signature **Tufte-style wide margin** for sidenotes, margin figures/tables, and side citations",
+        "Ships with multiple examples: `minimal_book`, `minimal_report`, `machine_learning_project`, and full docs",
+        "Built-in `kaotheorems`, `kaobiblio`, glossary, and alphabetical index modules",
+        "Automatic chapter-level mini table of contents for long-form technical books"
+      ],
+      "options_table": [
+        [
+          "`open`",
+          "`any` / `right` / `left`",
+          "`right`",
+          "章节起始页奇偶规则"
+        ],
+        [
+          "`secnumdepth`",
+          "整数",
+          "`1`",
+          "章节编号深度"
+        ],
+        [
+          "`bibliography`",
+          "`biber`",
+          "`biber`",
+          "默认使用 biblatex + biber"
+        ]
+      ],
+      "ai_tips_zh": [
+        "**关键路径提示**：编译 `examples/*/` 下的示例时必须将仓库根目录加入 `TEXINPUTS`（如 `TEXINPUTS=\"../../:\"`），否则会报 `kaobook.cls not found`！且使用 `&&` 连接多条命令时务必 `export TEXINPUTS=...`。",
+        "新建个人项目时，建议直接把 `kao.sty`、`kaobook.cls`、`kao*.sty` 复制到你的项目根目录。",
+        "旁注使用 `\\sidenote{...}` 或 `\\marginnote{...}`，侧边图片使用 `\\begin{marginfigure}`。"
+      ],
+      "troubleshooting_zh": [
+        "**报 `kaobook.cls not found`**：在示例目录执行 `export TEXINPUTS=\"$(pwd)/../..//:\"` 后再运行 `latexmk -pdf main.tex`。",
+        "**交叉引用或参考文献未生成**：按顺序跑 `pdflatex -> biber -> makeindex -> pdflatex`。"
+      ],
+      "pages": 42,
+      "pdf": "examples/documentation/main.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "极简学术书封面",
+          "label_en": "Book Cover",
+          "png": "books/kaobook/previews/01-cover.png",
+          "webp": "assets/previews/books--kaobook/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-toc",
+          "page": 4,
+          "label_zh": "目录结构",
+          "label_en": "Table of Contents",
+          "png": "books/kaobook/previews/02-toc.png",
+          "webp": "assets/previews/books--kaobook/02-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-part-opener",
+          "page": 10,
+          "label_zh": "部分页（Part）设计",
+          "label_en": "Part Opener",
+          "png": "books/kaobook/previews/03-part-opener.png",
+          "webp": "assets/previews/books--kaobook/03-part-opener.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-margin",
+          "page": 14,
+          "label_zh": "特色旁注栏（Margin Notes）",
+          "label_en": "Margin Notes Layout",
+          "png": "books/kaobook/previews/04-margin.png",
+          "webp": "assets/previews/books--kaobook/04-margin.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "05-figures",
+          "page": 16,
+          "label_zh": "图表与旁注图表",
+          "label_en": "Figures & Margin Floats",
+          "png": "books/kaobook/previews/05-figures.png",
+          "webp": "assets/previews/books--kaobook/05-figures.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "06-design",
+          "page": 30,
+          "label_zh": "版面几何与索引",
+          "label_en": "Page Geometry & Design",
+          "png": "books/kaobook/previews/06-design.png",
+          "webp": "assets/previews/books--kaobook/06-design.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/books--kaobook/01-cover.webp",
+      "cover_png": "books/kaobook/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/kaobook/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/kaobook/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/kaobook",
+      "upstream_commit": "22225a174f1b667a50c0a80afb48c498e8126dc1",
+      "build_time_s": 2.9,
+      "vote_issue_number": null
+    },
+    {
+      "id": "books/latex-mimosis",
+      "category": "books",
+      "slug": "latex-mimosis",
+      "name_zh": "latex-mimosis 极简现代专著/论文模板",
+      "name_en": "latex-mimosis",
+      "tagline_zh": "受排版圣经启发、极简优雅的 LuaLaTeX 专著与学位论文模板",
+      "tagline_en": "A minimal, modern LuaLaTeX package for books and theses",
+      "description_zh": "受 Robert Bringhurst《The Elements of Typographic Style》启发打造的轻量现代模板，默认使用 LuaLaTeX + biblatex，留白舒适、线条克制，特别适合英文专著、技术报告与博士论文。",
+      "description_en": "Inspired by Robert Bringhurst's typography principles, latex-mimosis provides generous whitespace, restrained styling, and clean LuaLaTeX + biblatex defaults for monographs, technical reports, and theses.",
+      "lang": "en",
+      "engine": "LuaLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Bastian Rieck",
+      "upstream_url": "https://github.com/Pseudomanifold/latex-mimosis",
+      "stars": 1244,
+      "entry": "Thesis.tex",
+      "cls_file": "mimosis.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -lualatex Thesis.tex",
+      "manual_cmd": "lualatex Thesis.tex && biber Thesis && lualatex Thesis.tex && lualatex Thesis.tex",
+      "compile_status": "verified",
+      "tags": [
+        "专著",
+        "博士论文",
+        "极简",
+        "英文",
+        "LuaLaTeX",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "MIT 协议，代码结构极度精简，非常容易二次魔改与 AI 协同维护",
+        "默认配置优雅的留白比例、首行与段落节奏及微排版（`microtype`）",
+        "自带多套名校风格标题页模板（如 ETH Zurich、Heidelberg 示例）",
+        "原生配合 LuaLaTeX + Biber，字体替换与数学排版现代化"
+      ],
+      "highlights_en": [
+        "MIT licensed with an ultra-clean, hackable codebase",
+        "Tuned margins, vertical rhythm, and `microtype` defaults for long-form reading",
+        "Includes multiple title page examples (including ETH Zurich and Heidelberg layouts)",
+        "Modern LuaLaTeX + Biber workflow with straightforward OpenType font customization"
+      ],
+      "options_table": [
+        [
+          "`fontspec`",
+          "系统字体",
+          "默认",
+          "在 `Thesis.tex` 中可取消注释自定义主/无衬线/等宽字体"
+        ],
+        [
+          "`biblatex`",
+          "`biber`",
+          "默认",
+          "在 `Thesis.bib` 维护文献，运行 `biber Thesis`"
+        ]
+      ],
+      "ai_tips_zh": [
+        "推荐使用 **LuaLaTeX** 编译（`latexmk -lualatex Thesis.tex`）。",
+        "正文模块化放置在 `Sources/` 目录下（如 `Abstract.tex`、`Introduction.tex`、`Title.tex`）。",
+        "新增章节时在 `Thesis.tex` 中通过 `\\include{Sources/...}` 或 `\\input{...}` 引入。"
+      ],
+      "troubleshooting_zh": [
+        "**字体警告**：若取消注释示例字体，请确认本机已安装对应 OpenType 字体。",
+        "**文献报错**：确认安装了 `biber` 并与当前 `biblatex` 版本匹配。"
+      ],
+      "pages": 17,
+      "pdf": "Thesis.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "极简现代标题页",
+          "label_en": "Minimalist Title Page",
+          "png": "books/latex-mimosis/previews/01-cover.png",
+          "webp": "assets/previews/books--latex-mimosis/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-abstract",
+          "page": 3,
+          "label_zh": "摘要排版",
+          "label_en": "Abstract",
+          "png": "books/latex-mimosis/previews/02-abstract.png",
+          "webp": "assets/previews/books--latex-mimosis/02-abstract.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-toc",
+          "page": 5,
+          "label_zh": "目录层次",
+          "label_en": "Table of Contents",
+          "png": "books/latex-mimosis/previews/03-toc.png",
+          "webp": "assets/previews/books--latex-mimosis/03-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-code",
+          "page": 10,
+          "label_zh": "正文与字体代码配置",
+          "label_en": "Body & Code Listing",
+          "png": "books/latex-mimosis/previews/04-code.png",
+          "webp": "assets/previews/books--latex-mimosis/04-code.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "05-typography",
+          "page": 12,
+          "label_zh": "数学算子与排版细节",
+          "label_en": "Math Operators & Typography",
+          "png": "books/latex-mimosis/previews/05-typography.png",
+          "webp": "assets/previews/books--latex-mimosis/05-typography.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "06-bibliography",
+          "page": 17,
+          "label_zh": "参考文献列表",
+          "label_en": "Bibliography",
+          "png": "books/latex-mimosis/previews/06-bibliography.png",
+          "webp": "assets/previews/books--latex-mimosis/06-bibliography.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/books--latex-mimosis/01-cover.webp",
+      "cover_png": "books/latex-mimosis/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/latex-mimosis/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/latex-mimosis/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/latex-mimosis",
+      "upstream_commit": "54e43088a06a1808c7914540a7b7cd9f38fad326",
+      "build_time_s": 21.2,
+      "vote_issue_number": null
+    },
+    {
+      "id": "thesis/thuthesis",
+      "category": "thesis",
+      "slug": "thuthesis",
+      "name_zh": "ThuThesis 清华大学学位论文模板",
+      "name_en": "ThuThesis (Tsinghua University)",
+      "tagline_zh": "国内最成熟、维护最活跃的高校学位论文 LaTeX 标杆模板",
+      "tagline_en": "The flagship LaTeX thesis template for Tsinghua University",
+      "description_zh": "由清华大学 TUNA 协会维护的本/硕/博学位论文模板，涵盖中英文封面、答辩委员会页、授权书、摘要、图表清单、符号说明、GB/T 7714 参考文献与附录等全套高校规范。",
+      "description_en": "Maintained by TUNA, ThuThesis supports Tsinghua bachelor, master, and doctoral theses with bilingual covers, committee pages, declarations, notation tables, GB/T 7714 references, and complete compliance.",
+      "lang": "bilingual",
+      "engine": "XeLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "Tsinghua TUNA Association",
+      "upstream_url": "https://github.com/tuna/thuthesis",
+      "stars": 5515,
+      "entry": "thuthesis-example.tex",
+      "cls_file": "thuthesis.cls (由 thuthesis.ins 生成)",
+      "work_dir": ".",
+      "compile_cmd": "xetex thuthesis.ins && latexmk -xelatex thuthesis-example.tex",
+      "manual_cmd": "xetex thuthesis.ins && xelatex thuthesis-example.tex && bibtex thuthesis-example && xelatex thuthesis-example.tex && xelatex thuthesis-example.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学位论文",
+        "清华",
+        "本科",
+        "硕博",
+        "GB/T 7714",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "完整支持本科、学术/专业硕士、学术/专业博士及博士后研究报告",
+        "一键切换盲审模式、双面/单面打印及 BibTeX / BibLaTeX 参考文献",
+        "内置规范的中英文封面、校徽矢量图、答辩决议页、符号表与成果清单",
+        "可作为其他国内高校改造自己学位论文模板的工程参考典范"
+      ],
+      "highlights_en": [
+        "Supports bachelor, master, doctoral, and postdoc report formats",
+        "Built-in anonymous review mode, one/two-sided printing, and BibTeX/BibLaTeX options",
+        "Complete frontmatter: covers, vector logos, committee page, notation, and achievements",
+        "Widely referenced architecture for Chinese university thesis templates"
+      ],
+      "options_table": [
+        [
+          "`degree`",
+          "`bachelor`/`master`/`doctor`/`postdoc`",
+          "`master`",
+          "学位类型"
+        ],
+        [
+          "`degree-type`",
+          "`academic` / `professional`",
+          "`academic`",
+          "学术学位或专业学位"
+        ],
+        [
+          "`language`",
+          "`chinese` / `english`",
+          "`chinese`",
+          "论文主语言"
+        ],
+        [
+          "`secret`",
+          "布尔值",
+          "`false`",
+          "密级标注开关"
+        ]
+      ],
+      "ai_tips_zh": [
+        "**首次编译前必做**：本仓库为源码版，须先执行 `xetex thuthesis.ins` 生成 `thuthesis.cls`，再编译 `thuthesis-example.tex`。",
+        "个人信息与论文元数据统一在 `thusetup.tex` 中修改，正文章节放在 `data/` 目录中。",
+        "修改参考文献条目在 `ref/refs.bib` 中进行，默认使用 GB/T 7714 样式。"
+      ],
+      "troubleshooting_zh": [
+        "**提示找不到 `thuthesis.cls`**：运行 `xetex thuthesis.ins`（或 `make cls`）。",
+        "**双面打印产生空白页**：属于高校印刷偶数页对齐规范，如需预览去掉空白页可查阅 `openany` 配置。"
+      ],
+      "pages": 34,
+      "pdf": "thuthesis-example.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "中文封面（校徽与字段）",
+          "label_en": "Chinese Cover Page",
+          "png": "thesis/thuthesis/previews/01-cover.png",
+          "webp": "assets/previews/thesis--thuthesis/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-cover-en",
+          "page": 3,
+          "label_zh": "英文封面",
+          "label_en": "English Cover Page",
+          "png": "thesis/thuthesis/previews/02-cover-en.png",
+          "webp": "assets/previews/thesis--thuthesis/02-cover-en.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-committee",
+          "page": 5,
+          "label_zh": "指导小组与答辩委员会页",
+          "label_en": "Committee Page",
+          "png": "thesis/thuthesis/previews/03-committee.png",
+          "webp": "assets/previews/thesis--thuthesis/03-committee.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-toc",
+          "page": 12,
+          "label_zh": "目录页",
+          "label_en": "Table of Contents",
+          "png": "thesis/thuthesis/previews/04-toc.png",
+          "webp": "assets/previews/thesis--thuthesis/04-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "05-notation",
+          "page": 16,
+          "label_zh": "符号与缩略语表",
+          "label_en": "Notation & Abbreviations",
+          "png": "thesis/thuthesis/previews/05-notation.png",
+          "webp": "assets/previews/thesis--thuthesis/05-notation.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "06-figures",
+          "page": 20,
+          "label_zh": "图表示例与三线表",
+          "label_en": "Figures & Tables",
+          "png": "thesis/thuthesis/previews/06-figures.png",
+          "webp": "assets/previews/thesis--thuthesis/06-figures.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "07-citations",
+          "page": 25,
+          "label_zh": "参考文献引用规范",
+          "label_en": "Citations & BibTeX",
+          "png": "thesis/thuthesis/previews/07-citations.png",
+          "webp": "assets/previews/thesis--thuthesis/07-citations.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/thesis--thuthesis/01-cover.webp",
+      "cover_png": "thesis/thuthesis/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/thuthesis/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/thuthesis/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/thuthesis",
+      "upstream_commit": "fd3be474b1e66be85bcf286ea4be524b26c7e512",
+      "build_time_s": 10.9,
+      "vote_issue_number": null
+    },
+    {
+      "id": "thesis/ustcthesis",
+      "category": "thesis",
+      "slug": "ustcthesis",
+      "name_zh": "ustcthesis 中国科学技术大学学位论文模板",
+      "name_en": "ustcthesis (USTC)",
+      "tagline_zh": "现代 LaTeX3 架构编写、支持 unicode-math 的中科大学位论文模板",
+      "tagline_en": "Modern LaTeX3 thesis template for USTC with unicode-math support",
+      "description_zh": "由 USTC LUG 维护的本/硕/博学位论文模板，采用规范的 `ustcsetup.tex` 集中配置、清晰的 `chapters/` 分章结构与 `unicode-math` 现代数学字体方案，编译干净迅速。",
+      "description_en": "Maintained by USTC LUG, ustcthesis features centralized configuration in `ustcsetup.tex`, clean chapter modularization, `unicode-math` typography, and fast XeLaTeX compilation.",
+      "lang": "bilingual",
+      "engine": "XeLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "USTC LUG",
+      "upstream_url": "https://github.com/ustctug/ustcthesis",
+      "stars": 2142,
+      "entry": "main.tex",
+      "cls_file": "ustcthesis.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -xelatex main.tex",
+      "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex && xelatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学位论文",
+        "中科大",
+        "LaTeX3",
+        "unicode-math",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "开箱即用，仓库已内置生成好的 `ustcthesis.cls` 与 GB/T 7714 引用样式",
+        "清晰分离：`ustcsetup.tex` 填元数据，`chapters/` 写正文，`references.bib` 管文献",
+        "完整展示外封面、中英扉页、中英摘要、插图/附表清单、创新点、致谢与成果",
+        "内置 `unicode-math` 配置，兼容传统与现代数学命令"
+      ],
+      "highlights_en": [
+        "Ready to compile out of the box with prebuilt `ustcthesis.cls` and GB/T 7714 styles",
+        "Clean separation: `ustcsetup.tex` metadata, `chapters/` content, `references.bib`",
+        "Full suite of front/back matter: covers, bilingual titles/abstracts, LOF/LOT, acknowledgments",
+        "Modern `unicode-math` setup compatible with standard math notation"
+      ],
+      "options_table": [
+        [
+          "`degree`",
+          "`bachelor`/`master`/`doctor`",
+          "`doctor`",
+          "学位类型"
+        ],
+        [
+          "`degree-type`",
+          "`academic` / `professional`",
+          "`academic`",
+          "学术或专业学位"
+        ],
+        [
+          "`language`",
+          "`chinese` / `english`",
+          "`chinese`",
+          "论文语言"
+        ],
+        [
+          "`bib-backend`",
+          "`bibtex` / `biblatex`",
+          "`bibtex`",
+          "文献后端"
+        ]
+      ],
+      "ai_tips_zh": [
+        "改论文标题、作者、导师、院系与分类号请统一编辑 `ustcsetup.tex`。",
+        "章节文件位于 `chapters/`（如 `1-introduction.tex`、`2-figures-tables.tex`、`3-math.tex`）。",
+        "使用 `unicode-math` 时请避免再手动加载 `amssymb`/`bm` 产生冲突。"
+      ],
+      "troubleshooting_zh": [
+        "**`ustcthesis-doc.pdf` 与 `main.pdf`**：日常写作只需编译 `main.tex`。",
+        "**数学字体警告**：建议在 macOS/Linux 上确保安装了 TeX Gyre Termes Math 或 XITS Math。"
+      ],
+      "pages": 33,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "外封面（学位类型）",
+          "label_en": "Outer Cover Page",
+          "png": "thesis/ustcthesis/previews/01-cover.png",
+          "webp": "assets/previews/thesis--ustcthesis/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-title-cn",
+          "page": 3,
+          "label_zh": "中文扉页（分类号/密级）",
+          "label_en": "Chinese Title Page",
+          "png": "thesis/ustcthesis/previews/02-title-cn.png",
+          "webp": "assets/previews/thesis--ustcthesis/02-title-cn.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-title-en",
+          "page": 5,
+          "label_zh": "英文扉页",
+          "label_en": "English Title Page",
+          "png": "thesis/ustcthesis/previews/03-title-en.png",
+          "webp": "assets/previews/thesis--ustcthesis/03-title-en.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-abstract-en",
+          "page": 14,
+          "label_zh": "英文摘要",
+          "label_en": "English Abstract",
+          "png": "thesis/ustcthesis/previews/04-abstract-en.png",
+          "webp": "assets/previews/thesis--ustcthesis/04-abstract-en.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "05-lof",
+          "page": 16,
+          "label_zh": "插图清单",
+          "label_en": "List of Figures",
+          "png": "thesis/ustcthesis/previews/05-lof.png",
+          "webp": "assets/previews/thesis--ustcthesis/05-lof.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "06-math",
+          "page": 25,
+          "label_zh": "unicode-math 数学公式",
+          "label_en": "Math Typography",
+          "png": "thesis/ustcthesis/previews/06-math.png",
+          "webp": "assets/previews/thesis--ustcthesis/06-math.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "07-references",
+          "page": 30,
+          "label_zh": "参考文献列表",
+          "label_en": "References",
+          "png": "thesis/ustcthesis/previews/07-references.png",
+          "webp": "assets/previews/thesis--ustcthesis/07-references.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/thesis--ustcthesis/01-cover.webp",
+      "cover_png": "thesis/ustcthesis/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/ustcthesis/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/ustcthesis/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/ustcthesis",
+      "upstream_commit": "6e442dca24e755aee15d6daa13c10d2ff5067276",
+      "build_time_s": 7.9,
+      "vote_issue_number": null
+    },
+    {
+      "id": "papers/arxiv-style",
+      "category": "papers",
+      "slug": "arxiv-style",
+      "name_zh": "arxiv-style 经典预印本论文模板",
+      "name_en": "arXiv Style Preprint",
+      "tagline_zh": "基于 NeurIPS 美学、极简利落的 arXiv 预印本标准模板",
+      "tagline_en": "A clean NeurIPS-inspired LaTeX preprint template for arXiv",
+      "description_zh": "GitHub 上最受欢迎的轻量 arXiv 预印本样式（仅单文件 `arxiv.sty`），顶部横线标题区、多作者机构排版、居中摘要框、三线表与标准 BibTeX 引用，几乎零依赖、秒级编译。",
+      "description_en": "An ultra-lightweight single-style (`arxiv.sty`) preprint template inspired by NeurIPS, offering clean title rules, multi-author blocks, centered abstract, ORCID badge support, and sub-second pdfLaTeX builds.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "George Kour",
+      "upstream_url": "https://github.com/kourgeorge/arxiv-style",
+      "stars": 1642,
+      "entry": "template.tex",
+      "cls_file": "arxiv.sty (配合 article)",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -pdf template.tex",
+      "manual_cmd": "pdflatex template.tex && bibtex template && pdflatex template.tex && pdflatex template.tex",
+      "compile_status": "verified",
+      "tags": [
+        "论文",
+        "arXiv",
+        "预印本",
+        "NeurIPS风格",
+        "MIT",
+        "轻量"
+      ],
+      "highlights_zh": [
+        "单文件 `arxiv.sty`，直接复制进任何项目即可启用 NeurIPS 质感排版",
+        "自带 `orcid.pdf` 图标支持，页眉可显示预印本标签与论文短标题",
+        "编译飞快（约 1~2 秒），兼容 arXiv 官方在线编译环境",
+        "MIT 协议，无额外商业版权顾虑"
+      ],
+      "highlights_en": [
+        "Single drop-in `arxiv.sty` stylesheet giving NeurIPS-style polish",
+        "Built-in ORCID icon support (`orcid.pdf`) and clean running headers",
+        "Blazingly fast compilation (~1–2s) and arXiv-submission friendly",
+        "MIT licensed with minimal package dependencies"
+      ],
+      "options_table": [
+        [
+          "`\\headeright{...}`",
+          "文本",
+          "`A Preprint`",
+          "首页右上角标记"
+        ],
+        [
+          "`\\undertitle{...}`",
+          "文本",
+          "`A Preprint`",
+          "标题下方副标"
+        ],
+        [
+          "`\\shorttitle{...}`",
+          "文本",
+          "—",
+          "页眉短标题"
+        ]
+      ],
+      "ai_tips_zh": [
+        "默认使用 **pdfLaTeX** 编译，保持包精简以确保直接打包上传 arXiv 零报错。",
+        "表格建议用 `booktabs` 三线表，图片使用 PDF/PNG 矢量/高清图并保留 `\\label`。",
+        "如果需要中文支持，可切换至 `ctex` + XeLaTeX 或使用同目录下的 `elegantpaper`。"
+      ],
+      "troubleshooting_zh": [
+        "**`orcid.pdf` 缺失**：确保 `orcid.pdf` 与 `template.tex` 在同一目录。"
+      ],
+      "pages": 3,
+      "pdf": "template.pdf",
+      "previews": [
+        {
+          "stem": "01-title-abstract",
+          "page": 1,
+          "label_zh": "标题区、作者与摘要",
+          "label_en": "Title, Authors & Abstract",
+          "png": "papers/arxiv-style/previews/01-title-abstract.png",
+          "webp": "assets/previews/papers--arxiv-style/01-title-abstract.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-body-math",
+          "page": 2,
+          "label_zh": "正文、公式与图表",
+          "label_en": "Body, Math & Figures",
+          "png": "papers/arxiv-style/previews/02-body-math.png",
+          "webp": "assets/previews/papers--arxiv-style/02-body-math.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "03-tables-refs",
+          "page": 3,
+          "label_zh": "表格与参考文献",
+          "label_en": "Tables & References",
+          "png": "papers/arxiv-style/previews/03-tables-refs.png",
+          "webp": "assets/previews/papers--arxiv-style/03-tables-refs.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/papers--arxiv-style/01-title-abstract.webp",
+      "cover_png": "papers/arxiv-style/previews/01-title-abstract.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/arxiv-style/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/arxiv-style/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/arxiv-style",
+      "upstream_commit": "920514696f6e7270cab0558fd97c44515c63b4c4",
+      "build_time_s": 1.9,
+      "vote_issue_number": null
+    },
+    {
+      "id": "papers/elegantpaper",
+      "category": "papers",
+      "slug": "elegantpaper",
+      "name_zh": "ElegantPaper 工作论文模板",
+      "name_en": "ElegantPaper",
+      "tagline_zh": "优雅的中英文学术工作论文、课程论文与技术报告模板",
+      "tagline_en": "A refined bilingual working paper and technical report template",
+      "description_zh": "ElegantLaTeX 家族的论文成员，主打清爽的版面比例、开箱即用的中英文切换、美观的回归/学术三线表与简洁定理环境，非常适合课程论文、研究草稿与工作论文。",
+      "description_en": "Part of the ElegantLaTeX suite, designed for working papers, term papers, and technical reports with clean proportions, bilingual CN/EN modes, sharp tables, and theorem environments.",
+      "lang": "bilingual",
+      "engine": "XeLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "ElegantLaTeX",
+      "upstream_url": "https://github.com/ElegantLaTeX/ElegantPaper",
+      "stars": 1491,
+      "entry": "elegantpaper-cn.tex",
+      "cls_file": "elegantpaper.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -xelatex elegantpaper-cn.tex",
+      "manual_cmd": "xelatex elegantpaper-cn.tex && bibtex elegantpaper-cn && xelatex elegantpaper-cn.tex && xelatex elegantpaper-cn.tex",
+      "compile_status": "verified",
+      "tags": [
+        "论文",
+        "工作论文",
+        "课程论文",
+        "双语",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "同时附带中文示例 `elegantpaper-cn.tex` 与英文示例 `elegantpaper-en.tex`",
+        "简洁清晰的摘要、关键词、公式、三线表与附录布局",
+        "相比学位论文类模板极其轻量，几秒即可出稿",
+        "内置经济/社科/理工通用的实证表格与数学定理风格"
+      ],
+      "highlights_en": [
+        "Ships with ready-to-use Chinese (`elegantpaper-cn.tex`) and English (`elegantpaper-en.tex`) demos",
+        "Crisp abstract, keywords, equations, regression tables, and appendix layout",
+        "Far lighter than full thesis classes—ideal for quick drafts and term papers",
+        "Fits economics, social sciences, and STEM working papers alike"
+      ],
+      "options_table": [
+        [
+          "`lang`",
+          "`cn` / `en`",
+          "`en`",
+          "中英文语言模式"
+        ],
+        [
+          "`chinesefont`",
+          "`ctexfont` / `founder` / `nofont`",
+          "`ctexfont`",
+          "中文字体方案"
+        ],
+        [
+          "`bibstyle`",
+          "`numeric` / `authoryear` 等",
+          "默认",
+          "文献引用风格"
+        ]
+      ],
+      "ai_tips_zh": [
+        "写中文论文请从 `elegantpaper-cn.tex` 起步并用 **XeLaTeX** 编译；英文可从 `elegantpaper-en.tex` 起步。",
+        "表格默认采用 `booktabs` 规范，避免使用多余竖线。",
+        "引用使用 `reference.bib`，改完文献记得重新运行 `bibtex`。"
+      ],
+      "troubleshooting_zh": [
+        "**中文字体报错**：如遇字体缺失，在 `\\documentclass` 中显式指定 `chinesefont=ctexfont` 或检查系统 CJK 字体。"
+      ],
+      "pages": 5,
+      "pdf": "elegantpaper-cn.pdf",
+      "previews": [
+        {
+          "stem": "01-title",
+          "page": 1,
+          "label_zh": "论文标题与摘要区",
+          "label_en": "Title & Abstract",
+          "png": "papers/elegantpaper/previews/01-title.png",
+          "webp": "assets/previews/papers--elegantpaper/01-title.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-body",
+          "page": 2,
+          "label_zh": "章节排版与列表",
+          "label_en": "Sections & Typography",
+          "png": "papers/elegantpaper/previews/02-body.png",
+          "webp": "assets/previews/papers--elegantpaper/02-body.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-math-table",
+          "page": 3,
+          "label_zh": "公式与回归表格",
+          "label_en": "Equations & Tables",
+          "png": "papers/elegantpaper/previews/03-math-table.png",
+          "webp": "assets/previews/papers--elegantpaper/03-math-table.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-refs",
+          "page": 5,
+          "label_zh": "附录与参考文献",
+          "label_en": "Appendix & Bibliography",
+          "png": "papers/elegantpaper/previews/04-refs.png",
+          "webp": "assets/previews/papers--elegantpaper/04-refs.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/papers--elegantpaper/01-title.webp",
+      "cover_png": "papers/elegantpaper/previews/01-title.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/elegantpaper/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/elegantpaper/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/elegantpaper",
+      "upstream_commit": "40275032d6e3073e658038de30a98e1b4785f052",
+      "build_time_s": 5.6,
+      "vote_issue_number": null
+    },
+    {
+      "id": "slides/moloch",
+      "category": "slides",
+      "slug": "moloch",
+      "name_zh": "Moloch 现代极简 Beamer 主题",
+      "name_en": "Moloch Beamer Theme",
+      "tagline_zh": "经典 Metropolis Beamer 主题的现代活跃维护版，极简高级",
+      "tagline_en": "A modern, actively maintained fork of the Metropolis Beamer theme",
+      "description_zh": "由 Johan Larsson 维护的 Metropolis 现代继承者，保留极简清爽的设计美学，同时重构并大幅增强了色彩主题切换、标题页变体、章节进度条、Block 样式与 Standout 高亮页。",
+      "description_en": "The modern successor to Metropolis Beamer, featuring refined typography, flexible color theme switching, multiple title page variants, section progress bars, cleaner block styles, and bold standout frames.",
+      "lang": "en",
+      "engine": "LuaLaTeX",
+      "license": "CC-BY-SA-4.0",
+      "origin": "github",
+      "author": "Johan Larsson",
+      "upstream_url": "https://github.com/jolars/moloch",
+      "stars": 282,
+      "entry": "examples/demo.tex",
+      "cls_file": "source/beamerthememoloch.sty",
+      "work_dir": "examples",
+      "compile_cmd": "TEXINPUTS=\"$(pwd)/../source//:\" lualatex demo.tex",
+      "manual_cmd": "export TEXINPUTS=\"$(pwd)/../source//:\" && lualatex demo.tex && lualatex demo.tex",
+      "compile_status": "verified",
+      "tags": [
+        "幻灯片",
+        "Beamer",
+        "极简",
+        "Metropolis",
+        "LuaLaTeX",
+        "CC-BY-SA"
+      ],
+      "highlights_zh": [
+        "相比老旧停更的 Metropolis，持续修复 Beamer 新版兼容性并提供更多开关",
+        "提供多种标题页变体（`plain` / `moloch` / `split`）与丰富的主题色演示",
+        "极具设计感的章节过渡页进度条与 `standout` 金句过渡页",
+        "适合国际学术会议报告、组会汇报与技术分享"
+      ],
+      "highlights_en": [
+        "Actively maintained fork solving legacy Metropolis compatibility issues",
+        "Multiple title page styles (`plain`, `moloch`, `split`) and color switching",
+        "Sleek section progress bars and high-impact `standout` frames",
+        "Ideal for conference talks, lab seminars, and engineering presentations"
+      ],
+      "options_table": [
+        [
+          "`\\usetheme{moloch}`",
+          "选项如 `progressbar=frametitle`",
+          "默认",
+          "启用 Moloch 主题并控制进度条位置"
+        ],
+        [
+          "`sectionpage`",
+          "`progressbar` / `simple` / `none`",
+          "`progressbar`",
+          "章节过渡页样式"
+        ],
+        [
+          "`aspectratio`",
+          "`169` / `43`",
+          "`43`",
+          "推荐在 `\\documentclass[aspectratio=169]{beamer}` 使用宽屏"
+        ]
+      ],
+      "ai_tips_zh": [
+        "本仓库示例需要把 `source//` 加入 `TEXINPUTS`（如 `export TEXINPUTS=\"$(pwd)/../source//:\"`）。",
+        "TeX Live 2025+ 若已全局安装 `moloch`，可直接 `\\usetheme{moloch}` 而无需手动指定路径。",
+        "如需中文幻灯片，将引擎改为 LuaLaTeX/XeLaTeX 并加载 `ctex` 宏包即可。"
+      ],
+      "troubleshooting_zh": [
+        "**提示找不到 `beamerthememoloch.sty`**：先执行 `export TEXINPUTS=\"$(pwd)/../source//:\"`。"
+      ],
+      "pages": 33,
+      "pdf": "examples/demo.pdf",
+      "previews": [
+        {
+          "stem": "01-title",
+          "page": 1,
+          "label_zh": "标题页",
+          "label_en": "Title Slide",
+          "png": "slides/moloch/previews/01-title.png",
+          "webp": "assets/previews/slides--moloch/01-title.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "02-toc",
+          "page": 2,
+          "label_zh": "目录页",
+          "label_en": "Table of Contents",
+          "png": "slides/moloch/previews/02-toc.png",
+          "webp": "assets/previews/slides--moloch/02-toc.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "03-section",
+          "page": 3,
+          "label_zh": "章节过渡页（带进度条）",
+          "label_en": "Section Divider",
+          "png": "slides/moloch/previews/03-section.png",
+          "webp": "assets/previews/slides--moloch/03-section.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "04-content",
+          "page": 8,
+          "label_zh": "正文与元素排版",
+          "label_en": "Content Slide",
+          "png": "slides/moloch/previews/04-content.png",
+          "webp": "assets/previews/slides--moloch/04-content.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "05-title-opts",
+          "page": 25,
+          "label_zh": "标题页变体说明",
+          "label_en": "Title Variants",
+          "png": "slides/moloch/previews/05-title-opts.png",
+          "webp": "assets/previews/slides--moloch/05-title-opts.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "06-refs",
+          "page": 33,
+          "label_zh": "参考文献页",
+          "label_en": "References Slide",
+          "png": "slides/moloch/previews/06-refs.png",
+          "webp": "assets/previews/slides--moloch/06-refs.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/slides--moloch/01-title.webp",
+      "cover_png": "slides/moloch/previews/01-title.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/moloch/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/moloch/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/moloch",
+      "upstream_commit": "3927fdd5458f179394d42bf157ef0c31baafcd97",
+      "build_time_s": 21.6,
+      "vote_issue_number": null
+    },
+    {
+      "id": "slides/sjtubeamer",
+      "category": "slides",
+      "slug": "sjtubeamer",
+      "name_zh": "SJTUBeamer 上海交通大学 Beamer 主题",
+      "name_en": "SJTUBeamer (SJTU)",
+      "tagline_zh": "视觉设计极其惊艳的 16:9 高校中英文 Beamer 演示主题",
+      "tagline_en": "A visually stunning 16:9 bilingual Beamer theme from SJTUG",
+      "description_zh": "由上海交通大学 Linux 用户组（SJTUG）打造的学术幻灯片主题，内置交大红/蓝配色与 VI 规范、优雅的 16:9 宽屏排版、丰富的数学/TikZ 示例及多种封面与过渡页。",
+      "description_en": "Created by SJTUG, SJTUBeamer delivers polished 16:9 slides with official SJTU visual identity, red/blue color palettes, multiple cover options, TikZ vector diagrams, and crisp Chinese/English typesetting.",
+      "lang": "bilingual",
+      "engine": "XeLaTeX",
+      "license": "Apache-2.0",
+      "origin": "github",
+      "author": "SJTUG (Alexara Wu et al.)",
+      "upstream_url": "https://github.com/sjtug/SJTUBeamer",
+      "stars": 844,
+      "entry": "main.tex",
+      "cls_file": "beamerthemesjtubeamer.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -xelatex main.tex",
+      "manual_cmd": "xelatex main.tex && xelatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "幻灯片",
+        "Beamer",
+        "交大",
+        "16:9",
+        "中文",
+        "Apache-2.0"
+      ],
+      "highlights_zh": [
+        "原生 16:9 宽屏比例，视觉质感与组件丰富度堪称国内高校 Beamer 天花板",
+        "Apache-2.0 协议，可自由改编为本组/本校专属学术汇报风格",
+        "内置完整示例（66 页 LaTeX 教学幻灯片），涵盖公式、TikZ 3D 绘图、代码、分栏",
+        "支持 `min` / `max` / `my` 等多种导航栏与封面风格"
+      ],
+      "highlights_en": [
+        "Native 16:9 widescreen layout with top-tier visual polish among university themes",
+        "Apache-2.0 licensed, easy to adapt into custom lab or institution decks",
+        "Rich 66-slide demo covering math, TikZ 3D figures, code, and columns",
+        "Multiple navigation bar and cover layout options"
+      ],
+      "options_table": [
+        [
+          "`\\usetheme[style=...]{sjtubeamer}`",
+          "`red`/`blue`/`light`/`dark`",
+          "默认",
+          "配色与明暗风格"
+        ],
+        [
+          "`aspectratio`",
+          "`169` / `43`",
+          "`169`",
+          "幻灯片画幅比例"
+        ]
+      ],
+      "ai_tips_zh": [
+        "示例文档已模块化拆分到 `contents/` 目录，修改内容时优先编辑 `contents/*.tex`。",
+        "虽然上游 Makefile 带 `-shell-escape`（用于 minted），普通编译直接用 `latexmk -xelatex main.tex` 即可成功。",
+        "使用 `sjtubeamer` 做日常答辩时，可参考 `contents/thesis.tex` 精简保留自己需要的章节。"
+      ],
+      "troubleshooting_zh": [
+        "**编译耗时较长**：示例包含 66 页与大量矢量图，删减至个人幻灯片后通常只需数秒。"
+      ],
+      "pages": 66,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "交大主题封面",
+          "label_en": "Cover Slide",
+          "png": "slides/sjtubeamer/previews/01-cover.png",
+          "webp": "assets/previews/slides--sjtubeamer/01-cover.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "02-toc",
+          "page": 3,
+          "label_zh": "章节目录",
+          "label_en": "Table of Contents",
+          "png": "slides/sjtubeamer/previews/02-toc.png",
+          "webp": "assets/previews/slides--sjtubeamer/02-toc.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "03-math",
+          "page": 8,
+          "label_zh": "数学公式排版示例",
+          "label_en": "Math Equations Slide",
+          "png": "slides/sjtubeamer/previews/03-math.png",
+          "webp": "assets/previews/slides--sjtubeamer/03-math.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "04-graphics",
+          "page": 10,
+          "label_zh": "TikZ 矢量图形示例",
+          "label_en": "TikZ Graphics Slide",
+          "png": "slides/sjtubeamer/previews/04-graphics.png",
+          "webp": "assets/previews/slides--sjtubeamer/04-graphics.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "05-section",
+          "page": 20,
+          "label_zh": "章节过渡页",
+          "label_en": "Section Transition",
+          "png": "slides/sjtubeamer/previews/05-section.png",
+          "webp": "assets/previews/slides--sjtubeamer/05-section.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "06-end",
+          "page": 66,
+          "label_zh": "致谢尾页",
+          "label_en": "Ending Slide",
+          "png": "slides/sjtubeamer/previews/06-end.png",
+          "webp": "assets/previews/slides--sjtubeamer/06-end.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/slides--sjtubeamer/01-cover.webp",
+      "cover_png": "slides/sjtubeamer/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/sjtubeamer/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/sjtubeamer/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/sjtubeamer",
+      "upstream_commit": "525aa1dfd8eed1955e55c2897ed0c84aaab8f7a4",
+      "build_time_s": 48.2,
+      "vote_issue_number": null
+    },
+    {
+      "id": "slides/thu-beamer-theme",
+      "category": "slides",
+      "slug": "thu-beamer-theme",
+      "name_zh": "THU-Beamer-Theme 清华大学 Beamer 主题",
+      "name_en": "THU Beamer Theme (Tsinghua)",
+      "tagline_zh": "简洁耐看、开箱即用的经典清华紫中文答辩/开题 Beamer 模板",
+      "tagline_en": "Classic Tsinghua-purple Chinese Beamer theme for defenses and talks",
+      "description_zh": "非常经典的单样式文件（`Tsinghua.sty`）高校演示文稿模板，顶部自带章节进度导航栏、清华紫学术配色、目录自动高亮、数学公式与代码展示环境，轻量易上手。",
+      "description_en": "A clean, lightweight single-style (`Tsinghua.sty`) university presentation theme featuring Tsinghua purple palette, top section navigation bar, automatic outline highlighting, math, and code listings.",
+      "lang": "zh",
+      "engine": "XeLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "Trinkle23897 / TUNA",
+      "upstream_url": "https://github.com/tuna/THU-Beamer-Theme",
+      "stars": 472,
+      "entry": "slide.tex",
+      "cls_file": "Tsinghua.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -xelatex slide.tex",
+      "manual_cmd": "xelatex slide.tex && xelatex slide.tex",
+      "compile_status": "verified",
+      "tags": [
+        "幻灯片",
+        "Beamer",
+        "清华",
+        "开题答辩",
+        "中文",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "单文件 `Tsinghua.sty` + 单入口 `slide.tex`，上手门槛极低",
+        "顶部清晰呈现章节导航与当前小节进度，非常适合开题与毕业答辩",
+        "内置多行公式、代码高亮、参考文献（`ref.bib`）与致谢页示例",
+        "体积仅约 500 KB，几秒完成编译"
+      ],
+      "highlights_en": [
+        "Single `Tsinghua.sty` + single `slide.tex` setup with near-zero learning curve",
+        "Clear top navigation bar ideal for thesis proposals and defenses",
+        "Includes multi-line equations, code blocks, BibTeX refs, and thank-you slide",
+        "Compact (~500 KB) and compiles in seconds"
+      ],
+      "options_table": [
+        [
+          "`\\usepackage{Tsinghua}`",
+          "—",
+          "默认",
+          "加载清华紫主题样式与校徽页眉"
+        ],
+        [
+          "`aspectratio`",
+          "`43` / `169`",
+          "`43`",
+          "可在 documentclass 添加 `aspectratio=169` 改为宽屏"
+        ]
+      ],
+      "ai_tips_zh": [
+        "必须使用 **XeLaTeX** 编译以支持中文。",
+        "切换章节时在 `\\section{...}` 中保持标题简短（2~4 字），避免顶部导航栏换行拥挤。",
+        "若希望使用 16:9 现代投影比例，给 `\\documentclass` 增加 `aspectratio=169`。"
+      ],
+      "troubleshooting_zh": [
+        "**顶部导航栏缺失章节圆点**：连跑两遍 `xelatex slide.tex` 即可刷新 aux 目录信息。"
+      ],
+      "pages": 29,
+      "pdf": "slide.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "清华紫主题封面",
+          "label_en": "Cover Slide",
+          "png": "slides/thu-beamer-theme/previews/01-cover.png",
+          "webp": "assets/previews/slides--thu-beamer-theme/01-cover.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "02-toc",
+          "page": 2,
+          "label_zh": "顶部导航与目录",
+          "label_en": "Navigation & Outline",
+          "png": "slides/thu-beamer-theme/previews/02-toc.png",
+          "webp": "assets/previews/slides--thu-beamer-theme/02-toc.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "03-content",
+          "page": 6,
+          "label_zh": "要点列表与配色",
+          "label_en": "Bullet Content Slide",
+          "png": "slides/thu-beamer-theme/previews/03-content.png",
+          "webp": "assets/previews/slides--thu-beamer-theme/03-content.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "04-math",
+          "page": 16,
+          "label_zh": "多行公式排版",
+          "label_en": "Math Equations Slide",
+          "png": "slides/thu-beamer-theme/previews/04-math.png",
+          "webp": "assets/previews/slides--thu-beamer-theme/04-math.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "05-code",
+          "page": 21,
+          "label_zh": "代码环境展示",
+          "label_en": "Code Listing Slide",
+          "png": "slides/thu-beamer-theme/previews/05-code.png",
+          "webp": "assets/previews/slides--thu-beamer-theme/05-code.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "06-end",
+          "page": 29,
+          "label_zh": "致谢结束页",
+          "label_en": "Thank You Slide",
+          "png": "slides/thu-beamer-theme/previews/06-end.png",
+          "webp": "assets/previews/slides--thu-beamer-theme/06-end.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/slides--thu-beamer-theme/01-cover.webp",
+      "cover_png": "slides/thu-beamer-theme/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/thu-beamer-theme/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/thu-beamer-theme/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/thu-beamer-theme",
+      "upstream_commit": "061f088d1c7e4b2d2f1f581f3745945ecbb63f25",
+      "build_time_s": 8.3,
+      "vote_issue_number": null
+    },
+    {
+      "id": "notes/elegantnote",
+      "category": "notes",
+      "slug": "elegantnote",
+      "name_zh": "ElegantNote 优雅笔记与讲义模板",
+      "name_en": "ElegantNote",
+      "tagline_zh": "专为 Pad/Kindle 阅读与日常课程笔记优化的护眼双语模板",
+      "tagline_en": "Bilingual note-taking template optimized for iPad, Kindle, and eye comfort",
+      "description_zh": "ElegantLaTeX 系列中专为笔记、讲义、阅读摘录设计的模板，支持 `pad` / `kindle` / `screen` 等设备比例以及护眼绿豆沙（`mode=geye`）、朦胧淡蓝（`mode=hazy`）纸张底色。",
+      "description_en": "Designed specifically for lecture notes and study guides, offering device-tailored page sizes (iPad/Kindle/screen), eye-care background modes (`geye`, `hazy`), and clean math/table styling.",
+      "lang": "bilingual",
+      "engine": "XeLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "ElegantLaTeX",
+      "upstream_url": "https://github.com/ElegantLaTeX/ElegantNote",
+      "stars": 1077,
+      "entry": "elegantnote-cn.tex",
+      "cls_file": "elegantnote.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -xelatex elegantnote-cn.tex",
+      "manual_cmd": "xelatex elegantnote-cn.tex && xelatex elegantnote-cn.tex",
+      "compile_status": "verified",
+      "tags": [
+        "笔记",
+        "讲义",
+        "iPad",
+        "护眼模式",
+        "双语",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "横版/平板友好比例（`device=pad` / `kindle` / `normal`），电子屏幕阅读舒适度满分",
+        "内置 `mode=geye`（护眼绿）与 `mode=hazy`（淡蓝）背景色调",
+        "开箱即用 `elegantnote-cn.tex` 与 `elegantnote-en.tex` 双版本",
+        "极速编译（约 3 秒），非常适配课程实时记笔记或 AI 自动整理课堂讲义"
+      ],
+      "highlights_en": [
+        "Tablet-friendly dimensions (`device=pad`, `kindle`, `normal`) for digital reading",
+        "Eye-care color modes: `mode=geye` (soft green) and `mode=hazy` (pale blue)",
+        "Includes both Chinese and English starter documents",
+        "Fast compilation (~3s), great for course notes and structured summaries"
+      ],
+      "options_table": [
+        [
+          "`device`",
+          "`pad` / `kindle` / `normal` / `screen`",
+          "`pad`",
+          "输出纸张/设备比例"
+        ],
+        [
+          "`mode`",
+          "`normal` / `geye` / `hazy`",
+          "`normal`",
+          "纸张背景护眼色调"
+        ],
+        [
+          "`lang`",
+          "`cn` / `en`",
+          "`en`",
+          "语言模式"
+        ],
+        [
+          "`chinesefont`",
+          "`ctexfont` / `founder` / `nofont`",
+          "`ctexfont`",
+          "中文字体配置"
+        ]
+      ],
+      "ai_tips_zh": [
+        "中文笔记使用 `elegantnote-cn.tex` + **XeLaTeX**。",
+        "如需打印请改用 `device=normal` 并关闭有色护眼背景（`mode=normal`）。",
+        "特别适合作为 AI 课程笔记导出模板：结构简洁、宏包冲突少。"
+      ],
+      "troubleshooting_zh": [
+        "**文字在 PDF 阅读器里偏大/偏小**：这是 `device=pad` 默认针对平板屏幕缩放的结果，切换 `device=normal` 即可回归 A4。"
+      ],
+      "pages": 12,
+      "pdf": "elegantnote-cn.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "横版标题页（Pad 友好）",
+          "label_en": "Title Page (Pad-Friendly)",
+          "png": "notes/elegantnote/previews/01-cover.png",
+          "webp": "assets/previews/notes--elegantnote/01-cover.webp",
+          "width": 1100,
+          "height": 825,
+          "is_crop": false
+        },
+        {
+          "stem": "02-options",
+          "page": 3,
+          "label_zh": "护眼模式与外观设置",
+          "label_en": "Color Modes & Options",
+          "png": "notes/elegantnote/previews/02-options.png",
+          "webp": "assets/previews/notes--elegantnote/02-options.webp",
+          "width": 1100,
+          "height": 825,
+          "is_crop": false
+        },
+        {
+          "stem": "03-fonts",
+          "page": 5,
+          "label_zh": "中文字体选项说明",
+          "label_en": "CJK Font Configuration",
+          "png": "notes/elegantnote/previews/03-fonts.png",
+          "webp": "assets/previews/notes--elegantnote/03-fonts.webp",
+          "width": 1100,
+          "height": 825,
+          "is_crop": false
+        },
+        {
+          "stem": "04-writing",
+          "page": 9,
+          "label_zh": "数学写作示例",
+          "label_en": "Math Writing Example",
+          "png": "notes/elegantnote/previews/04-writing.png",
+          "webp": "assets/previews/notes--elegantnote/04-writing.webp",
+          "width": 1100,
+          "height": 825,
+          "is_crop": false
+        },
+        {
+          "stem": "05-table",
+          "page": 10,
+          "label_zh": "三线表与回归结果",
+          "label_en": "Regression Table",
+          "png": "notes/elegantnote/previews/05-table.png",
+          "webp": "assets/previews/notes--elegantnote/05-table.webp",
+          "width": 1100,
+          "height": 825,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/notes--elegantnote/01-cover.webp",
+      "cover_png": "notes/elegantnote/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/elegantnote/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/elegantnote/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/notes/elegantnote",
+      "upstream_commit": "e45cde75e4d265f72042097cd10be03a961440c3",
+      "build_time_s": 3.7,
+      "vote_issue_number": null
+    },
+    {
+      "id": "resumes/awesome-cv",
+      "category": "resumes",
+      "slug": "awesome-cv",
+      "name_zh": "Awesome-CV 现代高颜值简历模板",
+      "name_en": "Awesome-CV",
+      "tagline_zh": "GitHub 近 3 万星现象级简历、学术 CV 与求职信套装",
+      "tagline_en": "The ~29k-star flagship modern resume, CV, and cover letter template",
+      "description_zh": "GitHub 上最负盛名的 LaTeX 简历项目，涵盖简洁现代的求职简历（`resume.tex`）、多页学术 CV（`cv.tex`）与配套求职信（`coverletter.tex`），排版极具现代科技感与识别度。",
+      "description_en": "One of the most starred LaTeX repositories on GitHub, providing a unified design language across a concise resume (`resume.tex`), an academic CV (`cv.tex`), and a matching cover letter (`coverletter.tex`).",
+      "lang": "en",
+      "engine": "LuaLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "Byungjin Park (posquit0)",
+      "upstream_url": "https://github.com/posquit0/Awesome-CV",
+      "stars": 29139,
+      "entry": "examples/resume.tex",
+      "cls_file": "awesome-cv.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk (需安装 fontawesome6 宏包)",
+      "manual_cmd": "tlmgr install fontawesome6 && latexmk",
+      "compile_status": "needs_pkg",
+      "tags": [
+        "简历",
+        "CV",
+        "求职信",
+        "英文",
+        "高星",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "一体化视觉体系：同一份 `.cls` 同时搞定 Resume、Academic CV 与 Cover Letter",
+        "醒目的彩色首字母/章节标题线（支持 emerald、skyblue、red、awesome-darknight 等多色）",
+        "高度模块化：`examples/resume/` 按教育、经历、项目、荣誉等拆分为独立小文件",
+        "本仓库保留了上游预编译的高清示例 PDF 用于预览（`examples/resume.pdf`、`cv.pdf`）"
+      ],
+      "highlights_en": [
+        "Unified design across Resume, Academic CV, and Cover Letter",
+        "Distinctive accent colors and clean typographic hierarchy",
+        "Modular section files under `examples/resume/` and `examples/cv/`",
+        "Includes upstream compiled reference PDFs for instant visual inspection"
+      ],
+      "options_table": [
+        [
+          "`\\colorlet{awesome}{...}`",
+          "`awesome-emerald`/`awesome-skyblue`/`awesome-red` 等",
+          "`awesome-red`",
+          "简历主题强调色"
+        ],
+        [
+          "`\\photo[...]{...}`",
+          "路径",
+          "—",
+          "可选圆形/方形证件照"
+        ],
+        [
+          "`a4paper` / `letterpaper`",
+          "—",
+          "`a4paper`",
+          "纸张尺寸"
+        ]
+      ],
+      "ai_tips_zh": [
+        "**重要依赖说明**：上游最新版 `awesome-cv.cls` 第 85 行依赖 `fontawesome6.sty`（TeX Live 2025 默认可能仅预装了 `fontawesome5`）。本地若报缺包，请先执行 `tlmgr install fontawesome6`（或参考上游 Docker 镜像）后再在**仓库根目录**运行 `latexmk`。",
+        "务必在仓库根目录运行 `latexmk`（其 `latexmkrc` 默认使用 **LuaLaTeX** 并将输出写入 `build/`）。",
+        "如需中文简历，可优先选用本仓库同分类下的 `resumes/billryan-resume`。"
+      ],
+      "troubleshooting_zh": [
+        "**报错 `File fontawesome6.sty not found`**：运行 `sudo tlmgr update --self && sudo tlmgr install fontawesome6`；或使用 Overleaf / 上游 Dockerfile 编译。",
+        "**切勿在 `examples/` 子目录直接跑**：需从 `awesome-cv/` 根目录执行以保证路径正确。"
+      ],
+      "pages": 3,
+      "pdf": "examples/resume.pdf",
+      "previews": [
+        {
+          "stem": "01-page1",
+          "page": 1,
+          "label_zh": "第 1 页：头部与工作经历",
+          "label_en": "Page 1: Header & Experience",
+          "png": "resumes/awesome-cv/previews/01-page1.png",
+          "webp": "assets/previews/resumes--awesome-cv/01-page1.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-page2",
+          "page": 2,
+          "label_zh": "第 2 页：项目与技能经历",
+          "label_en": "Page 2: Projects & Experience",
+          "png": "resumes/awesome-cv/previews/02-page2.png",
+          "webp": "assets/previews/resumes--awesome-cv/02-page2.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-page3",
+          "page": 3,
+          "label_zh": "第 3 页：荣誉与附加模块",
+          "label_en": "Page 3: Honors & Extras",
+          "png": "resumes/awesome-cv/previews/03-page3.png",
+          "webp": "assets/previews/resumes--awesome-cv/03-page3.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/resumes--awesome-cv/01-page1.webp",
+      "cover_png": "resumes/awesome-cv/previews/01-page1.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/resumes/awesome-cv/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/resumes/awesome-cv/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/resumes/awesome-cv",
+      "upstream_commit": "dfe863541ccc6ea624c48338a7ce550494530b31",
+      "build_time_s": 0.3,
+      "vote_issue_number": null
+    },
+    {
+      "id": "resumes/billryan-resume",
+      "category": "resumes",
+      "slug": "billryan-resume",
+      "name_zh": "billryan/resume 中英文优雅 XeLaTeX 简历",
+      "name_en": "Bill Ryan Resume (CN/EN)",
+      "tagline_zh": "超 1.1 万星的经典中英文双语简历模板，支持照片位与技能条",
+      "tagline_en": "Classic 11k+ star bilingual XeLaTeX resume with photo and skill bars",
+      "description_zh": "由 Bill Ryan 创建的高星经典简历模板，原生支持中文/英文（XeLaTeX + FontAwesome 图标），自带无照片版 `resume.tex` 与带照片+技能进度条版 `resume_photo.tex`，单页紧凑干练。",
+      "description_en": "A beloved 11k+ star bilingual resume template using XeLaTeX and bundled FontAwesome icons. Offers both clean text (`resume.tex`) and photo + skill-bar (`resume_photo.tex`) single-page layouts.",
+      "lang": "bilingual",
+      "engine": "XeLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Bill Ryan",
+      "upstream_url": "https://github.com/billryan/resume",
+      "stars": 11617,
+      "entry": "resume_photo.tex",
+      "cls_file": "resume.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -xelatex resume_photo.tex",
+      "manual_cmd": "xelatex resume_photo.tex",
+      "compile_status": "verified",
+      "tags": [
+        "简历",
+        "双语",
+        "照片位",
+        "技能条",
+        "MIT",
+        "高星"
+      ],
+      "highlights_zh": [
+        "MIT 协议，1.1 万+ 星经过海量求职者长期实战检验",
+        "自带 `fonts/` 目录与 FontAwesome 图标，离线编译极快（约 1 秒）",
+        "双版本选择：简洁纯文本版 `resume.tex` 与带头像+技能条版 `resume_photo.tex`",
+        "可轻松扩展中文支持（`zh_CN-Adobefonts_external.sty` / `ctex`）"
+      ],
+      "highlights_en": [
+        "MIT licensed, battle-tested by 11k+ developers and graduates",
+        "Bundled `fonts/` and FontAwesome icons compile offline in ~1 second",
+        "Two ready layouts: `resume.tex` (minimal) and `resume_photo.tex` (avatar + skill bars)",
+        "Includes built-in Chinese font helper stylesheets for CJK resumes"
+      ],
+      "options_table": [
+        [
+          "`\\name{...}`",
+          "文本",
+          "—",
+          "顶部姓名"
+        ],
+        [
+          "`\\email{...}` / `\\phone{...}` / `\\github{...}`",
+          "文本",
+          "—",
+          "带图标的联系方式"
+        ],
+        [
+          "`\\datedsubsection{...}{...}`",
+          "标题 / 时间",
+          "—",
+          "左对齐经历标题 + 右对齐时间"
+        ]
+      ],
+      "ai_tips_zh": [
+        "必须使用 **XeLaTeX** 编译，保持 `fonts/` 目录与 `.tex` 同级。",
+        "使用 `\\datedsubsection` 与 `itemize` 控制严格一页纸长度（如溢出到第 2 页请微调行距或精简描述）。",
+        "中文内容请引入 `ctex` 或仓库自带 `zh_CN-Adobefonts_*.sty` 并配置本机中文字体。"
+      ],
+      "troubleshooting_zh": [
+        "**照片未显示或报错**：替换同目录下的 `avatar.jpg`，或改用无照片版 `resume.tex`。"
+      ],
+      "pages": 1,
+      "pdf": "resume_photo.pdf",
+      "previews": [
+        {
+          "stem": "01-full",
+          "page": 1,
+          "label_zh": "完整单页简历（含照片位）",
+          "label_en": "Full Single-Page Resume",
+          "png": "resumes/billryan-resume/previews/01-full.png",
+          "webp": "assets/previews/resumes--billryan-resume/01-full.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-header",
+          "page": 1,
+          "label_zh": "模块特写：个人信息与教育",
+          "label_en": "Module: Header & Education",
+          "png": "resumes/billryan-resume/previews/02-header.png",
+          "webp": "assets/previews/resumes--billryan-resume/02-header.webp",
+          "width": 1100,
+          "height": 561,
+          "is_crop": true
+        },
+        {
+          "stem": "03-experience",
+          "page": 1,
+          "label_zh": "模块特写：经历与技能",
+          "label_en": "Module: Experience & Skills",
+          "png": "resumes/billryan-resume/previews/03-experience.png",
+          "webp": "assets/previews/resumes--billryan-resume/03-experience.webp",
+          "width": 1100,
+          "height": 935,
+          "is_crop": true
+        }
+      ],
+      "cover_webp": "assets/previews/resumes--billryan-resume/01-full.webp",
+      "cover_png": "resumes/billryan-resume/previews/01-full.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/resumes/billryan-resume/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/resumes/billryan-resume/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/resumes/billryan-resume",
+      "upstream_commit": "eadc3955cf006254dc8f2419e971fbe3f5bab413",
+      "build_time_s": 1.2,
+      "vote_issue_number": null
+    },
+    {
+      "id": "resumes/sb2nov-resume",
+      "category": "resumes",
+      "slug": "sb2nov-resume",
+      "name_zh": "sb2nov/resume 极简工程师单页简历",
+      "name_en": "sb2nov Software Engineer Resume",
+      "tagline_zh": "硅谷程序员与 ATS 机筛最爱用的单文件极简一页简历",
+      "tagline_en": "Minimalist, ATS-friendly single-file resume favored by software engineers",
+      "description_zh": "大名鼎鼎的 Jake's Resume 鼻祖模板，仅一个 `.tex` 文件、纯黑白高密度排版、对 ATS（招聘系统自动解析）极其友好，pdfLaTeX 不到 1 秒出稿。",
+      "description_en": "The renowned minimalist single-file resume that inspired Jake's Resume. Pure black-and-white, ATS-friendly typography, zero external class dependencies, compiling in under a second with pdfLaTeX.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Sourabh Bajaj (sb2nov)",
+      "upstream_url": "https://github.com/sb2nov/resume",
+      "stars": 7104,
+      "entry": "sourabh_bajaj_resume.tex",
+      "cls_file": "单文件（基于 article）",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -pdf sourabh_bajaj_resume.tex",
+      "manual_cmd": "pdflatex sourabh_bajaj_resume.tex",
+      "compile_status": "verified",
+      "tags": [
+        "简历",
+        "程序员",
+        "ATS友好",
+        "极简",
+        "单文件",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "真正零依赖单文件 `.tex`，直接拷走就能用，最适合 AI 自动定制修改",
+        "极致 ATS 机筛友好：无多栏错位、无花哨背景、文本提取顺序 100% 正确",
+        "信息密度高，一页纸轻松放下教育、多段实习、核心项目与完整技术栈",
+        "MIT 协议，编译耗时仅 **0.7 秒**"
+      ],
+      "highlights_en": [
+        "Zero-dependency single `.tex` file—perfect for quick editing and AI tailoring",
+        "Highly ATS-friendly: clean single-column hierarchy with accurate PDF text extraction",
+        "High information density fits education, internships, projects, and skills on 1 page",
+        "MIT licensed and compiles in **0.7 seconds**"
+      ],
+      "options_table": [
+        [
+          "`\\resumeSubheading`",
+          "4 个参数",
+          "—",
+          "公司/学校、地点、职位/学位、时间"
+        ],
+        [
+          "`\\resumeItem`",
+          "标题 / 内容",
+          "—",
+          "精炼的 STAR 法则经历要点"
+        ],
+        [
+          "`\\resumeSubItem`",
+          "标题 / 内容",
+          "—",
+          "项目或技能子项"
+        ]
+      ],
+      "ai_tips_zh": [
+        "使用 **pdfLaTeX** 编译，保持所有内容严格控制在 **1 页** 内。",
+        "帮用户定制简历时，优先改写 `\\resumeItem` 里的量化成果，不要随意破坏页边距参数。",
+        "如需输入特殊字符（如 `%`、`$`、`&`、`#`、`_`），务必进行 LaTeX 转义。"
+      ],
+      "troubleshooting_zh": [
+        "**意外变成 2 页**：略微缩短项目要点文案，或微调 `\\addtolength{\\textheight}{...}` 与 `\\vspace`。"
+      ],
+      "pages": 1,
+      "pdf": "sourabh_bajaj_resume.pdf",
+      "previews": [
+        {
+          "stem": "01-full",
+          "page": 1,
+          "label_zh": "完整单页工程师简历",
+          "label_en": "Full Single-Page Resume",
+          "png": "resumes/sb2nov-resume/previews/01-full.png",
+          "webp": "assets/previews/resumes--sb2nov-resume/01-full.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-header-edu",
+          "page": 1,
+          "label_zh": "模块特写：头部与教育背景",
+          "label_en": "Module: Header & Education",
+          "png": "resumes/sb2nov-resume/previews/02-header-edu.png",
+          "webp": "assets/previews/resumes--sb2nov-resume/02-header-edu.webp",
+          "width": 1100,
+          "height": 428,
+          "is_crop": true
+        },
+        {
+          "stem": "03-exp-proj",
+          "page": 1,
+          "label_zh": "模块特写：工作与项目经历",
+          "label_en": "Module: Experience & Projects",
+          "png": "resumes/sb2nov-resume/previews/03-exp-proj.png",
+          "webp": "assets/previews/resumes--sb2nov-resume/03-exp-proj.webp",
+          "width": 1100,
+          "height": 713,
+          "is_crop": true
+        },
+        {
+          "stem": "04-skills",
+          "page": 1,
+          "label_zh": "模块特写：技能栈列表",
+          "label_en": "Module: Technical Skills",
+          "png": "resumes/sb2nov-resume/previews/04-skills.png",
+          "webp": "assets/previews/resumes--sb2nov-resume/04-skills.webp",
+          "width": 1100,
+          "height": 357,
+          "is_crop": true
+        }
+      ],
+      "cover_webp": "assets/previews/resumes--sb2nov-resume/01-full.webp",
+      "cover_png": "resumes/sb2nov-resume/previews/01-full.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/resumes/sb2nov-resume/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/resumes/sb2nov-resume/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/resumes/sb2nov-resume",
+      "upstream_commit": "7b70fe14876f97180034787f2a7f661597416a17",
+      "build_time_s": 0.7,
+      "vote_issue_number": null
+    },
+    {
+      "id": "posters/gemini-poster",
+      "category": "posters",
+      "slug": "gemini-poster",
+      "name_zh": "gemini 现代极简学术海报模板",
+      "name_en": "Gemini Academic Poster",
+      "tagline_zh": "基于 beamerposter 的现代大气 A0 学术会议海报，内置 16+ 高校配色",
+      "tagline_en": "Modern A0 landscape conference poster theme with 16+ university palettes",
+      "description_zh": "由 Anish Athalye 打造的极简学术海报模板，抛弃传统圆角框堆砌，采用清爽的顶栏标题 + 三栏网格 + 留白分割线 + 柔和提示框，并内置 MIT、KIT、Rochester、Bristol 等十余套配色主题。",
+      "description_en": "A clean, modern alternative to cluttered academic posters. Features a bold banner header, crisp 3-column grid, subtle callout boxes, and over 16 built-in university color themes (MIT, KIT, Warwick, etc.).",
+      "lang": "en",
+      "engine": "LuaLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Anish Athalye",
+      "upstream_url": "https://github.com/anishathalye/gemini",
+      "stars": 1289,
+      "entry": "poster.tex",
+      "cls_file": "beamerthemegemini.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -lualatex poster.tex",
+      "manual_cmd": "lualatex poster.tex && lualatex poster.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学术海报",
+        "A0",
+        "beamerposter",
+        "多配色",
+        "会议",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "现代极简学术审美，在顶会海报展区（NeurIPS/CVPR/ICML 等）辨识度极高",
+        "`colorthemes/` 内置 **16+ 套现成配色主题**，一行命令换肤",
+        "标准 A0 横版尺寸（`120cm × 84cm`），轻松适配印刷厂出图",
+        "MIT 协议，LuaLaTeX 原生编译，完美兼容矢量 TikZ / pgfplots 图表"
+      ],
+      "highlights_en": [
+        "Clean, contemporary aesthetic that stands out at major conferences",
+        "Ships with **16+ color themes** under `colorthemes/` for one-line restyling",
+        "Standard A0 landscape dimensions ready for print shops",
+        "MIT licensed with native LuaLaTeX + TikZ/pgfplots vector support"
+      ],
+      "options_table": [
+        [
+          "`\\usecolortheme{...}`",
+          "`gemini`/`mit`/`kit`/`rochester` 等",
+          "`gemini`",
+          "切换配色方案"
+        ],
+        [
+          "`size`",
+          "`a0` / `a1` / `customwidth=...`",
+          "`a0`",
+          "在 `beamerposter` 选项中调整物理尺寸"
+        ]
+      ],
+      "ai_tips_zh": [
+        "必须使用 **LuaLaTeX** 编译（`latexmk -lualatex poster.tex`）。",
+        "使用三栏 `columns` 布局时，确保栏宽比例之和留出适当 `\\sepwidth` 间隙，避免左右贴边。",
+        "如需竖版海报，将 `beamerposter` 的 `orientation=landscape` 改为 `orientation=portrait` 并改为双栏。"
+      ],
+      "troubleshooting_zh": [
+        "**海报字体偏小**：通过 `scale=1.2`（`beamerposter` 选项）整体等比缩放字号。"
+      ],
+      "pages": 1,
+      "pdf": "poster.pdf",
+      "previews": [
+        {
+          "stem": "01-full",
+          "page": 1,
+          "label_zh": "完整 A0 横版学术海报",
+          "label_en": "Full A0 Landscape Poster",
+          "png": "posters/gemini-poster/previews/01-full.png",
+          "webp": "assets/previews/posters--gemini-poster/01-full.webp",
+          "width": 1400,
+          "height": 991,
+          "is_crop": false
+        },
+        {
+          "stem": "02-header",
+          "page": 1,
+          "label_zh": "模块特写：海报标题栏与徽标",
+          "label_en": "Module: Header Banner",
+          "png": "posters/gemini-poster/previews/02-header.png",
+          "webp": "assets/previews/posters--gemini-poster/02-header.webp",
+          "width": 1180,
+          "height": 184,
+          "is_crop": true
+        },
+        {
+          "stem": "03-col-left",
+          "page": 1,
+          "label_zh": "模块特写：左栏正文与高亮框",
+          "label_en": "Module: Left Column & Alert",
+          "png": "posters/gemini-poster/previews/03-col-left.png",
+          "webp": "assets/previews/posters--gemini-poster/03-col-left.webp",
+          "width": 1100,
+          "height": 1449,
+          "is_crop": true
+        },
+        {
+          "stem": "04-col-mid",
+          "page": 1,
+          "label_zh": "模块特写：中栏表格与图表",
+          "label_en": "Module: Middle Column & Tables",
+          "png": "posters/gemini-poster/previews/04-col-mid.png",
+          "webp": "assets/previews/posters--gemini-poster/04-col-mid.webp",
+          "width": 1101,
+          "height": 1535,
+          "is_crop": true
+        },
+        {
+          "stem": "05-col-right",
+          "page": 1,
+          "label_zh": "模块特写：右栏结论与参考文献",
+          "label_en": "Module: Right Column & Refs",
+          "png": "posters/gemini-poster/previews/05-col-right.png",
+          "webp": "assets/previews/posters--gemini-poster/05-col-right.webp",
+          "width": 1101,
+          "height": 1449,
+          "is_crop": true
+        }
+      ],
+      "cover_webp": "assets/previews/posters--gemini-poster/01-full.webp",
+      "cover_png": "posters/gemini-poster/previews/01-full.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/gemini-poster/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/gemini-poster/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/posters/gemini-poster",
+      "upstream_commit": "8a8d4d40765d60ff2f2a9b98c7d9211b8ac8b46b",
+      "build_time_s": 7.7,
+      "vote_issue_number": null
+    },
+    {
+      "id": "homework-exams/latex-homework",
+      "category": "homework-exams",
+      "slug": "latex-homework",
+      "name_zh": "latex-homework 经典课程作业模板",
+      "name_en": "LaTeX Homework Template",
+      "tagline_zh": "清晰规范的理工科课程作业、证明题与解答单文件模板",
+      "tagline_en": "Clean single-file LaTeX template for STEM homework and problem sets",
+      "description_zh": "GitHub 上广受欢迎的轻量课程作业模板（MIT 协议），自带大气的封面标题页、自动页眉页脚、结构化的 `homeworkProblem` 与解答环境，支持插图与多步公式推导。",
+      "description_en": "A popular MIT-licensed single-file template for university problem sets, featuring a clean cover page, automatic running headers/footers, numbered problem environments, and multi-step proof/math examples.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Josh Davis (jdavis)",
+      "upstream_url": "https://github.com/jdavis/latex-homework-template",
+      "stars": 1211,
+      "entry": "homework.tex",
+      "cls_file": "单文件（基于 article）",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -pdf homework.tex",
+      "manual_cmd": "pdflatex homework.tex && pdflatex homework.tex",
+      "compile_status": "verified",
+      "tags": [
+        "作业",
+        "习题",
+        "数学",
+        "单文件",
+        "pdfLaTeX",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "单文件极简架构，修改顶部课程名、作业编号、姓名与截止日期即可交作业",
+        "每道题目支持自定义题号（跳过教材中未布置的题）与自动换页",
+        "内置 `\\part` 小问环境与丰富的微积分/线性代数推导范例",
+        "MIT 协议，编译仅需 **0.8 秒**"
+      ],
+      "highlights_en": [
+        "Single-file structure—edit course, assignment number, due date, and name at the top",
+        "Supports arbitrary problem numbering matching textbook assignments",
+        "Built-in multi-part problem helpers and math derivation examples",
+        "MIT licensed and compiles in **0.8 seconds**"
+      ],
+      "options_table": [
+        [
+          "`\\hmwkTitle`",
+          "文本",
+          "`Homework\\ #2`",
+          "作业标题"
+        ],
+        [
+          "`\\hmwkClass`",
+          "文本",
+          "`Calculus`",
+          "课程名称"
+        ],
+        [
+          "`\\hmwkDueDate`",
+          "文本",
+          "日期",
+          "截止时间"
+        ],
+        [
+          "`\\hmwkAuthorName`",
+          "文本",
+          "姓名",
+          "学生姓名"
+        ]
+      ],
+      "ai_tips_zh": [
+        "使用 **pdfLaTeX** 编译；如需写中文作业，将 `\\documentclass{article}` 替换为 `ctexart` 并改用 XeLaTeX。",
+        "用 `\\begin{homeworkProblem}[Problem N]` 可以手动指定任意题号。"
+      ],
+      "troubleshooting_zh": [
+        "**缺少 `images/` 示例图**：删掉示例中的图片引用或替换为自己的图片路径即可。"
+      ],
+      "pages": 7,
+      "pdf": "homework.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "课程作业封面页",
+          "label_en": "Homework Cover Page",
+          "png": "homework-exams/latex-homework/previews/01-cover.png",
+          "webp": "assets/previews/homework-exams--latex-homework/01-cover.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-problem1",
+          "page": 2,
+          "label_zh": "题目与解答环境",
+          "label_en": "Problem & Solution",
+          "png": "homework-exams/latex-homework/previews/02-problem1.png",
+          "webp": "assets/previews/homework-exams--latex-homework/02-problem1.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "03-math",
+          "page": 4,
+          "label_zh": "公式推导与排版",
+          "label_en": "Math Derivation",
+          "png": "homework-exams/latex-homework/previews/03-math.png",
+          "webp": "assets/previews/homework-exams--latex-homework/03-math.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "04-end",
+          "page": 7,
+          "label_zh": "复杂习题与图形",
+          "label_en": "Advanced Problem",
+          "png": "homework-exams/latex-homework/previews/04-end.png",
+          "webp": "assets/previews/homework-exams--latex-homework/04-end.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/homework-exams--latex-homework/01-cover.webp",
+      "cover_png": "homework-exams/latex-homework/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/homework-exams/latex-homework/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/homework-exams/latex-homework/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/homework-exams/latex-homework",
+      "upstream_commit": "e13596d5ae99c932d003208ec869245583108350",
+      "build_time_s": 0.8,
+      "vote_issue_number": null
+    },
+    {
+      "id": "homework-exams/exam-zh",
+      "category": "homework-exams",
+      "slug": "exam-zh",
+      "name_zh": "exam-zh 中文标准试卷模板",
+      "name_en": "exam-zh (Chinese Exam Class)",
+      "tagline_zh": "高度还原国内高考/期末标准排版的中文试卷与答题排版宏包",
+      "tagline_en": "Standardized Chinese exam paper LaTeX class modeled on Gaokao layouts",
+      "description_zh": "采用现代 LaTeX3 开发的中文试卷模板（`exam-zh.cls`），自带“绝密★启用前”卷头、注意事项、自动对齐选择题选项、填空横线、解答题分值标注、带圈数字与试卷密封线支持。",
+      "description_en": "A modern LaTeX3 class designed for Chinese exams and quizzes, featuring authentic exam headers, aligned multiple-choice options, fill-in-the-blank rules, scoring markers, and circled numbering.",
+      "lang": "zh",
+      "engine": "XeLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "xkwxdyy",
+      "upstream_url": "https://github.com/xkwxdyy/exam-zh",
+      "stars": 59,
+      "entry": "example-single.tex",
+      "cls_file": "exam-zh.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -xelatex example-single.tex",
+      "manual_cmd": "xelatex example-single.tex && xelatex example-single.tex",
+      "compile_status": "verified",
+      "tags": [
+        "试卷",
+        "高考",
+        "中文",
+        "选择题",
+        "LaTeX3",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "高度还原国内高考与高校期末考卷的卷头、字体层级、页码与注意事项格式",
+        "智能 `choices` 选择题环境：根据选项长度自动排成 1/2/4 列",
+        "内置 `\\fillin` 填空横线、解答题自动分值统计与参考答案/解析开关",
+        "同时附带单栏 `example-single.tex` 与双栏/多栏 `example-multiple.tex` 示例"
+      ],
+      "highlights_en": [
+        "Authentic Chinese standardized exam headers, typography, and instructions",
+        "Smart `choices` environment that auto-arranges options into 1, 2, or 4 columns",
+        "Built-in `\\fillin` blanks, scoring markers, and toggleable solution keys",
+        "Ships with both single-column (`example-single.tex`) and multi-column demos"
+      ],
+      "options_table": [
+        [
+          "`solution`",
+          "`show-stay` / `hide`",
+          "默认",
+          "控制是否输出参考答案与解析"
+        ],
+        [
+          "`font`",
+          "`mac` / `windows` / `fandol`",
+          "自动",
+          "中文字体方案"
+        ]
+      ],
+      "ai_tips_zh": [
+        "必须使用 **XeLaTeX** 编译。",
+        "选择题统一用 `\\begin{choices} \\item ... \\end{choices}`，勿手工敲空格对齐选项。",
+        "生成试卷时建议同步保留 `\\begin{solution}...\\end{solution}` 方便一键导出教师答案卷与学生空白卷。"
+      ],
+      "troubleshooting_zh": [
+        "**总页数或题号显示异常**：运行两遍 `xelatex` 以刷新交叉引用与题号计数器。"
+      ],
+      "pages": 4,
+      "pdf": "example-single.pdf",
+      "previews": [
+        {
+          "stem": "01-page1",
+          "page": 1,
+          "label_zh": "卷头、注意事项与选择题",
+          "label_en": "Header & Multiple Choice",
+          "png": "homework-exams/exam-zh/previews/01-page1.png",
+          "webp": "assets/previews/homework-exams--exam-zh/01-page1.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-page2",
+          "page": 2,
+          "label_zh": "选择与填空题排版",
+          "label_en": "Fill-in-the-Blank Section",
+          "png": "homework-exams/exam-zh/previews/02-page2.png",
+          "webp": "assets/previews/homework-exams--exam-zh/02-page2.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-page3",
+          "page": 3,
+          "label_zh": "解答题与分值标注",
+          "label_en": "Problem Solving & Scoring",
+          "png": "homework-exams/exam-zh/previews/03-page3.png",
+          "webp": "assets/previews/homework-exams--exam-zh/03-page3.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-page4",
+          "page": 4,
+          "label_zh": "压轴大题与选考题",
+          "label_en": "Final Problems",
+          "png": "homework-exams/exam-zh/previews/04-page4.png",
+          "webp": "assets/previews/homework-exams--exam-zh/04-page4.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/homework-exams--exam-zh/01-page1.webp",
+      "cover_png": "homework-exams/exam-zh/previews/01-page1.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/homework-exams/exam-zh/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/homework-exams/exam-zh/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/homework-exams/exam-zh",
+      "upstream_commit": "afffaeac068a2ba2b3bb39cc8c3878840f701ea0",
+      "build_time_s": 3.3,
+      "vote_issue_number": null
+    }
+  ]
+}

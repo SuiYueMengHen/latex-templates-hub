@@ -1,0 +1,151 @@
+project:
+  type: book
+  output-dir: _site
+  post-render:
+    - ../scripts/fix-quarto-sitemap.sh
+
+website:
+  # Quarto 1.10 does not forward book.llms-txt to its website configuration.
+  llms-txt: true
+
+book:
+  title: "Moloch"
+  subtitle: "A Minimalist, Feature-Rich Beamer Theme"
+  description: |
+    Moloch is a minimalist, feature-rich Beamer theme for LaTeX presentations
+    with a clean design and extensive customization options.
+
+  output-file: moloch
+  open-graph:
+    title: "Moloch - A Minimalist, Feature-Rich Beamer Theme"
+    locale: en_US
+    image: images/og.jpg
+  twitter-card:
+    image: images/og.jpg
+  image: images/og.jpg
+  author:
+    - name: "Johan Larsson"
+    - name: "Matthias Vogelgesang"
+      note:
+        "Matthias wrote the original version of this manual for the Metropolis
+        theme."
+  date: today
+
+  repo-url: "https://github.com/jolars/moloch"
+  site-url: "https://moloch.ink"
+  repo-branch: main
+
+  search: true
+
+  llms-txt: true
+
+  sidebar:
+    footer: '<div id="moloch-version-footer">Docs Version</div>'
+
+  page-footer:
+    left: "Moloch v{{< meta version >}} | Copyright 2024-2025, Johan Larsson"
+    right:
+      - icon: github
+        href: "https://github.com/jolars/moloch"
+        aria-label: "Source for this webpage"
+  chapters:
+    - index.md
+    - part: User Guide
+      chapters:
+        - getting-started.md
+        - customization.md
+        - commands.md
+        - ltx-talk.md
+        - known-issues.md
+        - license.md
+        - changelog/index.md
+  appendices:
+    - part: Implementation
+      chapters:
+        - implementation/beamerthememoloch.md
+        - implementation/beamerinnerthememoloch.md
+        - implementation/beamerouterthememoloch.md
+        - implementation/beamerfontthememoloch.md
+        - implementation/beamercolorthememoloch.md
+        - implementation/beamercolorthememoloch-tomorrow.md
+        - implementation/beamercolorthememoloch-highcontrast.md
+        - implementation/moloch-talk.md
+
+highlight-style: breeze
+
+format:
+  html:
+    toc: true
+    theme:
+      light: flatly
+      dark: darkly
+    highlight-style: github
+    css: styles.css
+    html-math-method: katex
+    canonical-url: true
+    include-in-header:
+      file: header.html
+  pdf:
+    documentclass: scrreprt
+    classoption: toc=graduated
+    toc: true
+    number-sections: true
+    colorlinks: true
+    include-in-header:
+      text: |
+        \usepackage{xspace}
+        \usepackage{parskip}
+        \usepackage{doc}
+        \usepackage{xcolor}
+        \usepackage{makeidx}
+        \makeindex
+        \definecolor{JungleGreen}{RGB}{42,127,98}
+        \newenvironment{DescribeOption}[3]{
+          \begin{minipage}[t]{\textwidth}
+            \texttt{#1}
+            \textit{\textbf{\textcolor{JungleGreen}{#2}}}\dotfill\,#3\par
+            \begingroup
+            \vspace{0.5em}
+        }{
+            \par
+            \endgroup
+          \end{minipage}
+        }
+        \newenvironment{DescribeKey}[3]{
+          \begin{minipage}[t]{\textwidth}
+            \texttt{#1}
+            \textit{\textbf{\textcolor{JungleGreen}{#2}}}%
+            \ifx&#3&\else\dotfill\,default: #3\fi\par
+            \begingroup
+            \vspace{0.5em}
+        }{
+            \par
+            \endgroup
+          \end{minipage}
+        }
+    include-after-body:
+      text: |
+        \printindex
+
+execute:
+  freeze: auto
+
+toc: true
+date-format: "D MMMM YYYY"
+
+resources:
+  - "robots.txt"
+  - "apple-touch-icon.png"
+  - "favicon-96x96.png"
+  - "favicon.ico"
+  - "favicon.svg"
+  - "site.webmanifest"
+  - "web-app-manifest-192x192.png"
+  - "web-app-manifest-512x512.png"
+  - "b6676524932b4f4a941b4a5a00d96549.txt" # IndexNow verification file
+  - "versions.json"
+
+filters:
+  - filters/pre-render.lua
+  - filters/describe-option.lua
+  - filters/describe-key.lua

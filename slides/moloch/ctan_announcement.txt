@@ -1,0 +1,1 @@
+This is a patch release to fix a compatibility issue with the latest version of ltx-talk.
