@@ -63,3 +63,11 @@ All non-original templates remain licensed under their respective upstream open-
 | `homework-exams/shu-labreport` | LuminolT | `LPPL-1.3c` | `22f4b1864e` | [https://github.com/LuminolT/SHU-Lab-Report-Template](https://github.com/LuminolT/SHU-Lab-Report-Template) |
 | `homework-exams/nju-report` | Sensente | `Apache-2.0` | `07a61df4a6` | [https://github.com/Sensente/NJU_LaTex_Template](https://github.com/Sensente/NJU_LaTex_Template) |
 | `books/ctexbook-template` | Mathew Shen | `MIT` | `4e858d8ccc` | [https://github.com/shenxiangzhuang/ctexbook-template](https://github.com/shenxiangzhuang/ctexbook-template) |
+| `slides/urinx-latex-ppt` | Urinx | `Apache-2.0` | `3d93a0b995` | [https://github.com/Urinx/LaTeX-PPT-Template](https://github.com/Urinx/LaTeX-PPT-Template) |
+| `resumes/mcdowell-cv` | Daniil Belyakov (dnl-blkv) | `MIT` | `b7e2d271c6` | [https://github.com/dnl-blkv/mcdowell-cv](https://github.com/dnl-blkv/mcdowell-cv) |
+| `resumes/chinese-resume-postgraduate` | kody1126 | `MIT` | `9bf0063330` | [https://github.com/kody1126/Chinese-resume-template-postgraduate](https://github.com/kody1126/Chinese-resume-template-postgraduate) |
+| `resumes/latexcv` | Jan Küster (jankapunkt) | `MIT` | `c4284b2ac9` | [https://github.com/jankapunkt/latexcv](https://github.com/jankapunkt/latexcv) |
+| `diagrams/awesome-latex-drawing` | Xinyu Chen (xinychen) | `MIT` | `a11dbbb379` | [https://github.com/xinychen/awesome-latex-drawing](https://github.com/xinychen/awesome-latex-drawing) |
+| `thesis/bupt-bachelor-thesis` | sheng-qiang | `MIT` | `1b707b92c6` | [https://github.com/sheng-qiang/BUPTBachelorThesis](https://github.com/sheng-qiang/BUPTBachelorThesis) |
+| `thesis/hnuthesis` | hnuthesis | `MIT` | `1fab80fdaf` | [https://github.com/hnuthesis/hnuthesis](https://github.com/hnuthesis/hnuthesis) |
+| `thesis/oxford-engsci-thesis` | Tinyblack | `MIT` | `f5229a02d3` | [https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template](https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template) |

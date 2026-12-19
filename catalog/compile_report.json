@@ -574,5 +574,68 @@
     "time_s": 6.6,
     "pdf": "book.pdf",
     "tail": ""
+  },
+  "slides/urinx-latex-ppt": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 11.2,
+    "time_s": 1.3,
+    "pdf": "amethyst_purple.pdf",
+    "tail": ""
+  },
+  "resumes/mcdowell-cv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 94.3,
+    "time_s": 1.3,
+    "pdf": "McDowell_CV_Template.pdf",
+    "tail": ""
+  },
+  "resumes/chinese-resume-postgraduate": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 1822.2,
+    "time_s": 3.9,
+    "pdf": "fushi-resume-template.pdf",
+    "tail": ""
+  },
+  "resumes/latexcv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 182.3,
+    "time_s": 0.5,
+    "pdf": "modern/main.pdf",
+    "tail": ""
+  },
+  "thesis/bupt-bachelor-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 36,
+    "size_kb": 2016.6,
+    "time_s": 3.4,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/hnuthesis": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 1.2,
+    "pdf": "main.pdf",
+    "tail": "  No file main.lof.\nLatexmk: Missing input file 'main.lot' (or dependence on it) from following:\n  No file main.lot.\nLatexmk: Missing bbl file 'main.bbl' in following:\n No file main.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no 硕 (U+7855) in font Times New Roman Bold/OT:scrip\n  Missing character: There is no 硕 (U+7855) in font Times New Roman Bold/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 士 (U+58EB) in font Times New Roman Bold/OT:scrip\n  Missing character: There is no 士 (U+58EB) in font Times New Roman Bold/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 学 (U+5B66) in font Times New Roman Bold/OT:scrip\n  Missing character: There is no 学 (U+5B66) in font Times New Roman Bold/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 位 (U+4F4D) in font Times New Roman Bold/OT:scrip\n And 3748 more --- see log file 'main.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+  },
+  "thesis/oxford-engsci-thesis": {
+    "status": "FAIL",
+    "rc": 12,
+    "pages": null,
+    "size_kb": null,
+    "time_s": 0.2,
+    "pdf": "ThesisMain.pdf",
+    "tail": " ...                                              \n                                                  \nl.101 \\msg_fatal:nn {fontspec} {cannot-use-pdftex}\n                                                  \n\nLatexmk: Getting log file 'ThesisMain.log'\nLatexmk: Examining 'ThesisMain.fls'\nLatexmk: Examining 'ThesisMain.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  pdflatex: Command for 'pdflatex' gave return code 1\n      Refer to 'ThesisMain.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
   }
 }

@@ -551,6 +551,70 @@ SPECS = {
             ("05-index", 15, "书末索引", "Back Index"),
         ],
     ),
+    # --- WAVE 4 (+8 projects incl. mega packs & global/CN universities -> 65 total) ---
+    "slides/urinx-latex-ppt": (
+        "blood_red.pdf",
+        [
+            ("01-blood-red", 1, "血红主题封面", "Blood Red Cover"),
+            ("02-blood-red-p2", 2, "血红主题内页", "Blood Red Slide"),
+        ],
+    ),
+    "resumes/mcdowell-cv": (
+        "McDowell_CV_Template.pdf",
+        [
+            ("01-full", 1, "完整单页 McDowell 简历", "Full Single-Page McDowell CV"),
+            ("02-header", 1, "模块特写：头部与教育", "Module: Header & Education", (0.0, 0.0, 1.0, 0.30)),
+            ("03-body", 1, "模块特写：经历与项目", "Module: Experience & Projects", (0.0, 0.28, 1.0, 0.96)),
+        ],
+    ),
+    "resumes/chinese-resume-postgraduate": (
+        "fushi-resume-template.pdf",
+        [
+            ("01-full", 1, "完整单页考研复试中文简历", "Full Postgraduate Interview Resume"),
+            ("02-header", 1, "模块特写：基本信息与政治面貌", "Module: Header", (0.0, 0.0, 1.0, 0.30)),
+            ("03-body", 1, "模块特写：科研与竞赛经历", "Module: Research & Awards", (0.0, 0.28, 1.0, 0.95)),
+        ],
+    ),
+    "resumes/latexcv": (
+        "modern/main.pdf",
+        [
+            ("01-modern", 1, "Modern 风格简历", "Modern CV Style"),
+        ],
+    ),
+    "diagrams/awesome-latex-drawing": (
+        "BayesNet/BATF.pdf",
+        [
+            ("01-bayesnet", 1, "贝叶斯网络图示例 (BATF)", "Bayesian Network Diagram (BATF)"),
+        ],
+    ),
+    "thesis/bupt-bachelor-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "北邮本科毕业论文封面", "Cover Page"),
+            ("02-task", 2, "任务书页", "Task Sheet"),
+            ("03-grade", 3, "成绩评定表", "Grading Form"),
+            ("04-ack", 19, "致谢页", "Acknowledgements"),
+        ],
+    ),
+    "thesis/hnuthesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "湖南大学硕士论文外封面", "Outer Cover"),
+            ("02-title-cn", 2, "中文扉页（10532）", "Chinese Title Page"),
+            ("03-title-en", 3, "英文扉页", "English Title Page"),
+            ("04-chapter", 11, "图表与三线表", "Figures & Three-Line Table"),
+            ("05-committee", 20, "答辩委员会名单", "Committee Page"),
+        ],
+    ),
+    "thesis/oxford-engsci-thesis": (
+        "ThesisMain.pdf",
+        [
+            ("01-cover", 1, "牛津大学工程科学系封面", "Oxford Cover Page"),
+            ("02-decl", 2, "声明页", "Declaration"),
+            ("03-chapter", 15, "正文章节排版", "Chapter Layout"),
+            ("04-bib", 29, "参考文献", "Bibliography"),
+        ],
+    ),
 }
 
 def render_page_to_img(doc, page_1idx, target_w=1100, crop_norm=None):

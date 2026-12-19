@@ -34,6 +34,10 @@
           <span class="nav-icon" data-icon="award"></span>
           <span id="navLeaderboardLabel">投票榜单</span>
         </button>
+        <button class="side-nav-item" data-view="collections" id="navCollections">
+          <span class="nav-icon" data-icon="layers"></span>
+          <span id="navCollectionsLabel">合集与高校</span>
+        </button>
         <button class="side-nav-item" data-view="sources" id="navSources">
           <span class="nav-icon" data-icon="shield"></span>
           <span id="navSourcesLabel">来源与协议</span>
@@ -149,7 +153,24 @@
           </div>
         </section>
 
-        <!-- View 3: Sources & Licenses -->
+        <!-- View 3: Mega Collections & Universities -->
+        <section id="collectionsView" class="hidden">
+          <div class="section-header">
+            <div class="eyebrow" id="colEyebrow"></div>
+            <h1 id="colTitle"></h1>
+            <p id="colDesc"></p>
+          </div>
+          <div class="panel table-panel" style="margin-bottom:20px">
+            <div class="panel-title" style="padding:16px 20px 12px;margin:0" id="megaPanelTitle"></div>
+            <div class="sources-table-wrap" style="border:0;border-radius:0" id="megaTableWrap"></div>
+          </div>
+          <div class="panel table-panel">
+            <div class="panel-title" style="padding:16px 20px 12px;margin:0" id="uniPanelTitle"></div>
+            <div class="sources-table-wrap" style="border:0;border-radius:0" id="uniTableWrap"></div>
+          </div>
+        </section>
+
+        <!-- View 4: Sources & Licenses -->
         <section id="sourcesView" class="hidden">
           <div class="section-header">
             <div class="eyebrow" id="srcEyebrow"></div>

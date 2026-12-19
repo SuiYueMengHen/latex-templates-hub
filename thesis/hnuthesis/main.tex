@@ -1,0 +1,49 @@
+%!TEX encoding = UTF-8 Unicode
+%!TEX program = xelatex
+
+\documentclass[master]{hnuthesis}
+\usepackage{subfigure}
+\usepackage{unicode-math}
+\usepackage{amsmath}
+\usepackage{algorithmicx,algpseudocode}
+\usepackage{float}
+
+\input{metadata}
+
+\usepackage[export]{adjustbox}
+\begin{document}
+% 封面、原创性声明
+\maketitle
+
+% 摘要
+\IfFileExists{chapters/abstract.tex}{\input{chapters/abstract}}{}
+% 目录
+\tableofcontents
+% % 插图附表索引
+\begingroup
+    \renewcommand*{\addvspace}[1]{}
+        \phantomsection
+        \listoffigures
+        \newpage
+
+        \phantomsection
+        \listoftables
+        \newpage
+\endgroup
+
+% 正文章节
+\mainmatter
+\IfFileExists{chapters/ch1.tex}{\input{chapters/ch1}}{}
+\IfFileExists{chapters/ch2.tex}{\input{chapters/ch2}}{}
+\IfFileExists{chapters/summary.tex}{\input{chapters/summary}}{}
+\bibliography{references}
+
+\appendix
+\IfFileExists{chapters/publications.tex}{\input{chapters/publications}}{}
+
+\backmatter
+\IfFileExists{chapters/projects.tex}{\input{chapters/projects}}{}
+\IfFileExists{chapters/acknowledgements.tex}{\input{chapters/acknowledgements}}{}
+\IfFileExists{chapters/committee.tex}{\input{chapters/committee}}{}
+
+\end{document}

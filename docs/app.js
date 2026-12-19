@@ -41,6 +41,12 @@ const I18N = {
     navGallery: "模板画廊",
     navLeaderboard: "投票榜单",
     navSources: "来源与协议",
+    navCollections: "合集与高校",
+    colEyebrow: "Mega Collections & Global University Directory",
+    colTitle: "超大集合仓库与国内外高校索引",
+    colDesc: "汇总百兆级开源合集、权威总索引仓库以及更多国内外高校论文模板链接（避免重复克隆臃肿历史，保留直达原始仓库入口）。",
+    megaPanelTitle: "超大 LaTeX 集合与权威总索引",
+    uniPanelTitle: "国内外高校学位论文外部索引",
     catSection: "分类索引",
     filterSection: "筛选条件",
     engineLabel: "编译引擎",
@@ -116,6 +122,12 @@ const I18N = {
     navGallery: "Gallery",
     navLeaderboard: "Leaderboard",
     navSources: "Sources & Licenses",
+    navCollections: "Collections",
+    colEyebrow: "Mega Collections & Global University Directory",
+    colTitle: "Mega Collections & University Directory",
+    colDesc: "Direct links to multi-hundred-MB LaTeX collections, authoritative awesome lists, and additional global/Chinese university thesis repositories.",
+    megaPanelTitle: "Mega Collections & Curated Meta-Lists",
+    uniPanelTitle: "Global & Chinese University Thesis Index",
     catSection: "Categories",
     filterSection: "Filters",
     engineLabel: "Engine",
@@ -200,6 +212,7 @@ const state = {
   sort: "votes",
   query: "",
   data: null,
+  collections: null,
   votes: {},
   modalTpl: null,
   modalIdx: 0,
@@ -240,6 +253,12 @@ function applyI18n() {
   $("navGalleryLabel").textContent = t.navGallery;
   $("navLeaderboardLabel").textContent = t.navLeaderboard;
   $("navSourcesLabel").textContent = t.navSources;
+  $("navCollectionsLabel").textContent = t.navCollections;
+  $("colEyebrow").textContent = t.colEyebrow;
+  $("colTitle").textContent = t.colTitle;
+  $("colDesc").textContent = t.colDesc;
+  $("megaPanelTitle").textContent = t.megaPanelTitle;
+  $("uniPanelTitle").textContent = t.uniPanelTitle;
   $("catSectionLabel").textContent = t.catSection;
   $("filterSectionLabel").textContent = t.filterSection;
   $("engineLabel").textContent = t.engineLabel;
@@ -525,6 +544,46 @@ function renderLeaderboard() {
   }).join("");
 }
 
+function renderCollections() {
+  if (!state.collections) return;
+  const t = tr();
+  const mega = state.collections.mega_collections || [];
+  const unis = state.collections.university_directory || [];
+  $("megaTableWrap").innerHTML = `
+    <table class="data-table">
+      <thead><tr><th>${t.colName}</th><th>${t.colLicense}</th><th>Stars</th><th>Size</th><th>${t.colSource}</th></tr></thead>
+      <tbody>
+        ${mega.map((c) => `
+          <tr>
+            <td><strong>${c.name}</strong><div style="font-size:12px;color:var(--ink-2)">${state.lang === "zh" ? c.desc_zh : c.desc_en}</div></td>
+            <td class="mono">${c.license}</td>
+            <td class="mono">${(c.stars || 0).toLocaleString()}</td>
+            <td class="mono">${c.size_mb} MB</td>
+            <td><a class="ext-anchor" href="${c.url}" target="_blank" rel="noopener">${c.repo}${icon("external")}</a></td>
+          </tr>
+        `).join("")}
+      </tbody>
+    </table>
+  `;
+  $("uniTableWrap").innerHTML = `
+    <table class="data-table">
+      <thead><tr><th>Region</th><th>University</th><th>${t.colLicense}</th><th>Stars</th><th>Note</th><th>${t.colSource}</th></tr></thead>
+      <tbody>
+        ${unis.map((u) => `
+          <tr>
+            <td class="mono">${u.region}</td>
+            <td><strong>${u.university}</strong></td>
+            <td class="mono">${u.license}</td>
+            <td class="mono">${(u.stars || 0).toLocaleString()}</td>
+            <td style="font-size:12.5px;color:var(--ink-2)">${u.note}</td>
+            <td><a class="ext-anchor" href="${u.url}" target="_blank" rel="noopener">${u.repo}${icon("external")}</a></td>
+          </tr>
+        `).join("")}
+      </tbody>
+    </table>
+  `;
+}
+
 function renderSources() {
   const t = tr();
   const catMap = Object.fromEntries(state.data.categories.map((c) => [c.id, c]));
@@ -710,11 +769,14 @@ function switchView(view) {
   state.view = view;
   $("navGallery").classList.toggle("active", view === "gallery");
   $("navLeaderboard").classList.toggle("active", view === "leaderboard");
+  $("navCollections").classList.toggle("active", view === "collections");
   $("navSources").classList.toggle("active", view === "sources");
   $("galleryView").classList.toggle("hidden", view !== "gallery");
   $("leaderboardView").classList.toggle("hidden", view !== "leaderboard");
+  $("collectionsView").classList.toggle("hidden", view !== "collections");
   $("sourcesView").classList.toggle("hidden", view !== "sources");
   if (view === "leaderboard") renderLeaderboard();
+  if (view === "collections") renderCollections();
   if (view === "sources") renderSources();
 }
 
@@ -728,17 +790,20 @@ async function init() {
   applyTheme();
   applyI18n();
 
-  const res = await fetch("./data/templates.json");
+  const [res, colRes] = await Promise.all([fetch("./data/templates.json"), fetch("./data/collections.json")]);
   state.data = await res.json();
+  if (colRes.ok) state.collections = await colRes.json();
 
   renderKPIs();
   renderCategoryList();
   renderGallery();
   renderLeaderboard();
+  renderCollections();
   renderSources();
 
   $("navGallery").addEventListener("click", () => { switchView("gallery"); closeMobileSidebar(); });
   $("navLeaderboard").addEventListener("click", () => { switchView("leaderboard"); closeMobileSidebar(); });
+  $("navCollections").addEventListener("click", () => { switchView("collections"); closeMobileSidebar(); });
   $("navSources").addEventListener("click", () => { switchView("sources"); closeMobileSidebar(); });
   $("brandHome").addEventListener("click", (e) => { e.preventDefault(); switchView("gallery"); });
 

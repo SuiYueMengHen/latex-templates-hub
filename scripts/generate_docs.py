@@ -22,6 +22,7 @@ CATEGORIES = [
     {"id": "posters", "icon": "layout", "name_zh": "学术海报", "name_en": "Academic Posters"},
     {"id": "notes", "icon": "edit", "name_zh": "笔记与讲义", "name_en": "Notes & Handouts"},
     {"id": "homework-exams", "icon": "check-square", "name_zh": "作业与试卷", "name_en": "Homework & Exams"},
+    {"id": "diagrams", "icon": "layers", "name_zh": "科研绘图与 TikZ", "name_en": "Diagrams & TikZ"},
 ]
 
 # Full 39-template metadata. Every non-original entry includes exact upstream_url.
@@ -1882,6 +1883,197 @@ TEMPLATES = [
         "ai_tips_zh": ["使用 XeLaTeX 编译 book.tex。"],
         "troubleshooting_zh": ["索引未生成：运行 makeindex book 后重编译。"],
     },
+    # --- WAVE 4 (+8 projects -> 65 total, 9 categories) ---
+    {
+        "id": "slides/urinx-latex-ppt",
+        "category": "slides", "slug": "urinx-latex-ppt",
+        "name_zh": "Urinx/LaTeX-PPT-Template 七色学术 PPT 合集",
+        "name_en": "Urinx 7-Theme LaTeX PPT Collection",
+        "tagline_zh": "一套仓库打包血红/暮投蓝/帝王金/紫晶等 7 套大气学术 PPT 主题",
+        "tagline_en": "Apache-2.0 collection of 7 color-coded academic Beamer PPT themes",
+        "description_zh": "Apache-2.0 协议多主题幻灯片集合，内含 amethyst_purple、blood_red、emperor_gold、jet_black、mutou_ran_blue、northeast_silver、sky_gray 共 7 套开箱即用的配色方案。",
+        "description_en": "Apache-2.0 collection bundling 7 ready-to-compile Beamer color themes in one lightweight repository.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "Apache-2.0", "origin": "github",
+        "author": "Urinx", "upstream_url": "https://github.com/Urinx/LaTeX-PPT-Template", "stars": 423,
+        "entry": "blood_red.tex", "cls_file": "7 套独立 .tex 主题", "work_dir": ".",
+        "compile_cmd": "xelatex blood_red.tex", "manual_cmd": "xelatex blood_red.tex && xelatex blood_red.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "多主题合集", "PPT", "Apache-2.0", "双语"],
+        "highlights_zh": [
+            "单仓库集成 7 套风格鲜明的中文/英文学术 PPT 主题",
+            "Apache-2.0 协议，极易修改配色与页眉标题",
+            "每套主题独立单文件，1 秒极速编译",
+        ],
+        "highlights_en": [
+            "Bundles 7 distinct academic Beamer color themes",
+            "Apache-2.0 licensed and effortless to customize",
+            "Each theme compiles standalone in ~1 second",
+        ],
+        "options_table": [("blood_red.tex 等 7 个文件", "主题入口", "blood_red.tex", "按配色选择编译")],
+        "ai_tips_zh": ["使用 XeLaTeX 编译任意一套配色 .tex 文件即可。"],
+        "troubleshooting_zh": ["演示效果位于 demo/ 目录供对比选择。"],
+    },
+    {
+        "id": "resumes/mcdowell-cv",
+        "category": "resumes", "slug": "mcdowell-cv",
+        "name_zh": "McDowell-CV 经典程序员简历模板",
+        "name_en": "McDowell CV Template",
+        "tagline_zh": "2700+ 星、《Cracking the Coding Interview》作者推荐版式",
+        "tagline_en": "2.7k+ star iconic CV template modeled after Gayle Laakmann McDowell",
+        "description_zh": "MIT 协议经典单页英文简历（mcdowellcv.cls），极高信息密度与清晰分组横线，受全球科技大厂求职者广泛推崇。",
+        "description_en": "MIT-licensed single-page software engineering CV layout modeled after Gayle Laakmann McDowell's famous template.",
+        "lang": "en", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "Daniil Belyakov (dnl-blkv)", "upstream_url": "https://github.com/dnl-blkv/mcdowell-cv", "stars": 2722,
+        "entry": "McDowell_CV_Template.tex", "cls_file": "mcdowellcv.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -lualatex McDowell_CV_Template.tex", "manual_cmd": "lualatex McDowell_CV_Template.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "程序员", "ATS友好", "MIT", "高星"],
+        "highlights_zh": ["MIT 协议，2700+ 星科技求职经典", "LuaLaTeX 编译仅 1.3 秒，严格单页高可读性"],
+        "highlights_en": ["MIT licensed, 2,700+ stars", "Compiles in ~1.3s with LuaLaTeX onto one crisp page"],
+        "options_table": [("mcdowellcv.cls", "文档类", "默认", "内置 cvsection / cvsubsection")],
+        "ai_tips_zh": ["使用 LuaLaTeX 编译；保持内容严格控制在 1 页内。"],
+        "troubleshooting_zh": ["如遇字体缺失，切换为系统可用衬线/无衬线字体。"],
+    },
+    {
+        "id": "resumes/chinese-resume-postgraduate",
+        "category": "resumes", "slug": "chinese-resume-postgraduate",
+        "name_zh": "中文考研复试简历 LaTeX 模板",
+        "name_en": "Chinese Postgraduate Interview Resume",
+        "tagline_zh": "专为考研复试、保研夏令营设计的单页中文学术简历",
+        "tagline_en": "Single-page Chinese resume tailored for grad-school interviews",
+        "description_zh": "MIT 协议中文考研/保研简历模板，突出本科成绩排名、科研经历、竞赛获奖与毕业设计。",
+        "description_en": "MIT-licensed Chinese academic resume crafted for graduate school interviews and summer research camps.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "kody1126", "upstream_url": "https://github.com/kody1126/Chinese-resume-template-postgraduate", "stars": 10,
+        "entry": "fushi-resume-template.tex", "cls_file": "单文件 (article + ctex)", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex fushi-resume-template.tex", "manual_cmd": "xelatex fushi-resume-template.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "考研复试", "保研", "中文", "MIT"],
+        "highlights_zh": ["MIT 协议，自带 fonts/ 与清晰字段结构", "与中文求职简历同系设计，可灵活切换场景"],
+        "highlights_en": ["MIT licensed with bundled fonts and clear sections", "Directly suited for grad-school applications"],
+        "options_table": [("fushi-resume-template.tex", "主文件", "默认", "按模块填写经历")],
+        "ai_tips_zh": ["使用 XeLaTeX 编译，确保保持一页排版。"],
+        "troubleshooting_zh": ["替换照片时保持与原图相近比例。"],
+    },
+    {
+        "id": "resumes/latexcv",
+        "category": "resumes", "slug": "latexcv",
+        "name_zh": "latexcv 五合一高星简历集合",
+        "name_en": "latexcv Multi-Style Collection",
+        "tagline_zh": "3300+ 星、内含 Modern / Classic / Minimalistic / Infographics 等 5 套风格",
+        "tagline_en": "3.3k+ star MIT collection bundling 5 distinct LaTeX CV styles",
+        "description_zh": "MIT 协议大型简历集合仓库，在同一项目中提供 modern、classic、minimalistic、infographics 与 infographics2 五套风格鲜明的 CV 模板。",
+        "description_en": "Popular MIT collection containing five complete CV templates: modern, classic, minimalistic, infographics, and infographics2.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Jan Küster (jankapunkt)", "upstream_url": "https://github.com/jankapunkt/latexcv", "stars": 3378,
+        "entry": "modern/main.tex", "cls_file": "5 个独立子目录", "work_dir": "modern",
+        "compile_cmd": "latexmk -pdf main.tex", "manual_cmd": "pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "合集", "多风格", "MIT", "高星"],
+        "highlights_zh": [
+            "3300+ 星，一次拥有 5 套截然不同的高颜值简历风格",
+            "MIT 协议，pdfLaTeX 不到 1 秒完成编译",
+        ],
+        "highlights_en": [
+            "3,300+ stars, five complete CV styles in one repository",
+            "MIT licensed with sub-second pdfLaTeX builds",
+        ],
+        "options_table": [("modern/ classic/ minimalistic/ infographics/", "风格目录", "modern", "进入对应子目录编译 main.tex")],
+        "ai_tips_zh": ["根据岗位偏好进入对应子目录修改 main.tex 并用 pdfLaTeX 编译。"],
+        "troubleshooting_zh": ["更换头像时覆盖子目录下的 myfoto.jpg 即可。"],
+    },
+    {
+        "id": "diagrams/awesome-latex-drawing",
+        "category": "diagrams", "slug": "awesome-latex-drawing",
+        "name_zh": "awesome-latex-drawing 科研绘图与 TikZ 合集",
+        "name_en": "Awesome LaTeX Drawing (TikZ)",
+        "tagline_zh": "2000+ 星 MIT 协议科研矢量绘图宝库：贝叶斯网、张量分解、架构图与 pgfplots",
+        "tagline_en": "2k+ star MIT library of TikZ Bayesian nets, tensors, and ML diagrams",
+        "description_zh": "由 xinychen 整理的顶会级科研绘图源码库，按 BayesNet、TensorFactorization、Framework、matrix、norms、data-visualization、pgfplots-function 分类，均附源码与成品 PDF。",
+        "description_en": "Curated MIT library of publication-ready TikZ/pgfplots figures covering Bayesian networks, tensor factorizations, model flows, and charts.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Xinyu Chen (xinychen)", "upstream_url": "https://github.com/xinychen/awesome-latex-drawing", "stars": 2070,
+        "entry": "BayesNet/BATF.tex", "cls_file": "standalone + tikz / pgfplots", "work_dir": "BayesNet",
+        "compile_cmd": "pdflatex BATF.tex", "manual_cmd": "pdflatex BATF.tex",
+        "compile_status": "verified",
+        "tags": ["TikZ", "科研绘图", "贝叶斯网络", "张量分解", "pgfplots", "MIT"],
+        "highlights_zh": [
+            "2000+ 星科研论文绘图神库，可直接复用为自己顶会/期刊插图",
+            "全部使用 standalone 文档类，独立输出无白边高清矢量 PDF",
+            "涵盖贝叶斯网、CP/Tucker 张量分解、模型流程图与数据可视化",
+        ],
+        "highlights_en": [
+            "2,000+ star library of camera-ready TikZ/pgfplots diagrams",
+            "Standalone class outputs tightly cropped vector PDFs",
+            "Covers Bayesian nets, tensor factorization, and ML architecture flows",
+        ],
+        "options_table": [("BayesNet/ TensorFactorization/ Framework/ ...", "图类子目录", "-", "独立编译任意 .tex")],
+        "ai_tips_zh": ["写论文插图时优先参考对应子目录 .tex 文件，通过 standalone 导出 PDF 后在主论文 \\includegraphics 引入。"],
+        "troubleshooting_zh": ["确保 TeX Live 已安装 tikz 与 pgfplots 宏包。"],
+    },
+    {
+        "id": "thesis/bupt-bachelor-thesis",
+        "category": "thesis", "slug": "bupt-bachelor-thesis",
+        "name_zh": "BUPTBachelorThesis 北京邮电大学本科论文模板",
+        "name_en": "BUPT Bachelor Thesis Template",
+        "tagline_zh": "MIT 协议 550+ 星北邮本科毕业设计模板，含任务书与成绩评定表",
+        "tagline_en": "MIT-licensed 550+ star BUPT undergraduate thesis template",
+        "description_zh": "完整支持北京邮电大学本科毕业设计封面、任务书、成绩评定表、中英摘要、正文与致谢，XeLaTeX 3.4 秒极速编译。",
+        "description_en": "Complete MIT-licensed BUPT undergraduate thesis package with task sheets, grading forms, abstracts, and fast XeLaTeX build.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "sheng-qiang", "upstream_url": "https://github.com/sheng-qiang/BUPTBachelorThesis", "stars": 554,
+        "entry": "main.tex", "cls_file": "BUPTthesisbachelor.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex main.tex", "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "北邮", "本科", "MIT"],
+        "highlights_zh": ["MIT 协议，554 星，含完整教务任务书与评定表", "36 页完整示例 3.4 秒完成本地编译"],
+        "highlights_en": ["MIT licensed, 554 stars, includes task & grading forms", "36-page demo compiles in ~3.4 seconds"],
+        "options_table": [("main.cfg / abstract.cfg", "配置文件", "-", "集中维护论文元数据")],
+        "ai_tips_zh": ["元数据改 main.cfg，使用 XeLaTeX 编译 main.tex。"],
+        "troubleshooting_zh": ["核对学校最新年份的封面表格字段即可。"],
+    },
+    {
+        "id": "thesis/hnuthesis",
+        "category": "thesis", "slug": "hnuthesis",
+        "name_zh": "hnuthesis 湖南大学硕士学位论文模板",
+        "name_en": "hnuthesis (Hunan University)",
+        "tagline_zh": "MIT 协议湖南大学硕博学位论文模板，已替换为开源/系统字体回退",
+        "tagline_en": "MIT-licensed Hunan University master's thesis template",
+        "description_zh": "湖南大学学位论文模板，涵盖外封面、中文扉页（学校代码 10532）、英文扉页、图表三线表与答辩委员会页。本仓库已移除原库专有 Windows 字体并改为系统/Fandol 自动回退。",
+        "description_en": "MIT-licensed Hunan University thesis class. Proprietary Windows fonts were removed and replaced with automatic Songti/Heiti SC or Fandol fallback.",
+        "lang": "bilingual", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "hnuthesis", "upstream_url": "https://github.com/hnuthesis/hnuthesis", "stars": 151,
+        "entry": "main.tex", "cls_file": "hnuthesis.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex main.tex", "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "湖南大学", "硕士", "MIT"],
+        "highlights_zh": ["已清理 26 MB 专有字体并配置跨平台自动字体回退", "20 页示例本地编译 rc=0 通过"],
+        "highlights_en": ["Cleaned proprietary fonts with cross-platform font fallback", "20-page sample builds cleanly (rc=0)"],
+        "options_table": [("metadata.tex", "元数据", "-", "填写题目、作者、导师与专业")],
+        "ai_tips_zh": ["使用 XeLaTeX 编译 main.tex；元数据集中于 metadata.tex。"],
+        "troubleshooting_zh": ["Linux 环境无 Songti SC 时自动回退 Fandol。"],
+    },
+    {
+        "id": "thesis/oxford-engsci-thesis",
+        "category": "thesis", "slug": "oxford-engsci-thesis",
+        "name_zh": "Oxford EngSci 牛津大学工程科学系论文模板",
+        "name_en": "Oxford Engineering Science Thesis",
+        "tagline_zh": "MIT 协议牛津大学工程科学系学位论文与报告模板（DPhil / Transfer / Confirmation）",
+        "tagline_en": "MIT-licensed University of Oxford Engineering Science thesis template",
+        "description_zh": "涵盖牛津大学工程科学系 DPhil 主论文、Transfer 报告与 Confirmation 报告三种入口（OxReport.cls），排版古典端庄，XeLaTeX 编译稳定。",
+        "description_en": "MIT-licensed Oxford Engineering Science template supporting DPhil Thesis, Transfer, and Confirmation reports with classic academic styling.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Tinyblack", "upstream_url": "https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template", "stars": 7,
+        "entry": "ThesisMain.tex", "cls_file": "OxReport.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -xelatex ThesisMain.tex", "manual_cmd": "xelatex ThesisMain.tex && bibtex ThesisMain && xelatex ThesisMain.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "牛津大学", "英文", "DPhil", "MIT"],
+        "highlights_zh": ["MIT 协议，同时覆盖 Thesis / Transfer / Confirmation 三种报告", "自带牛津校徽与完整章节示范（29 页）"],
+        "highlights_en": ["MIT licensed, covers Thesis, Transfer, and Confirmation formats", "Includes 29-page demo with Oxford emblem and bibliography"],
+        "options_table": [("ThesisMain.tex / ThesisTransfer.tex / ThesisConfirmation.tex", "入口", "ThesisMain.tex", "按阶段选择文档入口")],
+        "ai_tips_zh": ["请务必使用 XeLaTeX（不要用 pdfLaTeX）编译 ThesisMain.tex。"],
+        "troubleshooting_zh": ["pdfLaTeX 下会因 fontspec 报错，切换到 xelatex 即可。"],
+    },
 ]
 
 def assert_no_emoji(text, ctx):
@@ -2054,10 +2246,19 @@ def build_showcase_readme(t, prev_info, commit_info):
     assert_no_emoji(md, f"{t['id']}/README_SHOWCASE.md")
     return md
 
-def build_root_readme(catalog):
+def build_root_readme(catalog, collections):
     total_tpl = len(catalog)
     total_cats = len(CATEGORIES)
     total_shots = sum(len(t["previews"]) for t in catalog)
+
+    mega_rows = "\n".join(
+        f"| **{c['name']}** | `{c['license']}` | `{c['stars']}` | `{c['size_mb']} MB` | {c['desc_zh']} | [{c['repo']}]({c['url']}) |"
+        for c in collections.get("mega_collections", [])
+    )
+    uni_rows = "\n".join(
+        f"| `{u['region']}` | **{u['university']}** | `{u['license']}` | `{u['stars']}` | {u['note']} | [{u['repo']}]({u['url']}) |"
+        for u in collections.get("university_directory", [])
+    )
 
     zh_sections, en_sections = [], []
     for cat in CATEGORIES:
@@ -2102,12 +2303,12 @@ def build_root_readme(catalog):
 
 <div align="center">
 
-**{total_tpl} 套精选开源 LaTeX 模板 · {total_cats} 大分类 · {total_shots} 张真实编译截图 · 含 14 套 Beamer 主题**
+**{total_tpl} 套精选开源 LaTeX 模板 · {total_cats} 大分类 · {total_shots} 张真实编译截图 · 含 15 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)]({PAGES_URL})
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
 [![Templates](https://img.shields.io/badge/Templates-{total_tpl}-334155?style=flat-square)](#模板总目录)
-[![Beamer](https://img.shields.io/badge/Beamer_Themes-14-475569?style=flat-square)](#模板总目录)
+[![Beamer](https://img.shields.io/badge/Beamer_Themes-15-475569?style=flat-square)](#模板总目录)
 [![Previews](https://img.shields.io/badge/Screenshots-{total_shots}-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点]({PAGES_URL})** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
@@ -2132,14 +2333,15 @@ def build_root_readme(catalog):
 
 ```text
 latex-templates-hub/
-|-- slides/              # 演示文稿 Beamer（14 套）
-|-- thesis/              # 学位论文（10 套）
+|-- slides/              # 演示文稿 Beamer（15 套，含 Urinx 7 色合集）
+|-- thesis/              # 学位论文（13 套：国内 11 所 + 剑桥 + 牛津）
 |-- books/               # 书籍与教材（6 套：含原创「经典力学（高显）风格教材模板」）
 |-- papers/              # 学术论文与预印本（4 套）
-|-- resumes/             # 简历与 CV（8 套）
+|-- resumes/             # 简历与 CV（11 套，含 latexcv 5 合 1 合集）
 |-- posters/             # 学术海报（4 套）
 |-- notes/               # 笔记与速查表（4 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（7 套）
+|-- diagrams/            # 科研绘图与 TikZ（1 套：awesome-latex-drawing 合集）
 |-- catalog/             # 结构化 JSON 数据清单
 |-- docs/                # GitHub Pages 静态站点
 |-- scripts/             # 截图渲染、文档生成与投票同步脚本
@@ -2153,6 +2355,20 @@ latex-templates-hub/
 > 状态说明：`Verified` 表示本地 TeX Live 2025 编译通过；`Extra Pkg` 表示上游需要额外安装 `fontawesome6`（已保留上游编译 PDF 供预览）。
 
 {zh_dir_md}
+
+### 超大 LaTeX 集合仓库导航（Mega Collections）
+
+> 为保持本仓库轻快可直接克隆，以下百兆级合集或总索引仓库通过外部链接统一归档（完整数据见 [`catalog/collections.json`](./catalog/collections.json)）：
+
+| 集合名称 | 协议 | 星标 | 约体积 | 说明 | 原始地址 |
+| --- | :---: | :---: | :---: | --- | --- |
+{mega_rows}
+
+### 国内外更多高校论文模板索引（外部参考）
+
+| 地区 | 高校 / 机构 | 协议 | 星标 | 备注 | 原始地址 |
+| :---: | --- | :---: | :---: | --- | --- |
+{uni_rows}
 
 ### 快速开始
 
@@ -2278,8 +2494,10 @@ def main():
     with open(os.path.join(BASE, "docs", "data", "templates.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
 
+    cols_path = os.path.join(BASE, "catalog", "collections.json")
+    collections = json.load(open(cols_path, encoding="utf-8")) if os.path.exists(cols_path) else {}
     with open(os.path.join(BASE, "README.md"), "w", encoding="utf-8") as f:
-        f.write(build_root_readme(catalog))
+        f.write(build_root_readme(catalog, collections))
     with open(os.path.join(BASE, "THIRD_PARTY_LICENSES.md"), "w", encoding="utf-8") as f:
         f.write(build_third_party_licenses(catalog, commits))
 

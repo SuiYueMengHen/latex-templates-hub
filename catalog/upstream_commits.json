@@ -254,5 +254,37 @@
   "books/ctexbook-template": {
     "url": "https://github.com/shenxiangzhuang/ctexbook-template",
     "commit": "4e858d8ccccea6d453f24f54d8d76452a733bc35"
+  },
+  "slides/urinx-latex-ppt": {
+    "url": "https://github.com/Urinx/LaTeX-PPT-Template",
+    "commit": "3d93a0b9958867ed665dad7bd358ff6af716ff8d"
+  },
+  "resumes/mcdowell-cv": {
+    "url": "https://github.com/dnl-blkv/mcdowell-cv",
+    "commit": "b7e2d271c64814ee02b3505b191389c8df614035"
+  },
+  "resumes/chinese-resume-postgraduate": {
+    "url": "https://github.com/kody1126/Chinese-resume-template-postgraduate",
+    "commit": "9bf00633308956cbfb3eccd29b93e413260f5c2f"
+  },
+  "resumes/latexcv": {
+    "url": "https://github.com/jankapunkt/latexcv",
+    "commit": "c4284b2ac9d20ba751e272fc805bb00accc6f1a8"
+  },
+  "diagrams/awesome-latex-drawing": {
+    "url": "https://github.com/xinychen/awesome-latex-drawing",
+    "commit": "a11dbbb3796fb279790509fb87e0083f8d11fc96"
+  },
+  "thesis/bupt-bachelor-thesis": {
+    "url": "https://github.com/sheng-qiang/BUPTBachelorThesis",
+    "commit": "1b707b92c6a414a1b6851579c4807fda105dce61"
+  },
+  "thesis/hnuthesis": {
+    "url": "https://github.com/hnuthesis/hnuthesis",
+    "commit": "1fab80fdaffc8ea4945e0c789588c6ac373fe81f"
+  },
+  "thesis/oxford-engsci-thesis": {
+    "url": "https://github.com/Tinyblack/Oxford-EngSci-Thesis-Template",
+    "commit": "f5229a02d3020bd3edbd3b23c758775315f0cbee"
   }
 }

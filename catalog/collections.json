@@ -1,0 +1,110 @@
+{
+  "mega_collections": [
+    {
+      "name": "ChineseResearchLaTeX",
+      "repo": "huangwb8/ChineseResearchLaTeX",
+      "url": "https://github.com/huangwb8/ChineseResearchLaTeX",
+      "stars": 3157,
+      "license": "MIT",
+      "size_mb": 263,
+      "scope": "cn",
+      "desc_zh": "中国科研常用超大型 LaTeX 模板合集，覆盖基金申请、高校学位论文、期刊会议、实验报告与常用宏技巧。",
+      "desc_en": "Mega collection of Chinese research LaTeX templates covering grants, theses, journals, and lab reports."
+    },
+    {
+      "name": "pandoc-latex-template (Eisvogel)",
+      "repo": "Wandmalfarbe/pandoc-latex-template",
+      "url": "https://github.com/Wandmalfarbe/pandoc-latex-template",
+      "stars": 7317,
+      "license": "BSD-3-Clause",
+      "size_mb": 172,
+      "scope": "global",
+      "desc_zh": "最经典的 Markdown/Pandoc 转 LaTeX PDF 电子书与技术报告模板（Eisvogel）。",
+      "desc_en": "Premier Pandoc/Markdown-to-LaTeX PDF template for books, reports, and technical specs."
+    },
+    {
+      "name": "ultimate-beamer-theme-list",
+      "repo": "martinbjeldbak/ultimate-beamer-theme-list",
+      "url": "https://github.com/martinbjeldbak/ultimate-beamer-theme-list",
+      "stars": 1837,
+      "license": "unspecified",
+      "size_mb": 1,
+      "scope": "global",
+      "desc_zh": "全球社区整理的 Beamer 演示主题终极索引清单，含大量截图对比。",
+      "desc_en": "Comprehensive community index of Beamer presentation themes with screenshots."
+    },
+    {
+      "name": "awesome-LaTeX",
+      "repo": "egeerardyn/awesome-LaTeX",
+      "url": "https://github.com/egeerardyn/awesome-LaTeX",
+      "stars": 1692,
+      "license": "CC-BY-SA",
+      "size_mb": 1,
+      "scope": "global",
+      "desc_zh": "权威 Awesome LaTeX 资源总索引，汇总编辑器、宏包、模板、字体与绘图工具。",
+      "desc_en": "Authoritative curated list of LaTeX templates, packages, tools, and learning resources."
+    },
+    {
+      "name": "hantang/latex-templates",
+      "repo": "hantang/latex-templates",
+      "url": "https://github.com/hantang/latex-templates",
+      "stars": 855,
+      "license": "MIT",
+      "size_mb": 5,
+      "scope": "global",
+      "desc_zh": "国内外高校学位论文与综合 LaTeX 模板大型导航仓库。",
+      "desc_en": "Large curated index of global university thesis and dissertation LaTeX templates."
+    },
+    {
+      "name": "awesome-latex-thesis",
+      "repo": "ustctug/awesome-latex-thesis",
+      "url": "https://github.com/ustctug/awesome-latex-thesis",
+      "stars": 56,
+      "license": "unspecified",
+      "size_mb": 1,
+      "scope": "cn",
+      "desc_zh": "USTC TUG 整理的中国高校学位论文 LaTeX 模板汇总表。",
+      "desc_en": "Directory of Chinese university thesis LaTeX templates maintained by USTC TUG."
+    },
+    {
+      "name": "BIThesis",
+      "repo": "BITNP/BIThesis",
+      "url": "https://github.com/BITNP/BIThesis",
+      "stars": 1211,
+      "license": "LPPL-1.3c",
+      "size_mb": 59,
+      "scope": "cn",
+      "desc_zh": "北京理工大学非官方 LaTeX 模板全家桶，含本/硕/博论文、开题与实验报告。",
+      "desc_en": "Beijing Institute of Technology all-in-one LaTeX template suite."
+    },
+    {
+      "name": "HagenbergThesis",
+      "repo": "Digital-Media/HagenbergThesis",
+      "url": "https://github.com/Digital-Media/HagenbergThesis",
+      "stars": 237,
+      "license": "CC-BY-4.0",
+      "size_mb": 594,
+      "scope": "global",
+      "desc_zh": "奥地利 Hagenberg 应用科学大学大型学位论文与科研排版套装。",
+      "desc_en": "Large CC-BY-4.0 thesis and academic document suite from FH Hagenberg."
+    }
+  ],
+  "university_directory": [
+    {"region": "CN", "university": "中国科学院大学 (UCAS)", "repo": "mohuangrui/ucasthesis", "url": "https://github.com/mohuangrui/ucasthesis", "stars": 3938, "license": "unspecified", "note": "大型国科大学位论文模板"},
+    {"region": "CN", "university": "北京航空航天大学 (BUAA)", "repo": "BHOSC/BUAAthesis", "url": "https://github.com/BHOSC/BUAAthesis", "stars": 1291, "license": "custom", "note": "北航本硕博学位论文模板"},
+    {"region": "CN", "university": "北京大学 (PKU)", "repo": "CasperVector/pkuthss", "url": "https://github.com/CasperVector/pkuthss", "stars": 635, "license": "unspecified", "note": "北大经典硕博学位论文模板"},
+    {"region": "CN", "university": "南方科技大学 (SUSTech)", "repo": "iydon/sustechthesis", "url": "https://github.com/iydon/sustechthesis", "stars": 350, "license": "LPPL-1.3c", "note": "因体积约 50MB 改由索引收录"},
+    {"region": "CN", "university": "华中科技大学 (HUST)", "repo": "skinaze/HUSTPaperTemp", "url": "https://github.com/skinaze/HUSTPaperTemp", "stars": 333, "license": "MIT", "note": "华科本科毕业论文模板"},
+    {"region": "CN", "university": "深圳大学 (SZU)", "repo": "Cao-Wuhui/SZU_Latex_Master_Template", "url": "https://github.com/Cao-Wuhui/SZU_Latex_Master_Template", "stars": 157, "license": "MIT", "note": "深大硕士学位论文长期支持模板"},
+    {"region": "CN", "university": "东南大学 (SEU)", "repo": "seucs/seuthesis", "url": "https://github.com/seucs/seuthesis", "stars": 133, "license": "MIT", "note": "因体积约 30MB 改由索引收录"},
+    {"region": "CN", "university": "桂林电子科技大学 (GUET)", "repo": "YanMing-lxb/GUET_Thesis_LaTeX", "url": "https://github.com/YanMing-lxb/GUET_Thesis_LaTeX", "stars": 139, "license": "LPPL-1.3c", "note": "桂电硕博学位论文模板"},
+    {"region": "CN", "university": "南京航空航天大学 (NUAA)", "repo": "nuaatug/nuaathesis", "url": "https://github.com/nuaatug/nuaathesis", "stars": 426, "license": "Apache-2.0", "note": "支持中英日三语学位论文"},
+    {"region": "CN", "university": "华东师范大学 (ECNU)", "repo": "Koyamin/ecnuthesis", "url": "https://github.com/Koyamin/ecnuthesis", "stars": 88, "license": "LPPL-1.3c", "note": "华东师大学位论文模板"},
+    {"region": "Global", "university": "Massachusetts Institute of Technology (MIT)", "repo": "mitthesis (CTAN)", "url": "https://ctan.org/pkg/mitthesis", "stars": 0, "license": "LPPL-1.3c", "note": "官方支持无障碍 PDF/UA 学位论文"},
+    {"region": "Global", "university": "University of Oxford", "repo": "mcmanigle/OxThesis", "url": "https://github.com/mcmanigle/OxThesis", "stars": 216, "license": "custom", "note": "经典牛津 DPhil 模板（工程系 MIT 版已本地收录）"},
+    {"region": "Global", "university": "TU Delft", "repo": "dzwaneveld/tudelft-report-thesis-template", "url": "https://github.com/dzwaneveld/tudelft-report-thesis-template", "stars": 78, "license": "unspecified", "note": "代尔夫特理工大学报告与论文模板"},
+    {"region": "Global", "university": "Russia PhD / Scientific Standard", "repo": "AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template", "url": "https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template", "stars": 1561, "license": "CC-BY-4.0", "note": "高星多语学位论文标杆模板"},
+    {"region": "Global", "university": "Harvard / Stanford / Princeton (Dissertate)", "repo": "suchow/Dissertate", "url": "https://github.com/suchow/Dissertate", "stars": 758, "license": "AGPL-3.0", "note": "因 AGPL 协议仅作外部索引链接"},
+    {"region": "Global", "university": "ClassicThesis", "repo": "classicthesis/classicthesis", "url": "https://github.com/classicthesis/classicthesis", "stars": 56, "license": "GPL-2.0", "note": "经典 Bringhurst 风格（因 GPL 仅作外部索引）"}
+  ]
+}
