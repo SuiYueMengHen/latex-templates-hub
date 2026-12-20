@@ -6653,6 +6653,158 @@ TEMPLATES = [
             "默认编译零错误零缺字；已移除 europass_logo.svg 与 photo.svg。"
         ],
     },
+    {
+        "id": "slides/spectrum-beamer",
+        "category": "slides", "slug": "spectrum-beamer",
+        "name_zh": "Spectrum 光谱渐变现代 Beamer 主题（Sam Carter）",
+        "name_en": "Spectrum Rainbow-Gradient Beamer Theme (Sam Carter, LPPL-1.3c)",
+        "tagline_zh": "LPPL-1.3c 知名维护者作品，全光谱渐变封面、深靛顶栏与 Standout 强调帧",
+        "tagline_en": "LPPL-1.3c Beamer & ltx-talk theme with spectrum gradient cover and standout frames",
+        "description_zh": "由知名 Beamer 维护者 Sam Carter 编写的现代演示主题（samcarter/beamertheme-spectrum，LPPL-1.3c 协议）。标志性全光谱渐变标题封面搭配深靛蓝压条与白字投影，内页简洁克制，提供章节页与 Standout 强调帧，并同时提供面向新一代 ltx-talk 的 talkthemespectrum.sty。本仓库以 example/beamertheme-spectrum-example.tex 作为干净起步入口。",
+        "description_en": "Modern presentation theme by prominent Beamer maintainer Sam Carter (LPPL-1.3c). Features a striking full-spectrum gradient cover with deep indigo bar and crisp shadowed title, clean content frames, section dividers, standout slides, and companion talkthemespectrum.sty for ltx-talk.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Sam Carter", "upstream_url": "https://github.com/samcarter/beamertheme-spectrum", "stars": 0,
+        "entry": "example/beamertheme-spectrum-example.tex", "cls_file": "beamer + beamerthemespectrum.sty", "work_dir": "example",
+        "compile_cmd": "TEXINPUTS=..: latexmk -norc -no-shell-escape -pdf beamertheme-spectrum-example.tex", "manual_cmd": "TEXINPUTS=..: pdflatex beamertheme-spectrum-example.tex",
+        "compile_status": "verified",
+        "tags": ["幻灯片", "Beamer", "渐变", "极简", "LPPL-1.3c"],
+        "highlights_zh": [
+            "来自 Beamer 社区核心维护者 Sam Carter 的现代极简主题",
+            "同时支持传统 Beamer 与新一代 ltx-talk 双样式",
+            "11 个纯源码文件（67.3 KB），附纯 TikZ 渐变背景源文件",
+            "pdfLaTeX 极速编译（rc=0，4 页，60.0 KB，4.7s）"
+        ],
+        "highlights_en": [
+            "Authored by core Beamer maintainer Sam Carter",
+            "Includes both classic Beamer and experimental ltx-talk theme files",
+            "Clean 11-file source (67.3 KB) with TikZ gradient background source",
+            "Fast pdfLaTeX build (rc=0, 4 pages, 60.0 KB, 4.7s)"
+        ],
+        "options_table": [
+            ("themecolor", "主题主色", "默认靛蓝", "可切换 teal 等主色调"),
+            ("titlegraphic", "封面底图", "spectrum", "内置全光谱渐变，也可替换为 tcolorbox 预设背景"),
+            ("talkthemespectrum.sty", "ltx-talk", "-", "配套的新一代幻灯片类主题文件")
+        ],
+        "ai_tips_zh": [
+            "在 example/ 目录编译时将 TEXINPUTS 设为 ..:（或将 .sty 文件移至主文档同目录）。"
+        ],
+        "troubleshooting_zh": [
+            "示例入口零错误零缺字；上游文档源文件 beamertheme-spectrum-doc.tex 另依赖 tcbpagefootnote.sty，建议优先使用 example/ 起步。"
+        ],
+    },
+    {
+        "id": "books/latex-textbook",
+        "category": "books", "slug": "latex-textbook",
+        "name_zh": "UC Berkeley 嵌入式教材风格 LaTeX 书籍模板（含教师解答开关）",
+        "name_en": "UC Berkeley Style Textbook Template with Toggleable Solutions (CC-BY-4.0)",
+        "tagline_zh": "CC-BY-4.0 经典工程教材架构，灰带大号章标题 + \\SOLUTIONS 习题解答双版开关",
+        "tagline_en": "CC-BY-4.0 engineering textbook class with grey chapter band and toggleable solutions",
+        "description_zh": "源自 UC Berkeley Jeff C. Jensen / Sanjit A. Seshia / Edward A. Lee 的教材开源模板（elgeeko1/latex-textbook，CC-BY-4.0 协议）。采用醒目灰底大号数字章标题，支持通过 \\SOLUTIONS 布尔开关一键生成学生习题版与教师解析版（浅红圆角解答框）。本仓库已移除第三方数据手册 PDF 与封面 PDF，正文插图替换 Built-in mwe 占位图。",
+        "description_en": "Engineering textbook template originating from UC Berkeley (Jensen, Seshia & Lee; CC-BY-4.0). Features a crisp grey-band chapter opener with oversized numeral and a toggleable \\SOLUTIONS switch producing either student problem sets or shaded solution callouts. Excluded third-party datasheet PDFs and replaced sample PNG with mwe.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "CC-BY-4.0", "origin": "github",
+        "author": "Jeff C. Jensen, Sanjit A. Seshia, Edward A. Lee", "upstream_url": "https://github.com/elgeeko1/latex-textbook", "stars": 0,
+        "entry": "book.tex", "cls_file": "book + book-preamble.tex", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf book.tex", "manual_cmd": "pdflatex book.tex && bibtex book && pdflatex book.tex && pdflatex book.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "教材", "习题解答", "美国", "CC-BY-4.0"],
+        "highlights_zh": [
+            "经典 UC Berkeley 教材版式，补强 books 分类工程教材与习题集场景",
+            "内置 \\SOLUTIONStrue/false 开关，一键切换学生版与教师解析版",
+            "剥离 3.3 MB 外部 PDF 附件，仅 15 个纯源码文件（85.8 KB）",
+            "pdfLaTeX 干净编译（rc=0，16 页，290.5 KB，14.2s）"
+        ],
+        "highlights_en": [
+            "Classic UC Berkeley textbook design with exercises & worked solutions",
+            "Single \\SOLUTIONS toggle switches between student and instructor editions",
+            "Stripped 3.3 MB third-party PDFs to 15 clean source files (85.8 KB)",
+            "Clean pdfLaTeX build (rc=0, 16 pages, 290.5 KB, 14.2s)"
+        ],
+        "options_table": [
+            ("book-preamble.tex", "样式核心", "-", "配置灰带章标题、习题列表与解答框样式"),
+            ("\\SOLUTIONS", "双版开关", "true", "切换是否在教材中渲染粉色 Solution 解答框")
+        ],
+        "ai_tips_zh": [
+            "如需接入自定义封面 PDF，在 book.tex 第 92 行取消 \\includepdf 注释并放入封面文件。"
+        ],
+        "troubleshooting_zh": [
+            "已移除 documents/ 数据手册检查中的 \\errmessage 报错并替换为 \\relax，编译零错误。"
+        ],
+    },
+    {
+        "id": "notes/oist-lab-report",
+        "category": "notes", "slug": "oist-lab-report",
+        "name_zh": "日本冲绳科学技术大学院大学 OIST 轮转实验报告模板（无徽标版）",
+        "name_en": "OIST Laboratory Rotation Report Template (Japan, Logo-Free)",
+        "tagline_zh": "MIT 日本 OIST 极简 KOMA-Script 实验室轮转报告（4.6 KB 纯源码）",
+        "tagline_en": "MIT Japanese OIST minimalist KOMA-Script lab rotation report (4.6 KB)",
+        "description_zh": "源自日本冲绳科学技术大学院大学（OIST）研究生院官方仓库的实验室轮转报告模板（oist/LaTeX-template-lab-rotation-report，MIT 协议）。基于 scrartcl 排版，清晰划分研究目标（Aims）、背景（Background）、方法（Methods）、结果（Results）与文献（References）结构。本仓库已移除校徽水印并修复示例链接下划线转义。",
+        "description_en": "Clean KOMA-Script scrartcl laboratory rotation report from OIST Japan (MIT). Scaffolds Aims, Background, Methods, Results, and References with crisp DarkRed title styling. Removed institutional watermark logo and escaped an unescaped URL underscore.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "OIST Graduate School", "upstream_url": "https://github.com/oist/LaTeX-template-lab-rotation-report", "stars": 0,
+        "entry": "lab_rotation_report.tex", "cls_file": "scrartcl (KOMA-Script)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf lab_rotation_report.tex", "manual_cmd": "pdflatex lab_rotation_report.tex",
+        "compile_status": "verified",
+        "tags": ["实验记录", "报告", "日本", "KOMA-Script", "MIT", "无校徽"],
+        "highlights_zh": [
+            "补强研究生实验室轮转（Lab Rotation）标准报告场景",
+            "极致轻量，3 个纯源码文件仅 4.6 KB",
+            "修复上游 URL 未转义下划线报错并剥离校徽水印",
+            "pdfLaTeX 干净编译（rc=0，2 页，45.2 KB）"
+        ],
+        "highlights_en": [
+            "Covers graduate lab rotation report workflow cleanly",
+            "Ultra-light 3-file pure source (4.6 KB)",
+            "Escaped upstream URL underscore and removed watermark logo",
+            "Clean pdfLaTeX build (rc=0, 2 pages, 45.2 KB)"
+        ],
+        "options_table": [
+            ("lab_rotation_report.tex", "单文件入口", "-", "含元信息区、报告须知与各核心章节")
+        ],
+        "ai_tips_zh": [
+            "需要引用文献时取消导言区 natbib 注释并附加 .bib 文件。"
+        ],
+        "troubleshooting_zh": [
+            "已修复原第 67 行 URL 中的未转义下划线，并清理 UPSTREAM_README.md 中的联系邮箱。"
+        ],
+    },
+    {
+        "id": "notes/profaw-lab-report",
+        "category": "notes", "slug": "profaw-lab-report",
+        "name_zh": "德国 HAW Hamburg 德语工科实验报告模板（Laborbericht-Vorlage）",
+        "name_en": "German Engineering Lab Report Template with Grading Form (MIT)",
+        "tagline_zh": "MIT 德语工科实验报告，自带标准分组/评阅登记表封面、代码清单与反馈修订章",
+        "tagline_en": "MIT German HAW Hamburg lab report with grading cover table, listings & feedback log",
+        "description_zh": "面向德国应用技术大学（HAW Hamburg）工科实验课程的德语实验报告模板（profAW/LaTeX-Laboratory-Report-Template，MIT 协议）。首页提供规范化实验信息与教师评阅/日期备注表格，正文涵盖引言、公式推导、代码清单（ListingSt.tex）、反思、文献、附录与基于教师反馈的修订记录章节。本仓库已移除校徽、构建垃圾文件与 .vsdx 源文件，示例图改用 mwe 占位。",
+        "description_en": "German engineering laboratory report template (MIT, HAW Hamburg style). Opens with a structured group/instructor grading and feedback table, followed by intro, derivation, listings, reflection, bibliography, appendix, and feedback-revision chapter. Removed institutional logo, build junk, and replaced sample images with mwe.",
+        "lang": "de", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "profAW", "upstream_url": "https://github.com/profAW/LaTeX-Laboratory-Report-Template", "stars": 0,
+        "entry": "laborbericht.tex", "cls_file": "article + ListingSt.tex", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf laborbericht.tex", "manual_cmd": "pdflatex laborbericht.tex && biber laborbericht && pdflatex laborbericht && pdflatex laborbericht",
+        "compile_status": "verified",
+        "tags": ["实验记录", "德语", "德国", "欧洲", "代码清单", "MIT", "无校徽"],
+        "highlights_zh": [
+            "补强德语工科实验报告与教师评阅反馈修订表场景",
+            "包含自定义代码高亮样式 ListingSt.tex（示例结构化文本 ST 代码）",
+            "剥离校徽与构建临时文件，仅 5 个纯源码文件（8.7 KB）",
+            "pdfLaTeX 干净编译（rc=0，8 页，149.9 KB，15.0s）"
+        ],
+        "highlights_en": [
+            "Adds authentic German engineering lab report with grading & feedback log",
+            "Includes custom ListingSt.tex syntax style for structured text (ST) code",
+            "Cleaned down to 5 pure source files (8.7 KB) with mwe placeholders",
+            "Clean pdfLaTeX build (rc=0, 8 pages, 149.9 KB, 15.0s)"
+        ],
+        "options_table": [
+            ("laborbericht.tex", "主文件入口", "-", "涵盖评阅表封面、正文、反思与修订章"),
+            ("ListingSt.tex", "代码样式", "-", "为 IEC 61131-3 结构化文本（ST）定义高亮配色")
+        ],
+        "ai_tips_zh": [
+            "直接替换首页 tabular 中的课程/分组信息与 mwe 占位图即可投入实验课使用。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

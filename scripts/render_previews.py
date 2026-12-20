@@ -1581,6 +1581,36 @@ SPECS = {
             ("01-page1", 1, "欧盟 Europass 2025 简历与 CEFR 语言表", "Europass 2025 CV & CEFR Grid"),
         ],
     ),
+    "slides/spectrum-beamer": (
+        "example/beamertheme-spectrum-example.pdf",
+        [
+            ("01-cover", 1, "光谱渐变封面与深靛底条", "Spectrum Rainbow Gradient Cover"),
+            ("02-frame", 3, "常规内容页与极简页脚", "Content Frame & Minimal Footer"),
+            ("03-standout", 4, "强调过渡帧（Standout）", "Standout Frame"),
+        ],
+    ),
+    "books/latex-textbook": (
+        "book.pdf",
+        [
+            ("01-toc", 2, "教材目录层次", "Textbook Table of Contents"),
+            ("02-chapter", 7, "灰带大号章标题与解答框", "Chapter Opener & Solution Callout"),
+            ("03-exercise", 11, "习题与公式推导解答", "Exercises & Worked Solutions"),
+        ],
+    ),
+    "notes/oist-lab-report": (
+        "lab_rotation_report.pdf",
+        [
+            ("01-page1", 1, "日本 OIST 轮转实验报告正文框架", "OIST Lab Rotation Report Layout"),
+        ],
+    ),
+    "notes/profaw-lab-report": (
+        "laborbericht.pdf",
+        [
+            ("01-cover", 1, "德语实验报告封面与评阅表", "German Lab Report Cover & Grading Form"),
+            ("02-toc", 2, "自动目录与代码清单", "TOC & Listings Index"),
+            ("03-code", 5, "代码列表与正文排版", "Code Listing & Body"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

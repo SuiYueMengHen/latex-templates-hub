@@ -746,5 +746,21 @@
   "resumes/europasscv2025": {
     "url": "https://github.com/Supercaly/europasscv2025",
     "commit": "8b21ddf0b7d25a03ff8b9d81e10af292807a2551"
+  },
+  "slides/spectrum-beamer": {
+    "url": "https://github.com/samcarter/beamertheme-spectrum",
+    "commit": "330c2d02c589ad7db187767163e87d9aedf53152"
+  },
+  "books/latex-textbook": {
+    "url": "https://github.com/elgeeko1/latex-textbook",
+    "commit": "f98e6d5fa56be9d9f2aad5993f45e62a35ad692e"
+  },
+  "notes/oist-lab-report": {
+    "url": "https://github.com/oist/LaTeX-template-lab-rotation-report",
+    "commit": "9fbf267fd6724828322af38f46b4968cb1c9efaf"
+  },
+  "notes/profaw-lab-report": {
+    "url": "https://github.com/profAW/LaTeX-Laboratory-Report-Template",
+    "commit": "9c82cd9d8803782c9f358571acfdb91f0a8caed5"
   }
 }

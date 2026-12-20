@@ -187,3 +187,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `books/easybook` | Qu Yi | `LPPL-1.3c+` | `3783d0ca86` | [https://github.com/texno3/easybook](https://github.com/texno3/easybook) |
 | `resumes/azhar-resume` | Azhar Sayyad | `MIT` | `fdcf9ed139` | [https://github.com/azhar-sayyad/resume-template](https://github.com/azhar-sayyad/resume-template) |
 | `resumes/europasscv2025` | Supercaly | `LPPL-1.3c` | `8b21ddf0b7` | [https://github.com/Supercaly/europasscv2025](https://github.com/Supercaly/europasscv2025) |
+| `slides/spectrum-beamer` | Sam Carter | `LPPL-1.3c` | `330c2d02c5` | [https://github.com/samcarter/beamertheme-spectrum](https://github.com/samcarter/beamertheme-spectrum) |
+| `books/latex-textbook` | Jeff C. Jensen, Sanjit A. Seshia, Edward A. Lee | `CC-BY-4.0` | `f98e6d5fa5` | [https://github.com/elgeeko1/latex-textbook](https://github.com/elgeeko1/latex-textbook) |
+| `notes/oist-lab-report` | OIST Graduate School | `MIT` | `9fbf267fd6` | [https://github.com/oist/LaTeX-template-lab-rotation-report](https://github.com/oist/LaTeX-template-lab-rotation-report) |
+| `notes/profaw-lab-report` | profAW | `MIT` | `9c82cd9d88` | [https://github.com/profAW/LaTeX-Laboratory-Report-Template](https://github.com/profAW/LaTeX-Laboratory-Report-Template) |

@@ -1681,5 +1681,41 @@
     "time_s": 4.8,
     "pdf": "europasscv2025_en.pdf",
     "tail": ""
+  },
+  "slides/spectrum-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 60.0,
+    "time_s": 4.7,
+    "pdf": "example/beamertheme-spectrum-example.pdf",
+    "tail": ""
+  },
+  "books/latex-textbook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 16,
+    "size_kb": 290.5,
+    "time_s": 14.2,
+    "pdf": "book.pdf",
+    "tail": ""
+  },
+  "notes/oist-lab-report": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 45.2,
+    "time_s": 2.0,
+    "pdf": "lab_rotation_report.pdf",
+    "tail": ""
+  },
+  "notes/profaw-lab-report": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 8,
+    "size_kb": 149.9,
+    "time_s": 15.0,
+    "pdf": "laborbericht.pdf",
+    "tail": ""
   }
 }
