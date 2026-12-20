@@ -398,5 +398,37 @@
   "slides/saint-petersburg": {
     "url": "https://github.com/igankevich/SaintPetersburg",
     "commit": "262780e983188cd6aaf7db66baea05eeaa58f2d2"
+  },
+  "diagrams/tikz-microbio": {
+    "url": "https://github.com/marccamb/tikz-microbio",
+    "commit": "adae57a5fd1fd0c48bc5b25e93d83184ce0b1eda"
+  },
+  "posters/msp-poster": {
+    "url": "https://github.com/m2ci-msp/msp-poster-package",
+    "commit": "77dac9c04c605a6e285724834d0dcad9b07585f8"
+  },
+  "papers/scipaper": {
+    "url": "https://github.com/pauliacomi/scipaper-latex-class",
+    "commit": "f890acfc5d852ee931b05ac151a9f5d93d66d261"
+  },
+  "homework-exams/math-solution-manual": {
+    "url": "https://github.com/NISCHALPI/math_solution_manual_template",
+    "commit": "9897426f55aa539260b0a48aab5a71b6abe642fb"
+  },
+  "homework-exams/mathexam": {
+    "url": "https://github.com/lahvak/mathexam",
+    "commit": "830b62eb5942e2b41cbf3c5bc27973f1af8adf03"
+  },
+  "homework-exams/written-exam": {
+    "url": "https://github.com/kirkedal/written-exam",
+    "commit": "5146d5c8799eddf62c6fae0a1d35feeaa8e756cf"
+  },
+  "books/zhbook": {
+    "url": "https://github.com/andy123t/zhbook",
+    "commit": "c2e0e5529376caff0375a28696678347df78c2ee"
+  },
+  "thesis/infufrgs": {
+    "url": "https://github.com/schnorr/infufrgs",
+    "commit": "a508fea9b990fe3fe1ef8e5df2345ca668d3d60f"
   }
 }

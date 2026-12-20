@@ -99,3 +99,11 @@ All non-original templates remain licensed under their respective upstream open-
 | `papers/tmlr-style-file` | TMLR / JMLR Org | `Apache-2.0` | `7bf90efe3a` | [https://github.com/JmlrOrg/tmlr-style-file](https://github.com/JmlrOrg/tmlr-style-file) |
 | `books/pmichaillat-latex-book` | Pascal Michaillat | `MIT` | `31838bf486` | [https://github.com/pmichaillat/latex-book](https://github.com/pmichaillat/latex-book) |
 | `slides/saint-petersburg` | Ivan Gankevich | `LPPL-1.3c+` | `262780e983` | [https://github.com/igankevich/SaintPetersburg](https://github.com/igankevich/SaintPetersburg) |
+| `diagrams/tikz-microbio` | Marc Camb | `CC0-1.0` | `adae57a5fd` | [https://github.com/marccamb/tikz-microbio](https://github.com/marccamb/tikz-microbio) |
+| `posters/msp-poster` | Alexander Hewer | `LPPL-1.3c` | `77dac9c04c` | [https://github.com/m2ci-msp/msp-poster-package](https://github.com/m2ci-msp/msp-poster-package) |
+| `papers/scipaper` | Paul Iacomi | `MIT` | `f890acfc5d` | [https://github.com/pauliacomi/scipaper-latex-class](https://github.com/pauliacomi/scipaper-latex-class) |
+| `homework-exams/math-solution-manual` | NISCHALPI | `MIT` | `9897426f55` | [https://github.com/NISCHALPI/math_solution_manual_template](https://github.com/NISCHALPI/math_solution_manual_template) |
+| `homework-exams/mathexam` | Joe Hlavacek | `LPPL-1.3c` | `830b62eb59` | [https://github.com/lahvak/mathexam](https://github.com/lahvak/mathexam) |
+| `homework-exams/written-exam` | Michael Kirkedal Thomsen | `MIT` | `5146d5c879` | [https://github.com/kirkedal/written-exam](https://github.com/kirkedal/written-exam) |
+| `books/zhbook` | andy123t | `MIT` | `c2e0e55293` | [https://github.com/andy123t/zhbook](https://github.com/andy123t/zhbook) |
+| `thesis/infufrgs` | Lucas Mello Schnorr et al. | `LPPL-1.3c+` | `a508fea9b9` | [https://github.com/schnorr/infufrgs](https://github.com/schnorr/infufrgs) |

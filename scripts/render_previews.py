@@ -887,6 +887,76 @@ SPECS = {
             ("05-qq", 16, "海洋波验证 QQ 矢量图页", "QQ Verification Plots Slide"),
         ],
     ),
+    "diagrams/tikz-microbio": (
+        "example.pdf",
+        [
+            ("01-gallery", 1, "微生物与实验器具矢量图库（完整图）", "Microbiology & Labware Vector Icons"),
+            ("02-row1", 1, "细菌、DNA 与离心管图标特写", "Bacteria, DNA & Eppendorf Close-up", (0.0, 0.0, 1.0, 0.50)),
+            ("03-row2", 1, "培养皿、试管与代谢网络图标特写", "Petri Dish, Tube & Pathway Close-up", (0.0, 0.48, 1.0, 1.0)),
+        ],
+    ),
+    "posters/msp-poster": (
+        "poster.pdf",
+        [
+            ("01-full", 1, "MSP 多主题学术海报完整版（无校徽）", "MSP Full Poster (Logo-Free)"),
+            ("02-top", 1, "顶部标题栏与示例圆形图表区", "Header & Figure Grid", (0.0, 0.0, 1.0, 0.50)),
+            ("03-bottom", 1, "分栏卡片与底部占位徽标栏", "Multi-Column Blocks & Placeholder Bar", (0.0, 0.48, 1.0, 1.0)),
+        ],
+    ),
+    "papers/scipaper": (
+        "example.pdf",
+        [
+            ("01-title", 1, "Communication 双栏标题、ORCID 与行号", "Communication Title, ORCID & Lines"),
+            ("02-figure", 2, "跨双栏图表与正文排版", "Full-Width Figure & Body"),
+            ("03-refs", 3, "结尾段落与参考文献列表", "Closing & Bibliography"),
+        ],
+    ),
+    "homework-exams/math-solution-manual": (
+        "Solution_Manual_Template.pdf",
+        [
+            ("01-cover", 1, "蓝色卡片风格习题解答册封面", "Blue-Card Solution Manual Cover"),
+            ("02-preface", 2, "前言与章节引导页", "Preface & Overview"),
+            ("03-usage", 6, "关键观察框与解题模块示范", "Observations & Usage Examples"),
+            ("04-chapter", 11, "章节题目与分步解答排版", "Problem & Step-by-Step Solution"),
+        ],
+    ),
+    "homework-exams/mathexam": (
+        "sample.pdf",
+        [
+            ("01-page1", 1, "试卷首页、作答说明与留白框", "Exam Front Page & Answer Space"),
+            ("02-page2", 2, "微积分综合题与评分排版", "Calculus Problems Layout"),
+            ("03-page3", 3, "第三页试题与页码页眉", "Page 3 Questions & Header"),
+        ],
+    ),
+    "homework-exams/written-exam": (
+        "example/master.pdf",
+        [
+            ("01-preamble", 1, "考试说明页与时间分配提示", "Exam Preamble & Instructions"),
+            ("02-q1", 2, "行内作答区与题型排版", "Inline Answer Space Layout"),
+            ("03-q2", 3, "选择/判断与解答混合题页", "Mixed Question Types"),
+            ("04-q4", 5, "后续大题分页与页眉结构", "Multi-Page Exam Layout"),
+        ],
+    ),
+    "books/zhbook": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "中文学术书籍封面", "Chinese Book Cover"),
+            ("02-preface", 3, "前言排版与中文行距", "Preface Typography"),
+            ("03-lot", 7, "表格清单与引导点", "List of Tables"),
+            ("04-theorem", 13, "定理、推论、证明与例题环境", "Theorems, Corollaries & Proofs"),
+            ("05-table", 21, "三线表与表格章节排版", "Booktabs Table Chapter"),
+        ],
+    ),
+    "thesis/infufrgs": (
+        "infufrgs-example.pdf",
+        [
+            ("01-cover", 1, "UFRGS 学位论文封面（无校徽）", "UFRGS Thesis Cover (Logo-Free)"),
+            ("02-cip", 2, "图书馆在版编目页（CIP）", "Cataloging-in-Publication Page"),
+            ("03-toc", 7, "目录与图表示例清单", "Table of Contents & Figures List"),
+            ("04-body", 11, "第一章正文与 ABNT2 引用格式", "Chapter 1 & ABNT2 Citations"),
+            ("05-annex", 15, "附录页排版结构", "Annex Layout"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

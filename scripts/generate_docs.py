@@ -3233,6 +3233,325 @@ TEMPLATES = [
             "三个 .sty 文件由上游 .dtx/.ins 通过 pdftex -no-shell-escape 解包生成，保留全部 LPPL-1.3c+ 版权头。"
         ],
     },
+    {
+        "id": "diagrams/tikz-microbio",
+        "category": "diagrams", "slug": "tikz-microbio",
+        "name_zh": "tikz-microbio 微生物与实验器具矢量图库",
+        "name_en": "tikz-microbio Microbiology & Labware Vector Icons",
+        "tagline_zh": "CC0-1.0 生物/医学实验常用纯 TikZ 矢量图标集（细菌、DNA、离心管、培养皿）",
+        "tagline_en": "CC0-1.0 pure-TikZ microbiology and wet-lab icons (bacteria, DNA, petri, tube)",
+        "description_zh": "面向生命科学与医学研究的轻量纯 TikZ 矢量图标宏集（marccamb/tikz-microbio，CC0-1.0 公共领域）。提供细菌（含填充纹理版）、DNA 双螺旋、序列拼接、代谢网络、分子、禁用滴液、离心管、培养皿与试管等 12 个可调色/可缩放图形宏。本仓库已修正上游 example.tex 中 \\nowater 图标下方误标为 \\molecule 的小笔误。",
+        "description_en": "Lightweight pure-TikZ vector icon macros for microbiology and lab diagrams (CC0-1.0). Provides 12 scalable, recolorable icons including bacteria, DNA helix, genome assembly, metabolic network, Eppendorf tube, petri dish, and test tube. Fixed an upstream example label typo under \\nowater.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "CC0-1.0", "origin": "github",
+        "author": "Marc Camb", "upstream_url": "https://github.com/marccamb/tikz-microbio", "stars": 0,
+        "entry": "example.tex", "cls_file": "tikz_drawings.tex", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex", "manual_cmd": "pdflatex example.tex",
+        "compile_status": "verified",
+        "tags": ["TikZ", "微生物", "生物学", "实验器具", "CC0-1.0", "矢量图"],
+        "highlights_zh": [
+            "填补生命科学/湿实验矢量图空白，CC0-1.0 协议可自由商用与修改",
+            "12 个参数化 TikZ 宏，一键控制缩放比例、配色与锚点节点名",
+            "可轻松嵌入学术海报、方法流程图与组会 Beamer 幻灯片",
+            "pdfLaTeX 极速编译（rc=0，1 页，30.0 KB，2.1s），已修复 \\nowater 标签笔误"
+        ],
+        "highlights_en": [
+            "Fills the biology and wet-lab vector icon gap under public-domain CC0-1.0",
+            "12 parameterized macros controlling scale, color, and TikZ node anchors",
+            "Drops cleanly into scientific posters, flowcharts, and Beamer slides",
+            "Fast pdfLaTeX build (rc=0, 1 page, 30.0 KB) with fixed \\nowater caption"
+        ],
+        "options_table": [
+            ("\\bacteria{s}{c}{n}", "菌群图标", "-", "参数依次为缩放、颜色与节点名"),
+            ("\\bactpattern{s}{c}{n}{p}", "纹理细菌", "-", "第 4 参数传入 TikZ patterns 名称"),
+            ("\\eppendorf / \\petri / \\tube", "实验器具", "-", "纯矢量离心管、培养皿与试管")
+        ],
+        "ai_tips_zh": [
+            "使用前需加载 TikZ 扩展库：arrows、patterns、decoration.pathmorphing 与 calc。",
+            "日志中可能提示 nullfont 缺 ';' 符号，属宏内部多余分号，不影响 PDF 渲染视觉。"
+        ],
+        "troubleshooting_zh": [
+            "通过 \\input{tikz_drawings.tex} 即可在任意 TikZ 环境中复用，无需安装额外字体。"
+        ],
+    },
+    {
+        "id": "posters/msp-poster",
+        "category": "posters", "slug": "msp-poster",
+        "name_zh": "MSP 多主题无校徽学术海报宏包",
+        "name_en": "MSP Multi-Theme Academic Poster Package",
+        "tagline_zh": "LPPL-1.3c 支持 10 套内置配色的极简分栏学术海报包（零真实校徽）",
+        "tagline_en": "LPPL-1.3c flexible academic poster package with 10 switchable color themes (logo-free)",
+        "description_zh": "简洁易用的 LaTeX 学术海报宏包（m2ci-msp/msp-poster-package，LPPL-1.3c 协议）。内置 themes/ 目录下 10 套独立配色主题文件，支持灵活定宽/填充卡片网格（\\posterblockWFill）、多机构作者排版与底部通用徽标占位栏（LOGO 1-4），零真实校徽依赖，pdfLaTeX 极速编译零警告。",
+        "description_en": "Flexible LaTeX academic poster package (LPPL-1.3c) shipping 10 switchable color themes in themes/. Features easy grid blocks, multi-affiliation headers, and clean LOGO 1-4 placeholder strip with zero institutional logos.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Alexander Hewer", "upstream_url": "https://github.com/m2ci-msp/msp-poster-package", "stars": 0,
+        "entry": "poster.tex", "cls_file": "mspposter.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf poster.tex", "manual_cmd": "pdflatex poster.tex && pdflatex poster.tex",
+        "compile_status": "verified",
+        "tags": ["学术海报", "多主题", "TikZ", "无校徽", "LPPL-1.3c", "极简"],
+        "highlights_zh": [
+            "内置 themes/ 10 套开箱即用配色主题，风格切换仅需一行参数",
+            "提供灵活块对齐与自动填满剩余宽度的 \\posterblockWFill 机制",
+            "零真实校徽文件，底部原生 LOGO 1-4 占位栏便于替换为本组标识",
+            "pdfLaTeX 干净编译（rc=0，1 页，134.9 KB，3.2s），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Ships 10 standalone theme files in themes/ for instant palette switching",
+            "Automatic row-alignment and remaining-width blocks (\\posterblockWFill)",
+            "Completely logo-free with clean LOGO 1-4 placeholder strip",
+            "Zero-warning fast pdfLaTeX build (rc=0, 1 page, 134.9 KB, 3.2s)"
+        ],
+        "options_table": [
+            ("themes/*.tex", "10 套配色", "default", "覆盖暖橙、青蓝、深红、灰白等多场景"),
+            ("\\posterblockWFill", "自适应卡片", "-", "自动填充当前行剩余宽度并换行"),
+            ("poster.tex", "内容入口", "-", "可快速替换标题、作者、图表与致谢")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL-1.3c 协议，请原样保留 mspposter.sty 文件名与原作者版权声明。",
+            "未随库保留上游大体积预览 jpg，渲染截图均来自本地干净编译 PDF。"
+        ],
+        "troubleshooting_zh": [
+            "编译零警告，如需使用中文内容可切换为 XeLaTeX 并引入 ctex 宏包。"
+        ],
+    },
+    {
+        "id": "papers/scipaper",
+        "category": "papers", "slug": "scipaper",
+        "name_zh": "SciPaper 现代双栏科研期刊论文类",
+        "name_en": "SciPaper Modern Two-Column Journal Article Class",
+        "tagline_zh": "MIT 极简现代化学/材料/物理通信双栏类，含行号、ORCID 与跨栏图表",
+        "tagline_en": "MIT clean two-column scientific communication class with line numbers & ORCID",
+        "description_zh": "面向物理、化学与材料等实验学科的现代双栏期刊论文类（pauliacomi/scipaper-latex-class，MIT 协议）。提供 COMMUNICATION 类型胶囊标签、共一脚注、ORCID 徽标、双侧页边审稿行号、跨双栏高清图表与统一 DOI 页脚，内置 example-image 零外部图片依赖。",
+        "description_en": "Modern two-column scientific journal class (MIT) inspired by clean chemistry/physics communication layouts. Features article-type badge, equal-contribution notes, ORCID links, dual-margin line numbers, full-width floats, and DOI footer using example-image placeholders.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Paul Iacomi", "upstream_url": "https://github.com/pauliacomi/scipaper-latex-class", "stars": 0,
+        "entry": "example.tex", "cls_file": "pi-article.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex", "manual_cmd": "pdflatex example.tex && bibtex example && pdflatex example.tex && pdflatex example.tex",
+        "compile_status": "verified",
+        "tags": ["期刊论文", "双栏", "行号", "ORCID", "物理化学", "MIT"],
+        "highlights_zh": [
+            "现代期刊 Communication 视觉风格，醒目胶囊分类条与无衬线标题",
+            "原生支持双侧外边距连续行号、共同第一作者与 ORCID 图标",
+            "使用 LaTeX 内置 example-image 占位图，零第三方图片版权负担",
+            "pdfLaTeX 干净编译（rc=0，3 页，191.1 KB），0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Crisp modern communication badge, bold sans-serif title, and compact abstract",
+            "Built-in outer-margin line numbers, equal-contribution marks, and ORCID badges",
+            "Zero external raster assets; relies on standard example-image placeholders",
+            "Clean pdfLaTeX build (rc=0, 3 pages, 191.1 KB) with zero overfulls or undef refs"
+        ],
+        "options_table": [
+            ("pi-article.cls", "主期刊类", "-", "定义双栏、页眉页脚、行号与摘要样式"),
+            ("pi-bib.bst", "参考文献样式", "-", "配合 natbib 输出紧凑上标数字引用"),
+            ("pi-preamble.tex", "宏包配置", "-", "集中管理常用物理化学符号与扩展包")
+        ],
+        "ai_tips_zh": [
+            "将示例 example.tex 中的占位邮箱 mail@someinstitute.com 替换为正式通讯作者邮箱。",
+            "如需插入自定义图文摘要，替换 figs/tocfig.pdf 并按需取消注释即可。"
+        ],
+        "troubleshooting_zh": [
+            "日志中出现 3 条无害缺字提示（来自示例符号占位字体回退），不影响正文可读性与排版。"
+        ],
+    },
+    {
+        "id": "homework-exams/math-solution-manual",
+        "category": "homework-exams", "slug": "math-solution-manual",
+        "name_zh": "数学课程习题解答册单文件模板",
+        "name_en": "Math Course Solution Manual Single-File Template",
+        "tagline_zh": "MIT 蓝白卡片风格分步解答册，含定理/观察/提示框与跨章引用（13 页）",
+        "tagline_en": "MIT blue-card math solution manual with observations, proofs, and chapters (13 pp)",
+        "description_zh": "专为高校数学课程助教、自学整理与习题册编写设计的单文件模板（NISCHALPI/math_solution_manual_template，MIT 协议）。使用清新的蓝白 tcolorbox 卡片构建封面信息栏、关键观察框、技巧提示框与分步证明环境，零外部依赖文件，pdfLaTeX 一键编译零警告。",
+        "description_en": "Clean single-file math solution manual template (MIT) styled with blue-and-white tcolorbox cards for cover metadata, key observations, hints, and step-by-step proofs. Zero external assets or build scripts; clean zero-warning pdfLaTeX compile.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "NISCHALPI", "upstream_url": "https://github.com/NISCHALPI/math_solution_manual_template", "stars": 0,
+        "entry": "Solution_Manual_Template.tex", "cls_file": "report (single-file)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf Solution_Manual_Template.tex", "manual_cmd": "pdflatex Solution_Manual_Template.tex && pdflatex Solution_Manual_Template.tex",
+        "compile_status": "verified",
+        "tags": ["习题解答", "数学", "tcolorbox", "单文件", "MIT", "零警告"],
+        "highlights_zh": [
+            "单文件零依赖架构，复制即写，极适合助教发放课程习题解答",
+            "内置蓝白主题封面卡片、关键观察框、易错点提示与完整证明环境",
+            "自带章节结构、目录、符号表与跨章引用规范示范（13 页）",
+            "pdfLaTeX 干净编译（rc=0，13 页，309.4 KB，8.9s），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Single-file zero-dependency design ideal for TAs and self-study solution guides",
+            "Blue-and-white tcolorbox cover metadata, key observations, hints, and proofs",
+            "Complete 13-page showcase with TOC, chapter layout, and cross-references",
+            "Zero-warning clean pdfLaTeX build (rc=0, 13 pages, 309.4 KB)"
+        ],
+        "options_table": [
+            ("tcolorbox 环境", "彩色卡片", "-", "统一包裹题目、解答、观察与提示"),
+            ("your.email@example.com", "作者占位", "-", "示例内已为中性占位符，直接替换")
+        ],
+        "ai_tips_zh": [
+            "单文件模板非常适合由 AI Agent 批量填入习题与分步推导过程。",
+            "如需编译中文解答册，建议切换为 XeLaTeX 并加载 ctex 宏包。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零警告，如页数增多请运行两次 pdflatex 以刷新目录页码。"
+        ],
+    },
+    {
+        "id": "homework-exams/mathexam",
+        "category": "homework-exams", "slug": "mathexam",
+        "name_zh": "mathexam 简洁数学考试卷宏包",
+        "name_en": "mathexam Clean Math Examination Package",
+        "tagline_zh": "LPPL-1.3c 经典微积分/线代闭卷试卷宏包，内置作答留白与考场说明框",
+        "tagline_en": "LPPL-1.3c classic math exam package with clean instructions box and answer spaces",
+        "description_zh": "轻量经典的数学课程考试卷宏包（lahvak/mathexam，LPPL-1.3c 协议）。提供标准考场说明框、姓名栏、分值标注、大题/小题自动编号、等距作答留白与“Page X of Y”防漏页页眉，零外部依赖，适合快速编排打印清晰的黑白闭卷考试卷。",
+        "description_en": "Lightweight classic math exam package (LPPL-1.3c) providing instructions boxes, name line, numbered problems/subparts, clean answer spaces, and Page X of Y headers. Prints crisply in grayscale.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Joe Hlavacek", "upstream_url": "https://github.com/lahvak/mathexam", "stars": 0,
+        "entry": "sample.tex", "cls_file": "mathexam.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf sample.tex", "manual_cmd": "pdflatex sample.tex && pdflatex sample.tex",
+        "compile_status": "verified",
+        "tags": ["试卷", "数学", "闭卷考试", "打印友好", "LPPL-1.3c", "极简"],
+        "highlights_zh": [
+            "高对比纯黑白试卷版式，复印与双面灰度打印极其清晰",
+            "内置考场须知框、姓名行、自动题号与防漏页“Page X of Y”页眉",
+            "提供微积分极限、分解与积分求导等典型题型与 Answer 下划线示范",
+            "pdfLaTeX 极速编译（rc=0，3 页，103.8 KB，1.8s），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "High-contrast monochrome layout engineered for sharp photocopying and printing",
+            "Built-in instructions box, name line, auto-numbering, and Page X of Y headers",
+            "Sample includes calculus limit, composition, and derivative problems",
+            "Zero-warning instant pdfLaTeX build (rc=0, 3 pages, 103.8 KB, 1.8s)"
+        ],
+        "options_table": [
+            ("\\ExamClass / \\ExamName", "课程与考试名", "-", "自动填充首页与后续页眉"),
+            ("\\ExamInstrBox{...}", "考场说明框", "-", "生成双线边框考试纪律与时长提示"),
+            ("\\answerline / \\addpoints", "作答与分值", "-", "控制空白解答行与题目配分")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL-1.3c 协议，请原样保留 mathexam.sty 与版权声明。",
+            "如需学生/教师双版答案开关，可配合条件宏或参见同类别 written-exam 模板。"
+        ],
+        "troubleshooting_zh": [
+            "确保运行两次 pdfLaTeX 以正确计算总页数（lastpage）。"
+        ],
+    },
+    {
+        "id": "homework-exams/written-exam",
+        "category": "homework-exams", "slug": "written-exam",
+        "name_zh": "written-exam 学生/教师双版书面试卷宏包",
+        "name_en": "written-exam Dual Student/Solution Exam Package",
+        "tagline_zh": "MIT 哥本哈根大学风格试卷包，一键切换学生卷与彩色参考答案卷",
+        "tagline_en": "MIT University of Copenhagen-style exam package with solution toggle",
+        "description_zh": "丹麦哥本哈根大学计算机系 Michael Kirkedal Thomsen 开发的实用书面考试宏包（kirkedal/written-exam，MIT 协议）。支持行内作答留白、判断题表（tfquestion）、选择题（mcquestion）、大题耗时/权重标题，并通过 \\usepackage[solution]{written-exam} 一键生成教师参考答案版（彩色高亮答案）。",
+        "description_en": "Practical written-exam package from DIKU (MIT) supporting inline answer spaces, true/false tables, multiple-choice grids, question weight headers, and single-option toggling between student papers and colored solution keys (\\usepackage[solution]{written-exam}).",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Michael Kirkedal Thomsen", "upstream_url": "https://github.com/kirkedal/written-exam", "stars": 0,
+        "entry": "example/master.tex", "cls_file": "written-exam.sty", "work_dir": "example",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf master.tex", "manual_cmd": "pdflatex master.tex && pdflatex master.tex",
+        "compile_status": "verified",
+        "tags": ["试卷", "双版切换", "参考答案", "选择题", "MIT", "丹麦"],
+        "highlights_zh": [
+            "原生支持学生试卷与教师参考答案双版一键切换（solution 选项）",
+            "内置判断题表（tfquestion）、多选题（mcquestion）与行内作答框",
+            "含完整 11 页计算机系统重考示例，涵盖多子题分值与时间建议",
+            "pdfLaTeX 干净编译（rc=0，11 页，161.1 KB，5.1s），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Native student vs. teacher solution-key toggle via package option [solution]",
+            "Includes tfquestion tables, mcquestion grids, and inline answer boxes",
+            "Complete 11-page Computer Systems exam example with weights and time hints",
+            "Clean pdfLaTeX build (rc=0, 11 pages, 161.1 KB, 5.1s)"
+        ],
+        "options_table": [
+            ("solution", "答案显示开关", "关闭(学生卷)", "启用后自动以彩色输出全部参考答案"),
+            ("\\questionhead{名}{权重}", "大题标题", "-", "显示题名及建议用时/分数权重"),
+            ("tfquestion / mcquestion", "客观题环境", "-", "快速生成判断表格与选择题选项")
+        ],
+        "ai_tips_zh": [
+            "工作目录为 example/，主文件通过 ../written-exam.sty 引用根目录宏包。",
+            "实际使用时请将 example/formalia.tex 中的课程名与日期替换为当前学期信息。"
+        ],
+        "troubleshooting_zh": [
+            "若直接在上层目录编译 master.tex 会提示找不到 ../written-exam.sty，请先 cd example。"
+        ],
+    },
+    {
+        "id": "books/zhbook",
+        "category": "books", "slug": "zhbook",
+        "name_zh": "zhbook 简洁中文学术书籍模板",
+        "name_en": "zhbook Minimalist Chinese Academic Book Template",
+        "tagline_zh": "MIT 清爽中文教材与专著文档类，含定理/例题/证明/三线表与双摘要（27 页）",
+        "tagline_en": "MIT clean Chinese textbook/monograph class with theorems, examples, and tables (27 pp)",
+        "description_zh": "面向中文学术著作、教材讲义与长篇技术手册的简洁 LaTeX 书籍模板（andy123t/zhbook，MIT 协议）。使用 XeLaTeX 编译，结构完整包含封面、中英文摘要、符号表、前言、5 章示范正文、附录、参考文献（含 thuthesis 样式）与后记，演示定理/推论/证明/注/例与三线表排版。本仓库已排除 Windows 批处理脚本与预编译 PDF，并移除非 ASCII 文件名说明文本。",
+        "description_en": "Minimalist Chinese academic book and textbook template (MIT) compiled with XeLaTeX. Covers title page, bilingual abstracts, notation list, preface, 5 sample chapters, appendix, bibliography (with thuthesis styles), and epilogue, with theorem/proof/example and booktabs layouts. Excluded batch scripts, prebuilt PDF, and non-ASCII helper filename.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "andy123t", "upstream_url": "https://github.com/andy123t/zhbook", "stars": 0,
+        "entry": "main.tex", "cls_file": "zhbook.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["中文书籍", "教材", "XeLaTeX", "定理环境", "三线表", "MIT"],
+        "highlights_zh": [
+            "补强中文清爽学术书类选择，章节、页眉与数学字体比例协调",
+            "自带定理、引理、推论、证明、注与例等全套中文数学环境",
+            "模块化管理 part/ 各章节与 figures/ 矢量插图（EPS）",
+            "XeLaTeX 干净编译（rc=0，27 页，301.1 KB），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Clean Chinese monograph layout with balanced headings, headers, and math",
+            "Built-in theorem, lemma, corollary, proof, remark, and example environments",
+            "Modular part/ chapter layout with vector EPS sample figures",
+            "Zero-warning clean XeLaTeX build (rc=0, 27 pages, 301.1 KB)"
+        ],
+        "options_table": [
+            ("zhbook.cls", "核心书类", "-", "管理字体、封面、章节标题与数学环境"),
+            ("part/chap01-05.tex", "分章源文件", "-", "按章解耦正文内容便于协作撰写"),
+            ("thuthesis-*.bst", "文献样式", "-", "支持数字与作者-年份两种引用风格")
+        ],
+        "ai_tips_zh": [
+            "需在 XeLaTeX 环境下编译，如系统缺少特定英文字体可于 main.tex 切换为 TeX Gyre Termes 等开源字体。",
+            "如需生成书末索引，请在编译流程中执行 makeindex。"
+        ],
+        "troubleshooting_zh": [
+            "不要运行上游附带的 .bat/.sh 脚本（本仓库已排除），直接使用 latexmk -norc -no-shell-escape -xelatex main.tex。"
+        ],
+    },
+    {
+        "id": "thesis/infufrgs",
+        "category": "thesis", "slug": "infufrgs",
+        "name_zh": "巴西南里奥格兰德联邦大学计算机学院学位论文类",
+        "name_en": "UFRGS Institute of Informatics Thesis Class (Brazil, ABNT2)",
+        "tagline_zh": "LPPL-1.3c+ 巴西高校经典 ABNT2 标准学位论文类（无校徽纯文本版）",
+        "tagline_en": "LPPL-1.3c+ Brazilian ABNT2-compliant thesis class from UFRGS INF (logo-free)",
+        "description_zh": "巴西南里奥格兰德联邦大学（UFRGS）信息学院长期维护的经典学位论文文档类（schnorr/infufrgs，LPPL-1.3c+ 协议）。遵循巴西国家技术标准 ABNT 规范，内置完整封面、图书馆在版编目页（CIP）、目录、图表清单、参考文献与附录格式，支持英语与葡萄牙语切换。本仓库仅收录学位论文核心类与示例，已排除 slides/ 目录下含校徽的幻灯片及部署脚本。",
+        "description_en": "Long-maintained Brazilian thesis class (LPPL-1.3c+) from the Institute of Informatics at UFRGS, compliant with ABNT standards. Includes cover, CIP cataloging card, TOC, lists of figures/tables, references, and annex support in English or Portuguese. Excluded slides/ logos and site scripts.",
+        "lang": "en/pt", "engine": "pdfLaTeX", "license": "LPPL-1.3c+", "origin": "github",
+        "author": "Lucas Mello Schnorr et al.", "upstream_url": "https://github.com/schnorr/infufrgs", "stars": 0,
+        "entry": "infufrgs-example.tex", "cls_file": "infufrgs.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf infufrgs-example.tex", "manual_cmd": "pdflatex infufrgs-example.tex && bibtex infufrgs-example && pdflatex infufrgs-example.tex && pdflatex infufrgs-example.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "巴西", "ABNT2", "葡萄牙语", "LPPL-1.3c+", "拉美"],
+        "highlights_zh": [
+            "填补南美/巴西葡萄牙语 ABNT 标准学位论文空白，长期持续维护",
+            "内置规范的图书馆 CIP 在版编目页、审批页、中英/葡英摘要与附录",
+            "零真实校徽文件，开箱可干净编译（pdfLaTeX，16 页，125.5 KB）",
+            "0 缺字、0 溢出、0 未解引用，标准 ABNT 引用格式开箱可用"
+        ],
+        "highlights_en": [
+            "Fills the Brazilian/Portuguese ABNT thesis gap with a mature maintained class",
+            "Includes standard CIP cataloging page, approval page, TOC, and annex layout",
+            "Zero institutional logos bundled; clean pdfLaTeX build (16 pages, 125.5 KB)",
+            "Zero missing glyphs, zero overfull hboxes, zero undefined references"
+        ],
+        "options_table": [
+            ("english", "语言选项", "葡语(默认)", "添加 english 选项切换为全英文章节标题"),
+            ("msc / phd / tcc", "学位类型", "msc", "支持硕士、博士与本科毕业论文封面"),
+            ("infufrgs-example.bib", "ABNT 文献库", "-", "配合 abntex2cite 自动排版规范引用")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL-1.3c+ 协议，请原样保留 infufrgs.cls 文件名与版权说明。",
+            "示例默认开启 english 选项；撰写葡语论文时移除该选项即可。"
+        ],
+        "troubleshooting_zh": [
+            "在只读 TEXMFVAR 沙箱中若触发字体生成权限错误，请指定可写 TEXMFVAR 与 VARTEXFONTS。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

@@ -898,5 +898,77 @@
     "time_s": 10.0,
     "pdf": "example.pdf",
     "tail": ""
+  },
+  "diagrams/tikz-microbio": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 30.0,
+    "time_s": 2.1,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "posters/msp-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 134.9,
+    "time_s": 3.2,
+    "pdf": "poster.pdf",
+    "tail": ""
+  },
+  "papers/scipaper": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 191.1,
+    "time_s": 16.8,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "homework-exams/math-solution-manual": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 13,
+    "size_kb": 309.4,
+    "time_s": 8.9,
+    "pdf": "Solution_Manual_Template.pdf",
+    "tail": ""
+  },
+  "homework-exams/mathexam": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 103.8,
+    "time_s": 1.8,
+    "pdf": "sample.pdf",
+    "tail": ""
+  },
+  "homework-exams/written-exam": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 11,
+    "size_kb": 161.1,
+    "time_s": 5.1,
+    "pdf": "example/master.pdf",
+    "tail": ""
+  },
+  "books/zhbook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 27,
+    "size_kb": 301.1,
+    "time_s": 14.4,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/infufrgs": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 16,
+    "size_kb": 125.5,
+    "time_s": 8.6,
+    "pdf": "infufrgs-example.pdf",
+    "tail": ""
   }
 }

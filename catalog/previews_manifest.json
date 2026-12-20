@@ -5044,5 +5044,383 @@
         "is_crop": false
       }
     ]
+  },
+  "diagrams/tikz-microbio": {
+    "pdf": "example.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-gallery",
+        "page": 1,
+        "label_zh": "微生物与实验器具矢量图库（完整图）",
+        "label_en": "Microbiology & Labware Vector Icons",
+        "png": "diagrams/tikz-microbio/previews/01-gallery.png",
+        "webp": "assets/previews/diagrams--tikz-microbio/01-gallery.webp",
+        "width": 1100,
+        "height": 373,
+        "is_crop": false
+      },
+      {
+        "stem": "02-row1",
+        "page": 1,
+        "label_zh": "细菌、DNA 与离心管图标特写",
+        "label_en": "Bacteria, DNA & Eppendorf Close-up",
+        "png": "diagrams/tikz-microbio/previews/02-row1.png",
+        "webp": "assets/previews/diagrams--tikz-microbio/02-row1.webp",
+        "width": 1100,
+        "height": 187,
+        "is_crop": true
+      },
+      {
+        "stem": "03-row2",
+        "page": 1,
+        "label_zh": "培养皿、试管与代谢网络图标特写",
+        "label_en": "Petri Dish, Tube & Pathway Close-up",
+        "png": "diagrams/tikz-microbio/previews/03-row2.png",
+        "webp": "assets/previews/diagrams--tikz-microbio/03-row2.webp",
+        "width": 1100,
+        "height": 195,
+        "is_crop": true
+      }
+    ]
+  },
+  "posters/msp-poster": {
+    "pdf": "poster.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "MSP 多主题学术海报完整版（无校徽）",
+        "label_en": "MSP Full Poster (Logo-Free)",
+        "png": "posters/msp-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--msp-poster/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-top",
+        "page": 1,
+        "label_zh": "顶部标题栏与示例圆形图表区",
+        "label_en": "Header & Figure Grid",
+        "png": "posters/msp-poster/previews/02-top.png",
+        "webp": "assets/previews/posters--msp-poster/02-top.webp",
+        "width": 1100,
+        "height": 778,
+        "is_crop": true
+      },
+      {
+        "stem": "03-bottom",
+        "page": 1,
+        "label_zh": "分栏卡片与底部占位徽标栏",
+        "label_en": "Multi-Column Blocks & Placeholder Bar",
+        "png": "posters/msp-poster/previews/03-bottom.png",
+        "webp": "assets/previews/posters--msp-poster/03-bottom.webp",
+        "width": 1100,
+        "height": 810,
+        "is_crop": true
+      }
+    ]
+  },
+  "papers/scipaper": {
+    "pdf": "example.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "Communication 双栏标题、ORCID 与行号",
+        "label_en": "Communication Title, ORCID & Lines",
+        "png": "papers/scipaper/previews/01-title.png",
+        "webp": "assets/previews/papers--scipaper/01-title.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-figure",
+        "page": 2,
+        "label_zh": "跨双栏图表与正文排版",
+        "label_en": "Full-Width Figure & Body",
+        "png": "papers/scipaper/previews/02-figure.png",
+        "webp": "assets/previews/papers--scipaper/02-figure.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-refs",
+        "page": 3,
+        "label_zh": "结尾段落与参考文献列表",
+        "label_en": "Closing & Bibliography",
+        "png": "papers/scipaper/previews/03-refs.png",
+        "webp": "assets/previews/papers--scipaper/03-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/math-solution-manual": {
+    "pdf": "Solution_Manual_Template.pdf",
+    "total_pages": 13,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "蓝色卡片风格习题解答册封面",
+        "label_en": "Blue-Card Solution Manual Cover",
+        "png": "homework-exams/math-solution-manual/previews/01-cover.png",
+        "webp": "assets/previews/homework-exams--math-solution-manual/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-preface",
+        "page": 2,
+        "label_zh": "前言与章节引导页",
+        "label_en": "Preface & Overview",
+        "png": "homework-exams/math-solution-manual/previews/02-preface.png",
+        "webp": "assets/previews/homework-exams--math-solution-manual/02-preface.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-usage",
+        "page": 6,
+        "label_zh": "关键观察框与解题模块示范",
+        "label_en": "Observations & Usage Examples",
+        "png": "homework-exams/math-solution-manual/previews/03-usage.png",
+        "webp": "assets/previews/homework-exams--math-solution-manual/03-usage.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-chapter",
+        "page": 11,
+        "label_zh": "章节题目与分步解答排版",
+        "label_en": "Problem & Step-by-Step Solution",
+        "png": "homework-exams/math-solution-manual/previews/04-chapter.png",
+        "webp": "assets/previews/homework-exams--math-solution-manual/04-chapter.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/mathexam": {
+    "pdf": "sample.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "试卷首页、作答说明与留白框",
+        "label_en": "Exam Front Page & Answer Space",
+        "png": "homework-exams/mathexam/previews/01-page1.png",
+        "webp": "assets/previews/homework-exams--mathexam/01-page1.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "微积分综合题与评分排版",
+        "label_en": "Calculus Problems Layout",
+        "png": "homework-exams/mathexam/previews/02-page2.png",
+        "webp": "assets/previews/homework-exams--mathexam/02-page2.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page3",
+        "page": 3,
+        "label_zh": "第三页试题与页码页眉",
+        "label_en": "Page 3 Questions & Header",
+        "png": "homework-exams/mathexam/previews/03-page3.png",
+        "webp": "assets/previews/homework-exams--mathexam/03-page3.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/written-exam": {
+    "pdf": "example/master.pdf",
+    "total_pages": 11,
+    "previews": [
+      {
+        "stem": "01-preamble",
+        "page": 1,
+        "label_zh": "考试说明页与时间分配提示",
+        "label_en": "Exam Preamble & Instructions",
+        "png": "homework-exams/written-exam/previews/01-preamble.png",
+        "webp": "assets/previews/homework-exams--written-exam/01-preamble.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-q1",
+        "page": 2,
+        "label_zh": "行内作答区与题型排版",
+        "label_en": "Inline Answer Space Layout",
+        "png": "homework-exams/written-exam/previews/02-q1.png",
+        "webp": "assets/previews/homework-exams--written-exam/02-q1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-q2",
+        "page": 3,
+        "label_zh": "选择/判断与解答混合题页",
+        "label_en": "Mixed Question Types",
+        "png": "homework-exams/written-exam/previews/03-q2.png",
+        "webp": "assets/previews/homework-exams--written-exam/03-q2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-q4",
+        "page": 5,
+        "label_zh": "后续大题分页与页眉结构",
+        "label_en": "Multi-Page Exam Layout",
+        "png": "homework-exams/written-exam/previews/04-q4.png",
+        "webp": "assets/previews/homework-exams--written-exam/04-q4.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "books/zhbook": {
+    "pdf": "main.pdf",
+    "total_pages": 27,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "中文学术书籍封面",
+        "label_en": "Chinese Book Cover",
+        "png": "books/zhbook/previews/01-cover.png",
+        "webp": "assets/previews/books--zhbook/01-cover.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-preface",
+        "page": 3,
+        "label_zh": "前言排版与中文行距",
+        "label_en": "Preface Typography",
+        "png": "books/zhbook/previews/02-preface.png",
+        "webp": "assets/previews/books--zhbook/02-preface.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-lot",
+        "page": 7,
+        "label_zh": "表格清单与引导点",
+        "label_en": "List of Tables",
+        "png": "books/zhbook/previews/03-lot.png",
+        "webp": "assets/previews/books--zhbook/03-lot.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-theorem",
+        "page": 13,
+        "label_zh": "定理、推论、证明与例题环境",
+        "label_en": "Theorems, Corollaries & Proofs",
+        "png": "books/zhbook/previews/04-theorem.png",
+        "webp": "assets/previews/books--zhbook/04-theorem.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "05-table",
+        "page": 21,
+        "label_zh": "三线表与表格章节排版",
+        "label_en": "Booktabs Table Chapter",
+        "png": "books/zhbook/previews/05-table.png",
+        "webp": "assets/previews/books--zhbook/05-table.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/infufrgs": {
+    "pdf": "infufrgs-example.pdf",
+    "total_pages": 16,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "UFRGS 学位论文封面（无校徽）",
+        "label_en": "UFRGS Thesis Cover (Logo-Free)",
+        "png": "thesis/infufrgs/previews/01-cover.png",
+        "webp": "assets/previews/thesis--infufrgs/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-cip",
+        "page": 2,
+        "label_zh": "图书馆在版编目页（CIP）",
+        "label_en": "Cataloging-in-Publication Page",
+        "png": "thesis/infufrgs/previews/02-cip.png",
+        "webp": "assets/previews/thesis--infufrgs/02-cip.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 7,
+        "label_zh": "目录与图表示例清单",
+        "label_en": "Table of Contents & Figures List",
+        "png": "thesis/infufrgs/previews/03-toc.png",
+        "webp": "assets/previews/thesis--infufrgs/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-body",
+        "page": 11,
+        "label_zh": "第一章正文与 ABNT2 引用格式",
+        "label_en": "Chapter 1 & ABNT2 Citations",
+        "png": "thesis/infufrgs/previews/04-body.png",
+        "webp": "assets/previews/thesis--infufrgs/04-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-annex",
+        "page": 15,
+        "label_zh": "附录页排版结构",
+        "label_en": "Annex Layout",
+        "png": "thesis/infufrgs/previews/05-annex.png",
+        "webp": "assets/previews/thesis--infufrgs/05-annex.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }
