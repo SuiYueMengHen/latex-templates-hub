@@ -414,13 +414,13 @@
     "tail": " ********************************************\n * XeTeX is required to compile this document.\n * Sorry!\n ********************************************\n\nLatexmk: Getting log file 'luposter.log'\nLatexmk: Examining 'luposter.fls'\nLatexmk: Examining 'luposter.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  pdflatex: Command for 'pdflatex' gave return code 1\n      Refer to 'luposter.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
   },
   "posters/inria-poster": {
-    "status": "FAIL",
-    "rc": 12,
-    "pages": null,
-    "size_kb": null,
-    "time_s": 0.8,
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 61.2,
+    "time_s": 38.6,
     "pdf": "inria-poster.pdf",
-    "tail": " ********************************************\n * XeTeX is required to compile this document.\n * Sorry!\n ********************************************\n\nLatexmk: Getting log file 'inria-poster.log'\nLatexmk: Examining 'inria-poster.fls'\nLatexmk: Examining 'inria-poster.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  lualatex: Command for 'lualatex' gave return code 1\n      Refer to 'inria-poster.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
   },
   "posters/tudoposter": {
     "status": "OK",
@@ -1203,6 +1203,42 @@
     "size_kb": 252.7,
     "time_s": 14.8,
     "pdf": "abntex2-modelo-slides.pdf",
+    "tail": ""
+  },
+  "slides/beamer-academic": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 28,
+    "size_kb": 373.8,
+    "time_s": 10.8,
+    "pdf": "defense.pdf",
+    "tail": ""
+  },
+  "papers/algorithmlite": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 177.4,
+    "time_s": 2.7,
+    "pdf": "algorithmlite.pdf",
+    "tail": ""
+  },
+  "notes/matsukawa-report": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 7,
+    "size_kb": 175.3,
+    "time_s": 48.9,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/unitn-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 9,
+    "size_kb": 161.0,
+    "time_s": 7.1,
+    "pdf": "main.pdf",
     "tail": ""
   }
 }

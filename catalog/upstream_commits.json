@@ -534,5 +534,21 @@
   "slides/abntex2-slides": {
     "url": "https://github.com/abntex/abntex2",
     "commit": "0cb2fe32e3ca5dbcbb08098497603777837f5098"
+  },
+  "slides/beamer-academic": {
+    "url": "https://github.com/Faust-Donf/beamer-academic",
+    "commit": "788e125b0eb2e84b01a97819b443f0bd3ceaa836"
+  },
+  "papers/algorithmlite": {
+    "url": "https://github.com/munepi/algorithmlite",
+    "commit": "b885ed3ef54ce2b291d0622903996de7224bdecc"
+  },
+  "notes/matsukawa-report": {
+    "url": "https://github.com/matsukawa-group/report_template_LaTeX",
+    "commit": "339c1b1b22d64bef520956718af754716f6f282e"
+  },
+  "thesis/unitn-thesis": {
+    "url": "https://github.com/unitn-drive/thesis",
+    "commit": "24b1d7931f52368ea1db95710c4de493aa7441c9"
   }
 }

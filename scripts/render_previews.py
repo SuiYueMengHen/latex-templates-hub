@@ -1172,6 +1172,47 @@ SPECS = {
             ("04-refs", 12, "ABNT2 标准参考文献页", "ABNT2 Bibliography Slide"),
         ],
     ),
+    "posters/inria-poster": (
+        "inria-poster.pdf",
+        [
+            ("01-full", 1, "Inria Chile 彩虹渐变纯矢量学术海报（完整页）", "Inria Chile Full Vector Poster"),
+            ("02-left", 1, "左栏公式、柱面网格与循环流程图", "Left Column Math & TikZ Diagrams", (0.0, 0.14, 0.50, 0.99)),
+            ("03-right", 1, "右栏 takeaway/callout 框与玫瑰图", "Right Column Callouts & Rose Plots", (0.49, 0.14, 1.0, 0.99)),
+        ],
+    ),
+    "slides/beamer-academic": (
+        "defense.pdf",
+        [
+            ("01-title", 1, "深蓝极简论文汇报标题页（Transformer）", "Academic Defense Title Slide"),
+            ("02-attention", 5, "注意力机制背景与核心公式推导", "Attention Background & Math"),
+            ("03-multihead", 12, "双栏文字与纯 TikZ 多头注意力结构图", "Two-Col Multi-Head Attention Diagram"),
+        ],
+    ),
+    "papers/algorithmlite": (
+        "algorithmlite.pdf",
+        [
+            ("01-intro", 1, "轻量算法浮动体与欧几里得算法示例", "Algorithm Float & Euclid Example"),
+            ("02-macros", 2, "宏定义与浮动体兼容性说明", "Macro Reference & Compatibility"),
+            ("03-tagging", 3, "无障碍 Tagged PDF 章节说明", "Tagged PDF Support Page"),
+        ],
+    ),
+    "notes/matsukawa-report": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "日本研究室双线简约报告封面", "Japanese Lab Report Cover"),
+            ("02-body", 2, "正文与章节排版", "Body & Section Typography"),
+            ("03-figs", 4, "插图与图表引用示范", "Figures & Cross-References"),
+            ("04-refs", 6, "参考文献与结尾排版", "Bibliography & Closing"),
+        ],
+    ),
+    "thesis/unitn-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "特伦托大学学位论文封面（占位徽标）", "University of Trento Thesis Cover"),
+            ("02-ch1", 3, "摘要与目录结构", "Abstract & Contents"),
+            ("03-body", 6, "章节示例排版", "Sample Chapter Layout"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

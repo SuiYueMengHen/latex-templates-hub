@@ -133,3 +133,8 @@ All non-original templates remain licensed under their respective upstream open-
 | `thesis/cuni-better-thesis` | MFF CUNI Community | `Public-Domain` | `96622f94ed` | [https://github.com/mff-cuni-cz/better-thesis](https://github.com/mff-cuni-cz/better-thesis) |
 | `thesis/tudothesis` | Maximilian Noethe (PeP et al.) | `MIT` | `210a400bf9` | [https://github.com/maxnoe/tudothesis](https://github.com/maxnoe/tudothesis) |
 | `slides/abntex2-slides` | abnTeX2 Project | `LPPL-1.3c` | `0cb2fe32e3` | [https://github.com/abntex/abntex2](https://github.com/abntex/abntex2) |
+| `posters/inria-poster` | Inria Chile | `MIT` | `135d3fad7e` | [https://github.com/Inria-Chile/inria-latex-poster](https://github.com/Inria-Chile/inria-latex-poster) |
+| `slides/beamer-academic` | Faust-Donf | `MIT` | `788e125b0e` | [https://github.com/Faust-Donf/beamer-academic](https://github.com/Faust-Donf/beamer-academic) |
+| `papers/algorithmlite` | Munehiro Yamamoto | `LPPL-1.3c+` | `b885ed3ef5` | [https://github.com/munepi/algorithmlite](https://github.com/munepi/algorithmlite) |
+| `notes/matsukawa-report` | Matsukawa Group | `MIT` | `339c1b1b22` | [https://github.com/matsukawa-group/report_template_LaTeX](https://github.com/matsukawa-group/report_template_LaTeX) |
+| `thesis/unitn-thesis` | unitn-drive | `MIT` | `24b1d7931f` | [https://github.com/unitn-drive/thesis](https://github.com/unitn-drive/thesis) |

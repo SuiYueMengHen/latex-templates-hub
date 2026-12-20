@@ -4570,6 +4570,200 @@ TEMPLATES = [
             "在只读 TEXMFVAR 沙箱中若触发字体缓存提示，请指定可写 TEXMFVAR 与 VARTEXFONTS。"
         ],
     },
+    {
+        "id": "posters/inria-poster",
+        "category": "posters", "slug": "inria-poster",
+        "name_zh": "Inria Chile 彩虹渐变纯矢量学术海报模板（无 minted 版）",
+        "name_en": "Inria Chile Gradient Pure-TikZ Academic Poster",
+        "tagline_zh": "MIT 极高颜值双栏渐变标题条海报，内含 5 幅纯 TikZ 矢量示意图（61 KB）",
+        "tagline_en": "MIT striking gradient-header 2-column poster with 5 pure-TikZ vector diagrams",
+        "description_zh": "智利 Inria 研究中心（Inria Chile）设计的极高颜值学术海报模板（Inria-Chile/inria-latex-poster，MIT 协议）。使用鲜明的渐变色条块（inriablock / takeaway / callout / inform / findingblock）与 5 幅精美的纯 TikZ 矢量示例图（柱面网格、韦恩图、玫瑰图、循环流程图）。本仓库已移除 minted 依赖（免 shell-escape）、校徽文件及专有字体设定，改用 TeX Live 内置 Latin Modern 与 fontawesome5，61.2 KB 零警告编译通过。",
+        "description_en": "High-impact academic poster from Inria Chile (MIT) featuring gradient section bars, takeaway/callout/inform/finding blocks, and 5 pure-TikZ vector diagrams (cylinder grid, Venn, rose plots, infinite loop). Removed minted (-no-shell-escape safe), institutional logo, and proprietary font calls for portable XeLaTeX builds.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Inria Chile", "upstream_url": "https://github.com/Inria-Chile/inria-latex-poster", "stars": 0,
+        "entry": "inria-poster.tex", "cls_file": "beamerthemeInriaPoster.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex inria-poster.tex", "manual_cmd": "xelatex inria-poster.tex && bibtex inria-poster && xelatex inria-poster.tex",
+        "compile_status": "verified",
+        "tags": ["学术海报", "智利", "拉美", "TikZ", "渐变", "MIT"],
+        "highlights_zh": [
+            "极具辨识度的渐变色条块视觉层次与 takeaway / callout 强调框",
+            "随附 sample-figs/ 下 5 幅可复用的纯 TikZ 矢量学术插图",
+            "已安全剥离 minted 与专有字体，零校徽零大体积位图（仅 61.2 KB）",
+            "XeLaTeX 干净编译（rc=0，1 页，61.2 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Eye-catching gradient headers with takeaway, callout, and finding boxes",
+            "Includes 5 reusable pure-TikZ diagrams inside sample-figs/",
+            "Safe portable build: minted, logo, and custom system fonts removed (61.2 KB)",
+            "Clean XeLaTeX build (rc=0, 1 page, 61.2 KB, 0 missing glyphs)"
+        ],
+        "options_table": [
+            ("beamercolorthemeinria.sty", "配色方案", "-", "含多组渐变与纯色官方灵感配比"),
+            ("findingblock / takeaway", "特色强调框", "-", "突出核心结论、提示与警示要点"),
+            ("sample-figs/*.tex", "矢量插图", "-", "5 幅可直接改写的纯 TikZ 科研图")
+        ],
+        "ai_tips_zh": [
+            "如需代码高亮，请在 verbatim 中排版或使用无需 shell-escape 的 listings。",
+            "如需加入机构徽标，确认授权后置于 theme/ 并取消 \\IfFileExists 注释。"
+        ],
+        "troubleshooting_zh": [
+            "本仓库已将 fontawesome7 调整为 TeX Live 2025 自带的 fontawesome5，避免缺包报错。"
+        ],
+    },
+    {
+        "id": "slides/beamer-academic",
+        "category": "slides", "slug": "beamer-academic",
+        "name_zh": "深蓝极简学术答辩与论文汇报 Beamer（Transformer 示例）",
+        "name_en": "Deep-Blue Academic Paper Defense Beamer (Transformer Demo)",
+        "tagline_zh": "MIT 极简深蓝中文双语 28 页论文精读示范（便携 Fandol 字体 + 纯 TikZ 结构图）",
+        "tagline_en": "MIT minimalist deep-blue 28-slide Chinese paper-reading deck w/ TikZ diagrams",
+        "description_zh": "清爽克制的深蓝学术答辩与论文汇报 Beamer 主题（Faust-Donf/beamer-academic，MIT 协议）。完整内置 28 页经典论文 Attention Is All You Need 中文精读幻灯片，涵盖背景公式、双栏文字与纯 TikZ 多头注意力结构图。本仓库已将原 macOS 私有字体（Heiti SC）切换为便携开源 Fandol 字体，并修复空徽标判断逻辑。",
+        "description_en": "Clean deep-blue minimalist academic Beamer theme (MIT) featuring a complete 28-slide Chinese reading-group deck on Attention Is All You Need, complete with formulas and pure-TikZ multi-head attention diagrams. Switched macOS-only fonts to portable Fandol CJK and fixed empty-logo guard.",
+        "lang": "zh/en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Faust-Donf", "upstream_url": "https://github.com/Faust-Donf/beamer-academic", "stars": 0,
+        "entry": "defense.tex", "cls_file": "beamerthemeAcademic.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex defense.tex", "manual_cmd": "xelatex defense.tex && xelatex defense.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "论文汇报", "深度学习", "TikZ", "中文", "MIT"],
+        "highlights_zh": [
+            "开箱即用的 28 页高质量中文论文精读示范（Transformer 全文解析）",
+            "沉稳深蓝极简细线设计，高对比度投影与灰度打印俱佳",
+            "已修复空徽标判断与私有字体依赖，Linux/macOS/Windows 通用 Fandol",
+            "XeLaTeX 干净编译（rc=0，28 页，373.8 KB，10.8s），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Complete 28-slide Transformer reading-group example out of the box",
+            "Understated deep-blue ruled aesthetic with strong projection contrast",
+            "Fixed empty-logo guard and switched to portable Fandol CJK fonts",
+            "Clean XeLaTeX build (rc=0, 28 pages, 373.8 KB, 10.8s, 0 missing glyphs)"
+        ],
+        "options_table": [
+            ("\\useblue", "主题配色", "默认", "深蓝极简科研汇报配色方案"),
+            ("\\setlogo{file}", "封面徽标", "空", "默认留空，填写授权图片路径即可显示")
+        ],
+        "ai_tips_zh": [
+            "如无需显示封面“指导教师/专业”空标签，可在 defense.tex 中清空对应 \\setcoverlabels。",
+            "基于此骨架改写新论文组会稿时可直接复用其中的双栏+TikZ 结构图布局。"
+        ],
+        "troubleshooting_zh": [
+            "使用 [fontset=fandol] 确保跨平台编译无需依赖 macOS/Windows 商业中文字体。"
+        ],
+    },
+    {
+        "id": "papers/algorithmlite",
+        "category": "papers", "slug": "algorithmlite",
+        "name_zh": "algorithmlite 轻量无障碍算法浮动体宏包（CTAN）",
+        "name_en": "algorithmlite Lightweight Tagged-PDF Algorithm Float (CTAN)",
+        "tagline_zh": "LPPL-1.3c+ 日本 CTAN 新锐算法浮动体包，不劫持 caption 且支持 Tagged PDF",
+        "tagline_en": "LPPL-1.3c+ modern CTAN algorithm float compatible with caption & Tagged PDF",
+        "description_zh": "日本开发者 Munehiro Yamamoto 发布的现代轻量算法浮动体宏包（munepi/algorithmlite v1.1，LPPL-1.3c+ 协议）。避免传统 float 宏包全局重定义 \\caption 的兼容性问题，原生支持 [H] 放置、pdfLaTeX/XeLaTeX/LuaLaTeX/upLaTeX 以及新一代无障碍 Tagged PDF，零外部图片。",
+        "description_en": "Lightweight modern algorithm float package on CTAN (v1.1, LPPL-1.3c+) that avoids float's invasive \\caption redefinition. Supports [H] placement, all major TeX engines (incl. LuaLaTeX/upLaTeX), and modern Tagged PDF accessibility.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c+", "origin": "github",
+        "author": "Munehiro Yamamoto", "upstream_url": "https://github.com/munepi/algorithmlite", "stars": 0,
+        "entry": "algorithmlite.tex", "cls_file": "algorithmlite.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf algorithmlite.tex", "manual_cmd": "pdflatex algorithmlite.tex && pdflatex algorithmlite.tex",
+        "compile_status": "verified",
+        "tags": ["算法排版", "CTAN", "Tagged-PDF", "日本", "LPPL-1.3c+", "极简"],
+        "highlights_zh": [
+            "解决传统 float/algorithm 宏包与定制 \\caption 格式冲突的老难题",
+            "原生兼容新一代 LaTeX 无障碍 Tagged PDF（DocumentMetadata）",
+            "全面支持 pdfLaTeX / XeLaTeX / LuaLaTeX / pLaTeX / upLaTeX",
+            "pdfLaTeX 极速编译（rc=0，3 页，177.4 KB，2.7s），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Avoids float package conflicts with custom journal/thesis caption styling",
+            "Built-in Tagged PDF accessibility support (v1.1, 2026)",
+            "Works across pdfLaTeX, XeLaTeX, LuaLaTeX, pLaTeX, and upLaTeX",
+            "Fast clean pdfLaTeX build (rc=0, 3 pages, 177.4 KB, 2.7s)"
+        ],
+        "options_table": [
+            ("algorithm / algorithm*", "浮动体环境", "-", "支持单栏、双栏与 [H] 原位放置"),
+            ("\\listofalgorithms", "算法清单", "-", "自动生成与图表清单样式一致的索引")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL-1.3c+ 协议，请原样保留 algorithmlite.sty 文件名与版权声明。",
+            "搭配 algorithmic 或 algpseudocode 使用即可轻松排出无冲突算法框。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零未解引用，直接引入 algorithmlite.sty 即可使用。"
+        ],
+    },
+    {
+        "id": "notes/matsukawa-report",
+        "category": "notes", "slug": "matsukawa-report",
+        "name_zh": "日本研究室简约双线实验与技术报告模板（LuaLaTeX）",
+        "name_en": "Japanese Lab Minimalist Report Template (LuaLaTeX)",
+        "tagline_zh": "MIT 日本 Matsukawa 研究室 7 页完整报告模板，含详尽图表与文献示范",
+        "tagline_en": "MIT clean 7-page Japanese lab report template with figures & bibliography",
+        "description_zh": "日本松川研究室（matsukawa-group）开源的日文技术/实验报告模板（matsukawa-group/report_template_LaTeX，MIT 协议）。使用 LuaLaTeX 编译，采用端庄双线蓝色封面、中性占位邮箱与完整 7 页示范正文（含插图、交叉引用与参考文献）。本仓库已将 figure/tiger.pdf 迁至 figures/tiger.pdf 以适配 Git 追踪，并排除 latexmkrc 与冗余手册 PDF。",
+        "description_en": "Clean Japanese lab and technical report template from Matsukawa Group (MIT). Uses LuaLaTeX with a crisp blue double-ruled cover, neutral placeholder emails, and 7 pages demonstrating figures, cross-references, and bibliography. Moved figure/tiger.pdf to figures/ for Git tracking.",
+        "lang": "ja", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "Matsukawa Group", "upstream_url": "https://github.com/matsukawa-group/report_template_LaTeX", "stars": 0,
+        "entry": "main.tex", "cls_file": "settings.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -lualatex main.tex", "manual_cmd": "lualatex main.tex && bibtex main && lualatex main.tex && lualatex main.tex",
+        "compile_status": "verified",
+        "tags": ["实验报告", "日本", "日文", "LuaLaTeX", "MIT", "零警告"],
+        "highlights_zh": [
+            "清爽克制的双线标题报告封面，零校徽零个人隐私数据",
+            "样式集中封装于 settings.sty，内容文件 main.tex 极简清晰",
+            "完整展示日英混排、图表交叉引用与参考文献排版规范",
+            "LuaLaTeX 干净编译（rc=0，7 页，175.3 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Refined blue double-ruled cover with zero logos or personal data",
+            "Styling cleanly isolated inside settings.sty",
+            "Full 7-page Japanese example covering figures, refs, and bibliography",
+            "Clean LuaLaTeX build (rc=0, 7 pages, 175.3 KB, 0 missing glyphs)"
+        ],
+        "options_table": [
+            ("settings.sty", "样式配置文件", "-", "集中维护字体、页边距、标题与参考文献风格"),
+            ("figures/tiger.pdf", "示例矢量图", "-", "经典开源测试矢量插图（已迁至 figures/）")
+        ],
+        "ai_tips_zh": [
+            "只读缓存沙箱运行 LuaLaTeX 时，请将 TEXMFVAR、TEXMFCACHE 与 XDG_CACHE_HOME 指向可写目录。"
+        ],
+        "troubleshooting_zh": [
+            "已排除上游 latexmkrc，直接使用 latexmk -norc -no-shell-escape -lualatex main.tex。"
+        ],
+    },
+    {
+        "id": "thesis/unitn-thesis",
+        "category": "thesis", "slug": "unitn-thesis",
+        "name_zh": "意大利特伦托大学信息工程学位论文模板（无校徽版）",
+        "name_en": "University of Trento DISI Thesis Template (Italy, Logo-Free)",
+        "tagline_zh": "MIT 意大利高校简洁学位论文骨架（9 页，校徽已替换为占位框）",
+        "tagline_en": "MIT clean Italian University of Trento thesis scaffold (9 pp, logo placeholder)",
+        "description_zh": "意大利特伦托大学（University of Trento）信息工程与计算机科学系学生社区维护的学位论文模板（unitn-drive/thesis，MIT 协议）。结构清爽简洁，含标准双栏导师/学生封面、摘要、目录、示例章节与参考文献。本仓库已移除校徽目录 images/logo/ 并替换为占位框。",
+        "description_en": "Clean thesis template maintained by students at the University of Trento's DISI department (MIT). Provides balanced cover metadata, abstract, TOC, sample chapter, and bibliography. Excluded institutional crest images/logo/ in favor of a framed placeholder.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "unitn-drive", "upstream_url": "https://github.com/unitn-drive/thesis", "stars": 0,
+        "entry": "main.tex", "cls_file": "book (modular)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "意大利", "欧洲", "极简", "MIT", "无校徽"],
+        "highlights_zh": [
+            "经典欧式小大写学位论文封面，左右对齐导师与学生元数据",
+            "模块化管理 chapters/、etc/ 与 attachments/，结构轻快易改",
+            "已安全移除真实校徽并替换为简洁占位框",
+            "pdfLaTeX 干净编译（rc=0，9 页，161.0 KB，7.1s），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Classic European small-caps thesis cover with split supervisor/student block",
+            "Clean modular chapters/, etc/, and attachments/ folder structure",
+            "University crest safely omitted in favor of framed placeholder box",
+            "Clean pdfLaTeX build (rc=0, 9 pages, 161.0 KB, 7.1s, 0 missing glyphs)"
+        ],
+        "options_table": [
+            ("main.tex", "主控文件", "-", "配置论文标题、学院、导师与章节引入"),
+            ("etc/abstract.tex", "摘要文件", "-", "独立撰写中/英/意摘要")
+        ],
+        "ai_tips_zh": [
+            "正式提交前请自行获取学校授权徽标替换封面占位框。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零未解引用。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

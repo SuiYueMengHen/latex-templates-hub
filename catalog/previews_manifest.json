@@ -6513,5 +6513,211 @@
         "is_crop": false
       }
     ]
+  },
+  "posters/inria-poster": {
+    "pdf": "inria-poster.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "Inria Chile 彩虹渐变纯矢量学术海报（完整页）",
+        "label_en": "Inria Chile Full Vector Poster",
+        "png": "posters/inria-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--inria-poster/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-left",
+        "page": 1,
+        "label_zh": "左栏公式、柱面网格与循环流程图",
+        "label_en": "Left Column Math & TikZ Diagrams",
+        "png": "posters/inria-poster/previews/02-left.png",
+        "webp": "assets/previews/posters--inria-poster/02-left.webp",
+        "width": 1100,
+        "height": 2645,
+        "is_crop": true
+      },
+      {
+        "stem": "03-right",
+        "page": 1,
+        "label_zh": "右栏 takeaway/callout 框与玫瑰图",
+        "label_en": "Right Column Callouts & Rose Plots",
+        "png": "posters/inria-poster/previews/03-right.png",
+        "webp": "assets/previews/posters--inria-poster/03-right.webp",
+        "width": 1101,
+        "height": 2593,
+        "is_crop": true
+      }
+    ]
+  },
+  "slides/beamer-academic": {
+    "pdf": "defense.pdf",
+    "total_pages": 28,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "深蓝极简论文汇报标题页（Transformer）",
+        "label_en": "Academic Defense Title Slide",
+        "png": "slides/beamer-academic/previews/01-title.png",
+        "webp": "assets/previews/slides--beamer-academic/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-attention",
+        "page": 5,
+        "label_zh": "注意力机制背景与核心公式推导",
+        "label_en": "Attention Background & Math",
+        "png": "slides/beamer-academic/previews/02-attention.png",
+        "webp": "assets/previews/slides--beamer-academic/02-attention.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-multihead",
+        "page": 12,
+        "label_zh": "双栏文字与纯 TikZ 多头注意力结构图",
+        "label_en": "Two-Col Multi-Head Attention Diagram",
+        "png": "slides/beamer-academic/previews/03-multihead.png",
+        "webp": "assets/previews/slides--beamer-academic/03-multihead.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/algorithmlite": {
+    "pdf": "algorithmlite.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-intro",
+        "page": 1,
+        "label_zh": "轻量算法浮动体与欧几里得算法示例",
+        "label_en": "Algorithm Float & Euclid Example",
+        "png": "papers/algorithmlite/previews/01-intro.png",
+        "webp": "assets/previews/papers--algorithmlite/01-intro.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-macros",
+        "page": 2,
+        "label_zh": "宏定义与浮动体兼容性说明",
+        "label_en": "Macro Reference & Compatibility",
+        "png": "papers/algorithmlite/previews/02-macros.png",
+        "webp": "assets/previews/papers--algorithmlite/02-macros.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-tagging",
+        "page": 3,
+        "label_zh": "无障碍 Tagged PDF 章节说明",
+        "label_en": "Tagged PDF Support Page",
+        "png": "papers/algorithmlite/previews/03-tagging.png",
+        "webp": "assets/previews/papers--algorithmlite/03-tagging.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/matsukawa-report": {
+    "pdf": "main.pdf",
+    "total_pages": 7,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "日本研究室双线简约报告封面",
+        "label_en": "Japanese Lab Report Cover",
+        "png": "notes/matsukawa-report/previews/01-cover.png",
+        "webp": "assets/previews/notes--matsukawa-report/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "正文与章节排版",
+        "label_en": "Body & Section Typography",
+        "png": "notes/matsukawa-report/previews/02-body.png",
+        "webp": "assets/previews/notes--matsukawa-report/02-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-figs",
+        "page": 4,
+        "label_zh": "插图与图表引用示范",
+        "label_en": "Figures & Cross-References",
+        "png": "notes/matsukawa-report/previews/03-figs.png",
+        "webp": "assets/previews/notes--matsukawa-report/03-figs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-refs",
+        "page": 6,
+        "label_zh": "参考文献与结尾排版",
+        "label_en": "Bibliography & Closing",
+        "png": "notes/matsukawa-report/previews/04-refs.png",
+        "webp": "assets/previews/notes--matsukawa-report/04-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/unitn-thesis": {
+    "pdf": "main.pdf",
+    "total_pages": 9,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "特伦托大学学位论文封面（占位徽标）",
+        "label_en": "University of Trento Thesis Cover",
+        "png": "thesis/unitn-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--unitn-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-ch1",
+        "page": 3,
+        "label_zh": "摘要与目录结构",
+        "label_en": "Abstract & Contents",
+        "png": "thesis/unitn-thesis/previews/02-ch1.png",
+        "webp": "assets/previews/thesis--unitn-thesis/02-ch1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-body",
+        "page": 6,
+        "label_zh": "章节示例排版",
+        "label_en": "Sample Chapter Layout",
+        "png": "thesis/unitn-thesis/previews/03-body.png",
+        "webp": "assets/previews/thesis--unitn-thesis/03-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }
