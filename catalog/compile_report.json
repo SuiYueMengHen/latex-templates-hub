@@ -1294,5 +1294,50 @@
     "time_s": 7.6,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "diagrams/janosh-diagrams": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 44.1,
+    "time_s": 2.5,
+    "pdf": "assets/2d-convolution/2d-convolution.pdf",
+    "tail": ""
+  },
+  "diagrams/opentikz": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 99.9,
+    "time_s": 1.6,
+    "pdf": "examples/flash-attention/figure.pdf",
+    "tail": ""
+  },
+  "diagrams/tikz-physics": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 18.7,
+    "time_s": 2.5,
+    "pdf": "Xbb_2prong_ISR_recoil/Xbb_2prong_ISR_recoil.pdf",
+    "tail": ""
+  },
+  "diagrams/latex-blochsphere": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 31.7,
+    "time_s": 2.2,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "diagrams/tikz-dimline": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 40.1,
+    "time_s": 1.8,
+    "pdf": "main.pdf",
+    "tail": ""
   }
 }

@@ -1259,6 +1259,44 @@ SPECS = {
             ("03-body", 3, "公式框、RC 电路图与不确定度表", "Formula Box, Circuit & Uncertainty Table"),
         ],
     ),
+    "diagrams/janosh-diagrams": (
+        "assets/2d-convolution/2d-convolution.pdf",
+        [
+            ("01-conv", 1, "二维卷积操作示意图", "2D Convolution Schematic"),
+            ("02-bose-einstein", 1, "玻色-爱因斯坦分布 3D 曲面", "Bose-Einstein 3D Distribution"),
+            ("03-feynman-loop", 1, "费曼单圈图与微分方程", "Feynman Loop Diagram"),
+            ("04-kohn-sham", 1, "Kohn-Sham 自洽循环流程图", "Kohn-Sham SCF Cycle"),
+        ],
+    ),
+    "diagrams/opentikz": (
+        "examples/flash-attention/figure.pdf",
+        [
+            ("01-flash-attention", 1, "FlashAttention 显存层级与性能图", "FlashAttention Architecture"),
+            ("02-lora", 1, "LoRA 低秩微调矩阵示意图", "LoRA Low-Rank Adaptation"),
+            ("03-gan", 1, "生成对抗网络 GAN 结构图", "GAN Architecture"),
+            ("04-encoder-decoder", 1, "编码器-解码器通用框架", "Encoder-Decoder Template"),
+            ("05-resnet-block", 1, "ResNet 残差跳跃连接模块", "ResNet Residual Block"),
+        ],
+    ),
+    "diagrams/tikz-physics": (
+        "Xbb_2prong_ISR_recoil/Xbb_2prong_ISR_recoil.pdf",
+        [
+            ("01-2prong", 1, "双叉 X->bb 反冲喷注费曼图", "Xbb 2-Prong ISR Recoil"),
+            ("02-isr", 1, "初态辐射 ISR 费曼图", "Xbb ISR Diagram"),
+        ],
+    ),
+    "diagrams/latex-blochsphere": (
+        "example.pdf",
+        [
+            ("01-blochsphere", 1, "三维量子布洛赫球与态演化轨迹", "3D Quantum Bloch Sphere"),
+        ],
+    ),
+    "diagrams/tikz-dimline": (
+        "main.pdf",
+        [
+            ("01-bracket", 1, "L 型机械零件工程尺寸标注图", "L-Bracket CAD Dimensioning"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
@@ -1300,6 +1338,23 @@ MODULE_PDFS = {
         "01-critical-apparatus": "1-criticalnotes.pdf",
         "02-parallel-cols": "3-reledpar_mwe.pdf",
         "03-parallel-pages": "3-reledpar_mwe.pdf",
+    },
+    "diagrams/janosh-diagrams": {
+        "01-conv": "assets/2d-convolution/2d-convolution.pdf",
+        "02-bose-einstein": "assets/bose-einstein-distribution-3d/bose-einstein-distribution-3d.pdf",
+        "03-feynman-loop": "assets/feynman-diagram-loop/feynman-diagram-loop.pdf",
+        "04-kohn-sham": "assets/kohn-sham-cycle/kohn-sham-cycle.pdf",
+    },
+    "diagrams/opentikz": {
+        "01-flash-attention": "examples/flash-attention/figure.pdf",
+        "02-lora": "examples/lora/figure.pdf",
+        "03-gan": "examples/gan/figure.pdf",
+        "04-encoder-decoder": "templates/encoder-decoder/template.pdf",
+        "05-resnet-block": "templates/resnet-block/template.pdf",
+    },
+    "diagrams/tikz-physics": {
+        "01-2prong": "Xbb_2prong_ISR_recoil/Xbb_2prong_ISR_recoil.pdf",
+        "02-isr": "Xbb_ISR/Xbb_ISR.pdf",
     },
 }
 

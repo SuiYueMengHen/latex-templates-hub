@@ -16835,6 +16835,567 @@
       "build_time_s": 7.6,
       "vote_issue_number": null,
       "vote_comment_id": 7882468943
+    },
+    {
+      "id": "diagrams/janosh-diagrams",
+      "category": "diagrams",
+      "slug": "janosh-diagrams",
+      "name_zh": "janosh/diagrams 物理、化学与机器学习矢量图库（72 幅源码）",
+      "name_en": "janosh/diagrams Physics, Chemistry & ML TikZ Collection (72 Sources)",
+      "tagline_zh": "MIT 知名科研绘图集，仅收纯 .tex 源码（125 KB），覆盖 3D 曲面/DFT/CNN/费曼图",
+      "tagline_en": "MIT scientific TikZ gallery (72 pure .tex sources, 125 KB, zero heavy binaries)",
+      "description_zh": "收录自高知名度开源科研图库 janosh/diagrams（MIT 协议）。本仓库仅保留 72 幅纯矢量 .tex 源文件与许可文件（总计 125.6 KB，完全剥离上游 264 MB 预渲染图片），涵盖二维卷积、CycleGAN、Dropout、玻色-爱因斯坦分布 3D 曲面、Kohn-Sham 循环、费曼单圈图、欧拉角与材料信息学等跨学科科研插图。",
+      "description_en": "Curated pure-source edition of janosh/diagrams (MIT). Includes all 72 standalone .tex diagrams (125.6 KB total, omitting 264 MB of pre-rendered images) spanning CNN convolutions, CycleGAN, Bose-Einstein 3D surfaces, Kohn-Sham SCF cycles, Feynman loops, Euler angles, and materials science.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Janosh Riebesell",
+      "upstream_url": "https://github.com/janosh/diagrams",
+      "stars": 0,
+      "entry": "assets/2d-convolution/2d-convolution.tex",
+      "cls_file": "standalone + tikz/pgfplots",
+      "work_dir": "assets/2d-convolution",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf 2d-convolution.tex",
+      "manual_cmd": "pdflatex 2d-convolution.tex",
+      "compile_status": "verified",
+      "tags": [
+        "科研绘图",
+        "TikZ",
+        "pgfplots",
+        "物理",
+        "机器学习",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "72 幅独立 standalone 矢量图源码按主题目录组织，总体积仅 125.6 KB",
+        "实测编译代表作（2D 卷积、玻色-爱因斯坦 3D、费曼圈图、CycleGAN、Kohn-Sham）5/5 通过 rc=0",
+        "零外部位图依赖，可直接 \\input 或作为矢量 PDF 嵌入论文与幻灯片",
+        "完整保留 MIT 协议声明与原作者署名"
+      ],
+      "highlights_en": [
+        "72 standalone TikZ/pgfplots diagrams in only 125.6 KB of pure source",
+        "Verified 5/5 representative builds cleanly with pdfLaTeX (rc=0)",
+        "Zero external raster dependencies; ready for publication embedding",
+        "Preserves MIT license and upstream author attribution"
+      ],
+      "options_table": [
+        [
+          "assets/2d-convolution/",
+          "深度学习",
+          "-",
+          "2D 卷积核滑动与输出特征图计算示意"
+        ],
+        [
+          "assets/bose-einstein-distribution-3d/",
+          "统计物理",
+          "-",
+          "pgfplots 3D 复平面分布曲面"
+        ],
+        [
+          "assets/feynman-diagram-loop/",
+          "量子场论",
+          "-",
+          "费曼单圈图与 RG 方程"
+        ],
+        [
+          "assets/kohn-sham-cycle/",
+          "计算材料",
+          "-",
+          "DFT 自洽场迭代流程图"
+        ]
+      ],
+      "ai_tips_zh": [
+        "进入任意子目录单独执行 pdflatex 或 latexmk 即可输出紧密裁剪的矢量 PDF。"
+      ],
+      "troubleshooting_zh": [
+        "3D pgfplots 网格曲面图首次编译耗时约 10-15 秒属正常现象。"
+      ],
+      "pages": 1,
+      "pdf": "assets/2d-convolution/2d-convolution.pdf",
+      "previews": [
+        {
+          "stem": "01-conv",
+          "page": 1,
+          "label_zh": "二维卷积操作示意图",
+          "label_en": "2D Convolution Schematic",
+          "png": "diagrams/janosh-diagrams/previews/01-conv.png",
+          "webp": "assets/previews/diagrams--janosh-diagrams/01-conv.webp",
+          "width": 694,
+          "height": 334,
+          "is_crop": false
+        },
+        {
+          "stem": "02-bose-einstein",
+          "page": 1,
+          "label_zh": "玻色-爱因斯坦分布 3D 曲面",
+          "label_en": "Bose-Einstein 3D Distribution",
+          "png": "diagrams/janosh-diagrams/previews/02-bose-einstein.png",
+          "webp": "assets/previews/diagrams--janosh-diagrams/02-bose-einstein.webp",
+          "width": 732,
+          "height": 542,
+          "is_crop": false
+        },
+        {
+          "stem": "03-feynman-loop",
+          "page": 1,
+          "label_zh": "费曼单圈图与微分方程",
+          "label_en": "Feynman Loop Diagram",
+          "png": "diagrams/janosh-diagrams/previews/03-feynman-loop.png",
+          "webp": "assets/previews/diagrams--janosh-diagrams/03-feynman-loop.webp",
+          "width": 295,
+          "height": 166,
+          "is_crop": false
+        },
+        {
+          "stem": "04-kohn-sham",
+          "page": 1,
+          "label_zh": "Kohn-Sham 自洽循环流程图",
+          "label_en": "Kohn-Sham SCF Cycle",
+          "png": "diagrams/janosh-diagrams/previews/04-kohn-sham.png",
+          "webp": "assets/previews/diagrams--janosh-diagrams/04-kohn-sham.webp",
+          "width": 621,
+          "height": 961,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/diagrams--janosh-diagrams/01-conv.webp",
+      "cover_png": "diagrams/janosh-diagrams/previews/01-conv.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/janosh-diagrams/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/janosh-diagrams/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/diagrams/janosh-diagrams",
+      "upstream_commit": "df46c8b7174265fb6b626ca6696d177d3e0c533a",
+      "build_time_s": 2.5,
+      "vote_issue_number": null,
+      "vote_comment_id": 7882689056
+    },
+    {
+      "id": "diagrams/opentikz",
+      "category": "diagrams",
+      "slug": "opentikz",
+      "name_zh": "OpenTikZ 大模型与系统架构矢量图模板集（无品牌徽标版）",
+      "name_en": "OpenTikZ AI/ML & Systems Vector Diagrams (Brand-Free)",
+      "tagline_zh": "MIT / CC0-1.0 现代 AI 架构图：FlashAttention、LoRA、GAN、ResNet 与编码器-解码器",
+      "tagline_en": "MIT/CC0 AI architecture schematics: FlashAttention, LoRA, GAN, ResNet, Encoder-Decoder",
+      "description_zh": "收录自 OpenTikZ 社区（代码 MIT，内容 CC0-1.0）。本仓库精选并剥离全部第三方品牌图标目录 icons/brands/ 与引用它们的两个模板，保留 10 幅纯矢量 AI/ML 与系统架构图源码（69.3 KB），包含 FlashAttention 显存层级与性能对比、LoRA 低秩微调、GAN、ResNet 残差块、Encoder-Decoder、流程图与分布式训练框图。",
+      "description_en": "Brand-free curated edition of OpenTikZ (MIT code / CC0-1.0 content). Excludes icons/brands/ and brand-referencing templates, retaining 10 standalone AI/ML and systems architecture schematics (69.3 KB) including FlashAttention, LoRA, GAN, ResNet block, Encoder-Decoder, flowchart, and distributed training.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT / CC0-1.0",
+      "origin": "github",
+      "author": "OpenTikZ contributors",
+      "upstream_url": "https://github.com/opentikz/opentikz",
+      "stars": 0,
+      "entry": "examples/flash-attention/figure.tex",
+      "cls_file": "standalone + tikz",
+      "work_dir": "examples/flash-attention",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf figure.tex",
+      "manual_cmd": "pdflatex figure.tex",
+      "compile_status": "verified",
+      "tags": [
+        "科研绘图",
+        "深度学习",
+        "LLM",
+        "TikZ",
+        "MIT",
+        "CC0"
+      ],
+      "highlights_zh": [
+        "紧贴现代大模型与深度学习论文插图需求（FlashAttention、LoRA、ResNet）",
+        "色彩体系克制柔和（蓝/绿/琥珀），适合 NeurIPS/ICML/ICLR 双栏版面",
+        "已剔除全部第三方品牌图标，零商标风险",
+        "5 幅代表作独立目录 pdfLaTeX 实测 5/5 通过（rc=0，1.6-1.7s）"
+      ],
+      "highlights_en": [
+        "Modern LLM/DL paper figures ready for adaptation (FlashAttention, LoRA, ResNet)",
+        "Refined low-saturation blue/teal/amber academic palette",
+        "Zero third-party brand logos included",
+        "Verified 5/5 representative builds cleanly with pdfLaTeX (rc=0)"
+      ],
+      "options_table": [
+        [
+          "examples/flash-attention/",
+          "LLM 架构",
+          "-",
+          "显存金字塔、分块循环与 GPT-2 耗时对比"
+        ],
+        [
+          "examples/lora/",
+          "参数高效微调",
+          "-",
+          "训练态旁路矩阵与合并态权重对比"
+        ],
+        [
+          "examples/gan/",
+          "生成模型",
+          "-",
+          "生成器 G 与判别器 D 对抗流程"
+        ],
+        [
+          "templates/resnet-block/",
+          "基础模块",
+          "-",
+          "残差跳跃连接标准块"
+        ]
+      ],
+      "ai_tips_zh": [
+        "请务必在目标图所在子目录内独立编译，避免不同 figure.tex 或 template.tex 重名覆盖。"
+      ],
+      "troubleshooting_zh": [
+        "不要将 opentikz// 整体加入 TEXINPUTS，否则同名文件会被错误检索。"
+      ],
+      "pages": 1,
+      "pdf": "examples/flash-attention/figure.pdf",
+      "previews": [
+        {
+          "stem": "01-flash-attention",
+          "page": 1,
+          "label_zh": "FlashAttention 显存层级与性能图",
+          "label_en": "FlashAttention Architecture",
+          "png": "diagrams/opentikz/previews/01-flash-attention.png",
+          "webp": "assets/previews/diagrams--opentikz/01-flash-attention.webp",
+          "width": 1100,
+          "height": 444,
+          "is_crop": false
+        },
+        {
+          "stem": "02-lora",
+          "page": 1,
+          "label_zh": "LoRA 低秩微调矩阵示意图",
+          "label_en": "LoRA Low-Rank Adaptation",
+          "png": "diagrams/opentikz/previews/02-lora.png",
+          "webp": "assets/previews/diagrams--opentikz/02-lora.webp",
+          "width": 1100,
+          "height": 593,
+          "is_crop": false
+        },
+        {
+          "stem": "03-gan",
+          "page": 1,
+          "label_zh": "生成对抗网络 GAN 结构图",
+          "label_en": "GAN Architecture",
+          "png": "diagrams/opentikz/previews/03-gan.png",
+          "webp": "assets/previews/diagrams--opentikz/03-gan.webp",
+          "width": 1100,
+          "height": 377,
+          "is_crop": false
+        },
+        {
+          "stem": "04-encoder-decoder",
+          "page": 1,
+          "label_zh": "编码器-解码器通用框架",
+          "label_en": "Encoder-Decoder Template",
+          "png": "diagrams/opentikz/previews/04-encoder-decoder.png",
+          "webp": "assets/previews/diagrams--opentikz/04-encoder-decoder.webp",
+          "width": 1100,
+          "height": 326,
+          "is_crop": false
+        },
+        {
+          "stem": "05-resnet-block",
+          "page": 1,
+          "label_zh": "ResNet 残差跳跃连接模块",
+          "label_en": "ResNet Residual Block",
+          "png": "diagrams/opentikz/previews/05-resnet-block.png",
+          "webp": "assets/previews/diagrams--opentikz/05-resnet-block.webp",
+          "width": 840,
+          "height": 668,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/diagrams--opentikz/01-flash-attention.webp",
+      "cover_png": "diagrams/opentikz/previews/01-flash-attention.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/opentikz/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/opentikz/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/diagrams/opentikz",
+      "upstream_commit": "359befbf8e8af7ce08e7e387b2c2a198e0ca735d",
+      "build_time_s": 1.6,
+      "vote_issue_number": null,
+      "vote_comment_id": 7882690198
+    },
+    {
+      "id": "diagrams/tikz-physics",
+      "category": "diagrams",
+      "slug": "tikz-physics",
+      "name_zh": "tikz-physics 高能物理费曼图与喷注示意图",
+      "name_en": "tikz-physics High-Energy Physics Feynman & Jet Diagrams",
+      "tagline_zh": "MIT LuaLaTeX + tikz-feynman 粒子对撞初态辐射（ISR）与双叉喷注锥示意",
+      "tagline_en": "MIT LuaLaTeX tikz-feynman diagrams for ISR recoil and boosted jet cones",
+      "description_zh": "高能物理粒子对撞研究使用的极简矢量费曼图集合（matthewfeickert/tikz-physics，MIT 协议，仅 5.1 KB）。结合 tikz-feynman 自动布局与半透明喷注锥（jet cone），清晰刻画初态辐射（ISR）、重粒子衰变 X->bb 及反冲方向标注。需使用 LuaLaTeX 编译。",
+      "description_en": "Compact high-energy physics diagram collection (MIT, 5.1 KB) built with tikz-feynman and shaded jet cones to depict initial-state radiation (ISR), X->bb decays, and recoil kinematics. Requires LuaLaTeX.",
+      "lang": "en",
+      "engine": "LuaLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Matthew Feickert",
+      "upstream_url": "https://github.com/matthewfeickert/tikz-physics",
+      "stars": 0,
+      "entry": "Xbb_2prong_ISR_recoil/Xbb_2prong_ISR_recoil.tex",
+      "cls_file": "standalone + tikz-feynman",
+      "work_dir": "Xbb_2prong_ISR_recoil",
+      "compile_cmd": "latexmk -norc -no-shell-escape -lualatex Xbb_2prong_ISR_recoil.tex",
+      "manual_cmd": "lualatex Xbb_2prong_ISR_recoil.tex",
+      "compile_status": "verified",
+      "tags": [
+        "科研绘图",
+        "费曼图",
+        "高能物理",
+        "LuaLaTeX",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "将费曼传播子（胶子/夸克/虚线粒子）与三维椭圆喷注锥自然叠加",
+        "3 幅源码全部在 2.4-2.5s 内由 LuaLaTeX 干净编译通过（rc=0）",
+        "体积极小（5.1 KB），适合作为粒子物理论文绘图模板快速魔改"
+      ],
+      "highlights_en": [
+        "Combines tikz-feynman propagators with shaded 3D-style jet cones",
+        "All 3 diagrams compile cleanly with LuaLaTeX in ~2.5s (rc=0)",
+        "Ultra-lightweight 5.1 KB starter ideal for HEP papers and talks"
+      ],
+      "options_table": [
+        [
+          "Xbb_2prong_ISR_recoil/",
+          "双叉喷注",
+          "-",
+          "含反冲箭头与 ISR/X->bb 标注"
+        ],
+        [
+          "Xbb_ISR/",
+          "ISR 辐射",
+          "-",
+          "初态胶子辐射完整过程"
+        ],
+        [
+          "Xbb_ISR_recoil/",
+          "反冲示意",
+          "-",
+          "简化版双喷注平衡结构"
+        ]
+      ],
+      "ai_tips_zh": [
+        "tikz-feynman 的自动图布局算法必须使用 LuaLaTeX 引擎。"
+      ],
+      "troubleshooting_zh": [
+        "如在 pdfLaTeX 下运行会出现布局警告，请切换为 -lualatex。"
+      ],
+      "pages": 1,
+      "pdf": "Xbb_2prong_ISR_recoil/Xbb_2prong_ISR_recoil.pdf",
+      "previews": [
+        {
+          "stem": "01-2prong",
+          "page": 1,
+          "label_zh": "双叉 X->bb 反冲喷注费曼图",
+          "label_en": "Xbb 2-Prong ISR Recoil",
+          "png": "diagrams/tikz-physics/previews/01-2prong.png",
+          "webp": "assets/previews/diagrams--tikz-physics/01-2prong.webp",
+          "width": 785,
+          "height": 233,
+          "is_crop": false
+        },
+        {
+          "stem": "02-isr",
+          "page": 1,
+          "label_zh": "初态辐射 ISR 费曼图",
+          "label_en": "Xbb ISR Diagram",
+          "png": "diagrams/tikz-physics/previews/02-isr.png",
+          "webp": "assets/previews/diagrams--tikz-physics/02-isr.webp",
+          "width": 700,
+          "height": 361,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/diagrams--tikz-physics/01-2prong.webp",
+      "cover_png": "diagrams/tikz-physics/previews/01-2prong.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/tikz-physics/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/tikz-physics/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/diagrams/tikz-physics",
+      "upstream_commit": "f501399096362f6abd56c17256dbab7b0f010cf3",
+      "build_time_s": 2.5,
+      "vote_issue_number": null,
+      "vote_comment_id": 7882691223
+    },
+    {
+      "id": "diagrams/latex-blochsphere",
+      "category": "diagrams",
+      "slug": "latex-blochsphere",
+      "name_zh": "blochsphere 三维量子布洛赫球绘图宏包",
+      "name_en": "blochsphere 3D Quantum Bloch Sphere Package",
+      "tagline_zh": "LPPL-1.3c 纯 TikZ 透视布洛赫球、经纬网格与门操作演化轨迹",
+      "tagline_en": "LPPL-1.3c pure-TikZ perspective Bloch sphere with gates and state trajectories",
+      "description_zh": "用于绘制三维量子比特布洛赫球的专业宏包（matthewwardrop/latex-blochsphere，LPPL-1.3c 协议）。由官方 .dtx/.ins 安全解包生成 blochsphere.sty，并附带无需 minted 的独立 example.tex 示例，精确呈现透视遮挡球面、虚实经纬线、|0>/|1> 本征态及红色旋转演化轨道。",
+      "description_en": "LaTeX package for drawing 3D quantum Bloch spheres (LPPL-1.3c). Unpacked cleanly from blochsphere.dtx/.ins with a self-contained example.tex (no minted required) featuring shaded perspective sphere, front/back gridlines, eigenstate labels, and rotation trajectories.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "Matthew Wardrop",
+      "upstream_url": "https://github.com/matthewwardrop/latex-blochsphere",
+      "stars": 0,
+      "entry": "example.tex",
+      "cls_file": "standalone + blochsphere.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex",
+      "manual_cmd": "pdflatex example.tex",
+      "compile_status": "verified",
+      "tags": [
+        "科研绘图",
+        "量子计算",
+        "TikZ",
+        "CTAN",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "原生区分球面可见前景（实线）与背面遮挡（半透明虚线）",
+        "支持自由配置半径、俯仰角（tilt）与方位角（rotation）",
+        "pdfLaTeX 干净编译（rc=0，1 页，31.7 KB，2.2s），无需 minted"
+      ],
+      "highlights_en": [
+        "Automatically distinguishes front-side solid and back-side dashed arcs",
+        "Configurable radius, tilt, and azimuthal rotation parameters",
+        "Clean pdfLaTeX build (rc=0, 1 page, 31.7 KB, 2.2s, no minted)"
+      ],
+      "options_table": [
+        [
+          "radius",
+          "球体半径",
+          "1.5 cm",
+          "控制输出布洛赫球物理尺寸"
+        ],
+        [
+          "tilt",
+          "俯仰视角",
+          "15",
+          "绕水平轴旋转观察角度（度）"
+        ],
+        [
+          "rotation",
+          "方位视角",
+          "-20",
+          "绕垂直轴旋转观察角度（度）"
+        ]
+      ],
+      "ai_tips_zh": [
+        "可直接用于量子计算课程讲义与论文中的单比特门（X/Y/Z/H/R）路径演示。"
+      ],
+      "troubleshooting_zh": [
+        "仅编译 example.tex 即可；blochsphere.dtx 源码文档依赖 minted，无需直接运行。"
+      ],
+      "pages": 1,
+      "pdf": "example.pdf",
+      "previews": [
+        {
+          "stem": "01-blochsphere",
+          "page": 1,
+          "label_zh": "三维量子布洛赫球与态演化轨迹",
+          "label_en": "3D Quantum Bloch Sphere",
+          "png": "diagrams/latex-blochsphere/previews/01-blochsphere.png",
+          "webp": "assets/previews/diagrams--latex-blochsphere/01-blochsphere.webp",
+          "width": 299,
+          "height": 322,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/diagrams--latex-blochsphere/01-blochsphere.webp",
+      "cover_png": "diagrams/latex-blochsphere/previews/01-blochsphere.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/latex-blochsphere/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/latex-blochsphere/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/diagrams/latex-blochsphere",
+      "upstream_commit": "44b428329ec9ca9f95d7599f06311bb6b0982e4f",
+      "build_time_s": 2.2,
+      "vote_issue_number": null,
+      "vote_comment_id": 7882692142
+    },
+    {
+      "id": "diagrams/tikz-dimline",
+      "category": "diagrams",
+      "slug": "tikz-dimline",
+      "name_zh": "tikz-dimline 工程制图尺寸标注宏包",
+      "name_en": "tikz-dimline Engineering CAD Dimension Line Package",
+      "tagline_zh": "LPPL / WTFPL 轻量尺寸线标注宏包，附原创 L 型支架机械图示例",
+      "tagline_en": "LPPL/WTFPL dimensioning package with original L-bracket CAD sample",
+      "description_zh": "轻量级 TikZ 工程尺寸标注宏包（renard/tikz-dimline，双授权 LPPL / WTFPL）。可快速绘制带延长线、双向箭头与居中白底数值标签的水平、竖直及斜向尺寸线。因上游说明文档依赖 minted，本仓库附带原创 L 型机械支架 CAD 示例 main.tex，直观展示孔径、中心线与分层彩色标注。",
+      "description_en": "Lightweight TikZ dimensioning package (dual LPPL/WTFPL) for drawing crisp horizontal, vertical, and angled CAD dimension arrows with extension lines. Paired with an original L-bracket mechanical drawing main.tex (no minted required).",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "LPPL / WTFPL",
+      "origin": "github",
+      "author": "Sebastien Gross",
+      "upstream_url": "https://github.com/renard/tikz-dimline",
+      "stars": 0,
+      "entry": "main.tex",
+      "cls_file": "standalone + tikz-dimline.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex",
+      "manual_cmd": "pdflatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "科研绘图",
+        "工程制图",
+        "CAD",
+        "TikZ",
+        "LPPL"
+      ],
+      "highlights_zh": [
+        "一条 \\dimline 命令即可自动生成延长线、箭头与断线居中文字标签",
+        "原创 L 型支架示例演示点划线中心线、多层彩色尺寸标注与直径符号",
+        "极简 3 个文件（9.6 KB），pdfLaTeX 快速编译通过（rc=0）"
+      ],
+      "highlights_en": [
+        "Single \\dimline command renders extension lines, arrows, and centered labels",
+        "Original L-bracket drawing illustrates centerlines and multi-color dimensions",
+        "Ultra-minimal 3-file package (9.6 KB), clean pdfLaTeX build (rc=0)"
+      ],
+      "options_table": [
+        [
+          "color",
+          "标注颜色",
+          "black",
+          "支持区分总尺寸与局部尺寸层级"
+        ],
+        [
+          "extension start length",
+          "起点延长线",
+          "0.2 cm",
+          "设置负值可控制向内/向外延伸方向"
+        ],
+        [
+          "extension end length",
+          "终点延长线",
+          "0.2 cm",
+          "控制终点侧辅助延长线长度"
+        ]
+      ],
+      "ai_tips_zh": [
+        "注意 \\dimline{...}{...}{label} 末尾不需要添加 TikZ 分号。"
+      ],
+      "troubleshooting_zh": [
+        "若使用 \\varnothing 直径符号，请确保导言区加载 \\usepackage{amssymb}。"
+      ],
+      "pages": 1,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-bracket",
+          "page": 1,
+          "label_zh": "L 型机械零件工程尺寸标注图",
+          "label_en": "L-Bracket CAD Dimensioning",
+          "png": "diagrams/tikz-dimline/previews/01-bracket.png",
+          "webp": "assets/previews/diagrams--tikz-dimline/01-bracket.webp",
+          "width": 966,
+          "height": 614,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/diagrams--tikz-dimline/01-bracket.webp",
+      "cover_png": "diagrams/tikz-dimline/previews/01-bracket.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/tikz-dimline/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/tikz-dimline/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/diagrams/tikz-dimline",
+      "upstream_commit": "1967d09342080cf8ef90e5c47ce0d5a7aabfff47",
+      "build_time_s": 1.8,
+      "vote_issue_number": null,
+      "vote_comment_id": 7882692934
     }
   ]
 }

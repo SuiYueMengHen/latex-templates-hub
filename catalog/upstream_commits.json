@@ -574,5 +574,25 @@
   "notes/uol-physics-report": {
     "url": "https://github.com/captainsuchard/uol-physics-report",
     "commit": "7f13ae043f8f04ac6e81d4901b074697c7b24497"
+  },
+  "diagrams/janosh-diagrams": {
+    "url": "https://github.com/janosh/diagrams",
+    "commit": "df46c8b7174265fb6b626ca6696d177d3e0c533a"
+  },
+  "diagrams/opentikz": {
+    "url": "https://github.com/opentikz/opentikz",
+    "commit": "359befbf8e8af7ce08e7e387b2c2a198e0ca735d"
+  },
+  "diagrams/tikz-physics": {
+    "url": "https://github.com/matthewfeickert/tikz-physics",
+    "commit": "f501399096362f6abd56c17256dbab7b0f010cf3"
+  },
+  "diagrams/latex-blochsphere": {
+    "url": "https://github.com/matthewwardrop/latex-blochsphere",
+    "commit": "44b428329ec9ca9f95d7599f06311bb6b0982e4f"
+  },
+  "diagrams/tikz-dimline": {
+    "url": "https://github.com/renard/tikz-dimline",
+    "commit": "1967d09342080cf8ef90e5c47ce0d5a7aabfff47"
   }
 }

@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**138 套精选开源 LaTeX 模板 · 9 大分类 · 555 张真实编译截图 · 含 22 套 Beamer 主题与国内外高校汇总**
+**143 套精选开源 LaTeX 模板 · 9 大分类 · 568 张真实编译截图 · 含 22 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-138-334155?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-143-334155?style=flat-square)](#模板总目录)
 [![Beamer](https://img.shields.io/badge/Beamer_Themes-22-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-555-64748b?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-568-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -40,7 +40,7 @@ latex-templates-hub/
 |-- posters/             # 学术海报（13 套）
 |-- notes/               # 笔记与速查表（12 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（17 套）
-|-- diagrams/            # 科研绘图与 TikZ（10 套）
+|-- diagrams/            # 科研绘图与 TikZ（15 套）
 |-- catalog/             # 结构化 JSON 数据清单
 |-- docs/                # GitHub Pages 静态站点
 |-- scripts/             # 截图渲染、文档生成与投票同步脚本
@@ -221,7 +221,7 @@ latex-templates-hub/
 | <img src="homework-exams/xjtu-course-report/previews/01-cover.png" width="104" alt="简约扁平风中文课程报告模板（西交风格）"/> | **简约扁平风中文课程报告模板（西交风格）**<br/><sub>MIT 极简单文件中文课程报告/实验作业模板（无校徽占位版，XeLaTeX）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template) | [使用/AI指南](./homework-exams/xjtu-course-report/README.md)<br/>[模块截图](./homework-exams/xjtu-course-report/README_SHOWCASE.md) |
 | <img src="homework-exams/exam-randomizechoices/previews/01-questions.png" width="104" alt="exam-randomizechoices 随机选项选择题试卷宏包"/> | **exam-randomizechoices 随机选项选择题试卷宏包**<br/><sub>CTAN 扩展 exam 文档类，支持打乱选项顺序与自动生成三栏答案表</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/jesseopdenbrouw/exam-randomizechoices) | [使用/AI指南](./homework-exams/exam-randomizechoices/README.md)<br/>[模块截图](./homework-exams/exam-randomizechoices/README_SHOWCASE.md) |
 
-### 科研绘图与 TikZ (10)
+### 科研绘图与 TikZ (15)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -235,6 +235,11 @@ latex-templates-hub/
 | <img src="diagrams/tikzorbital/previews/01-cover.png" width="104" alt="tikzorbital 原子与分子轨道矢量绘图包"/> | **tikzorbital 原子与分子轨道矢量绘图包**<br/><sub>LPPL-1.3+ 化学与量子物理专用 TikZ 轨道包，支持 s/p/d 轨道与 Walsh 相关图</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/gVallverdu/tikzorbital) | [使用/AI指南](./diagrams/tikzorbital/README.md)<br/>[模块截图](./diagrams/tikzorbital/README_SHOWCASE.md) |
 | <img src="diagrams/tikz-microbio/previews/01-gallery.png" width="104" alt="tikz-microbio 微生物与实验器具矢量图库"/> | **tikz-microbio 微生物与实验器具矢量图库**<br/><sub>CC0-1.0 生物/医学实验常用纯 TikZ 矢量图标集（细菌、DNA、离心管、培养皿）</sub> | `pdfLaTeX` | `CC0-1.0` | `Verified` | [上游仓库](https://github.com/marccamb/tikz-microbio) | [使用/AI指南](./diagrams/tikz-microbio/README.md)<br/>[模块截图](./diagrams/tikz-microbio/README_SHOWCASE.md) |
 | <img src="diagrams/chemplants-tub/previews/01-carnot.png" width="104" alt="chemplants-tub 化工与热力学工艺流程图包"/> | **chemplants-tub 化工与热力学工艺流程图包**<br/><sub>LPPL-1.3c+ 柏林工大化工/能源工程纯 TikZ 工艺流程包（卡诺电池/热泵/PVC）</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [上游仓库](https://github.com/berlin-hofmann/chemplants-tub) | [使用/AI指南](./diagrams/chemplants-tub/README.md)<br/>[模块截图](./diagrams/chemplants-tub/README_SHOWCASE.md) |
+| <img src="diagrams/janosh-diagrams/previews/01-conv.png" width="104" alt="janosh/diagrams 物理、化学与机器学习矢量图库（72 幅源码）"/> | **janosh/diagrams 物理、化学与机器学习矢量图库（72 幅源码）**<br/><sub>MIT 知名科研绘图集，仅收纯 .tex 源码（125 KB），覆盖 3D 曲面/DFT/CNN/费曼图</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/janosh/diagrams) | [使用/AI指南](./diagrams/janosh-diagrams/README.md)<br/>[模块截图](./diagrams/janosh-diagrams/README_SHOWCASE.md) |
+| <img src="diagrams/opentikz/previews/01-flash-attention.png" width="104" alt="OpenTikZ 大模型与系统架构矢量图模板集（无品牌徽标版）"/> | **OpenTikZ 大模型与系统架构矢量图模板集（无品牌徽标版）**<br/><sub>MIT / CC0-1.0 现代 AI 架构图：FlashAttention、LoRA、GAN、ResNet 与编码器-解码器</sub> | `pdfLaTeX` | `MIT / CC0-1.0` | `Verified` | [上游仓库](https://github.com/opentikz/opentikz) | [使用/AI指南](./diagrams/opentikz/README.md)<br/>[模块截图](./diagrams/opentikz/README_SHOWCASE.md) |
+| <img src="diagrams/tikz-physics/previews/01-2prong.png" width="104" alt="tikz-physics 高能物理费曼图与喷注示意图"/> | **tikz-physics 高能物理费曼图与喷注示意图**<br/><sub>MIT LuaLaTeX + tikz-feynman 粒子对撞初态辐射（ISR）与双叉喷注锥示意</sub> | `LuaLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/matthewfeickert/tikz-physics) | [使用/AI指南](./diagrams/tikz-physics/README.md)<br/>[模块截图](./diagrams/tikz-physics/README_SHOWCASE.md) |
+| <img src="diagrams/latex-blochsphere/previews/01-blochsphere.png" width="104" alt="blochsphere 三维量子布洛赫球绘图宏包"/> | **blochsphere 三维量子布洛赫球绘图宏包**<br/><sub>LPPL-1.3c 纯 TikZ 透视布洛赫球、经纬网格与门操作演化轨迹</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/matthewwardrop/latex-blochsphere) | [使用/AI指南](./diagrams/latex-blochsphere/README.md)<br/>[模块截图](./diagrams/latex-blochsphere/README_SHOWCASE.md) |
+| <img src="diagrams/tikz-dimline/previews/01-bracket.png" width="104" alt="tikz-dimline 工程制图尺寸标注宏包"/> | **tikz-dimline 工程制图尺寸标注宏包**<br/><sub>LPPL / WTFPL 轻量尺寸线标注宏包，附原创 L 型支架机械图示例</sub> | `pdfLaTeX` | `LPPL / WTFPL` | `Verified` | [上游仓库](https://github.com/renard/tikz-dimline) | [使用/AI指南](./diagrams/tikz-dimline/README.md)<br/>[模块截图](./diagrams/tikz-dimline/README_SHOWCASE.md) |
 
 ### 超大 LaTeX 集合仓库导航（Mega Collections）
 
@@ -292,7 +297,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **138 open-source LaTeX templates** across **9 categories** (including **22 Beamer presentation themes** and **24 university thesis classes**), verified locally with **555 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **143 open-source LaTeX templates** across **9 categories** (including **22 Beamer presentation themes** and **24 university thesis classes**), verified locally with **568 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -471,7 +476,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="homework-exams/xjtu-course-report/previews/01-cover.png" width="104" alt="Minimalist Flat Chinese Course Report Template (XJTU-Style)"/> | **Minimalist Flat Chinese Course Report Template (XJTU-Style)**<br/><sub>MIT clean single-file flat Chinese course report template (logo-free, XeLaTeX)</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template) | [Guide](./homework-exams/xjtu-course-report/README.md)<br/>[Showcase](./homework-exams/xjtu-course-report/README_SHOWCASE.md) |
 | <img src="homework-exams/exam-randomizechoices/previews/01-questions.png" width="104" alt="exam-randomizechoices Randomized MCQ Exam Package"/> | **exam-randomizechoices Randomized MCQ Exam Package**<br/><sub>CTAN exam.cls extension with shuffled MCQ choices and auto answer key table</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/jesseopdenbrouw/exam-randomizechoices) | [Guide](./homework-exams/exam-randomizechoices/README.md)<br/>[Showcase](./homework-exams/exam-randomizechoices/README_SHOWCASE.md) |
 
-### Diagrams & TikZ (10)
+### Diagrams & TikZ (15)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -485,6 +490,11 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="diagrams/tikzorbital/previews/01-cover.png" width="104" alt="tikzorbital Atomic & Molecular Orbital Diagrams"/> | **tikzorbital Atomic & Molecular Orbital Diagrams**<br/><sub>LPPL-1.3+ TikZ package for atomic orbitals, electron spins, and MO Walsh diagrams</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/gVallverdu/tikzorbital) | [Guide](./diagrams/tikzorbital/README.md)<br/>[Showcase](./diagrams/tikzorbital/README_SHOWCASE.md) |
 | <img src="diagrams/tikz-microbio/previews/01-gallery.png" width="104" alt="tikz-microbio Microbiology & Labware Vector Icons"/> | **tikz-microbio Microbiology & Labware Vector Icons**<br/><sub>CC0-1.0 pure-TikZ microbiology and wet-lab icons (bacteria, DNA, petri, tube)</sub> | `pdfLaTeX` | `CC0-1.0` | `Verified` | [Upstream](https://github.com/marccamb/tikz-microbio) | [Guide](./diagrams/tikz-microbio/README.md)<br/>[Showcase](./diagrams/tikz-microbio/README_SHOWCASE.md) |
 | <img src="diagrams/chemplants-tub/previews/01-carnot.png" width="104" alt="chemplants-tub Chemical & Thermodynamics P&ID Diagrams"/> | **chemplants-tub Chemical & Thermodynamics P&ID Diagrams**<br/><sub>LPPL-1.3c+ TU Berlin TikZ package for chemical and energy-system P&ID flowsheets</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [Upstream](https://github.com/berlin-hofmann/chemplants-tub) | [Guide](./diagrams/chemplants-tub/README.md)<br/>[Showcase](./diagrams/chemplants-tub/README_SHOWCASE.md) |
+| <img src="diagrams/janosh-diagrams/previews/01-conv.png" width="104" alt="janosh/diagrams Physics, Chemistry & ML TikZ Collection (72 Sources)"/> | **janosh/diagrams Physics, Chemistry & ML TikZ Collection (72 Sources)**<br/><sub>MIT scientific TikZ gallery (72 pure .tex sources, 125 KB, zero heavy binaries)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/janosh/diagrams) | [Guide](./diagrams/janosh-diagrams/README.md)<br/>[Showcase](./diagrams/janosh-diagrams/README_SHOWCASE.md) |
+| <img src="diagrams/opentikz/previews/01-flash-attention.png" width="104" alt="OpenTikZ AI/ML & Systems Vector Diagrams (Brand-Free)"/> | **OpenTikZ AI/ML & Systems Vector Diagrams (Brand-Free)**<br/><sub>MIT/CC0 AI architecture schematics: FlashAttention, LoRA, GAN, ResNet, Encoder-Decoder</sub> | `pdfLaTeX` | `MIT / CC0-1.0` | `Verified` | [Upstream](https://github.com/opentikz/opentikz) | [Guide](./diagrams/opentikz/README.md)<br/>[Showcase](./diagrams/opentikz/README_SHOWCASE.md) |
+| <img src="diagrams/tikz-physics/previews/01-2prong.png" width="104" alt="tikz-physics High-Energy Physics Feynman & Jet Diagrams"/> | **tikz-physics High-Energy Physics Feynman & Jet Diagrams**<br/><sub>MIT LuaLaTeX tikz-feynman diagrams for ISR recoil and boosted jet cones</sub> | `LuaLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/matthewfeickert/tikz-physics) | [Guide](./diagrams/tikz-physics/README.md)<br/>[Showcase](./diagrams/tikz-physics/README_SHOWCASE.md) |
+| <img src="diagrams/latex-blochsphere/previews/01-blochsphere.png" width="104" alt="blochsphere 3D Quantum Bloch Sphere Package"/> | **blochsphere 3D Quantum Bloch Sphere Package**<br/><sub>LPPL-1.3c pure-TikZ perspective Bloch sphere with gates and state trajectories</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/matthewwardrop/latex-blochsphere) | [Guide](./diagrams/latex-blochsphere/README.md)<br/>[Showcase](./diagrams/latex-blochsphere/README_SHOWCASE.md) |
+| <img src="diagrams/tikz-dimline/previews/01-bracket.png" width="104" alt="tikz-dimline Engineering CAD Dimension Line Package"/> | **tikz-dimline Engineering CAD Dimension Line Package**<br/><sub>LPPL/WTFPL dimensioning package with original L-bracket CAD sample</sub> | `pdfLaTeX` | `LPPL / WTFPL` | `Verified` | [Upstream](https://github.com/renard/tikz-dimline) | [Guide](./diagrams/tikz-dimline/README.md)<br/>[Showcase](./diagrams/tikz-dimline/README_SHOWCASE.md) |
 
 ### Quick Start
 

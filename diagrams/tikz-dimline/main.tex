@@ -1,0 +1,42 @@
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{amssymb}
+\usepackage{tikz-dimline}
+\usetikzlibrary{calc}
+
+\begin{document}
+\begin{tikzpicture}[scale=1.0, >=stealth]
+  % Grid backdrop (subtle)
+  \draw[help lines, step=0.5, color=gray!20] (-1,-1) grid (9,5.5);
+
+  % L-bracket mechanical part
+  \draw[thick, fill=blue!8]
+    (0,0) -- (7,0) -- (7,1.4) -- (2.2,1.4) -- (2.2,4.2) -- (0,4.2) -- cycle;
+
+  % Centerline for mounting hole
+  \draw[dash pattern=on 6pt off 2pt on 1pt off 2pt, gray!70!black]
+    (5.2,0.7) -- (5.2,1.8);
+  \draw[dash pattern=on 6pt off 2pt on 1pt off 2pt, gray!70!black]
+    (4.6,0.7) -- (5.8,0.7);
+  \draw[thick, fill=white] (5.2,0.7) circle (0.35);
+
+  % Top slot / hole
+  \draw[dash pattern=on 6pt off 2pt on 1pt off 2pt, gray!70!black]
+    (1.1,2.6) -- (1.1,3.8);
+  \draw[dash pattern=on 6pt off 2pt on 1pt off 2pt, gray!70!black]
+    (0.5,3.2) -- (1.7,3.2);
+  \draw[thick, fill=white] (1.1,3.2) circle (0.32);
+
+  % Dimension lines using tikz-dimline
+  \dimline[color=red!70!black, extension start length=-0.25, extension end length=-0.25]{(0,-0.6)}{(7,-0.6)}{70.0 mm}
+  \dimline[color=blue!70!black, extension start length=-0.25, extension end length=-0.25]{(0,4.7)}{(2.2,4.7)}{22.0 mm}
+  \dimline[color=blue!70!black, extension start length=-0.25, extension end length=-0.25]{(5.2,1.9)}{(7,1.9)}{18.0 mm}
+  \dimline[color=red!70!black, extension start length=-0.25, extension end length=-0.25]{(-0.6,0)}{(-0.6,4.2)}{42.0 mm}
+  \dimline[color=teal!70!black, extension start length=-0.25, extension end length=-0.25]{(7.6,0)}{(7.6,1.4)}{14.0 mm}
+  \dimline[color=teal!70!black, extension start length=-0.25, extension end length=-0.25]{(2.8,1.4)}{(2.8,4.2)}{28.0 mm}
+
+  % Title annotation
+  \node[anchor=west, font=\small\bfseries, text=black!80] at (3.0,3.8) {L-Bracket Technical Drawing};
+  \node[anchor=west, font=\scriptsize, text=black!60] at (3.0,3.35) {Scale 1:10 --- All dimensions in mm};
+  \node[anchor=west, font=\scriptsize, text=black!60] at (3.0,2.95) {Holes: $\varnothing$7.0 mm (bottom), $\varnothing$6.4 mm (side)};
+\end{tikzpicture}
+\end{document}

@@ -6931,5 +6931,178 @@
         "is_crop": false
       }
     ]
+  },
+  "diagrams/janosh-diagrams": {
+    "pdf": "assets/2d-convolution/2d-convolution.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-conv",
+        "page": 1,
+        "label_zh": "二维卷积操作示意图",
+        "label_en": "2D Convolution Schematic",
+        "png": "diagrams/janosh-diagrams/previews/01-conv.png",
+        "webp": "assets/previews/diagrams--janosh-diagrams/01-conv.webp",
+        "width": 694,
+        "height": 334,
+        "is_crop": false
+      },
+      {
+        "stem": "02-bose-einstein",
+        "page": 1,
+        "label_zh": "玻色-爱因斯坦分布 3D 曲面",
+        "label_en": "Bose-Einstein 3D Distribution",
+        "png": "diagrams/janosh-diagrams/previews/02-bose-einstein.png",
+        "webp": "assets/previews/diagrams--janosh-diagrams/02-bose-einstein.webp",
+        "width": 732,
+        "height": 542,
+        "is_crop": false
+      },
+      {
+        "stem": "03-feynman-loop",
+        "page": 1,
+        "label_zh": "费曼单圈图与微分方程",
+        "label_en": "Feynman Loop Diagram",
+        "png": "diagrams/janosh-diagrams/previews/03-feynman-loop.png",
+        "webp": "assets/previews/diagrams--janosh-diagrams/03-feynman-loop.webp",
+        "width": 295,
+        "height": 166,
+        "is_crop": false
+      },
+      {
+        "stem": "04-kohn-sham",
+        "page": 1,
+        "label_zh": "Kohn-Sham 自洽循环流程图",
+        "label_en": "Kohn-Sham SCF Cycle",
+        "png": "diagrams/janosh-diagrams/previews/04-kohn-sham.png",
+        "webp": "assets/previews/diagrams--janosh-diagrams/04-kohn-sham.webp",
+        "width": 621,
+        "height": 961,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/opentikz": {
+    "pdf": "examples/flash-attention/figure.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-flash-attention",
+        "page": 1,
+        "label_zh": "FlashAttention 显存层级与性能图",
+        "label_en": "FlashAttention Architecture",
+        "png": "diagrams/opentikz/previews/01-flash-attention.png",
+        "webp": "assets/previews/diagrams--opentikz/01-flash-attention.webp",
+        "width": 1100,
+        "height": 444,
+        "is_crop": false
+      },
+      {
+        "stem": "02-lora",
+        "page": 1,
+        "label_zh": "LoRA 低秩微调矩阵示意图",
+        "label_en": "LoRA Low-Rank Adaptation",
+        "png": "diagrams/opentikz/previews/02-lora.png",
+        "webp": "assets/previews/diagrams--opentikz/02-lora.webp",
+        "width": 1100,
+        "height": 593,
+        "is_crop": false
+      },
+      {
+        "stem": "03-gan",
+        "page": 1,
+        "label_zh": "生成对抗网络 GAN 结构图",
+        "label_en": "GAN Architecture",
+        "png": "diagrams/opentikz/previews/03-gan.png",
+        "webp": "assets/previews/diagrams--opentikz/03-gan.webp",
+        "width": 1100,
+        "height": 377,
+        "is_crop": false
+      },
+      {
+        "stem": "04-encoder-decoder",
+        "page": 1,
+        "label_zh": "编码器-解码器通用框架",
+        "label_en": "Encoder-Decoder Template",
+        "png": "diagrams/opentikz/previews/04-encoder-decoder.png",
+        "webp": "assets/previews/diagrams--opentikz/04-encoder-decoder.webp",
+        "width": 1100,
+        "height": 326,
+        "is_crop": false
+      },
+      {
+        "stem": "05-resnet-block",
+        "page": 1,
+        "label_zh": "ResNet 残差跳跃连接模块",
+        "label_en": "ResNet Residual Block",
+        "png": "diagrams/opentikz/previews/05-resnet-block.png",
+        "webp": "assets/previews/diagrams--opentikz/05-resnet-block.webp",
+        "width": 840,
+        "height": 668,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/tikz-physics": {
+    "pdf": "Xbb_2prong_ISR_recoil/Xbb_2prong_ISR_recoil.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-2prong",
+        "page": 1,
+        "label_zh": "双叉 X->bb 反冲喷注费曼图",
+        "label_en": "Xbb 2-Prong ISR Recoil",
+        "png": "diagrams/tikz-physics/previews/01-2prong.png",
+        "webp": "assets/previews/diagrams--tikz-physics/01-2prong.webp",
+        "width": 785,
+        "height": 233,
+        "is_crop": false
+      },
+      {
+        "stem": "02-isr",
+        "page": 1,
+        "label_zh": "初态辐射 ISR 费曼图",
+        "label_en": "Xbb ISR Diagram",
+        "png": "diagrams/tikz-physics/previews/02-isr.png",
+        "webp": "assets/previews/diagrams--tikz-physics/02-isr.webp",
+        "width": 700,
+        "height": 361,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/latex-blochsphere": {
+    "pdf": "example.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-blochsphere",
+        "page": 1,
+        "label_zh": "三维量子布洛赫球与态演化轨迹",
+        "label_en": "3D Quantum Bloch Sphere",
+        "png": "diagrams/latex-blochsphere/previews/01-blochsphere.png",
+        "webp": "assets/previews/diagrams--latex-blochsphere/01-blochsphere.webp",
+        "width": 299,
+        "height": 322,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/tikz-dimline": {
+    "pdf": "main.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-bracket",
+        "page": 1,
+        "label_zh": "L 型机械零件工程尺寸标注图",
+        "label_en": "L-Bracket CAD Dimensioning",
+        "png": "diagrams/tikz-dimline/previews/01-bracket.png",
+        "webp": "assets/previews/diagrams--tikz-dimline/01-bracket.webp",
+        "width": 966,
+        "height": 614,
+        "is_crop": false
+      }
+    ]
   }
 }

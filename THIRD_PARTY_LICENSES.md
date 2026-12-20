@@ -144,3 +144,8 @@ All non-original templates remain licensed under their respective upstream open-
 | `homework-exams/exam-randomizechoices` | Jesse E. J. op den Brouw | `LPPL-1.3+` | `77f44b8f49` | [https://github.com/jesseopdenbrouw/exam-randomizechoices](https://github.com/jesseopdenbrouw/exam-randomizechoices) |
 | `papers/template-articulo` | Pablo Pizarro R. | `MIT` | `930a12e904` | [https://github.com/Template-Latex/Template-Articulo](https://github.com/Template-Latex/Template-Articulo) |
 | `notes/uol-physics-report` | Jan Eike Suchard | `LPPL-1.3c` | `7f13ae043f` | [https://github.com/captainsuchard/uol-physics-report](https://github.com/captainsuchard/uol-physics-report) |
+| `diagrams/janosh-diagrams` | Janosh Riebesell | `MIT` | `df46c8b717` | [https://github.com/janosh/diagrams](https://github.com/janosh/diagrams) |
+| `diagrams/opentikz` | OpenTikZ contributors | `MIT / CC0-1.0` | `359befbf8e` | [https://github.com/opentikz/opentikz](https://github.com/opentikz/opentikz) |
+| `diagrams/tikz-physics` | Matthew Feickert | `MIT` | `f501399096` | [https://github.com/matthewfeickert/tikz-physics](https://github.com/matthewfeickert/tikz-physics) |
+| `diagrams/latex-blochsphere` | Matthew Wardrop | `LPPL-1.3c` | `44b428329e` | [https://github.com/matthewwardrop/latex-blochsphere](https://github.com/matthewwardrop/latex-blochsphere) |
+| `diagrams/tikz-dimline` | Sebastien Gross | `LPPL / WTFPL` | `1967d09342` | [https://github.com/renard/tikz-dimline](https://github.com/renard/tikz-dimline) |
