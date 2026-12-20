@@ -702,5 +702,21 @@
   "thesis/ummto-thesis": {
     "url": "https://github.com/samysadi/ummto-latex",
     "commit": "cb2f660692b2e13ac121149bfdf05a94dcdca964"
+  },
+  "papers/rebuttal-starter": {
+    "url": "https://github.com/alcyonecraft/latex-rebuttal-starter",
+    "commit": "46e73952620add0b1589b3104448ff54391b90cf"
+  },
+  "diagrams/tikz-cd": {
+    "url": "https://github.com/astoff/tikz-cd",
+    "commit": "ca0b856c01c1205abc58985e09c656e944b0b4b1"
+  },
+  "notes/research-logbook": {
+    "url": "https://github.com/JJGO/research-logbook",
+    "commit": "c124423711d92b78ffb65659bcf598cbefab03ae"
+  },
+  "posters/ucla-poster": {
+    "url": "https://github.com/wusunlab/beamerposter-ucla",
+    "commit": "1791fd3246537d076428ebd19f011f72ac554824"
   }
 }

@@ -1,0 +1,143 @@
+\input tikz.tex
+
+\usetikzlibrary{cd}
+
+\tikzcd
+  A \arrow{rd} \arrow{r}{\phi} & B \\
+                               & C 
+\endtikzcd
+
+\tikzcd
+  A \arrow{r}{\psi} \arrow[color=red]{d}
+    & B \arrow{d}[color=red]{\psi} \\
+  C \arrow[color=red]{r}[color=blue]{\eta}
+    & D
+\endtikzcd
+
+\tikzcd
+  A \arrow[r, "\phi"] \arrow[d, color=red]
+    & B \arrow[d, "\psi" color=red] \\
+  C \arrow[r, color=red, "\eta" color=blue]
+    & D
+\endtikzcd
+
+\tikzcd
+  A \arrow{r}[near start]{\phi}[swap]{\psi}[near end]{\eta} & B    
+\endtikzcd
+
+\tikzcd
+  A \rar{\psi} \dar[color=red]
+    & B \dar[][color=red]{\psi} \\
+  C \rar[color=red][color=blue]{\eta} \urar[dashed]
+    & D
+\endtikzcd
+
+$$
+\tikzcd
+  T
+  \arrow[bend left]{drr}{x}
+  \arrow[bend right]{ddr}{y}
+  \arrow[dotted]{dr}[description]{(x,y)} & & \\
+    & X \times_Z Y \arrow{r}{p} \arrow{d}{q}
+      & X \arrow{d}{f} \\
+    & Y \arrow{r}{g}
+      & Z
+\endtikzcd
+$$
+
+$$
+\tikzcd[column sep=tiny]
+    & \pi_1(U_1) \ar[dr] \ar[drr, "j_1", bend left=20]
+      &
+        &[1.5em] \\
+  \pi_1(U_1\cap U_2) \ar[ur, "i_1"] \ar[dr, "i_2"']
+    &
+      & \pi_1(U_1) \ast_{ \pi_1(U_1\cap U_2)} \pi_1(U_2) \ar[r, dashed, "\simeq"]
+        & \pi_1(X) \\
+    & \pi_1(U_2) \ar[ur]\ar[urr, "j_2"', bend right=20]
+      &
+        &
+\endtikzcd
+$$
+
+\tikzcd[column sep=small]
+               & A \arrow{dl}\arrow{dr} & \\
+  B \arrow{rr} &                        & C 
+\endtikzcd
+
+\tikzcd[row sep=tiny]
+                         & B \arrow{dd} \\
+  A \arrow{ur}\arrow{dr} &              \\
+                         & C
+\endtikzcd
+
+\tikzcd
+    A \arrow[yshift=0.7ex]{r} \arrow[yshift=-0.7ex]{r}
+      & B \arrow[xshift=0.7ex]{d} \arrow[xshift=-0.7ex]{d} \\
+      & C
+\endtikzcd
+
+\tikzcd
+    A \arrow[red, shift left=1.5ex]{r} \arrow{r}
+      \arrow[blue, shift right=1.5ex]{dr} \arrow{dr}
+      & B \arrow[purple, shift left=1.5ex]{d} \arrow{d}\\
+      & C
+\endtikzcd
+
+\tikzcd[cells={nodes={draw=gray}}]
+  A \arrow[black]{r}
+    \arrow[blue, end anchor=north east]{r}
+    \arrow[red,
+           start anchor={[xshift=-1ex]},
+           end anchor={[yshift=2ex]north east}]{r}
+    & B
+\endtikzcd
+
+\tikzcd
+  A \arrow{dr} & B \arrow[crossing over]{dl} \\
+  C            & D
+\endtikzcd
+
+\tikzcd[row sep=scriptsize, column sep=scriptsize]
+  & f^* E_V \arrow{dl}\arrow{rr}\arrow{dd} & & E_V \arrow{dl}\arrow{dd} \\
+  f^* E \arrow[crossing over]{rr}\arrow{dd} & & E \\
+  & U \arrow{dl}\arrow{rr} &  & V \arrow{dl} \\
+  M \arrow{rr} & & N\arrow[crossing over, leftarrow]{uu}\\
+\endtikzcd
+
+\tikzcd
+  A \arrow[controls={+(1.5,0.5) and +(-1,0.8)}]{dr}
+    \arrow[dashed, to path=|- (\tikztotarget)]{dr}
+    & \\
+    & B \arrow[loop right]{}
+\endtikzcd
+
+\tikzcd
+  A \arrow{r}
+    & B \arrow{r}
+        \arrow[draw=none]{d}[name=Z, shape=coordinate]{}
+    & C \arrow[rounded corners,
+               to path={ -- ([xshift=2ex]\tikztostart.east)
+                         |- (Z) [near end]\tikztonodes
+                         -| ([xshift=-2ex]\tikztotarget.west)
+                         -- (\tikztotarget)}]
+              {dll}{\delta} \\
+  D \arrow{r}
+    & E \arrow{r}
+      & F
+\endtikzcd
+
+\tikzcd
+  A \arrow{d} \arrow[bend left]{dr}[name=U,below]{}\\
+  B \arrow{r} \arrow[Rightarrow,to path=-- (U) \tikztonodes]{}{\psi} & C
+\endtikzcd
+
+\tikzcd
+  A \arrow[bend left=50]{r}[name=U,below]{}
+    \arrow[bend right=50]{r}[name=D]{}
+    & B
+  \arrow[Rightarrow,to path=(U) -- (D)]{}
+\endtikzcd
+
+
+\bye

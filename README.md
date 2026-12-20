@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**170 套精选开源 LaTeX 模板 · 9 大分类 · 642 张真实编译截图 · 含 29 套 Beamer 主题与国内外高校汇总**
+**174 套精选开源 LaTeX 模板 · 9 大分类 · 649 张真实编译截图 · 含 29 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-170-334155?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-174-334155?style=flat-square)](#模板总目录)
 [![Beamer](https://img.shields.io/badge/Beamer_Themes-29-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-642-64748b?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-649-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -35,12 +35,12 @@ latex-templates-hub/
 |-- slides/              # 演示文稿 Beamer（29 套）
 |-- thesis/              # 学位论文（30 套）
 |-- books/               # 书籍与教材（15 套）
-|-- papers/              # 学术论文与预印本（16 套）
+|-- papers/              # 学术论文与预印本（17 套）
 |-- resumes/             # 简历与 CV（16 套）
-|-- posters/             # 学术海报（16 套）
-|-- notes/               # 笔记与速查表（16 套）
+|-- posters/             # 学术海报（17 套）
+|-- notes/               # 笔记与速查表（17 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（17 套）
-|-- diagrams/            # 科研绘图与 TikZ（15 套）
+|-- diagrams/            # 科研绘图与 TikZ（16 套）
 |-- catalog/             # 结构化 JSON 数据清单
 |-- docs/                # GitHub Pages 静态站点
 |-- scripts/             # 截图渲染、文档生成与投票同步脚本
@@ -142,7 +142,7 @@ latex-templates-hub/
 | <img src="books/mattynaz-notes/previews/01-page1.png" width="104" alt="mattynaz/latex-notes 哈佛风格边注教材与讲义书类"/> | **mattynaz/latex-notes 哈佛风格边注教材与讲义书类**<br/><sub>MIT 精致 Palatino 边注书类，含边栏课程信息、边注小图与浅灰定理框</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/mattynaz/latex-notes) | [使用/AI指南](./books/mattynaz-notes/README.md)<br/>[模块截图](./books/mattynaz-notes/README_SHOWCASE.md) |
 | <img src="books/subook/previews/01-cover.png" width="104" alt="SuBook 牛津风格宽边注教材与专著文档类"/> | **SuBook 牛津风格宽边注教材与专著文档类**<br/><sub>LPPL-1.3c 教材代表作，支持分部自动变色章徽、1.5 栏旁注、通栏图表与多彩定理框</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/ChangxingSu/subook) | [使用/AI指南](./books/subook/README.md)<br/>[模块截图](./books/subook/README_SHOWCASE.md) |
 
-### 学术论文与预印本 (16)
+### 学术论文与预印本 (17)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -162,6 +162,7 @@ latex-templates-hub/
 | <img src="papers/algorithmlite/previews/01-intro.png" width="104" alt="algorithmlite 轻量无障碍算法浮动体宏包（CTAN）"/> | **algorithmlite 轻量无障碍算法浮动体宏包（CTAN）**<br/><sub>LPPL-1.3c+ 日本 CTAN 新锐算法浮动体包，不劫持 caption 且支持 Tagged PDF</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [上游仓库](https://github.com/munepi/algorithmlite) | [使用/AI指南](./papers/algorithmlite/README.md)<br/>[模块截图](./papers/algorithmlite/README_SHOWCASE.md) |
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo 拉美西语双栏学术论文模板"/> | **Template-Articulo 拉美西语双栏学术论文模板**<br/><sub>MIT 智利高校社区西语论文模板（含多作者 ORCID、环绕图与公式工具）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Template-Latex/Template-Articulo) | [使用/AI指南](./papers/template-articulo/README.md)<br/>[模块截图](./papers/template-articulo/README_SHOWCASE.md) |
 | <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）"/> | **LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）**<br/><sub>MIT 极简 6 KB 纯源码审稿回复信，自带灰色已答条与红色待办警示条</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [使用/AI指南](./papers/review-reply/README.md)<br/>[模块截图](./papers/review-reply/README_SHOWCASE.md) |
+| <img src="papers/rebuttal-starter/previews/01-summary.png" width="104" alt="克制风零蓝链接审稿逐点回复信模板（2026 MIT）"/> | **克制风零蓝链接审稿逐点回复信模板（2026 MIT）**<br/><sub>MIT 2026 单文件审稿回复信，首屏编辑汇总三线表 + 砖红修订高亮，零脆弱宏包依赖</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/alcyonecraft/latex-rebuttal-starter) | [使用/AI指南](./papers/rebuttal-starter/README.md)<br/>[模块截图](./papers/rebuttal-starter/README_SHOWCASE.md) |
 
 ### 简历与 CV (16)
 
@@ -184,7 +185,7 @@ latex-templates-hub/
 | <img src="resumes/moderncv/previews/01-cv-p1.png" width="104" alt="moderncv 经典权威个人简历与求职信文档类"/> | **moderncv 经典权威个人简历与求职信文档类**<br/><sub>LPPL-1.3c 全球最具影响力的 LaTeX 简历类，内置多套经典版式与配色</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/moderncv/moderncv) | [使用/AI指南](./resumes/moderncv/README.md)<br/>[模块截图](./resumes/moderncv/README_SHOWCASE.md) |
 | <img src="resumes/limecv/previews/01-cv-p1.png" width="104" alt="limecv 清新青绿侧边栏现代简历类（CTAN）"/> | **limecv 清新青绿侧边栏现代简历类（CTAN）**<br/><sub>LPPL-1.3c 现代双栏侧边栏简历，自带语言进度条、技能点阵与项目卡片</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/opieters/limecv) | [使用/AI指南](./resumes/limecv/README.md)<br/>[模块截图](./resumes/limecv/README_SHOWCASE.md) |
 
-### 学术海报 (16)
+### 学术海报 (17)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -204,8 +205,9 @@ latex-templates-hub/
 | <img src="posters/aau-poster/previews/01-full.png" width="104" alt="丹麦奥尔堡大学深蓝 A0 学术海报（无徽标版）"/> | **丹麦奥尔堡大学深蓝 A0 学术海报（无徽标版）**<br/><sub>BSD-3-Clause 北欧高校 xebaposter 三栏海报，配深海蓝标题带与简洁表公式</sub> | `pdfLaTeX` | `BSD-3-Clause` | `Verified` | [上游仓库](https://github.com/jkjaer/aauLatexTemplates) | [使用/AI指南](./posters/aau-poster/README.md)<br/>[模块截图](./posters/aau-poster/README_SHOWCASE.md) |
 | <img src="posters/uo-poster/previews/01-full.png" width="104" alt="俄勒冈大学森绿三栏 tikzposter 学术海报（无徽标版）"/> | **俄勒冈大学森绿三栏 tikzposter 学术海报（无徽标版）**<br/><sub>MIT 北美高校优雅森绿圆角卡片 A0 海报（示例图直接调用 mwe 占位）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/ZaydH/uo_poster_template) | [使用/AI指南](./posters/uo-poster/README.md)<br/>[模块截图](./posters/uo-poster/README_SHOWCASE.md) |
 | <img src="posters/oist-poster/previews/01-full.png" width="104" alt="日本冲绳科学技术大学院大学 OIST 四栏横版 baposter 海报（无徽标版）"/> | **日本冲绳科学技术大学院大学 OIST 四栏横版 baposter 海报（无徽标版）**<br/><sub>MIT 日本高校绯红圆角渐变头 A0 横版网格海报（Palatino 字体）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/oist/LaTeX-template-OIST-posters) | [使用/AI指南](./posters/oist-poster/README.md)<br/>[模块截图](./posters/oist-poster/README_SHOWCASE.md) |
+| <img src="posters/ucla-poster/previews/01-full.png" width="104" alt="加州大学洛杉矶分校 UCLA 晴空蓝白卡片学术海报（无校徽版）"/> | **加州大学洛杉矶分校 UCLA 晴空蓝白卡片学术海报（无校徽版）**<br/><sub>MIT 北美高校独立 beamerposter 主题（非 I6pd2 分支），高对比蓝金白卡片网格</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/wusunlab/beamerposter-ucla) | [使用/AI指南](./posters/ucla-poster/README.md)<br/>[模块截图](./posters/ucla-poster/README_SHOWCASE.md) |
 
-### 笔记与讲义 (16)
+### 笔记与讲义 (17)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -225,6 +227,7 @@ latex-templates-hub/
 | <img src="notes/fsphys-protokoll/previews/01-cover.png" width="104" alt="德国物理系经典实验批改封面与报告模板（Praktikumsprotokoll）"/> | **德国物理系经典实验批改封面与报告模板（Praktikumsprotokoll）**<br/><sub>MIT 经典德式实验报告评分表封面（初交/返工/误差分析勾选框，无校徽）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/fsphys/praktikum-protokollvorlage-latex) | [使用/AI指南](./notes/fsphys-protokoll/README.md)<br/>[模块截图](./notes/fsphys-protokoll/README_SHOWCASE.md) |
 | <img src="notes/modernclassnotes/previews/01-cover.png" width="104" alt="Modern Class Notes 现代课程讲义与工作纸框架（多语言）"/> | **Modern Class Notes 现代课程讲义与工作纸框架（多语言）**<br/><sub>LPPL-1.3c / MIT 双授权，2026 CTAN 新包，含讲义/提纲/作业三种模式与配色</sub> | `pdfLaTeX` | `LPPL-1.3c / MIT` | `Verified` | [上游仓库](https://github.com/aurghya-0/Modern-Class-Notes-Latex) | [使用/AI指南](./notes/modernclassnotes/README.md)<br/>[模块截图](./notes/modernclassnotes/README_SHOWCASE.md) |
 | <img src="notes/lecture-note-subfiles/previews/01-cover.png" width="104" alt="模块化 subfiles 课程讲义模板（含 3D pgfplots 曲面图）"/> | **模块化 subfiles 课程讲义模板（含 3D pgfplots 曲面图）**<br/><sub>MIT 土耳其 METU 物理系风格，支持章节独立编译与分离坐标轴 3D 绘图</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/kurabirko/latex-lecture-note-template) | [使用/AI指南](./notes/lecture-note-subfiles/README.md)<br/>[模块截图](./notes/lecture-note-subfiles/README_SHOWCASE.md) |
+| <img src="notes/research-logbook/previews/01-cover.png" width="104" alt="可复现科研实验日志模板（Research Diary）"/> | **可复现科研实验日志模板（Research Diary）**<br/><sub>MIT 计算机/机器学习实验记录本，含日期页眉、开关式 TikZ/代码/算法与提示框</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/JJGO/research-logbook) | [使用/AI指南](./notes/research-logbook/README.md)<br/>[模块截图](./notes/research-logbook/README_SHOWCASE.md) |
 
 ### 作业与试卷 (17)
 
@@ -248,7 +251,7 @@ latex-templates-hub/
 | <img src="homework-exams/xjtu-course-report/previews/01-cover.png" width="104" alt="简约扁平风中文课程报告模板（西交风格）"/> | **简约扁平风中文课程报告模板（西交风格）**<br/><sub>MIT 极简单文件中文课程报告/实验作业模板（无校徽占位版，XeLaTeX）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template) | [使用/AI指南](./homework-exams/xjtu-course-report/README.md)<br/>[模块截图](./homework-exams/xjtu-course-report/README_SHOWCASE.md) |
 | <img src="homework-exams/exam-randomizechoices/previews/01-questions.png" width="104" alt="exam-randomizechoices 随机选项选择题试卷宏包"/> | **exam-randomizechoices 随机选项选择题试卷宏包**<br/><sub>CTAN 扩展 exam 文档类，支持打乱选项顺序与自动生成三栏答案表</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/jesseopdenbrouw/exam-randomizechoices) | [使用/AI指南](./homework-exams/exam-randomizechoices/README.md)<br/>[模块截图](./homework-exams/exam-randomizechoices/README_SHOWCASE.md) |
 
-### 科研绘图与 TikZ (15)
+### 科研绘图与 TikZ (16)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -267,6 +270,7 @@ latex-templates-hub/
 | <img src="diagrams/tikz-physics/previews/01-2prong.png" width="104" alt="tikz-physics 高能物理费曼图与喷注示意图"/> | **tikz-physics 高能物理费曼图与喷注示意图**<br/><sub>MIT LuaLaTeX + tikz-feynman 粒子对撞初态辐射（ISR）与双叉喷注锥示意</sub> | `LuaLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/matthewfeickert/tikz-physics) | [使用/AI指南](./diagrams/tikz-physics/README.md)<br/>[模块截图](./diagrams/tikz-physics/README_SHOWCASE.md) |
 | <img src="diagrams/latex-blochsphere/previews/01-blochsphere.png" width="104" alt="blochsphere 三维量子布洛赫球绘图宏包"/> | **blochsphere 三维量子布洛赫球绘图宏包**<br/><sub>LPPL-1.3c 纯 TikZ 透视布洛赫球、经纬网格与门操作演化轨迹</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/matthewwardrop/latex-blochsphere) | [使用/AI指南](./diagrams/latex-blochsphere/README.md)<br/>[模块截图](./diagrams/latex-blochsphere/README_SHOWCASE.md) |
 | <img src="diagrams/tikz-dimline/previews/01-bracket.png" width="104" alt="tikz-dimline 工程制图尺寸标注宏包"/> | **tikz-dimline 工程制图尺寸标注宏包**<br/><sub>LPPL / WTFPL 轻量尺寸线标注宏包，附原创 L 型支架机械图示例</sub> | `pdfLaTeX` | `LPPL / WTFPL` | `Verified` | [上游仓库](https://github.com/renard/tikz-dimline) | [使用/AI指南](./diagrams/tikz-dimline/README.md)<br/>[模块截图](./diagrams/tikz-dimline/README_SHOWCASE.md) |
+| <img src="diagrams/tikz-cd/previews/01-arrows.png" width="104" alt="tikz-cd 数学交换图权威示例与源码手册"/> | **tikz-cd 数学交换图权威示例与源码手册**<br/><sub>LPPL-1.3+ 数学绘图经典，涵盖拉回/推出、正合列、二维弯箭与三维纤维丛立方体</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/astoff/tikz-cd) | [使用/AI指南](./diagrams/tikz-cd/README.md)<br/>[模块截图](./diagrams/tikz-cd/README_SHOWCASE.md) |
 
 ### 超大 LaTeX 集合仓库导航（Mega Collections）
 
@@ -324,7 +328,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **170 open-source LaTeX templates** across **9 categories** (including **29 Beamer presentation themes** and **30 university thesis classes**), verified locally with **642 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **174 open-source LaTeX templates** across **9 categories** (including **29 Beamer presentation themes** and **30 university thesis classes**), verified locally with **649 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -424,7 +428,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="books/mattynaz-notes/previews/01-page1.png" width="104" alt="mattynaz/latex-notes Margin-Note Textbook & Lecture Notes Class"/> | **mattynaz/latex-notes Margin-Note Textbook & Lecture Notes Class**<br/><sub>MIT refined Palatino lecture-notes class with margin metadata, figures, and theorems</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/mattynaz/latex-notes) | [Guide](./books/mattynaz-notes/README.md)<br/>[Showcase](./books/mattynaz-notes/README_SHOWCASE.md) |
 | <img src="books/subook/previews/01-cover.png" width="104" alt="SuBook Oxford-Style Margin-Note Textbook & Book Class"/> | **SuBook Oxford-Style Margin-Note Textbook & Book Class**<br/><sub>LPPL-1.3c textbook class with part-colored chapter badges, sidenotes, and theorem boxes</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/ChangxingSu/subook) | [Guide](./books/subook/README.md)<br/>[Showcase](./books/subook/README_SHOWCASE.md) |
 
-### Papers & Preprints (16)
+### Papers & Preprints (17)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -444,6 +448,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="papers/algorithmlite/previews/01-intro.png" width="104" alt="algorithmlite Lightweight Tagged-PDF Algorithm Float (CTAN)"/> | **algorithmlite Lightweight Tagged-PDF Algorithm Float (CTAN)**<br/><sub>LPPL-1.3c+ modern CTAN algorithm float compatible with caption & Tagged PDF</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [Upstream](https://github.com/munepi/algorithmlite) | [Guide](./papers/algorithmlite/README.md)<br/>[Showcase](./papers/algorithmlite/README_SHOWCASE.md) |
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo Spanish Two-Column Article Template (LATAM)"/> | **Template-Articulo Spanish Two-Column Article Template (LATAM)**<br/><sub>MIT Chilean community Spanish article template (ORCID authors, wrapped figs)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Template-Latex/Template-Articulo) | [Guide](./papers/template-articulo/README.md)<br/>[Showcase](./papers/template-articulo/README_SHOWCASE.md) |
 | <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter"/> | **LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter**<br/><sub>MIT minimalist 6 KB rebuttal letter with gray reply bars and red todo alerts</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [Guide](./papers/review-reply/README.md)<br/>[Showcase](./papers/review-reply/README_SHOWCASE.md) |
+| <img src="papers/rebuttal-starter/previews/01-summary.png" width="104" alt="Restrained Zero-Blue Point-by-Point Rebuttal Starter (2026 MIT)"/> | **Restrained Zero-Blue Point-by-Point Rebuttal Starter (2026 MIT)**<br/><sub>MIT 2026 single-file rebuttal starter with editor summary table and brick-red diffs</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/alcyonecraft/latex-rebuttal-starter) | [Guide](./papers/rebuttal-starter/README.md)<br/>[Showcase](./papers/rebuttal-starter/README_SHOWCASE.md) |
 
 ### Resumes & CVs (16)
 
@@ -466,7 +471,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="resumes/moderncv/previews/01-cv-p1.png" width="104" alt="moderncv Classic Curriculum Vitae & Cover Letter Class"/> | **moderncv Classic Curriculum Vitae & Cover Letter Class**<br/><sub>LPPL-1.3c canonical LaTeX CV class with classic, casual, banking, and fancy styles</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/moderncv/moderncv) | [Guide](./resumes/moderncv/README.md)<br/>[Showcase](./resumes/moderncv/README_SHOWCASE.md) |
 | <img src="resumes/limecv/previews/01-cv-p1.png" width="104" alt="limecv Sage-Green Modern Sidebar CV Class (CTAN)"/> | **limecv Sage-Green Modern Sidebar CV Class (CTAN)**<br/><sub>LPPL-1.3c modern sidebar CV with language bars, skill dots, and project cards</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/opieters/limecv) | [Guide](./resumes/limecv/README.md)<br/>[Showcase](./resumes/limecv/README_SHOWCASE.md) |
 
-### Academic Posters (16)
+### Academic Posters (17)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -486,8 +491,9 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="posters/aau-poster/previews/01-full.png" width="104" alt="Aalborg University Deep-Blue A0 Poster (Denmark, Logo-Free)"/> | **Aalborg University Deep-Blue A0 Poster (Denmark, Logo-Free)**<br/><sub>BSD-3-Clause Danish xebaposter 3-column layout with deep-blue banner</sub> | `pdfLaTeX` | `BSD-3-Clause` | `Verified` | [Upstream](https://github.com/jkjaer/aauLatexTemplates) | [Guide](./posters/aau-poster/README.md)<br/>[Showcase](./posters/aau-poster/README_SHOWCASE.md) |
 | <img src="posters/uo-poster/previews/01-full.png" width="104" alt="University of Oregon Forest-Green tikzposter Template (Logo-Free)"/> | **University of Oregon Forest-Green tikzposter Template (Logo-Free)**<br/><sub>MIT forest-green rounded-card A0 tikzposter using built-in mwe placeholders</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/ZaydH/uo_poster_template) | [Guide](./posters/uo-poster/README.md)<br/>[Showcase](./posters/uo-poster/README_SHOWCASE.md) |
 | <img src="posters/oist-poster/previews/01-full.png" width="104" alt="OIST 4-Column Landscape baposter Template (Japan, Logo-Free)"/> | **OIST 4-Column Landscape baposter Template (Japan, Logo-Free)**<br/><sub>MIT Japanese university 4-col landscape A0 baposter with crimson rounded headers</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/oist/LaTeX-template-OIST-posters) | [Guide](./posters/oist-poster/README.md)<br/>[Showcase](./posters/oist-poster/README_SHOWCASE.md) |
+| <img src="posters/ucla-poster/previews/01-full.png" width="104" alt="UCLA Sky-Blue White-Card beamerposter Theme (Logo-Free)"/> | **UCLA Sky-Blue White-Card beamerposter Theme (Logo-Free)**<br/><sub>MIT standalone UCLA beamerposter theme with crisp sky-blue backdrop and gold rule</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/wusunlab/beamerposter-ucla) | [Guide](./posters/ucla-poster/README.md)<br/>[Showcase](./posters/ucla-poster/README_SHOWCASE.md) |
 
-### Notes & Handouts (16)
+### Notes & Handouts (17)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -507,6 +513,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="notes/fsphys-protokoll/previews/01-cover.png" width="104" alt="German Physics Praktikumsprotokoll Grading Cover & Report"/> | **German Physics Praktikumsprotokoll Grading Cover & Report**<br/><sub>MIT authentic German physics lab grading cover sheet and report (logo-free)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/fsphys/praktikum-protokollvorlage-latex) | [Guide](./notes/fsphys-protokoll/README.md)<br/>[Showcase](./notes/fsphys-protokoll/README_SHOWCASE.md) |
 | <img src="notes/modernclassnotes/previews/01-cover.png" width="104" alt="Modern Class Notes Multilingual Lecture & Worksheet Framework"/> | **Modern Class Notes Multilingual Lecture & Worksheet Framework**<br/><sub>Dual LPPL-1.3c/MIT 2026 CTAN class with notes, handout, and worksheet modes</sub> | `pdfLaTeX` | `LPPL-1.3c / MIT` | `Verified` | [Upstream](https://github.com/aurghya-0/Modern-Class-Notes-Latex) | [Guide](./notes/modernclassnotes/README.md)<br/>[Showcase](./notes/modernclassnotes/README_SHOWCASE.md) |
 | <img src="notes/lecture-note-subfiles/previews/01-cover.png" width="104" alt="Modular subfiles Lecture Notes Template with 3D pgfplots Surface"/> | **Modular subfiles Lecture Notes Template with 3D pgfplots Surface**<br/><sub>MIT KOMA-Script + subfiles modular notes with detached-axis 3D pgfplots</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/kurabirko/latex-lecture-note-template) | [Guide](./notes/lecture-note-subfiles/README.md)<br/>[Showcase](./notes/lecture-note-subfiles/README_SHOWCASE.md) |
+| <img src="notes/research-logbook/previews/01-cover.png" width="104" alt="Reproducible Research Logbook & Experiment Diary Template"/> | **Reproducible Research Logbook & Experiment Diary Template**<br/><sub>MIT ML/CS research diary with date headers, toggleable TikZ/listings/algorithms, and tip boxes</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/JJGO/research-logbook) | [Guide](./notes/research-logbook/README.md)<br/>[Showcase](./notes/research-logbook/README_SHOWCASE.md) |
 
 ### Homework & Exams (17)
 
@@ -530,7 +537,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="homework-exams/xjtu-course-report/previews/01-cover.png" width="104" alt="Minimalist Flat Chinese Course Report Template (XJTU-Style)"/> | **Minimalist Flat Chinese Course Report Template (XJTU-Style)**<br/><sub>MIT clean single-file flat Chinese course report template (logo-free, XeLaTeX)</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template) | [Guide](./homework-exams/xjtu-course-report/README.md)<br/>[Showcase](./homework-exams/xjtu-course-report/README_SHOWCASE.md) |
 | <img src="homework-exams/exam-randomizechoices/previews/01-questions.png" width="104" alt="exam-randomizechoices Randomized MCQ Exam Package"/> | **exam-randomizechoices Randomized MCQ Exam Package**<br/><sub>CTAN exam.cls extension with shuffled MCQ choices and auto answer key table</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/jesseopdenbrouw/exam-randomizechoices) | [Guide](./homework-exams/exam-randomizechoices/README.md)<br/>[Showcase](./homework-exams/exam-randomizechoices/README_SHOWCASE.md) |
 
-### Diagrams & TikZ (15)
+### Diagrams & TikZ (16)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -549,6 +556,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="diagrams/tikz-physics/previews/01-2prong.png" width="104" alt="tikz-physics High-Energy Physics Feynman & Jet Diagrams"/> | **tikz-physics High-Energy Physics Feynman & Jet Diagrams**<br/><sub>MIT LuaLaTeX tikz-feynman diagrams for ISR recoil and boosted jet cones</sub> | `LuaLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/matthewfeickert/tikz-physics) | [Guide](./diagrams/tikz-physics/README.md)<br/>[Showcase](./diagrams/tikz-physics/README_SHOWCASE.md) |
 | <img src="diagrams/latex-blochsphere/previews/01-blochsphere.png" width="104" alt="blochsphere 3D Quantum Bloch Sphere Package"/> | **blochsphere 3D Quantum Bloch Sphere Package**<br/><sub>LPPL-1.3c pure-TikZ perspective Bloch sphere with gates and state trajectories</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/matthewwardrop/latex-blochsphere) | [Guide](./diagrams/latex-blochsphere/README.md)<br/>[Showcase](./diagrams/latex-blochsphere/README_SHOWCASE.md) |
 | <img src="diagrams/tikz-dimline/previews/01-bracket.png" width="104" alt="tikz-dimline Engineering CAD Dimension Line Package"/> | **tikz-dimline Engineering CAD Dimension Line Package**<br/><sub>LPPL/WTFPL dimensioning package with original L-bracket CAD sample</sub> | `pdfLaTeX` | `LPPL / WTFPL` | `Verified` | [Upstream](https://github.com/renard/tikz-dimline) | [Guide](./diagrams/tikz-dimline/README.md)<br/>[Showcase](./diagrams/tikz-dimline/README_SHOWCASE.md) |
+| <img src="diagrams/tikz-cd/previews/01-arrows.png" width="104" alt="tikz-cd Commutative Diagrams Canonical Source & Examples"/> | **tikz-cd Commutative Diagrams Canonical Source & Examples**<br/><sub>LPPL-1.3+ canonical commutative diagram source with pullbacks, bundles, and arrow tips</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/astoff/tikz-cd) | [Guide](./diagrams/tikz-cd/README.md)<br/>[Showcase](./diagrams/tikz-cd/README_SHOWCASE.md) |
 
 ### Quick Start
 

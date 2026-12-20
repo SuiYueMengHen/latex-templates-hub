@@ -8080,5 +8080,106 @@
         "is_crop": false
       }
     ]
+  },
+  "papers/rebuttal-starter": {
+    "pdf": "rebuttal_starter.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-summary",
+        "page": 1,
+        "label_zh": "15 秒编辑汇总三线表与审稿意见框",
+        "label_en": "Editor Summary Table & Comment Boxes",
+        "png": "papers/rebuttal-starter/previews/01-summary.png",
+        "webp": "assets/previews/papers--rebuttal-starter/01-summary.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-reviewer2",
+        "page": 2,
+        "label_zh": "砖红修订对照与审稿人 2 回复",
+        "label_en": "Brick-Red Diff & Reviewer 2 Reply",
+        "png": "papers/rebuttal-starter/previews/02-reviewer2.png",
+        "webp": "assets/previews/papers--rebuttal-starter/02-reviewer2.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/tikz-cd": {
+    "pdf": "tikz-cd-doc.pdf",
+    "total_pages": 18,
+    "previews": [
+      {
+        "stem": "01-arrows",
+        "page": 3,
+        "label_zh": "拉回/推出交换图与箭头样式表",
+        "label_en": "Pullback/Pushout & Arrow Tips",
+        "png": "diagrams/tikz-cd/previews/01-arrows.png",
+        "webp": "assets/previews/diagrams--tikz-cd/01-arrows.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-bundle",
+        "page": 11,
+        "label_zh": "三维纤维丛立方体与交叉线留白",
+        "label_en": "3D Fiber Bundle Cube & Crossing Over",
+        "png": "diagrams/tikz-cd/previews/02-bundle.png",
+        "webp": "assets/previews/diagrams--tikz-cd/02-bundle.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "posters/ucla-poster": {
+    "pdf": "example.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "UCLA 晴空蓝白卡片 A0 横版海报",
+        "label_en": "UCLA Sky-Blue White-Card Poster",
+        "png": "posters/ucla-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--ucla-poster/01-full.webp",
+        "width": 1588,
+        "height": 993,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/research-logbook": {
+    "pdf": "logbook.pdf",
+    "total_pages": 10,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "实验日志封面、提示框与占位图",
+        "label_en": "Logbook Cover, Tip Box & Placeholder",
+        "png": "notes/research-logbook/previews/01-cover.png",
+        "webp": "assets/previews/notes--research-logbook/01-cover.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-diagrams",
+        "page": 5,
+        "label_zh": "内置 TikZ 神经网络结构图",
+        "label_en": "Built-in TikZ Neural Network Diagram",
+        "png": "notes/research-logbook/previews/02-diagrams.png",
+        "webp": "assets/previews/notes--research-logbook/02-diagrams.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
   }
 }

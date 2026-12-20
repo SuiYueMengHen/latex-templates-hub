@@ -1,0 +1,109 @@
+% ============================================================================
+% Alcyone Peer-Review Rebuttal & Response Letter Starter (MIT License)
+% Compiles cleanly on Overleaf (pdfLaTeX) & TeX Live with zero extra packages.
+% Repo: https://github.com/alcyonecraft/latex-rebuttal-starter
+% ============================================================================
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+
+\hypersetup{hidelinks}
+
+% Restrained academic palette (zero harsh hyperlinks or neon highlights)
+\definecolor{alcyoneink}{HTML}{1F2328}
+\definecolor{alcyonesub}{HTML}{57606A}
+\definecolor{alcyonebox}{HTML}{F6F7F9}
+\definecolor{alcyonebar}{HTML}{4B5563}
+\definecolor{alcyonediff}{HTML}{9E2A2B}
+
+\color{alcyoneink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+% Neutral-gray shaded reviewer quote box (zero external frame packages)
+\newcommand{\reviewercomment}[2]{%
+  \vspace{0.35em}%
+  \noindent\begin{tabular}{!{\color{alcyonebar}\vrule width 2.2pt}>{\columncolor{alcyonebox}}p{\dimexpr\linewidth-2\tabcolsep-2.2pt\relax}}
+    \vspace{0.15em}%
+    \textbf{[#1] Comment:} #2%
+    \vspace{0.25em}%
+  \end{tabular}\par%
+}
+
+% One-line toggle for revised manuscript excerpts (dark brick red)
+\newcommand{\revdiff}[1]{{\color{alcyonediff}#1}}
+
+% Structured response & manuscript excerpt helpers
+\newcommand{\authorresponse}[1]{\textbf{Response:} #1\par}
+\newcommand{\revisionquote}[2]{\textbf{Revised Text (#1):} \textit{\revdiff{#2}}\par\vspace{0.3em}}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries Point-by-Point Response to Editors and Reviewers}\\[0.35em]
+  {\small\color{alcyonesub} Manuscript ID: \textbf{MS-2026-0418} \quad|\quad Revision Round: \textbf{R1 (Major Revision)} \quad|\quad Date: \today}
+\end{center}
+
+\vspace{0.4em}
+Dear Editors and Reviewers,
+
+We sincerely thank the editorial team and all reviewers for their thorough and constructive evaluation of our manuscript. We have addressed every comment below and verified that all updated sample sizes, $p$-values, figures, and citations are consistent across the text, tables, and supplementary files. All revised manuscript passages are highlighted in \revdiff{dark brick red}.
+
+\section*{Summary of Major Revisions}
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.13\linewidth}p{0.58\linewidth}p{0.23\linewidth}@{}}
+\toprule
+\textbf{Item} & \textbf{Key Revision Implemented} & \textbf{Location} \\
+\midrule
+E-C1 & Verified exact cohort counts and added CONSORT-style exclusion flow & Section 2.1, Fig. 1 \\
+R1-C1 & Added stepwise exclusion breakdown ($n = 468 \rightarrow 420$) and sensitivity check & Section 2.2, Table S1 \\
+R1-C2 & Re-exported multi-panel figures with \texttt{pdf.fonttype=42} and $\ge 7$ pt labels & Figs. 2--4 \\
+R2-C1 & Added bootstrap 95\% calibration CIs and Decision Curve Analysis & Section 3.3, Fig. 5 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Response to the Handling Editor}
+
+\reviewercomment{E-C1}{Please verify that the final analytic sample size is reported identically across the Abstract, Methods, and Table 1, and ensure all figures meet journal font legibility standards.}
+
+\authorresponse{We audited every numerical count across the Abstract, Methods, Results, and Tables, confirming $n = 420$ throughout. All vector PDF figures were re-exported with embedded TrueType fonts and verified at $\ge 7$ pt at final journal column width.}
+
+\revisionquote{Section 2.1, p. 4}{Of 468 screened participants, 48 met pre-specified exclusion criteria (missing baseline covariates, $n = 31$; follow-up $< 30$ days, $n = 17$), yielding a final analytic cohort of $n = 420$.}
+
+\section*{Response to Reviewer 1}
+
+\reviewercomment{R1-C1}{The exclusion criteria in Section 2.2 are brief. Could the authors clarify how missing covariates were handled and whether complete-case analysis introduced selection bias?}
+
+\authorresponse{We expanded Section 2.2 to report each exclusion step explicitly and added a multiple-imputation sensitivity analysis ($m = 20$ chained equations) in Supplementary Table S1. Effect estimates changed by $< 2.1\%$, confirming robustness.}
+
+\revisionquote{Section 2.2, p. 5}{To evaluate potential bias from complete-case exclusions, we repeated the primary Cox regression across $m = 20$ multiply imputed datasets (Supplementary Table S1); the adjusted hazard ratio remained stable (HR = 1.42, 95\% CI 1.15--1.76 vs.\ complete-case HR = 1.44, 95\% CI 1.16--1.79).}
+
+\reviewercomment{R1-C2}{Axis tick labels in Figures 2 and 3 become difficult to read when printed at two-column width.}
+
+\authorresponse{We recalibrated all panel text to $\ge 7.5$ pt at target 6.5-inch (165 mm) print width, embedded TrueType glyphs (\texttt{pdf.fonttype = 42}), and verified zero bounding-box overlaps across all subpanels.}
+
+\section*{Response to Reviewer 2}
+
+\reviewercomment{R2-C1}{Reporting AUROC alone does not establish clinical utility. Please provide calibration metrics and net-benefit Decision Curve Analysis.}
+
+\authorresponse{We agree completely. We added quantile-binned calibration curves with 1{,}000-resample bootstrap 95\% confidence bands (calibration slope = 0.97, intercept = $-0.02$, Brier score = 0.142) and Decision Curve Analysis across threshold probabilities 0.05--0.45 in Figure 5.}
+
+\revisionquote{Section 3.3, p. 11}{In external validation, the model showed strong calibration (slope 0.97, 95\% CI 0.89--1.05; Brier score 0.142) and positive net benefit over treat-all and treat-none strategies across threshold probabilities from 8\% to 42\% (Figure 5B).}
+
+\vspace{0.8em}
+We thank the editors and reviewers again for their valuable guidance and look forward to your favorable consideration.
+
+\vspace{0.4em}
+Sincerely,\\
+The Authors
+
+\end{document}

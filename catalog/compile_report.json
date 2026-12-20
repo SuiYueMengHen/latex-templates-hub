@@ -1582,5 +1582,41 @@
     "time_s": 16.6,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "papers/rebuttal-starter": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 148.0,
+    "time_s": 3.1,
+    "pdf": "rebuttal_starter.pdf",
+    "tail": ""
+  },
+  "diagrams/tikz-cd": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 18,
+    "size_kb": 355.8,
+    "time_s": 20.4,
+    "pdf": "tikz-cd-doc.pdf",
+    "tail": ""
+  },
+  "notes/research-logbook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 10,
+    "size_kb": 349.5,
+    "time_s": 16.3,
+    "pdf": "logbook.pdf",
+    "tail": ""
+  },
+  "posters/ucla-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 80.0,
+    "time_s": 6.4,
+    "pdf": "example.pdf",
+    "tail": ""
   }
 }

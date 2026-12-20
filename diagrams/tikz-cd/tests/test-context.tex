@@ -1,0 +1,130 @@
+\usemodule[tikz]
+
+\usetikzlibrary[cd]
+%\tikzset{commutative diagrams/arrow style=math font}
+
+\starttext
+
+\starttikzcd[color=green]
+  A \arrow{rd} \arrow{r}{\phi} \NC B \NR
+                               \NC C
+\stoptikzcd
+
+\tikzcd
+  A \arrow{r}{\psi} \arrow[color=red]{d}
+    \NC B \arrow{d}[color=red]{\psi} \NR
+  C \arrow[color=red]{r}[color=blue]{\eta}
+    \NC D
+\endtikzcd
+
+\tikzcd
+  A \arrow[r, "\phi"] \arrow[d, color=red]
+    \NC B \arrow[d, "\psi" color=red] \NR
+  C \arrow[r, color=red, "\eta" color=blue]
+    \NC D
+\endtikzcd
+
+\tikzcd
+  A \arrow{r}[near start]{\phi}[swap]{\psi}[near end]{\eta} \NC B    
+\endtikzcd
+
+\tikzcd
+  A \rar{\psi} \dar[color=red]
+    \NC B \dar[][color=red]{\psi} \NR
+  C \rar[color=red][color=blue]{\eta} \urar[dashed]
+    \NC D
+\endtikzcd
+
+
+\tikzcd
+  T
+  \arrow[bend left]{drr}{x}
+  \arrow[bend right]{ddr}{y}
+  \arrow[dotted]{dr}[description]{(x,y)} \NC \NC \NR
+    \NC X \times_Z Y \arrow{r}{p} \arrow{d}{q}
+      \NC X \arrow{d}{f} \NR
+    \NC Y \arrow{r}{g}
+      \NC Z
+\endtikzcd
+
+
+\tikzcd[column sep=small]
+               \NC A \arrow{dl}\arrow{dr} \NC \NR
+  B \arrow{rr} \NC                        \NC C 
+\endtikzcd
+
+\tikzcd[row sep=tiny]
+                         \NC B \arrow{dd} \NR
+  A \arrow{ur}\arrow{dr} \NC              \NR
+                         \NC C
+\endtikzcd
+
+\tikzcd
+    A \arrow[yshift=0.7ex]{r} \arrow[yshift=-0.7ex]{r}
+      \NC B \arrow[xshift=0.7ex]{d} \arrow[xshift=-0.7ex]{d} \NR
+      \NC C
+\endtikzcd
+
+\tikzcd
+    A \arrow[red, shift left=1.5ex]{r} \arrow{r}
+      \arrow[blue, shift right=1.5ex]{dr} \arrow{dr}
+      \NC B \arrow[green, shift left=1.5ex]{d} \arrow{d}\NR
+      \NC C
+\endtikzcd
+
+\tikzcd[cells={nodes={draw=gray}}]
+  A \arrow[black]{r}
+    \arrow[blue, end anchor=north east]{r}
+    \arrow[red,
+           start anchor={[xshift=-1ex]},
+           end anchor={[yshift=2ex]north east}]{r}
+    \NC B
+\endtikzcd
+
+\tikzcd
+  A \arrow{dr} \NC B \arrow[crossing over]{dl} \NR
+  C            \NC D
+\endtikzcd
+
+\tikzcd[row sep=scriptsize, column sep=scriptsize]
+  \NC f^* E_V \arrow{dl}\arrow{rr}\arrow{dd} \NC \NC E_V \arrow{dl}\arrow{dd} \NR
+  f^* E \arrow[crossing over]{rr}\arrow{dd} \NC \NC E \NR
+  \NC U \arrow{dl}\arrow{rr} \NC  \NC V \arrow{dl} \NR
+  M \arrow{rr} \NC \NC N\arrow[crossing over, leftarrow]{uu}\NR
+\endtikzcd
+
+\tikzcd
+  A \arrow[controls={+(1.5,0.5) and +(-1,0.8)}]{dr}
+    \arrow[dashed, to path=|- (\tikztotarget)]{dr}
+    \NC \NR
+    \NC B \arrow[loop right]{}
+\endtikzcd
+
+\tikzcd
+  A \arrow{r}
+    \NC B \arrow{r}
+        \arrow[draw=none]{d}[name=Z, shape=coordinate]{}
+    \NC C \arrow[rounded corners,
+               to path={ -- ([xshift=2ex]\tikztostart.east)
+                         |- (Z) [near end]\tikztonodes
+                         -| ([xshift=-2ex]\tikztotarget.west)
+                         -- (\tikztotarget)}]
+              {dll}{\delta} \NR
+  D \arrow{r}
+    \NC E \arrow{r}
+      \NC F
+\endtikzcd
+
+% \tikzcd
+%   A \arrow{d} \arrow[bend left]{dr}[name=U,below]{}\NR
+%   B \arrow{r} \arrow[Rightarrow,to path=-- (U) \tikztonodes]{}{\psi} \NC C
+% \endtikzcd
+
+% \tikzcd
+%   A \arrow[bend left=50]{r}[name=U,below]{}
+%     \arrow[bend right=50]{r}[name=D]{}
+%     \NC B
+%   \arrow[Rightarrow,to path=(U) -- (D)]{}
+% \endtikzcd
+
+\stoptext

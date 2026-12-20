@@ -1506,6 +1506,33 @@ SPECS = {
             ("04-table", 21, "多行表头数据表格与正文", "Structured Data Table & Body"),
         ],
     ),
+    "papers/rebuttal-starter": (
+        "rebuttal_starter.pdf",
+        [
+            ("01-summary", 1, "15 秒编辑汇总三线表与审稿意见框", "Editor Summary Table & Comment Boxes"),
+            ("02-reviewer2", 2, "砖红修订对照与审稿人 2 回复", "Brick-Red Diff & Reviewer 2 Reply"),
+        ],
+    ),
+    "diagrams/tikz-cd": (
+        "tikz-cd-doc.pdf",
+        [
+            ("01-arrows", 3, "拉回/推出交换图与箭头样式表", "Pullback/Pushout & Arrow Tips"),
+            ("02-bundle", 11, "三维纤维丛立方体与交叉线留白", "3D Fiber Bundle Cube & Crossing Over"),
+        ],
+    ),
+    "notes/research-logbook": (
+        "logbook.pdf",
+        [
+            ("01-cover", 1, "实验日志封面、提示框与占位图", "Logbook Cover, Tip Box & Placeholder"),
+            ("02-diagrams", 5, "内置 TikZ 神经网络结构图", "Built-in TikZ Neural Network Diagram"),
+        ],
+    ),
+    "posters/ucla-poster": (
+        "example.pdf",
+        [
+            ("01-full", 1, "UCLA 晴空蓝白卡片 A0 横版海报", "UCLA Sky-Blue White-Card Poster"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

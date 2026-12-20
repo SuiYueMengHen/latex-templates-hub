@@ -1,0 +1,768 @@
+\documentclass{article}
+\usepackage{tikz,amssymb, amsmath,stmaryrd}
+\usepackage{tikz-cd}
+
+\begin{document}
+\section{Arrow types}
+\usetikzlibrary{arrows}
+\usetikzlibrary{ decorations.pathmorphing, }
+%\tikzcdset{arrow style=math font}
+
+\newcommand{\displayarrowstyle}[2][]{\texttt{#2} #1 & yields
+  \tikz[baseline=-axis_height, line width=rule_thickness] \draw[commutative diagrams/.cd, #2] (0,0) -- (0.6,0);
+  \tikz[baseline=-axis_height, line width=rule_thickness] \draw[commutative diagrams/arrow style=Latin Modern,>=angle 90,commutative diagrams/.cd,#2] (0,0) -- (0.6,0);
+  \tikz[baseline=-axis_height, line width=rule_thickness] \draw[commutative diagrams/arrow style=tikz,>=Straight Barb,commutative diagrams/.cd,#2] (0,0) -- (0.6,0);
+  \tikz[baseline=-axis_height, line width=rule_thickness] \draw[commutative diagrams/arrow style=tikz,>=Stealth,commutative diagrams/.cd,#2] (0,0) -- (0.6,0);
+   \tikz[baseline=-axis_height, line width=rule_thickness] \draw[commutative diagrams/.cd, arrow style=math font,#2] (0,0) -- (0.6,0);
+  % \tikz[baseline=-axis_height, line width=0.56pt] \draw[commutative diagrams/.cd, arrow style=tx,#2] (0,0) -- (0.6,0);
+  % \tikz[baseline=-axis_height, line width=0.6pt] \draw[commutative diagrams/.cd, arrow style=pagella,#2] (0,0) -- (0.6,0);
+}
+
+    \begin{tabular}{ll}
+      \displayarrowstyle{rightarrow}\\
+      \displayarrowstyle{leftarrow}\\
+      \displayarrowstyle{leftrightarrow}\\
+      \displayarrowstyle{dash}\\
+      \displayarrowstyle{Rightarrow}\\
+      \displayarrowstyle{Leftarrow}\\
+      \displayarrowstyle{Leftrightarrow}\\
+      \displayarrowstyle{equal}\\
+      \displayarrowstyle[(or \texttt{maps to})]{mapsto}\\
+      \displayarrowstyle{mapsfrom}\\
+      \displayarrowstyle[(or \texttt{hook})]{hookrightarrow}\\
+      \displayarrowstyle{hookleftarrow}\\
+      \displayarrowstyle{rightharpoonup}\\
+      \displayarrowstyle{rightharpoondown}\\
+      \displayarrowstyle{leftharpoonup}\\
+      \displayarrowstyle{leftharpoondown}\\
+      \displayarrowstyle[(or \texttt{dashed})]{dashrightarrow}\\
+      \displayarrowstyle{dashleftarrow}\\
+      \displayarrowstyle[(or \texttt{tail})]{rightarrowtail}\\
+      \displayarrowstyle{leftarrowtail}\\
+      \displayarrowstyle[(or \texttt{two heads})]{twoheadrightarrow}\\
+      \displayarrowstyle{twoheadleftarrow}\\
+      \displayarrowstyle[(or \texttt{squiggly})]{rightsquigarrow}\\
+      \displayarrowstyle{leftsquigarrow}\\
+      \displayarrowstyle{leftrightsquigarrow}\\
+      \displayarrowstyle{Mapsto}\\
+      \displayarrowstyle{Mapsfrom}\\
+    \end{tabular}
+
+    \begin{tikzcd}[arrow style=tikz,>=angle 90]
+      A \rar[squiggly] & B
+    \end{tikzcd}
+\section{Shifted arrows}
+
+\begin{tikzcd}
+  A \rar{L} \rar[red, shift left=1+1]{L} \rar[green, shift left=1]{L}
+    \drar{L} \drar[red, xshift=1ex]{L} \drar[green, yshift=1ex]{L}
+    \dar{L} \dar[red, xshift=1ex]{L} \dar[green, yshift=1ex]{L}
+    \drar[purple,shift={(1ex,1ex)}]{L}
+    & B\\
+  C & D \ar[loop right]{} \ar[loop right, red, xshift=1ex]{} \ar[loop right, green, yshift=1ex]{}
+\end{tikzcd}
+
+\begin{tikzcd}
+  A \rar{L} \rar[red, xshift=+1ex]{L} \rar[green, yshift=1ex]{L}
+    \drar{L} \drar[red, xshift=1ex]{L} \drar[green, yshift=1ex]{L}
+    \dar{L} \dar[red, xshift=1ex]{L} \dar[green, yshift=1ex]{L}
+    \drar[purple,shift={(1ex,1ex)}]{L}
+    & B\\
+  C & D \ar[loop right]{} \ar[loop right, red, xshift=1ex]{} \ar[loop right, green, yshift=1ex]{}
+\end{tikzcd}
+{\color{red} xshift=1ex}, {\color{green} yshift=1ex}, {\color{purple} shift=(1ex,1ex)}
+
+\begin{tikzcd}[arrows=bend right]
+  A \rar{L} \rar[red, xshift=1ex]{L} \rar[green, yshift=1ex]{L}
+    \drar{L} \drar[red, xshift=1ex]{L} \drar[green, yshift=1ex]{L}
+    \dar{L} \dar[red, xshift=1ex]{L} \dar[green, yshift=1ex]{L}
+    & B\\
+  C & D
+\end{tikzcd}
+{\color{red} xshift=1ex}, {\color{green} yshift=1ex}
+
+\begin{tikzcd}
+  A \ar[loop above]{} \ar[red, xshift=1ex, loop above]{} \ar[green, yshift=1ex, loop above]{}
+  & B\\
+  C & D
+  \lar{L} \lar[red, xshift=1ex]{L} \lar[green, yshift=1ex]{L}
+    \ular{L} \ular[red, xshift=1ex]{L} \ular[green, yshift=1ex]{L}
+    \uar{L} \uar[red, xshift=1ex]{L} \uar[green, yshift=1ex]{L}
+\end{tikzcd}
+{\color{red} xshift=1ex}, {\color{green} yshift=1ex}
+
+\begin{tikzcd}[]
+  A \ar[start anchor=north]{r}
+    \rar[red,start anchor={[xshift=1ex]north}]
+    \rar[green,start anchor={[yshift=1ex]north}]
+  & B
+\end{tikzcd}
+start anchor=north, {\color{red} start anchor=[xshift=1ex]north}, {\color{green}start anchor={[yshift=1ex]north}}
+
+
+\begin{tikzcd}
+  A \rar[end anchor=north]
+    \rar[red,end anchor={[xshift=1ex]north}]
+    \rar[green,end anchor={[yshift=1ex]north}]
+  & B
+\end{tikzcd}
+end anchor=north, {\color{red} end anchor=[xshift=1ex]north}, {\color{green}end anchor={[yshift=1ex]north}}
+
+\begin{tikzcd}
+  A \rar[start anchor={[yshift=1ex]north}]
+    \rar[red,start anchor={[yshift=1ex]north}, xshift=1ex]
+    \rar[green,start anchor={[yshift=1ex]north}, yshift=-1ex]
+    \rar[purple, start anchor=north]
+  & B
+\end{tikzcd}
+start anchor=[yshift=1ex]north, {\color{red} ..., xshift=1ex}, {\color{green} ..., yshift=-1ex}, {\color{purple} start anchor=north}
+
+\begin{tikzcd}
+  A
+  \rar{L} \rar[][xshift=1ex,red]{L} \rar[][yshift=1ex,green]{L} \rar[][shift={(1ex,1ex)},purple]{L}
+  & B
+\end{tikzcd}
+{\color{red} xshift=1ex}, {\color{green} yshift=1ex}, {\color{purple} shift=(1ex,1ex)}
+
+\section{Sizes}
+\label{sec:sizes}
+
+\begin{tikzcd}[sep=huge]
+  X_xX_xX_{-x}X_{-x}
+    \rar[][name=z]{}[swap]{\tau(-x)}
+    \dar[swap]{\tau(x)}
+    \drar[][name=x]{}[swap,name=x']{}
+    \rar[bend left]{1}[swap,name=y]{}
+    \ar[Rightarrow,to path=(y)--(z)\tikztonodes]{}{S_{-x}}
+    & X_xX_xX_{-x}X_{-x} \ar[red,-]{dl}
+      \dar{\tau_{x,-x}}
+      \ar[Rightarrow,to path={-- (x)}]{}
+      \\
+  X_xX_xX_{-x}X_{-x}
+    \rar[swap]{\tau_{x,-x}}
+    \ar[Leftarrow,to path={-- (x')}]{}
+    & X_xX_xX_{-x}X_{-x}
+\end{tikzcd}
+
+\begin{tikzcd}[sep=large]
+  X_xX_xX_{-x}X_{-x}
+    \rar[][name=z]{}[swap]{\tau(-x)}
+    \dar[swap]{\tau(x)}
+    \drar[][name=x]{}[swap,name=x']{}
+    \rar[bend left]{1}[swap,name=y]{}
+    \ar[Rightarrow,to path=(y)--(z)\tikztonodes]{}{S_{-x}}
+    & X_xX_xX_{-x}X_{-x} \ar[red,-]{dl}
+      \dar{\tau_{x,-x}}
+      \ar[Rightarrow,to path={-- (x)}]{}
+      \\
+  X_xX_xX_{-x}X_{-x}
+    \rar[swap]{\tau_{x,-x}}
+    \ar[Leftarrow,to path={-- (x')}]{}
+    & X_xX_xX_{-x}X_{-x}
+\end{tikzcd}
+
+\begin{tikzcd}
+  X_xX_xX_{-x}X_{-x}
+    \rar[][name=z]{}[swap]{\tau(-x)}
+    \dar[swap]{\tau(x)}
+    \drar[][name=x]{}[swap,name=x']{}
+    \rar[bend left]{1}[swap,name=y]{}
+    \ar[Rightarrow,to path=(y)--(z)\tikztonodes]{}{S_{-x}}
+    & X_xX_xX_{-x}X_{-x} \ar[red,-]{dl}
+      \dar{\tau_{x,-x}}
+      \ar[Rightarrow,to path={-- (x)}]{}
+      \\
+  X_xX_xX_{-x}X_{-x}
+    \rar[swap]{\tau_{x,-x}}
+    \ar[Leftarrow,to path={-- (x')}]{}
+    & X_xX_xX_{-x}X_{-x}
+\end{tikzcd}
+
+\begin{tikzcd}[sep=scriptsize]
+  X_xX_xX_{-x}X_{-x}
+    \rar[][name=z]{}[swap]{\tau(-x)}
+    \dar[swap]{\tau(x)}
+    \drar[][name=x]{}[swap,name=x']{}
+    \rar[bend left]{1}[swap,name=y]{}
+    \ar[Rightarrow,to path=(y)--(z)\tikztonodes]{}{S_{-x}}
+    & X_xX_xX_{-x}X_{-x} \ar[red,-]{dl}
+      \dar{\tau_{x,-x}}
+      \ar[Rightarrow,to path={-- (x)}]{}
+      \\
+  X_xX_xX_{-x}X_{-x}
+    \rar[swap]{\tau_{x,-x}}
+    \ar[Leftarrow,to path={-- (x')}]{}
+    & X_xX_xX_{-x}X_{-x}
+\end{tikzcd}
+
+
+\begin{tikzcd}[sep=small]
+  X_xX_xX_{-x}X_{-x}
+    \rar[][name=z]{}[swap]{\tau(-x)}
+    \dar[swap]{\tau(x)}
+    \drar[][name=x]{}[swap,name=x']{}
+    \rar[bend left]{1}[swap,name=y]{}
+    \ar[Rightarrow,to path=(y)--(z)\tikztonodes]{}{S_{-x}}
+    & X_xX_xX_{-x}X_{-x} \ar[red,-]{dl}
+      \dar{\tau_{x,-x}}
+      \ar[Rightarrow,to path={-- (x)}]{}
+      \\
+  X_xX_xX_{-x}X_{-x}
+    \rar[swap]{\tau_{x,-x}}
+    \ar[Leftarrow,to path={-- (x')}]{}
+    & X_xX_xX_{-x}X_{-x}
+\end{tikzcd}
+
+\begin{tikzcd}[sep=small, cramped]
+  X_xX_xX_{-x}X_{-x}
+    \rar[][name=z]{}[swap]{\tau(-x)}
+    \dar[swap]{\tau(x)}
+    \drar[][name=x]{}[swap,name=x']{}
+    \rar[bend left]{1}[swap,name=y]{}
+    \ar[Rightarrow,to path=(y)--(z)\tikztonodes]{}{S_{-x}}
+    & X_xX_xX_{-x}X_{-x} \ar[red,-]{dl}
+      \dar{\tau_{x,-x}}
+      \ar[Rightarrow,to path={-- (x)}]{}
+      \\
+  X_xX_xX_{-x}X_{-x}
+    \rar[swap]{\tau_{x,-x}}
+    \ar[Leftarrow,to path={-- (x')}]{}
+    & X_xX_xX_{-x}X_{-x}
+\end{tikzcd}
+
+
+
+\begin{tikzcd}[sep=tiny]
+  X_xX_xX_{-x}X_{-x}
+    \rar[][name=z]{}[swap]{\tau(-x)}
+    \dar[swap]{\tau(x)}
+    \drar[][name=x]{}[swap,name=x']{}
+    \rar[bend left]{1}[swap,name=y]{}
+    \ar[Rightarrow,to path=(y)--(z)\tikztonodes]{}{S_{-x}}
+    & X_xX_xX_{-x}X_{-x} \ar[red,-]{dl}
+      \dar{\tau_{x,-x}}
+      \ar[Rightarrow,to path={-- (x)}]{}
+      \\
+  X_xX_xX_{-x}X_{-x}
+    \rar[swap]{\tau_{x,-x}}
+    \ar[Leftarrow,to path={-- (x')}]{}
+    & X_xX_xX_{-x}X_{-x}
+\end{tikzcd}
+
+
+\section{Problem with auto node positioning and short curved paths}
+\label{sec:problem-with-auto}
+
+\begin{tikzpicture}
+  \node[draw,name=a]{A};
+  \node[draw,name=b, below=8mm]{B};
+    \draw[bend right] (a) to (b);
+    \foreach \x/\y in {0.1/blue,0.3/purple,0.5/red,0.7/green,0.9/yellow} {
+      \path[bend right] (a) to node [auto,pos=\x,color=\y]{.} (b);
+    }
+\end{tikzpicture}
+\begin{tikzpicture}
+  \node[draw,name=a]{A};
+  \node[draw,name=b, below=8mm]{B};
+    \draw[out=-120,in=115] (a) to (b);
+    \foreach \x/\y in {0.1/blue,0.3/purple,0.5/red,0.7/green,0.9/yellow} {
+      \path[out=-120,in=115] (a) to node [auto,pos=\x,color=\y]{.} (b);
+    }
+\end{tikzpicture}
+Correct order is blue, purple, red, green, yellow
+
+\section{Between origins}
+\label{sec:between-origins}
+
+\begin{tikzcd}[column sep={15ex,between origins},
+               row sep={5ex,between origins}]
+  A \ar[red,-]{ddrr}\arrow{dr}{\alpha} & B \ar[red,-]{ddrr}\arrow{dr}{\beta}                    & C                    & D \\
+  A                    & B \times B \times B \arrow{dr}{\gamma} & C \arrow{dr}{\delta} & D \\
+  A                    & B                                      & C                    & D
+\end{tikzcd}
+
+\tikzcdset{column sep/testsize/.initial={15ex,between origins}, row sep/test size/.initial={5ex,between origins}}
+
+\begin{tikzcd}[column sep=testsize,
+               row sep = test size]
+  A \ar[red,-]{ddrr}\arrow{dr}{\alpha} & B \ar[red,-]{ddrr}\arrow{dr}{\beta}                    & C                    & D \\
+  A                    & B \times B \times B \arrow{dr}{\gamma} & C \arrow{dr}{\delta} & D \\
+  A                    & B                                      & C                    & D
+\end{tikzcd}
+
+
+\section{Anchoring}
+\label{sec:anchoring}
+
+
+\begin{tikzpicture}[baseline=0pt]
+  \useasboundingbox;
+  \draw[help lines] (0,0) -- (10cm,0);
+\end{tikzpicture}
+Some text $A$
+\begin{tikzcd}
+  A \rar & B
+\end{tikzcd}
+$B$ more text.
+
+Some text
+\begin{tikzcd}
+  A \rar\dar\drar & B \\ C & D
+\end{tikzcd}
+more text.
+
+Some text
+\begin{tikzcd}
+  A \rar\dar & B \dar \\ C \dar \rar & D \dar \\ E \rar & F
+\end{tikzcd}
+more text.
+
+\section{Quotes}
+\label{sec:quotes}
+
+\begin{tikzcd}
+  A \rar["\psi"] \dar[color=red, "\text{small text}"']
+    & B \dar[color=red,"\psi"'] \\
+  C \rar[color=red,"\eta"blue,"text"'{math mode=false,orange}] \urar[dashed]
+    & D
+\end{tikzcd}
+
+\section{Cell options}
+\label{sec:cell-options}
+
+\begin{tikzcd}[nodes={draw=gray}]
+  |[red]| Red & |[blue]| Blue \\
+  |[anchor=north, commutative diagrams/math mode=false]| {Below} & D
+\end{tikzcd}
+
+\section{Empty first cell, arrow from empty}
+\label{sec:empty-first-cell}
+
+\begingroup
+\tikzset{nodes=draw}
+\begin{tikzcd}
+   & A & B\\
+  C & D & E
+\end{tikzcd}
+\\
+\begin{tikzcd}
+   &   & B\\
+  C & D &
+\end{tikzcd}
+\\
+\begin{tikzcd}
+   \ar[r]& \ar[r] B & C
+\end{tikzcd}
+\endgroup
+
+\section{To and from}
+\label{sec:from}
+
+\begin{tikzcd}
+  A \rar[-,red,thick] \dar[-,red,thick] \drar[-,red,thick]
+  \ar[to=1-2]{ddd} 
+  \ar[to=2-1]{ddd} 
+  \ar[to=2-2]{ddd} 
+  & B \\ C & D
+\end{tikzcd}
+\begin{tikzcd}
+  A \rar[-,red,thick] \dar[-,red,thick] \drar[-,red,thick]
+  \ar[from=1-2]{} 
+  \ar[from=2-1]{} 
+  \ar[from=2-2]{} 
+  & B \\ C & D
+\end{tikzcd}
+\begin{tikzcd}
+  A \rar[bend left,-,red,thick] \dar[bend left,-,red,thick] \drar[bend left,-,red,thick]
+  \ar[bend left,to=1-2]{ddd} 
+  \ar[bend left,to=2-1]{ddd} 
+  \ar[bend left,to=2-2]{ddd} 
+  & B \\ C & D
+\end{tikzcd}
+\begin{tikzcd}
+  A \rar[bend left,-,red,thick] \dar[bend left,-,red,thick] \drar[bend left,-,red,thick]
+  \ar[bend right,from=1-2]{} 
+  \ar[bend right,from=2-1]{} 
+  \ar[bend right,from=2-2]{}
+  & B \\ C & D
+\end{tikzcd}
+\begin{tikzcd}
+  A \rar[-,red,thick,bend right]{\phi} \dar[-,thick,red]{\phi}& B\\
+  C & D
+  \ar[from=1-1,to=1-2,bend right]{}{\phi}
+  \ar[from=1-1,to=2-1]{}{\phi}
+\end{tikzcd}
+\begin{tikzcd}
+  |[alias=a]| A \rar[-,red,thick,bend right]{\phi} \dar[-,thick,red]{\phi}& |[alias=b]| B\\
+  |[alias=c]| C & D
+  \ar[from=a,to=b,bend right]{}{\phi}
+  \ar[from=a,to=c]{}{\phi}
+\end{tikzcd}
+
+to, from with relative parameters
+
+\begin{tikzcd}
+  A
+  \ar[to=r]
+  \ar[to=d]
+  \ar[to=rd]
+  & B \\ C & D \ar[red,to= u]\ar[red,to= l]\ar[red,to=lu]
+\end{tikzcd}
+\begin{tikzcd}
+  A
+  \ar[from=r]
+  \ar[from=d]
+  \ar[from=rd]
+  & B \\ C & D \ar[red,from= u]\ar[red,from= l]\ar[red,from=lu]
+\end{tikzcd}
+\begin{tikzcd}
+  |[alias=a]| A \ar[-,red,thick,bend right]{b}{\phi} \ar[-,thick,red]{c}{\phi}& |[alias=b]| B\\
+  |[alias=c]| C & D
+  \ar[from=a,bend right]{1-2}{\phi}
+  \ar[from=a]{2-1}{\phi}
+\end{tikzcd}
+
+
+
+\section{Math mode}
+\label{sec:math-mode}
+
+\begin{tikzcd}
+  math mode \rar[][math mode=false]{not math}& \text{not $math$ mode}
+\end{tikzcd}
+
+\begin{tikzcd}[math mode=false]
+  not math mode \rar[]{not math}[swap, math mode]{math} & $math mode$
+\end{tikzcd}
+
+\section{Asymmetrical rectangle}
+\label{sec:asymm-rect}
+
+\begin{tikzcd}
+  l^2 \ar[r]
+    & q_2  \\
+    \ar [u]
+\end{tikzcd}
+
+\section{Phantom arrows}
+\label{sec:phantom-arrows}
+
+\begin{tikzcd}
+  A \arrow[r] \arrow[d] \arrow[dr, phantom, "L\scriptstyle L"]
+    & B \arrow[d] \\
+  C \arrow{r}
+    & D
+\end{tikzcd}
+
+\begin{tikzcd}
+  A \arrow[r] \arrow[d] \arrow[phantom]{dr}{L\scriptstyle L}
+    & B \arrow[d] \\
+  C \arrow{r}
+    & D
+\end{tikzcd}
+
+\section{Crossing over}
+\begin{tikzcd}[row sep=scriptsize, column sep=scriptsize]
+ & f^* E_V \arrow[dl] \arrow[rr] \arrow[dd] & & E_V \arrow[dl] \arrow[dd] \\ 
+ f^* E \arrow[rr, crossing over] \arrow[dd] & & E \\ 
+ & U \arrow[dl] \arrow[rr] & & V \arrow[dl] \\ 
+ M \arrow[rr] & & N \arrow[uu, crossing over, leftarrow]\\
+\end{tikzcd}
+
+{
+\tikzset{
+   commutative diagrams/.cd,
+   arrow style=tikz,
+   background color=red,
+   diagrams={>=latex}}
+
+\begin{tikzcd}[row sep=scriptsize, column sep=scriptsize]
+ & f^* E_V \arrow[dl] \arrow[rr] \arrow[dd] & & E_V \arrow[dl] \arrow[dd] \\ 
+ f^* E \arrow[rr, crossing over] \arrow[dd] & & E \\ 
+ & U \arrow[dl] \arrow[rr] & & V \arrow[dl] \\ 
+ M \arrow[rr] & & N \arrow[uu, crossing over, leftarrow]\\
+\end{tikzcd}
+}
+
+\section{Ampersand trick}
+\label{sec:ampersand}
+
+\begingroup
+
+\def\doit#1{#1}
+
+\def\amper{&} \catcode`&=\active \let&=\amper
+
+\begin{tabular}{cc}
+  A \amper B \\ C & D
+\end{tabular}
+
+\begin{equation}
+  \label{eq:1}
+    \begin{pmatrix}
+    a & b \\ c & d
+  \end{pmatrix}
+\end{equation}
+
+\doit{\begin{tikzcd}[column sep=huge]
+  A \ar[r, "{
+  \begin{pmatrix}
+    a \amper b \\ c \amper d
+  \end{pmatrix}
+}"] &
+\begin{pmatrix}
+  X & Y \\ Z & W
+\end{pmatrix}
+\end{tikzcd}
+}
+
+\endgroup
+
+\section{Font size}
+\label{sec:font-size}
+
+\begin{tikzcd}
+  A \rar{f}\dar{\phi} & B\dar\\ C \rar & D
+\end{tikzcd}
+
+{\Huge
+\begin{tikzcd}
+  A \rar{f}\dar{\phi} & B\dar\\ C \rar & D
+\end{tikzcd}
+}
+
+{\footnotesize
+\begin{tikzcd}
+  A \rar{f}\dar{\phi} & B\dar\\ C \rar & D
+\end{tikzcd}
+}
+
+{\tiny
+\begin{tikzcd}
+  A \rar{f}\dar{\phi} & B\dar\\ C \rar & D
+\end{tikzcd}
+}
+
+
+\section{Long labels}
+\label{sec:long-labels}
+
+\begin{equation*}
+  \begin{tikzcd}
+    A \rar[swap]{f_1 f_2 f_3} \dar{f_1^1 f_2^2 f_3^3} & B \dar\\
+    C \rar{f^1 f^2 f^3} & D
+  \end{tikzcd}
+\end{equation*}
+
+\begin{equation*}
+  \begin{tikzcd}
+    A \rar[swap]{xxxx} \dar{xxxxx} & B \dar\\
+    C \rar{xxxx} & D
+  \end{tikzcd}
+\end{equation*}
+
+\begin{equation*}
+  \begin{tikzcd}
+    A \rar[swap]{f_1} \dar{f_1^1} & B \dar[swap]{f_2^2}\\
+    C \rar{f^1} & D
+  \end{tikzcd}
+\end{equation*}
+
+\section{Cramped diagrams}
+\label{sec:cramped-diagrams}
+
+\begin{equation*}
+  \begin{tikzcd}
+    A \dar["\gamma"]\rar["\delta"] & B \dar["\zeta"]\\
+    C \rar["\theta^2"]\urar[Rightarrow, "\phi^1"] & D
+  \end{tikzcd}
+\end{equation*}
+
+\begin{equation*}
+  \begin{tikzcd}[row sep=small, column sep=small]
+    A \dar["\gamma"]\rar["\delta"] & B \dar["\zeta"]\\
+    C \rar["\theta^2"]\urar[Rightarrow, "\phi^1"] & D
+  \end{tikzcd}
+\end{equation*}
+
+fkj fjlksadjf lksdj fskd jflsadk flsad jflsd 
+\begin{equation*}
+  \begin{tikzcd}[sep=small]
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \dar &
+\\
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \dar &
+\\
+    A \rar &
+    A \rar &
+    A \rar &
+    A \rar &
+    A \rar &
+    A \rar &
+    A  &
+\end{tikzcd}
+\end{equation*}
+fkj fjlksadjf lksdj fskd jflsadk flsad jflsd 
+\begin{equation*}
+  \begin{tikzcd}[sep=small, cramped]
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \dar &
+\\
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \rar\dar &
+    A \dar &
+\\
+    A \rar &
+    A \rar &
+    A \rar &
+    A \rar &
+    A \rar &
+    A \rar &
+    A  &
+\end{tikzcd}
+\end{equation*}
+fkj fjlksadjf lksdj fskd jflsadk flsad jflsd 
+
+\begin{tikzcd}
+  A \ar[d, bend left, "r"anchor=west] \\ B'
+\end{tikzcd}
+
+\section{Nested diagrams}
+\label{sec:nested-diagrams}
+
+tikzcd inside a gather
+
+\[
+  \begin{gathered}
+    \begin{tikzcd}
+      1 \rar \dar & 2 \dar \\
+      3 \rar & 4
+    \end{tikzcd}
+    \\
+    \begin{tikzcd}
+      5 \rar \dar & 6 \dar\\
+      7 \rar & 8
+    \end{tikzcd}
+  \end{gathered}
+\]
+
+\newenvironment{mytikzcd}{X\begin{tikzcd}}{\end{tikzcd}W}
+
+\[
+  \begin{gathered}
+    \begin{mytikzcd}[cramped]
+      1 \rar \dar & 2 \dar \\
+      3 \rar & 4
+    \end{mytikzcd}
+    \\
+    \begin{mytikzcd}[cramped]
+      5 \rar \dar & 6 \dar\\
+      7 \rar & 8
+    \end{mytikzcd}
+  \end{gathered}
+\]
+
+\section{Babel}
+\label{sec:babel}
+
+\begingroup
+\tikzset{handle active characters in code=true, handle active characters in nodes=true}
+
+= is \catcode`\=\active\def={equal} =
+
+\begin{tikzcd}[column sep=huge, /tikz/colorequalblue/.style={orange}]
+  A \ar[color=red, "="']{r}{=} = B & |[color=blue]| C = D
+\end{tikzcd}
+
+\catcode`\.\active\def.{\o}
+
+
+\begin{tikzcd}[math mode=false, row sep=2.2ex]
+  A. \ar[yshift=5.0pt, r] . & 
+  A. \rar[yshift=5.0pt] . &
+  A. \rar[yshift=5.0pt]{x.x} . &
+  A. \ar[yshift=5.0pt]{r} . &
+  A. \ar[yshift=5.0pt, r, "x.x"] . & 
+  A. \ar[yshift=5.0pt, r, "x.x" yshift=5.0pt] . & 
+  A. \ar[yshift=5.0pt]{r}{x.x} . &
+  B \\
+  A. \ar[yshift=5.0pt]{r}[yshift=5.0pt]{x.x} . & 
+  A. \rar[yshift=5.0pt][]{x.x} . & 
+  A. \rar[yshift=5.0pt][yshift=5.0pt]{x.x} . & 
+  B
+\end{tikzcd}
+
+\begin{tikzcd}
+  . \rar & .
+\end{tikzcd}
+
+\endgroup
+
+\section{Before arrows hook}
+\label{sec:before-arrows-hook}
+
+\begin{tikzcd}[execute before arrows={\tikzcdset{arrows={color=red}}}]
+  A \ar[r] & B
+\end{tikzcd}
+
+%tikzcd inside arrow
+% \begin{tikzcd}
+% UL
+% \arrow{r}{\begin{tikzcd}1\arrow{r}{a}&2\end{tikzcd}}
+% &UR
+% \\
+% DL\ar[r, "{\tikz\matrix[matrix of nodes]{x&y\\z&w\\};}"']
+% &DR
+% \end{tikzcd}
+
+\section{Tight diagrams}
+\label{sec:tight-diagrams}
+\noindent
+Blah $A\to B$ blah blah\\
+Blah  $A \longrightarrow B$ blah blah\\
+Blah \begin{tikzcd}[cells={inner sep=+0.278em}, every matrix/.append style={inner sep=+-0.278em}, sep=1em]
+  A \ar[r] & B
+\end{tikzcd}  blah blah\\
+Blah \begin{tikzcd}[cells={inner sep=+0.278em}, every matrix/.append style={inner sep=+-0.278em}, sep=scriptsize]
+  A \ar[r] & B
+\end{tikzcd}  blah blah\\
+Blah \begin{tikzcd}[cells={inner sep=+0.3em}, every matrix/.append style={inner sep=+-0.3em}, sep=small]
+  A \ar[r] & B
+\end{tikzcd}  blah blah\\
+Blah \begin{tikzcd}[sep=small, every matrix/.append style={/tikz/inner xsep=+-1ex, /tikz/inner ysep=+-0.85ex}, nodes={}]
+  A^{2^2} \ar[r] & B
+\end{tikzcd} blah blah\\
+Blah \begin{tikzcd}[sep=small, nodes={}]
+  A \ar[r] & B
+\end{tikzcd} blah blah\\
+Blah blah blah
+\\[5cm]
+
+\noindent
+Blah blah blah\\
+Blah \begin{tikzcd}[sep=small, cells={inner sep=5ex}, every matrix/.append style={inner sep=+-5ex}, nodes={draw}]
+  A^{2^2} \ar[r, end anchor=south east] & B
+\end{tikzcd} blah blah\\
+Blah blah blah
+
+\end{document}

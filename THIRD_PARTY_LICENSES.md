@@ -176,3 +176,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `books/subook` | Changxing Su | `LPPL-1.3c` | `1b5f5025a6` | [https://github.com/ChangxingSu/subook](https://github.com/ChangxingSu/subook) |
 | `thesis/naist-thesis` | Kazuki Miyahara | `MIT` | `46b1b53886` | [https://github.com/kmiya/naist-thesis-tmpl-en](https://github.com/kmiya/naist-thesis-tmpl-en) |
 | `thesis/ummto-thesis` | Samy Sadi | `MIT` | `cb2f660692` | [https://github.com/samysadi/ummto-latex](https://github.com/samysadi/ummto-latex) |
+| `papers/rebuttal-starter` | Alcyone (alcyonecraft) | `MIT` | `46e7395262` | [https://github.com/alcyonecraft/latex-rebuttal-starter](https://github.com/alcyonecraft/latex-rebuttal-starter) |
+| `diagrams/tikz-cd` | Augusto Stoffel | `LPPL-1.3+` | `ca0b856c01` | [https://github.com/astoff/tikz-cd](https://github.com/astoff/tikz-cd) |
+| `notes/research-logbook` | Jose Javier Gonzalez | `MIT` | `c124423711` | [https://github.com/JJGO/research-logbook](https://github.com/JJGO/research-logbook) |
+| `posters/ucla-poster` | Wu Sun | `MIT` | `1791fd3246` | [https://github.com/wusunlab/beamerposter-ucla](https://github.com/wusunlab/beamerposter-ucla) |

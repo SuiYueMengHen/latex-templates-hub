@@ -20382,6 +20382,394 @@
       "build_time_s": 16.6,
       "vote_issue_number": null,
       "vote_comment_id": 7883923685
+    },
+    {
+      "id": "papers/rebuttal-starter",
+      "category": "papers",
+      "slug": "rebuttal-starter",
+      "name_zh": "克制风零蓝链接审稿逐点回复信模板（2026 MIT）",
+      "name_en": "Restrained Zero-Blue Point-by-Point Rebuttal Starter (2026 MIT)",
+      "tagline_zh": "MIT 2026 单文件审稿回复信，首屏编辑汇总三线表 + 砖红修订高亮，零脆弱宏包依赖",
+      "tagline_en": "MIT 2026 single-file rebuttal starter with editor summary table and brick-red diffs",
+      "description_zh": "极简克制风格的期刊/顶会大修逐点回复信模板（alcyonecraft/latex-rebuttal-starter，MIT 协议，2026）。开篇即提供 15 秒速览编辑汇总三线表（booktabs），审稿意见框仅用标准 xcolor+colortbl 绘制左侧深灰竖条（无需 tcolorbox/framed），修订摘录以克制砖红（#9E2A2B）高亮且全篇超链接无刺眼蓝框。仅 3 个纯源码文件（9.4 KB），开箱即用。",
+      "description_en": "Restrained, zero-blue point-by-point peer-review response letter (MIT, 2026). Opens with a concise 15-second editor summary booktabs table, neutral-gray left-bordered reviewer boxes built with xcolor + colortbl (zero extra frame dependencies), and subtle dark brick-red diff highlighting. Clean 3-file source (9.4 KB).",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Alcyone (alcyonecraft)",
+      "upstream_url": "https://github.com/alcyonecraft/latex-rebuttal-starter",
+      "stars": 0,
+      "entry": "rebuttal_starter.tex",
+      "cls_file": "article",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf rebuttal_starter.tex",
+      "manual_cmd": "pdflatex rebuttal_starter.tex",
+      "compile_status": "verified",
+      "tags": [
+        "审稿回复",
+        "论文",
+        "Rebuttal",
+        "MIT",
+        "极简"
+      ],
+      "highlights_zh": [
+        "区别于现有 review-response（多色长篇）与 review-reply（无汇总表），主打编辑速览三线表",
+        "零 tcolorbox/framed 脆弱依赖，仅需基础 colortbl/booktabs/xcolor",
+        "全篇克制砖红修订标记 + hidelinks 无刺眼边框，打印友好",
+        "pdfLaTeX 极速编译（rc=0，2 页，148.0 KB，3.1s）"
+      ],
+      "highlights_en": [
+        "Distinctive editor-first booktabs summary table contrasting existing rebuttal templates",
+        "Zero fragile frame packages; relies only on standard xcolor, colortbl, and booktabs",
+        "Print-friendly brick-red diff highlighting with hidden link borders",
+        "Fast pdfLaTeX build (rc=0, 2 pages, 148.0 KB, 3.1s)"
+      ],
+      "options_table": [
+        [
+          "\\reviewercomment{ID}{...}",
+          "意见框",
+          "-",
+          "生成左侧深灰竖条的审稿意见区块"
+        ],
+        [
+          "\\revdiff{...}",
+          "修订高亮",
+          "#9E2A2B",
+          "单行切换修订摘录砖红高亮色"
+        ]
+      ],
+      "ai_tips_zh": [
+        "提交期刊系统前可将 \\revdiff 改为纯黑或保留砖红，并在汇总表中同步更新页码与行号。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零缺字。"
+      ],
+      "pages": 2,
+      "pdf": "rebuttal_starter.pdf",
+      "previews": [
+        {
+          "stem": "01-summary",
+          "page": 1,
+          "label_zh": "15 秒编辑汇总三线表与审稿意见框",
+          "label_en": "Editor Summary Table & Comment Boxes",
+          "png": "papers/rebuttal-starter/previews/01-summary.png",
+          "webp": "assets/previews/papers--rebuttal-starter/01-summary.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-reviewer2",
+          "page": 2,
+          "label_zh": "砖红修订对照与审稿人 2 回复",
+          "label_en": "Brick-Red Diff & Reviewer 2 Reply",
+          "png": "papers/rebuttal-starter/previews/02-reviewer2.png",
+          "webp": "assets/previews/papers--rebuttal-starter/02-reviewer2.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/papers--rebuttal-starter/01-summary.webp",
+      "cover_png": "papers/rebuttal-starter/previews/01-summary.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/rebuttal-starter/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/rebuttal-starter/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/rebuttal-starter",
+      "upstream_commit": "46e73952620add0b1589b3104448ff54391b90cf",
+      "build_time_s": 3.1,
+      "vote_issue_number": null,
+      "vote_comment_id": 7884063854
+    },
+    {
+      "id": "diagrams/tikz-cd",
+      "category": "diagrams",
+      "slug": "tikz-cd",
+      "name_zh": "tikz-cd 数学交换图权威示例与源码手册",
+      "name_en": "tikz-cd Commutative Diagrams Canonical Source & Examples",
+      "tagline_zh": "LPPL-1.3+ 数学绘图经典，涵盖拉回/推出、正合列、二维弯箭与三维纤维丛立方体",
+      "tagline_en": "LPPL-1.3+ canonical commutative diagram source with pullbacks, bundles, and arrow tips",
+      "description_zh": "由 Augusto Stoffel 维护的 tikz-cd 官方源码与完整示例手册（astoff/tikz-cd，LPPL-1.3+ 协议）。覆盖代数拓扑、范畴论与微分几何高频交换图：拉回/推出、Seifert-van Kampen 图、各类钩箭/双箭/虚箭、交叉线自动留白（crossing over）与三维纤维丛立方体，源码与渲染图左右对照，适合作为科研绘图直接抄改范例库。",
+      "description_en": "Canonical source and example manual for tikz-cd by Augusto Stoffel (LPPL-1.3+). Showcases pullbacks, pushouts, exact sequences, arrow tip catalogs, curved 2-morphisms, crossing-over clearance, and 3D fiber bundle cubes side-by-side with exact LaTeX snippets.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3+",
+      "origin": "github",
+      "author": "Augusto Stoffel",
+      "upstream_url": "https://github.com/astoff/tikz-cd",
+      "stars": 0,
+      "entry": "tikz-cd-doc.tex",
+      "cls_file": "ltxdoc + tikz-cd.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf tikz-cd-doc.tex",
+      "manual_cmd": "pdflatex tikz-cd-doc.tex && pdflatex tikz-cd-doc.tex",
+      "compile_status": "verified",
+      "tags": [
+        "科研绘图",
+        "TikZ",
+        "交换图",
+        "数学",
+        "LPPL-1.3+"
+      ],
+      "highlights_zh": [
+        "补强 diagrams 分类的纯数学交换图细分领域（区别于神经网络/物理图）",
+        "18 页源码与图例并排对照，附完整箭头样式速查表与测试集",
+        "纯文本 7 个文件（99.9 KB），无任何外部位图依赖",
+        "pdfLaTeX 干净编译（rc=0，18 页，355.8 KB，20.4s）"
+      ],
+      "highlights_en": [
+        "Adds canonical category-theory and topology commutative diagrams to diagrams/",
+        "18-page side-by-side snippet gallery with arrow tip catalogs and test suites",
+        "Pure 7-file source (99.9 KB) with zero external bitmap assets",
+        "Clean pdfLaTeX build (rc=0, 18 pages, 355.8 KB, 20.4s)"
+      ],
+      "options_table": [
+        [
+          "tikz-cd.sty",
+          "宏包入口",
+          "v1.0",
+          "加载 TikZ 与 commutative diagrams 库"
+        ],
+        [
+          "tikz-cd-doc.tex",
+          "示例手册",
+          "-",
+          "含拉回、推出、三维立方体与自定义样式完整源码"
+        ],
+        [
+          "tests/",
+          "测试集",
+          "-",
+          "覆盖 LaTeX / Plain TeX / ConTeXt 三种用法"
+        ]
+      ],
+      "ai_tips_zh": [
+        "在 Beamer frame 内使用 tikzcd 时记得添加 [fragile] 选项或启用 ampersand replacement。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零缺字。"
+      ],
+      "pages": 18,
+      "pdf": "tikz-cd-doc.pdf",
+      "previews": [
+        {
+          "stem": "01-arrows",
+          "page": 3,
+          "label_zh": "拉回/推出交换图与箭头样式表",
+          "label_en": "Pullback/Pushout & Arrow Tips",
+          "png": "diagrams/tikz-cd/previews/01-arrows.png",
+          "webp": "assets/previews/diagrams--tikz-cd/01-arrows.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-bundle",
+          "page": 11,
+          "label_zh": "三维纤维丛立方体与交叉线留白",
+          "label_en": "3D Fiber Bundle Cube & Crossing Over",
+          "png": "diagrams/tikz-cd/previews/02-bundle.png",
+          "webp": "assets/previews/diagrams--tikz-cd/02-bundle.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/diagrams--tikz-cd/01-arrows.webp",
+      "cover_png": "diagrams/tikz-cd/previews/01-arrows.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/tikz-cd/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/tikz-cd/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/diagrams/tikz-cd",
+      "upstream_commit": "ca0b856c01c1205abc58985e09c656e944b0b4b1",
+      "build_time_s": 20.4,
+      "vote_issue_number": null,
+      "vote_comment_id": 7884064712
+    },
+    {
+      "id": "notes/research-logbook",
+      "category": "notes",
+      "slug": "research-logbook",
+      "name_zh": "可复现科研实验日志模板（Research Diary）",
+      "name_en": "Reproducible Research Logbook & Experiment Diary Template",
+      "tagline_zh": "MIT 计算机/机器学习实验记录本，含日期页眉、开关式 TikZ/代码/算法与提示框",
+      "tagline_en": "MIT ML/CS research diary with date headers, toggleable TikZ/listings/algorithms, and tip boxes",
+      "description_zh": "面向机器学习与工程实验日常记录的 LaTeX 研究日志模板（JJGO/research-logbook，MIT 协议）。通过 \\LISTINGStrue / \\ALGORITHMStrue / \\TiKZtrue 布尔开关按需加速编译；内置蓝框提示/警告环境、内置 TikZ 神经网络示意图、多图对比、混杂矩阵表格、文献引用与待办清单。本仓库已移除校徽与示例位图（替换为 mwe 占位图与轻量占位框），仅 5 个纯源码文件（30.7 KB）。",
+      "description_en": "Clean research diary and experiment logbook template geared toward CS/ML labs (MIT). Features compile-speed boolean toggles for listings, algorithms, and TikZ, shaded tip/callouts, built-in TikZ neural network diagram, experiment tracking, tables, and TODO logs. Stripped logo and sample PNGs in favor of mwe placeholders (5 clean files, 30.7 KB).",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Jose Javier Gonzalez",
+      "upstream_url": "https://github.com/JJGO/research-logbook",
+      "stars": 0,
+      "entry": "logbook.tex",
+      "cls_file": "article + researchdiary_config.tex",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf logbook.tex",
+      "manual_cmd": "pdflatex logbook.tex && bibtex logbook && pdflatex logbook.tex && pdflatex logbook.tex",
+      "compile_status": "verified",
+      "tags": [
+        "笔记",
+        "实验记录",
+        "科研日志",
+        "机器学习",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "补强实用稀缺的科研实验记录/日志本场景（与现有 notes/project-logbook 风格互补）",
+        "提供 listings / algorithms / TikZ 编译开关与日期自动页眉",
+        "零外部位图依赖，仅 5 个纯源码文件（30.7 KB）",
+        "pdfLaTeX 干净编译（rc=0，10 页，349.5 KB）"
+      ],
+      "highlights_en": [
+        "Expands lab-notebook coverage alongside notes/project-logbook",
+        "Boolean toggles for fast incremental compilation with auto-dated headers",
+        "Zero external bitmap dependencies (5 clean files, 30.7 KB)",
+        "Clean pdfLaTeX build (rc=0, 10 pages, 349.5 KB)"
+      ],
+      "options_table": [
+        [
+          "researchdiary_config.tex",
+          "配置核心",
+          "-",
+          "定义页眉、tip 环境、颜色与编译开关"
+        ],
+        [
+          "\\LISTINGStrue / \\TiKZtrue",
+          "加速开关",
+          "开启",
+          "日常记录可关闭不需要的重型模块"
+        ]
+      ],
+      "ai_tips_zh": [
+        "按周/按实验复制 section 即可持续累积成整学期可检索的实验记录 PDF。"
+      ],
+      "troubleshooting_zh": [
+        "已修复首页 \\userName 与后续单词粘连的微距问题，并将示例 PNG 替换为内置 example-image-a/b/c。"
+      ],
+      "pages": 10,
+      "pdf": "logbook.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "实验日志封面、提示框与占位图",
+          "label_en": "Logbook Cover, Tip Box & Placeholder",
+          "png": "notes/research-logbook/previews/01-cover.png",
+          "webp": "assets/previews/notes--research-logbook/01-cover.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-diagrams",
+          "page": 5,
+          "label_zh": "内置 TikZ 神经网络结构图",
+          "label_en": "Built-in TikZ Neural Network Diagram",
+          "png": "notes/research-logbook/previews/02-diagrams.png",
+          "webp": "assets/previews/notes--research-logbook/02-diagrams.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/notes--research-logbook/01-cover.webp",
+      "cover_png": "notes/research-logbook/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/research-logbook/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/research-logbook/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/notes/research-logbook",
+      "upstream_commit": "c124423711d92b78ffb65659bcf598cbefab03ae",
+      "build_time_s": 16.3,
+      "vote_issue_number": null,
+      "vote_comment_id": 7884065736
+    },
+    {
+      "id": "posters/ucla-poster",
+      "category": "posters",
+      "slug": "ucla-poster",
+      "name_zh": "加州大学洛杉矶分校 UCLA 晴空蓝白卡片学术海报（无校徽版）",
+      "name_en": "UCLA Sky-Blue White-Card beamerposter Theme (Logo-Free)",
+      "tagline_zh": "MIT 北美高校独立 beamerposter 主题（非 I6pd2 分支），高对比蓝金白卡片网格",
+      "tagline_en": "MIT standalone UCLA beamerposter theme with crisp sky-blue backdrop and gold rule",
+      "description_zh": "面向加州大学洛杉矶分校（UCLA）的简洁独立 beamerposter 学术海报主题（wusunlab/beamerposter-ucla，MIT 协议，非常见 I6pd2 换皮分支）。采用标志性 UCLA 蓝页眉/页脚、明黄分隔细线、淡蓝浅底与高对比纯白内容卡，层次通透清爽。本仓库已移除 logo-ucla-white.pdf 校徽并替换为轻量占位框，仅 5 个纯源码文件（9.2 KB）。",
+      "description_en": "Clean standalone UCLA beamerposter theme (MIT, independent of I6pd2 forks). Pairs classic UCLA blue headers/footers and a slim gold accent rule with crisp white content cards on a soft pale-blue canvas. Removed logo-ucla-white.pdf for a tiny 5-file logo-free source (9.2 KB).",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Wu Sun",
+      "upstream_url": "https://github.com/wusunlab/beamerposter-ucla",
+      "stars": 0,
+      "entry": "example.tex",
+      "cls_file": "beamerposter + beamerthemeucla.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex",
+      "manual_cmd": "pdflatex example.tex",
+      "compile_status": "verified",
+      "tags": [
+        "海报",
+        "美国",
+        "UCLA",
+        "beamerposter",
+        "MIT",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "独立编写的 beamerposter 配色与布局（非 I6pd2 换校名分支）",
+        "淡蓝背景衬托纯白内容卡与明黄细线，远距投影/展板可读性佳",
+        "极致精简，5 个纯源码文件仅 9.2 KB",
+        "pdfLaTeX 干净编译（rc=0，1 页，80.0 KB，6.4s）"
+      ],
+      "highlights_en": [
+        "Independently authored UCLA beamerposter theme (not an I6pd2 rebrand)",
+        "High-legibility white cards on pale-blue backdrop with crisp gold accent line",
+        "Ultra-light 5-file pure source (9.2 KB)",
+        "Clean pdfLaTeX build (rc=0, 1 page, 80.0 KB, 6.4s)"
+      ],
+      "options_table": [
+        [
+          "beamercolorthemeucla.sty",
+          "配色定义",
+          "-",
+          "集中管理 uclaBlue / uclaGold / uclaLightestBlue2"
+        ],
+        [
+          "beamerthemeucla.sty",
+          "布局样式",
+          "-",
+          "配置页眉徽标占位、区块圆角与页脚"
+        ]
+      ],
+      "ai_tips_zh": [
+        "按会议要求调整 \\usepackage[size=a0,orientation=landscape,scale=1.4]{beamerposter} 参数即可切换尺寸与字号。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零缺字。"
+      ],
+      "pages": 1,
+      "pdf": "example.pdf",
+      "previews": [
+        {
+          "stem": "01-full",
+          "page": 1,
+          "label_zh": "UCLA 晴空蓝白卡片 A0 横版海报",
+          "label_en": "UCLA Sky-Blue White-Card Poster",
+          "png": "posters/ucla-poster/previews/01-full.png",
+          "webp": "assets/previews/posters--ucla-poster/01-full.webp",
+          "width": 1588,
+          "height": 993,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/posters--ucla-poster/01-full.webp",
+      "cover_png": "posters/ucla-poster/previews/01-full.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/ucla-poster/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/ucla-poster/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/posters/ucla-poster",
+      "upstream_commit": "1791fd3246537d076428ebd19f011f72ac554824",
+      "build_time_s": 6.4,
+      "vote_issue_number": null,
+      "vote_comment_id": 7884066661
     }
   ]
 }
