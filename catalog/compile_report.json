@@ -1375,5 +1375,32 @@
     "time_s": 16.8,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "notes/modernclassnotes": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 283.3,
+    "time_s": 3.7,
+    "pdf": "examples/01-complete-course-notes.pdf",
+    "tail": ""
+  },
+  "slides/kaist-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 15,
+    "size_kb": 101.7,
+    "time_s": 9.1,
+    "pdf": "Daejeon-example.pdf",
+    "tail": ""
+  },
+  "thesis/stellenbosch-ee-report": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 14,
+    "size_kb": 277.1,
+    "time_s": 12.0,
+    "pdf": "stellenbosch_ee_report.pdf",
+    "tail": ""
   }
 }

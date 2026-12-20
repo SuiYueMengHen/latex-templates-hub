@@ -17811,6 +17811,349 @@
       "build_time_s": 16.8,
       "vote_issue_number": null,
       "vote_comment_id": 7882797014
+    },
+    {
+      "id": "notes/modernclassnotes",
+      "category": "notes",
+      "slug": "modernclassnotes",
+      "name_zh": "Modern Class Notes 现代课程讲义与工作纸框架（多语言）",
+      "name_en": "Modern Class Notes Multilingual Lecture & Worksheet Framework",
+      "tagline_zh": "LPPL-1.3c / MIT 双授权，2026 CTAN 新包，含讲义/提纲/作业三种模式与配色",
+      "tagline_en": "Dual LPPL-1.3c/MIT 2026 CTAN class with notes, handout, and worksheet modes",
+      "description_zh": "2026 年发布于 CTAN 的现代课程讲义与作业文档类（aurghya-0/Modern-Class-Notes-Latex，LPPL-1.3c 与 MIT 双授权）。支持 notes/handout/worksheet 三种模式与多套优雅配色，内置 [DEF]/[THM]/[EX]/[KEY]/Pro Tip/Warning 教学卡片、代码高亮、习题与解答切换，并提供英、德、法、中等多语言示例。",
+      "description_en": "Modern CTAN course-notes framework (dual LPPL-1.3c/MIT). Offers notes, handout, and worksheet modes with switchable palettes, pedagogical callout boxes ([DEF]/[THM]/[EX]/[KEY]/Warning), code listings, exercise/solution toggles, and multilingual examples (EN/DE/FR/ZH).",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3c / MIT",
+      "origin": "github",
+      "author": "Modern Class Notes Project",
+      "upstream_url": "https://github.com/aurghya-0/Modern-Class-Notes-Latex",
+      "stars": 0,
+      "entry": "examples/01-complete-course-notes.tex",
+      "cls_file": "modernclassnotes.cls",
+      "work_dir": "examples",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf 01-complete-course-notes.tex",
+      "manual_cmd": "pdflatex 01-complete-course-notes.tex && pdflatex 01-complete-course-notes.tex",
+      "compile_status": "verified",
+      "tags": [
+        "讲义",
+        "课程笔记",
+        "CTAN",
+        "多语言",
+        "LPPL",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "一键切换 notes / handout / worksheet 三种排版模式与 ocean / amethyst 等配色",
+        "结构清晰的教学卡片体系：定义、定理、证明、示例、警示、总结与代码框",
+        "主示例 01-complete-course-notes.tex 零错误零缺字编译（rc=0，3 页，283.3 KB，3.7s）",
+        "已移除构建脚本与预编译 PDF，保留完整文档类与多语言源码"
+      ],
+      "highlights_en": [
+        "Switchable notes, handout, and worksheet modes with curated color palettes",
+        "Rich pedagogical callouts: definitions, theorems, examples, warnings, code, exercises",
+        "Main example compiles cleanly with pdfLaTeX (rc=0, 3 pages, 283.3 KB, 3.7s)",
+        "Excluded build scripts and prebuilt PDFs; preserves full source and docs"
+      ],
+      "options_table": [
+        [
+          "mode",
+          "文档模式",
+          "notes",
+          "可选 notes / handout / worksheet"
+        ],
+        [
+          "palette",
+          "配色主题",
+          "ocean",
+          "支持 ocean / amethyst 等预设配色"
+        ],
+        [
+          "showsolutions",
+          "显示解答",
+          "true",
+          "作业纸模式一键切换学生版/教师版"
+        ]
+      ],
+      "ai_tips_zh": [
+        "在根目录或确保 TEXINPUTS 包含仓库根目录（包含 modernclassnotes.cls）下编译 examples/ 中的示例。"
+      ],
+      "troubleshooting_zh": [
+        "中文示例 07-chinese-worksheet-homework.tex 需在 XeLaTeX 下配置本机已安装的中文字体名；03-homework-worksheet.tex 存在上游换行小缺陷，主示例已验证无误。"
+      ],
+      "pages": 3,
+      "pdf": "examples/01-complete-course-notes.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "课程讲义封面与自动目录",
+          "label_en": "Course Notes Cover & TOC",
+          "png": "notes/modernclassnotes/previews/01-cover.png",
+          "webp": "assets/previews/notes--modernclassnotes/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-lecture1",
+          "page": 2,
+          "label_zh": "定理/定义/示例/警示彩色模块",
+          "label_en": "Theorem/Example/Warning Callouts",
+          "png": "notes/modernclassnotes/previews/02-lecture1.png",
+          "webp": "assets/previews/notes--modernclassnotes/02-lecture1.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-lecture2",
+          "page": 3,
+          "label_zh": "代码高亮、提示框与习题解答",
+          "label_en": "Code Block, Pro Tip & Exercise",
+          "png": "notes/modernclassnotes/previews/03-lecture2.png",
+          "webp": "assets/previews/notes--modernclassnotes/03-lecture2.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/notes--modernclassnotes/01-cover.webp",
+      "cover_png": "notes/modernclassnotes/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/modernclassnotes/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/modernclassnotes/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/notes/modernclassnotes",
+      "upstream_commit": "466695cab72abafaae3709ac93ce4e40f227bc4d",
+      "build_time_s": 3.7,
+      "vote_issue_number": null,
+      "vote_comment_id": 7882965652
+    },
+    {
+      "id": "slides/kaist-beamer",
+      "category": "slides",
+      "slug": "kaist-beamer",
+      "name_zh": "韩国 KAIST 大田风格 Beamer 学术汇报主题（韩英双语，无徽标版）",
+      "name_en": "KAIST Daejeon Beamer Presentation Theme (Korea, Hangul/EN, Logo-Free)",
+      "tagline_zh": "MIT 韩国高校经典海军蓝 Beamer，原生默认无校徽，支持韩文与数学混排",
+      "tagline_en": "MIT Korean navy-blue Beamer theme, logo-free default, XeLaTeX Hangul + math",
+      "description_zh": "源自韩国科学技术院（KAIST）开源幻灯片模板（kaist-comet/KAIST-Beamer-Template 中 Daejeon 子主题，MIT 协议）。主题默认 kaistlogo=none，采用利落深海军蓝标题条与浅蓝页眉带，结合 xetexko 完整支持韩文、英文与衬线数学公式混排。本仓库已注释非预装的 Fira/Noto 字体指定以兼容 TeX Live 默认字体。",
+      "description_en": "Daejeon sub-theme from KAIST-Beamer-Template (MIT, South Korea). Ships logo-free by default (kaistlogo=none) with crisp navy title bar, sky-blue frame header band, and native XeLaTeX Hangul + math support via xetexko. Commented out non-bundled Fira/Noto font declarations for portable builds.",
+      "lang": "ko",
+      "engine": "XeLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Changhyun Kwon",
+      "upstream_url": "https://github.com/kaist-comet/KAIST-Beamer-Template",
+      "stars": 0,
+      "entry": "Daejeon-example.tex",
+      "cls_file": "beamer + beamerthemeDaejeon.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -xelatex Daejeon-example.tex",
+      "manual_cmd": "xelatex Daejeon-example.tex && xelatex Daejeon-example.tex",
+      "compile_status": "verified",
+      "tags": [
+        "幻灯片",
+        "Beamer",
+        "韩国",
+        "韩语",
+        "XeLaTeX",
+        "MIT",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "补齐韩国高校 Beamer 空白，原生支持韩英双语与数学公式清晰混排",
+        "默认开启 kaistlogo=none，零机构徽标与版权顾虑",
+        "仅 7 个文件（15.5 KB），示例图片直接调用 mwe 标准占位图",
+        "XeLaTeX 干净编译（rc=0，15 页，101.7 KB，9.1s）"
+      ],
+      "highlights_en": [
+        "Fills Korean university Beamer gap with crisp Hangul/EN/math rendering",
+        "Defaults to kaistlogo=none with zero bundled institutional crests",
+        "Compact 7-file theme (15.5 KB) using mwe example-image placeholders",
+        "Clean XeLaTeX build (rc=0, 15 pages, 101.7 KB, 9.1s)"
+      ],
+      "options_table": [
+        [
+          "kaistlogo",
+          "徽标选项",
+          "none",
+          "默认关闭，不加载任何外部校徽"
+        ],
+        [
+          "\\department",
+          "院系栏",
+          "-",
+          "显示在顶栏左侧的院系/课题组名称"
+        ]
+      ],
+      "ai_tips_zh": [
+        "若本机已安装 Fira Sans 与 Noto Sans KR，可取消导言区字体注释恢复原版无衬线观感。"
+      ],
+      "troubleshooting_zh": [
+        "使用 XeLaTeX + xetexko 编译；无需任何外部脚本或图片目录。"
+      ],
+      "pages": 15,
+      "pdf": "Daejeon-example.pdf",
+      "previews": [
+        {
+          "stem": "01-title",
+          "page": 1,
+          "label_zh": "KAIST 深蓝标题页（无徽标）",
+          "label_en": "KAIST Navy Title Slide (Logo-Free)",
+          "png": "slides/kaist-beamer/previews/01-title.png",
+          "webp": "assets/previews/slides--kaist-beamer/01-title.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "02-hangul",
+          "page": 5,
+          "label_zh": "韩英混排与数学公式页",
+          "label_en": "Korean Hangul & Math Slide",
+          "png": "slides/kaist-beamer/previews/02-hangul.png",
+          "webp": "assets/previews/slides--kaist-beamer/02-hangul.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "03-content",
+          "page": 2,
+          "label_zh": "演示目录与内容布局",
+          "label_en": "Contents & Slide Structure",
+          "png": "slides/kaist-beamer/previews/03-content.png",
+          "webp": "assets/previews/slides--kaist-beamer/03-content.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/slides--kaist-beamer/01-title.webp",
+      "cover_png": "slides/kaist-beamer/previews/01-title.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/kaist-beamer/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/kaist-beamer/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/kaist-beamer",
+      "upstream_commit": "05d33c0c85bb39ceaf21f5613f535594501c3fde",
+      "build_time_s": 9.1,
+      "vote_issue_number": null,
+      "vote_comment_id": 7882966449
+    },
+    {
+      "id": "thesis/stellenbosch-ee-report",
+      "category": "thesis",
+      "slug": "stellenbosch-ee-report",
+      "name_zh": "南非斯泰伦博斯大学电子工程学位论文模板（无校徽版）",
+      "name_en": "Stellenbosch University EE Thesis Template (South Africa, Logo-Free)",
+      "tagline_zh": "MIT 非洲高校代表作，含南非语/英语双语学术诚信声明与矢量架构图",
+      "tagline_en": "MIT South African thesis template with Afrikaans/EN plagiarism declaration",
+      "description_zh": "库内首个非洲高校学位论文模板，源自南非斯泰伦博斯大学电子与电气工程系开源模板（kamperh/stellenbosch_ee_report_template，MIT 协议）。结构完整规范，包含简约框线封面、独特的南非语（Afrikaans）/英语双语学术诚信声明表、符号缩略语表、矢量神经网络图及贡献框。本仓库已移除校徽、手写签名图与虚构演示人名。",
+      "description_en": "First African university thesis template in the hub, adapted from Stellenbosch University E&E Engineering (MIT, South Africa). Features a framed title page, distinctive bilingual Afrikaans/English plagiarism declaration table, nomenclature, vector Siamese-network schematic, and contributions box. Removed university crests, signature PNG, and mock names.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Herman Kamper",
+      "upstream_url": "https://github.com/kamperh/stellenbosch_ee_report_template",
+      "stars": 0,
+      "entry": "stellenbosch_ee_report.tex",
+      "cls_file": "report (modular)",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf stellenbosch_ee_report.tex",
+      "manual_cmd": "pdflatex stellenbosch_ee_report.tex && bibtex stellenbosch_ee_report && pdflatex stellenbosch_ee_report.tex && pdflatex stellenbosch_ee_report.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学位论文",
+        "南非",
+        "非洲",
+        "双语",
+        "MIT",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "首个非洲地区高校学位论文模板，拓展库内地域与语言多样性",
+        "保留极具特色的南非语/英语双语学术诚信声明表格",
+        "已剥离校徽与签名图片，并将示例矢量图规范迁移至 figures/ 目录",
+        "pdfLaTeX 干净编译（rc=0，14 页，277.2 KB，12.1s）"
+      ],
+      "highlights_en": [
+        "First African university template expanding global regional coverage",
+        "Includes distinctive bilingual Afrikaans/English plagiarism declaration",
+        "Crests and signature PNG removed; vector figure placed in figures/",
+        "Clean pdfLaTeX build (rc=0, 14 pages, 277.2 KB, 12.1s)"
+      ],
+      "options_table": [
+        [
+          "frontmatter/title_page.tex",
+          "封面",
+          "-",
+          "注释切换本科/硕士/博士四种学位声明"
+        ],
+        [
+          "frontmatter/declaration.tex",
+          "诚信声明",
+          "-",
+          "双语南非语/英语学术声明与占位徽标"
+        ],
+        [
+          "figures/",
+          "插图目录",
+          "-",
+          "存放论文矢量图表（含示例 cae_siamese.pdf）"
+        ]
+      ],
+      "ai_tips_zh": [
+        "已将示例图迁移至 figures/cae_siamese.pdf，替换真实图时保持在 figures/ 下即可避免被忽略。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零未解引用；BibTeX 参考文献开箱即用。"
+      ],
+      "pages": 14,
+      "pdf": "stellenbosch_ee_report.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "南非斯泰伦博斯大学论文封面",
+          "label_en": "Stellenbosch Thesis Cover",
+          "png": "thesis/stellenbosch-ee-report/previews/01-cover.png",
+          "webp": "assets/previews/thesis--stellenbosch-ee-report/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-declaration",
+          "page": 2,
+          "label_zh": "南非语/英语双语学术诚信声明",
+          "label_en": "Bilingual Afrikaans/EN Declaration",
+          "png": "thesis/stellenbosch-ee-report/previews/02-declaration.png",
+          "webp": "assets/previews/thesis--stellenbosch-ee-report/02-declaration.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-body",
+          "page": 10,
+          "label_zh": "矢量神经网络图与贡献摘要框",
+          "label_en": "Vector Diagram & Contributions Box",
+          "png": "thesis/stellenbosch-ee-report/previews/03-body.png",
+          "webp": "assets/previews/thesis--stellenbosch-ee-report/03-body.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/thesis--stellenbosch-ee-report/01-cover.webp",
+      "cover_png": "thesis/stellenbosch-ee-report/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/stellenbosch-ee-report/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/stellenbosch-ee-report/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/stellenbosch-ee-report",
+      "upstream_commit": "e9e516a1541b04cbd57e2d3db991eb982cd80714",
+      "build_time_s": 12.0,
+      "vote_issue_number": null,
+      "vote_comment_id": 7882967262
     }
   ]
 }

@@ -153,3 +153,6 @@ All non-original templates remain licensed under their respective upstream open-
 | `slides/beamer-lncc` | Diego T. Volpatto | `MIT` | `c8e5119fa5` | [https://github.com/volpatto/beamer-lncc](https://github.com/volpatto/beamer-lncc) |
 | `notes/jp-lab-report` | satotomoya63m-alt | `MIT` | `84f3907a26` | [https://github.com/satotomoya63m-alt/jp-lab-report-latex-template](https://github.com/satotomoya63m-alt/jp-lab-report-latex-template) |
 | `notes/fsphys-protokoll` | Fachschaft Physik am KIT | `MIT` | `dcef7074f1` | [https://github.com/fsphys/praktikum-protokollvorlage-latex](https://github.com/fsphys/praktikum-protokollvorlage-latex) |
+| `notes/modernclassnotes` | Modern Class Notes Project | `LPPL-1.3c / MIT` | `466695cab7` | [https://github.com/aurghya-0/Modern-Class-Notes-Latex](https://github.com/aurghya-0/Modern-Class-Notes-Latex) |
+| `slides/kaist-beamer` | Changhyun Kwon | `MIT` | `05d33c0c85` | [https://github.com/kaist-comet/KAIST-Beamer-Template](https://github.com/kaist-comet/KAIST-Beamer-Template) |
+| `thesis/stellenbosch-ee-report` | Herman Kamper | `MIT` | `e9e516a154` | [https://github.com/kamperh/stellenbosch_ee_report_template](https://github.com/kamperh/stellenbosch_ee_report_template) |

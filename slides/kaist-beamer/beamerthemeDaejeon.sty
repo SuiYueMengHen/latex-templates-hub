@@ -1,0 +1,37 @@
+\mode<presentation>
+
+% Requirement
+\RequirePackage{tikz}
+%\RequirePackage{fontspec}
+%\setmainfont{Hind}
+%\usefonttheme{professionalfonts}
+
+
+% Settings
+
+
+\ProvidesPackage{beamerthemeDaejeon}
+
+% Default option for kaistlogo
+\def\kaistlogooption{none} % Default value
+
+% Process options passed to \usetheme
+\DeclareOptionBeamer{kaistlogo}{\renewcommand{\kaistlogooption}{#1}}
+
+% Execute the options
+\ProcessOptionsBeamer
+
+% Use the outer theme and pass the kaistlogo option dynamically
+\useoutertheme[kaistlogo=\kaistlogooption]{chkwon}
+
+
+
+\usecolortheme{Daejeon}
+
+\setbeamertemplate{navigation symbols}{}
+
+\setbeamertemplate{itemize item}[square]
+\setbeamertemplate{itemize subitem}[circle]
+\setbeamertemplate{itemize subsubitem}[triangle]
+
+\mode<all>

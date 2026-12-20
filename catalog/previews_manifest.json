@@ -7216,5 +7216,122 @@
         "is_crop": false
       }
     ]
+  },
+  "notes/modernclassnotes": {
+    "pdf": "examples/01-complete-course-notes.pdf",
+    "total_pages": 3,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "课程讲义封面与自动目录",
+        "label_en": "Course Notes Cover & TOC",
+        "png": "notes/modernclassnotes/previews/01-cover.png",
+        "webp": "assets/previews/notes--modernclassnotes/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-lecture1",
+        "page": 2,
+        "label_zh": "定理/定义/示例/警示彩色模块",
+        "label_en": "Theorem/Example/Warning Callouts",
+        "png": "notes/modernclassnotes/previews/02-lecture1.png",
+        "webp": "assets/previews/notes--modernclassnotes/02-lecture1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-lecture2",
+        "page": 3,
+        "label_zh": "代码高亮、提示框与习题解答",
+        "label_en": "Code Block, Pro Tip & Exercise",
+        "png": "notes/modernclassnotes/previews/03-lecture2.png",
+        "webp": "assets/previews/notes--modernclassnotes/03-lecture2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/kaist-beamer": {
+    "pdf": "Daejeon-example.pdf",
+    "total_pages": 15,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "KAIST 深蓝标题页（无徽标）",
+        "label_en": "KAIST Navy Title Slide (Logo-Free)",
+        "png": "slides/kaist-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--kaist-beamer/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-hangul",
+        "page": 5,
+        "label_zh": "韩英混排与数学公式页",
+        "label_en": "Korean Hangul & Math Slide",
+        "png": "slides/kaist-beamer/previews/02-hangul.png",
+        "webp": "assets/previews/slides--kaist-beamer/02-hangul.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-content",
+        "page": 2,
+        "label_zh": "演示目录与内容布局",
+        "label_en": "Contents & Slide Structure",
+        "png": "slides/kaist-beamer/previews/03-content.png",
+        "webp": "assets/previews/slides--kaist-beamer/03-content.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/stellenbosch-ee-report": {
+    "pdf": "stellenbosch_ee_report.pdf",
+    "total_pages": 14,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "南非斯泰伦博斯大学论文封面",
+        "label_en": "Stellenbosch Thesis Cover",
+        "png": "thesis/stellenbosch-ee-report/previews/01-cover.png",
+        "webp": "assets/previews/thesis--stellenbosch-ee-report/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-declaration",
+        "page": 2,
+        "label_zh": "南非语/英语双语学术诚信声明",
+        "label_en": "Bilingual Afrikaans/EN Declaration",
+        "png": "thesis/stellenbosch-ee-report/previews/02-declaration.png",
+        "webp": "assets/previews/thesis--stellenbosch-ee-report/02-declaration.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-body",
+        "page": 10,
+        "label_zh": "矢量神经网络图与贡献摘要框",
+        "label_en": "Vector Diagram & Contributions Box",
+        "png": "thesis/stellenbosch-ee-report/previews/03-body.png",
+        "webp": "assets/previews/thesis--stellenbosch-ee-report/03-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

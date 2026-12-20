@@ -1325,6 +1325,30 @@ SPECS = {
             ("02-body", 3, "实验报告正文结构", "Lab Report Body Layout"),
         ],
     ),
+    "notes/modernclassnotes": (
+        "examples/01-complete-course-notes.pdf",
+        [
+            ("01-cover", 1, "课程讲义封面与自动目录", "Course Notes Cover & TOC"),
+            ("02-lecture1", 2, "定理/定义/示例/警示彩色模块", "Theorem/Example/Warning Callouts"),
+            ("03-lecture2", 3, "代码高亮、提示框与习题解答", "Code Block, Pro Tip & Exercise"),
+        ],
+    ),
+    "slides/kaist-beamer": (
+        "Daejeon-example.pdf",
+        [
+            ("01-title", 1, "KAIST 深蓝标题页（无徽标）", "KAIST Navy Title Slide (Logo-Free)"),
+            ("02-hangul", 5, "韩英混排与数学公式页", "Korean Hangul & Math Slide"),
+            ("03-content", 2, "演示目录与内容布局", "Contents & Slide Structure"),
+        ],
+    ),
+    "thesis/stellenbosch-ee-report": (
+        "stellenbosch_ee_report.pdf",
+        [
+            ("01-cover", 1, "南非斯泰伦博斯大学论文封面", "Stellenbosch Thesis Cover"),
+            ("02-declaration", 2, "南非语/英语双语学术诚信声明", "Bilingual Afrikaans/EN Declaration"),
+            ("03-body", 10, "矢量神经网络图与贡献摘要框", "Vector Diagram & Contributions Box"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
