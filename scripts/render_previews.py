@@ -1654,6 +1654,49 @@ SPECS = {
             ("03-recipe", 3, "双栏配料与步骤卡片页", "Two-Column Recipe Layout"),
         ],
     ),
+    "diagrams/tikz-sankey": (
+        "example.pdf",
+        [
+            ("01-flows", 1, "多级桑基图与比例流量图", "Multi-Level Sankey & Share Flow"),
+            ("02-alluvial", 2, "冲积图、渐变预算与管线流图", "Alluvial, Gradient Budget & Pipeline Flows"),
+        ],
+    ),
+    "posters/uioposter": (
+        "portrait.pdf",
+        [
+            ("01-poster", 1, "奥斯陆大学竖版 A0 学术海报", "UiO Portrait A0 Academic Poster"),
+        ],
+    ),
+    "notes/labbook": (
+        "labbook-demo.pdf",
+        [
+            ("01-cover", 1, "实验记录本封面", "Lab Notebook Cover"),
+            ("02-entry", 5, "光谱标定实验记录与数据表", "Spectrometer Calibration Log & Table"),
+        ],
+    ),
+    "thesis/pgcomp-ufba": (
+        "template-phd.pdf",
+        [
+            ("01-jacket", 1, "印刷级环绕式论文封皮与书脊", "Print-Ready Wraparound Thesis Jacket"),
+            ("02-title", 3, "巴西 UFBA 论文内封页", "UFBA Thesis Title Page"),
+            ("03-resumo", 15, "ABNT2 葡语摘要页", "ABNT2 Portuguese Abstract (Resumo)"),
+        ],
+    ),
+    "papers/phd-proposal": (
+        "phd_proposal_example.pdf",
+        [
+            ("01-cover", 1, "博士开题研究计划书首页与摘要", "PhD Research Proposal Cover & Abstract"),
+            ("02-body", 2, "正文章节与文献示例", "Proposal Body & References"),
+        ],
+    ),
+    "slides/novabeamer": (
+        "novabeamer-example.pdf",
+        [
+            ("01-cover", 1, "NovaBeamer 深红卡片封面", "NovaBeamer Crimson Card Title Slide"),
+            ("02-math", 5, "公式与彩色提示块排版", "Formulas & Highlighted Blocks"),
+            ("03-table", 11, "三线表与简洁页脚样式", "Booktabs Table & Minimalist Footer"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

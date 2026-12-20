@@ -7036,6 +7036,236 @@ TEMPLATES = [
             "已移除 recipes/*.tex 中 mwe 占位图前的 ./ 前缀，并为缺失的 TheSeasons 添加 \\IfFileExists 安全回退。"
         ],
     },
+    {
+        "id": "diagrams/tikz-sankey",
+        "category": "diagrams", "slug": "tikz-sankey",
+        "name_zh": "tikz-sankey 纯 TikZ 桑基图与冲积流量图宏包（2026）",
+        "name_en": "tikz-sankey Native TikZ Sankey & Alluvial Flow Diagrams (LPPL-1.3c, 2026)",
+        "tagline_zh": "LPPL-1.3c 2026 年纯 TikZ 流量可视化宏包，自动平衡节点与分流渐变色带",
+        "tagline_en": "LPPL-1.3c 2026 native TikZ Sankey, alluvial, budget & pipeline flow package",
+        "description_zh": "由 Florian Sihler 于 2026 年开发的原生 TikZ 桑基图与冲积图宏包（EagleoutIce/tikz-sankey，LPPL-1.3c 协议）。提供简洁的 \\sankeyNodes 与 \\sankeyFlows 声明式语法，原生支持 siunitx 单位、百分比自动归一化、列标题、填充纹理、渐变色带、节点回环及多级管线流图，无需任何外部脚本或 Python 依赖。本仓库仅收录纯 LPPL 宏包与无 minted 示例（tikz-sankey.sty、example.tex、readme-examples.tex）。",
+        "description_en": "Declarative native TikZ Sankey and alluvial diagram package by Florian Sihler (LPPL-1.3c, 2026). Features automatic node sizing, siunitx units, share percentages, gradients, patterns, feedback loops, and multi-stage pipelines without external tools or shell-escape. Bundles tikz-sankey.sty and minted-free example files.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Florian Sihler", "upstream_url": "https://github.com/EagleoutIce/tikz-sankey", "stars": 0,
+        "entry": "example.tex", "cls_file": "tikz-sankey.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex", "manual_cmd": "pdflatex example.tex && pdflatex example.tex",
+        "compile_status": "verified",
+        "tags": ["科研绘图", "TikZ", "桑基图", "冲积图", "LPPL-1.3c"],
+        "highlights_zh": [
+            "2026 年原生纯 TikZ 桑基图与冲积图，补齐能量/预算/数据流可视化空白",
+            "声明式 \\sankeyNodes + \\sankeyFlows 语法，自动计算流量权重与百分比",
+            "零位图、零 shell-escape、零外部依赖，支持渐变、纹理与回环连线",
+            "pdfLaTeX 干净编译（rc=0，2 页 6 幅精美观感例图，78.4 KB，14.3s）"
+        ],
+        "highlights_en": [
+            "2026 pure-TikZ Sankey & alluvial flow library filling a major diagrams/ gap",
+            "Declarative \\sankeyNodes / \\sankeyFlows syntax with auto-balanced weights",
+            "Zero images, zero shell-escape, supports gradients, patterns, and loops",
+            "Clean pdfLaTeX build (rc=0, 2 pages showcasing 6 diagrams, 78.4 KB)"
+        ],
+        "options_table": [
+            ("siunitx / value suffix", "单位显示", "可选", "直接与 siunitx 数值格式集成"),
+            ("column sep=auto", "列间距", "自动", "按节点标签宽度自适应排版"),
+            ("flow opacity / flow tint", "色带样式", "默认", "支持透明度与渐变混色")
+        ],
+        "ai_tips_zh": [
+            "可查阅 readme-examples.tex 复用更多预算分配、能量转换与分类冲积图代码片段。"
+        ],
+        "troubleshooting_zh": [
+            "已省略需 minted 的开发文档源码 tikz-sankey-doc.tex，确保在 -no-shell-escape 下开箱即用。"
+        ],
+    },
+    {
+        "id": "posters/uioposter",
+        "category": "posters", "slug": "uioposter",
+        "name_zh": "奥斯陆大学（UiO）极简学术海报文档类（竖/横双版）",
+        "name_en": "University of Oslo Minimalist Academic Poster Class (uioposter, MIT)",
+        "tagline_zh": "挪威北欧极简炭黑猩红自定义 uioposter 文档类，同时支持 portrait 与 landscape",
+        "tagline_en": "Scandinavian charcoal-and-crimson custom uioposter.cls with portrait & landscape modes",
+        "description_zh": "由奥斯陆大学数学系 Martin Helsø 维护的北欧极简学术海报文档类（uio-latex/uioposter，MIT 协议）。独立于 gemini/baposter/tikzposter 体系，以炭黑标题栏、猩红大标题与高对比度灰/黑/红卡片呈现极强现代感，同时内置竖版 portrait.tex 与横版 landscape.tex。本仓库已移除校徽与阿波罗装饰矢量图，改为 LOGO 占位框，并修复示例图大小与页脚文字位置使其留白匀称。",
+        "description_en": "Custom Nordic minimalist poster class from the University of Oslo (MIT). Distinct from gemini/baposter/tikzposter, featuring a charcoal header, scarlet display title, crisp gray/black/red block cards, and both portrait.tex and landscape.tex starters. Removed trademarked UiO logos in favor of a LOGO placeholder and adjusted figure sizing and footer placement.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Martin Helsø (UiO)", "upstream_url": "https://github.com/uio-latex/uioposter", "stars": 0,
+        "entry": "portrait.tex", "cls_file": "uioposter.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf portrait.tex", "manual_cmd": "pdflatex portrait.tex && pdflatex portrait.tex",
+        "compile_status": "verified",
+        "tags": ["海报", "北欧", "挪威", "A0", "MIT"],
+        "highlights_zh": [
+            "补齐北欧（挪威）独立自定义海报文档类，风格鲜明极简",
+            "同时附带 portrait.tex（竖版）与 landscape.tex（横版）双示例",
+            "已剥离校徽与校方装饰图，修正 Results 占位图尺寸及页脚基线",
+            "pdfLaTeX 干净编译（rc=0，1 页 A0，84.5 KB，5.3s）"
+        ],
+        "highlights_en": [
+            "Adds a distinct Scandinavian custom poster class from Norway (UiO)",
+            "Includes both portrait.tex and landscape.tex starter layouts",
+            "Stripped UiO logos, replaced missing figure with sized mwe placeholder, aligned footer",
+            "Clean pdfLaTeX build (rc=0, 1 A0 page, 84.5 KB, 5.3s)"
+        ],
+        "options_table": [
+            ("portrait.tex / landscape.tex", "版式示例", "portrait", "支持横竖双方向 A0 海报"),
+            ("block / exampleblock / alertblock", "卡片配色", "灰/黑/红", "三级视觉强调对比清晰")
+        ],
+        "ai_tips_zh": [
+            "如需插入机构徽标，可编辑 uioposter.cls 中 headline 模板里的 LOGO 占位框。"
+        ],
+        "troubleshooting_zh": [
+            "已将原示例 \\missingfigure 替换为居中的 example-image-a（0.58\\linewidth），并将底部 textblock 下移至 0.962。"
+        ],
+    },
+    {
+        "id": "notes/labbook",
+        "category": "notes", "slug": "labbook",
+        "name_zh": "CTAN labbook 经典科研实验记录本官方文档类",
+        "name_en": "CTAN labbook Classic Laboratory Notebook Class (LPPL-1.3c)",
+        "tagline_zh": "按日期与实验编号自动组织目录和索引的经典实验室日志文档类",
+        "tagline_en": "Classic CTAN laboratory notebook class organizing entries by date, experiment & index",
+        "description_zh": "CTAN 经典科研实验记录本类 labbook（LaTeX-Package-Repositories/labbook，LPPL-1.3c 协议，由 Frank Küster 维护）。内置 \\labday、\\experiment 与 \\subexperiment 三级实验结构，自动维护实验目录与主题索引，已安全解包 labbook.cls 并保留全部官方示例文件，另附现代化的光学光谱标定演示 labbook-demo.tex（含 booktabs 数据表、siunitx 不确定度与误差公式）。",
+        "description_en": "Classic CTAN laboratory notebook class (LPPL-1.3c) supporting hierarchical \\labday, \\experiment, and \\subexperiment logs with automatic TOC and index. Unpacked labbook.cls cleanly from labbook.ins and added a modern optical spectroscopy calibration showcase (labbook-demo.tex) using booktabs and siunitx.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Frank Küster", "upstream_url": "https://github.com/LaTeX-Package-Repositories/labbook", "stars": 0,
+        "entry": "labbook-demo.tex", "cls_file": "labbook.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf labbook-demo.tex", "manual_cmd": "pdflatex labbook-demo.tex && pdflatex labbook-demo.tex",
+        "compile_status": "verified",
+        "tags": ["实验记录", "科研日志", "CTAN", "LPPL-1.3c"],
+        "highlights_zh": [
+            "补齐标准 CTAN 级实验记录本类，按实验日期与编号自动生成目录",
+            "已安全从 labbook.ins 解包 labbook.cls 及全部官方德/英模板片段",
+            "新增现代光学光谱标定演示 labbook-demo.tex（含 siunitx 与 booktabs）",
+            "pdfLaTeX 干净编译（rc=0，8 页，170.9 KB，5.0s）"
+        ],
+        "highlights_en": [
+            "Canonical CTAN laboratory notebook class with date/experiment hierarchy",
+            "Safely unpacked labbook.cls and official sample files from labbook.ins",
+            "Includes modern labbook-demo.tex featuring siunitx uncertainties & booktabs",
+            "Clean pdfLaTeX build (rc=0, 8 pages, 170.9 KB, 5.0s)"
+        ],
+        "options_table": [
+            ("idxtotoc", "索引入目录", "启用", "自动将主题索引条目写入目录"),
+            ("\\labday / \\experiment", "日志结构", "-", "三级实验记录与自动交叉索引")
+        ],
+        "ai_tips_zh": [
+            "在 TeX Live 2025 下不建议混用 labbook 的 hyperref 选项与外置 \\usepackage{hyperref}，以避免 \\theHlabday 重复定义。"
+        ],
+        "troubleshooting_zh": [
+            "labbook-demo.tex 已移除 hyperref 选项冲突，默认双遍 pdfLaTeX 零报错完成。"
+        ],
+    },
+    {
+        "id": "thesis/pgcomp-ufba",
+        "category": "thesis", "slug": "pgcomp-ufba",
+        "name_zh": "巴西巴伊亚联邦大学（UFBA）PGCOMP 计算机学位论文类",
+        "name_en": "UFBA PGCOMP Computer Science Thesis Suite (Brazil, ABNT2, MIT)",
+        "tagline_zh": "拉美巴西 MIT 学位论文套件，含印刷级环绕封皮/书脊与本/硕/博/开题/资格 5 套模板",
+        "tagline_en": "Brazilian MIT ABNT2 thesis class with print-ready wraparound jacket & 5 degree templates",
+        "description_zh": "由巴西巴伊亚联邦大学计算机科学研究生项目（PGCOMP-UFBA）开源的学位论文套件（MIT 协议，基于 abnTeX2）。一次提供本科、硕士、博士、开题与资格考核共 5 套完整入口（template-{bsc,msc,phd,prop,qual}.tex），独具印刷级环绕式封皮与书脊（ufbacover.sty，含裁切线）。本仓库已移除 5.0 MB 校徽 EPS 与 81 KB 已签署审批表 PDF，替换为纯矢量 LOGO 占位框及 mwe 示例图。",
+        "description_en": "ABNT2-based thesis suite from PGCOMP at the Federal University of Bahia, Brazil (MIT). Ships 5 entry templates (BSc, MSc, PhD, proposal, qualification) plus a print-ready wraparound book jacket with spine and crop marks (ufbacover.sty). Removed the 5.0 MB crest EPS and signed approval-form PDF in favor of clean LOGO/mwe placeholders.",
+        "lang": "pt", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "PGCOMP-UFBA", "upstream_url": "https://github.com/PGCOMP-UFBA/pgcomp-ufba-latex", "stars": 0,
+        "entry": "template-phd.tex", "cls_file": "ufbathesis.cls + ufbacover.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf template-phd.tex", "manual_cmd": "pdflatex template-phd.tex && bibtex template-phd && pdflatex template-phd.tex && pdflatex template-phd.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "巴西", "拉美", "葡萄牙语", "ABNT2", "MIT"],
+        "highlights_zh": [
+            "持续拓展拉美葡萄牙语学位论文生态（巴西东北高校代表）",
+            "罕见自带印刷级环绕封皮、书脊与裁切线的 ufbacover.sty 样式",
+            "已彻底剔除 5.0 MB 校徽 EPS 与已签署审批表个人 PDF，全套仅 436.8 KB",
+            "pdfLaTeX 干净编译（rc=0，44 页含封皮/目录/葡语摘要/正文，433.1 KB，6.3s）"
+        ],
+        "highlights_en": [
+            "Expands Latin American Portuguese thesis coverage (UFBA, Brazil)",
+            "Features a print-ready wraparound jacket with spine & crop marks",
+            "Stripped 5.0 MB crest EPS and signed approval PDF (down to 436.8 KB total)",
+            "Clean pdfLaTeX build (rc=0, 44 pages, 433.1 KB, 6.3s)"
+        ],
+        "options_table": [
+            ("template-{bsc,msc,phd}.tex", "学位入口", "phd", "覆盖本/硕/博三阶段论文"),
+            ("template-{prop,qual}.tex", "过程文档", "-", "开题报告与博士资格考核模板")
+        ],
+        "ai_tips_zh": [
+            "编译后需运行一次 bibtex template-phd 解析 ABNT2 参考文献。"
+        ],
+        "troubleshooting_zh": [
+            "已为 ufbacover.sty 和 ufbathesis.cls 中的校徽调用增加 \\IfFileExists 安全占位框，并替换示例图。"
+        ],
+    },
+    {
+        "id": "papers/phd-proposal",
+        "category": "papers", "slug": "phd-proposal",
+        "name_zh": "博士学位研究计划书极简模板（phd_proposal.cls）",
+        "name_en": "Minimalist PhD Research Proposal Class (phd_proposal.cls, MIT)",
+        "tagline_zh": "MIT 轻量博士开题与研究计划书文档类，支持宽边距、另页起排与草稿隐藏图片模式",
+        "tagline_en": "Lightweight MIT PhD proposal class with widemargins, newpage & draft-figure toggles",
+        "description_zh": "由 Noga H. Rotman 编写的极简博士研究计划书文档类（r02b/Latex-PhD_Proposal_Template，MIT 协议，仅 8.9 KB）。封装导师、学院、可选徽标、摘要与正文章节结构，并提供 widemargins、newpage 及 removefigures/draft 等实用选项，便于应对高校限页数且不含插图的提交规定。已移除示例校徽图片并注释可选 \\logo 行。",
+        "description_en": "Clean lightweight PhD research proposal class (MIT, 8.9 KB) by Noga H. Rotman. Provides metadata macros for supervisor/institution/optional logo plus widemargins, newpage, and figure-removal toggles tailored to university page-limit rules. Removed sample logo asset and commented the optional \\logo line.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Noga H. Rotman", "upstream_url": "https://github.com/r02b/Latex-PhD_Proposal_Template", "stars": 0,
+        "entry": "phd_proposal_example.tex", "cls_file": "phd_proposal.cls + phd_proposal.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf phd_proposal_example.tex", "manual_cmd": "pdflatex phd_proposal_example.tex && pdflatex phd_proposal_example.tex",
+        "compile_status": "verified",
+        "tags": ["研究计划", "博士开题", "学术申请", "MIT"],
+        "highlights_zh": [
+            "补齐轻量化博士开题 / Research Proposal 文档类场景",
+            "仅 5 个纯文本文件（8.9 KB），零图片零多余依赖",
+            "内置 widemargins / newpage / removefigures 选项适配限页要求",
+            "pdfLaTeX 干净编译（rc=0，2 页，78.9 KB，2.3s）"
+        ],
+        "highlights_en": [
+            "Fills the lightweight PhD research proposal / candidacy template gap",
+            "Only 5 pure-text files (8.9 KB) with zero external assets",
+            "Built-in widemargins, newpage, and removefigures options for strict page limits",
+            "Clean pdfLaTeX build (rc=0, 2 pages, 78.9 KB, 2.3s)"
+        ],
+        "options_table": [
+            ("widemargins", "页边距", "示例", "启用更宽的审阅边距"),
+            ("newpage", "摘要分页", "示例", "标题摘要页后自动换页"),
+            ("draft / removefigures", "去图模式", "可选", "方便统计不含插图的正文页数")
+        ],
+        "ai_tips_zh": [
+            "如需学校徽标，可将图片放入 figures/logo.png 并取消注释 \\logo{png}。"
+        ],
+        "troubleshooting_zh": [
+            "已注释示例中的 \\logo{png}，确保无本地徽标文件时也能零报错直接编译。"
+        ],
+    },
+    {
+        "id": "slides/novabeamer",
+        "category": "slides", "slug": "novabeamer",
+        "name_zh": "NovaBeamer 深红阴影横幅极简学术幻灯片主题",
+        "name_en": "NovaBeamer Crimson Card Minimalist Presentation Theme (LPPL-1.3c+)",
+        "tagline_zh": "LPPL-1.3c 单文件现代深红圆角横幅 Beamer 主题，清爽双栏/公式/定理/三线表示例",
+        "tagline_en": "Single-file LPPL-1.3c modern crimson-banner Beamer theme with math, theorems & booktabs",
+        "description_zh": "由 Riccardo Martelli 维护的单文件极简学术 Beamer 主题（Riccardo-Martelli/NovaBeamer-Theme，LPPL-1.3c+ 协议）。以柔和投影的深红圆角横幅作为封面、章节页与内容页标题栏，配合细灰线页脚呈现极高屏读舒适度。仓库仅 15.7 KB，已移除演示 PDF 与无关媒体图，将示例图片替换为 mwe 占位图并将示例作者名脱敏为占位符。",
+        "description_en": "Single-file minimalist Beamer theme (LPPL-1.3c+) featuring a crisp drop-shadow crimson banner across title, section, and content frames with a hairline gray footer. Compact 15.7 KB footprint; stripped prebuilt PDFs and unused media, swapped the sample figure for mwe, and sanitized the sample author.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Riccardo Martelli", "upstream_url": "https://github.com/Riccardo-Martelli/NovaBeamer-Theme", "stars": 0,
+        "entry": "novabeamer-example.tex", "cls_file": "beamerthemenovabeamer.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf novabeamer-example.tex", "manual_cmd": "pdflatex novabeamer-example.tex && bibtex novabeamer-example && pdflatex novabeamer-example.tex && pdflatex novabeamer-example.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "极简", "单文件", "深红", "LPPL-1.3c"],
+        "highlights_zh": [
+            "单文件主题（仅 15.7 KB），即插即用、易于改色定制",
+            "深红圆角投影标题栏 + 极细灰线页脚，兼顾投影对比度与留白",
+            "完整展示公式、彩色提示框、双栏、定理、booktabs 三线表与引用",
+            "pdfLaTeX 干净编译（rc=0，16 页含动态展开，176.2 KB，8.5s）"
+        ],
+        "highlights_en": [
+            "Single-file theme (15.7 KB total), trivial to drop into any talk",
+            "Crimson drop-shadow header banner with crisp hairline footer",
+            "Demonstrates formulas, blocks, columns, theorems, booktabs, and BibTeX",
+            "Clean pdfLaTeX build (rc=0, 16 pages with overlays, 176.2 KB, 8.5s)"
+        ],
+        "options_table": [
+            ("aspectratio=169", "屏幕比例", "16:9", "默认宽屏学术汇报比例"),
+            ("beamerthemenovabeamer.sty", "主题文件", "单文件", "修改主色宏即可整体换肤")
+        ],
+        "ai_tips_zh": [
+            "直接修改 beamerthemenovabeamer.sty 中的主色定义即可快速适配任意课题组配色。"
+        ],
+        "troubleshooting_zh": [
+            "已将示例图路径替换为 example-image-a 并修正扁平目录后的 novabeamer-ref 引用路径。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

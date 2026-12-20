@@ -1,0 +1,74 @@
+%% Showcase demonstration for the CTAN labbook class (LPPL-1.3c).
+\documentclass[12pt,a4paper,idxtotoc]{labbook}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{siunitx}
+
+\title{Optical Spectroscopy \& Thermal Calibration Lab Notebook}
+\author{Research Group Example}
+\date{Academic Year 2026}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+\tableofcontents
+
+\mainmatter
+
+\labday{Monday, 12 October 2026}
+
+\experiment{Spectrometer Wavelength Calibration}
+\subexperiment{Mercury--Argon Lamp Baseline}
+
+Recorded reference emission peaks to calibrate the grating offset across the visible band ($400$--$700$\,\unit{\nano\meter}). Ambient temperature was stabilized at \qty{21.4}{\celsius}.
+
+\begin{table}[htbp]
+\centering
+\caption{Measured vs.\ reference emission lines.}
+\begin{tabular}{lrrr}
+\toprule
+Line & Reference (\unit{\nano\meter}) & Measured (\unit{\nano\meter}) & Residual (\unit{\nano\meter}) \\
+\midrule
+Hg I (Violet) & 435.83 & 435.89 & $+0.06$ \\
+Hg I (Green)  & 546.07 & 546.12 & $+0.05$ \\
+Hg I (Yellow) & 576.96 & 577.01 & $+0.05$ \\
+Hg I (Yellow) & 579.07 & 579.11 & $+0.04$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Linear drift fit gives a constant offset of $\Delta\lambda = \qty{0.05}{\nano\meter}$, well within the \qty{0.10}{\nano\meter} instrument tolerance.
+
+\subexperiment{Dark Current Integration Test}
+
+Measured baseline dark counts over integration times $\tau \in \{10, 50, 100, 500\}\,\unit{\milli\second}$:
+\begin{equation}
+  I_{\mathrm{dark}}(\tau) = I_0 + r_d \, \tau,
+  \qquad r_d = 12.4 \pm 0.3\;\unit{\per\second}.
+\end{equation}
+
+\labday{Thursday, 15 October 2026}
+
+\experiment{Thermal Stability Characterization}
+\subexperiment{Sample Holder Ramp Test}
+
+Stepped the thermoelectric controller from \qty{20}{\celsius} to \qty{60}{\celsius} in \qty{10}{\celsius} increments. Settling time to within $\pm \qty{0.05}{\celsius}$ averaged \qty{48}{\second} per step.
+
+\textbf{Next steps:}
+\begin{enumerate}
+  \item Repeat Hg--Ar calibration after weekend power cycle.
+  \item Acquire transmission spectra for samples S01--S04 at \qty{25}{\celsius}.
+\end{enumerate}
+
+\experiment{Data Archive \& Reproducibility Note}
+
+Raw CSV logs are archived with SHA-256 checksums in the group repository alongside the analysis script that reproduces Table~1.
+
+\backmatter
+\printindex
+
+\end{document}

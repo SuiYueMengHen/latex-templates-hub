@@ -1771,5 +1771,59 @@
     "time_s": 5.2,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "diagrams/tikz-sankey": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 78.4,
+    "time_s": 14.3,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "posters/uioposter": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 84.5,
+    "time_s": 5.3,
+    "pdf": "portrait.pdf",
+    "tail": ""
+  },
+  "notes/labbook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 8,
+    "size_kb": 170.9,
+    "time_s": 5.0,
+    "pdf": "labbook-demo.pdf",
+    "tail": ""
+  },
+  "thesis/pgcomp-ufba": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 44,
+    "size_kb": 433.1,
+    "time_s": 6.3,
+    "pdf": "template-phd.pdf",
+    "tail": ""
+  },
+  "papers/phd-proposal": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 78.9,
+    "time_s": 2.3,
+    "pdf": "phd_proposal_example.pdf",
+    "tail": ""
+  },
+  "slides/novabeamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 16,
+    "size_kb": 176.2,
+    "time_s": 8.5,
+    "pdf": "novabeamer-example.pdf",
+    "tail": ""
   }
 }

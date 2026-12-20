@@ -786,5 +786,29 @@
   "books/recipebook": {
     "url": "https://github.com/itakurah/latex-cookbook",
     "commit": "312afc87f4d72e9ec1e37c5ef08ad768f2bd3b61"
+  },
+  "diagrams/tikz-sankey": {
+    "url": "https://github.com/EagleoutIce/tikz-sankey",
+    "commit": "08e702cf166334748155d035196cb3e2f4b92d14"
+  },
+  "posters/uioposter": {
+    "url": "https://github.com/uio-latex/uioposter",
+    "commit": "0dda72761a97aa62b6070494ca08109e5d2214cc"
+  },
+  "notes/labbook": {
+    "url": "https://github.com/LaTeX-Package-Repositories/labbook",
+    "commit": "440c0b3d7258963304f47a6f4672d72d79bf19fd"
+  },
+  "thesis/pgcomp-ufba": {
+    "url": "https://github.com/PGCOMP-UFBA/pgcomp-ufba-latex",
+    "commit": "37195a4dd51021b77d40e6d5582d12c25d316ee3"
+  },
+  "papers/phd-proposal": {
+    "url": "https://github.com/r02b/Latex-PhD_Proposal_Template",
+    "commit": "e2331838403837daf17254b5da2fec98169b1ad2"
+  },
+  "slides/novabeamer": {
+    "url": "https://github.com/Riccardo-Martelli/NovaBeamer-Theme",
+    "commit": "4ff5acbab22d158c3af1699e9a3590ec24cad6e5"
   }
 }

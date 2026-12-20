@@ -197,3 +197,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `papers/elsarticle` | Elsevier / STM Document Engineering | `LPPL-1.3c` | `04aee43a90` | [https://github.com/STM-Document-Engineering/elsarticle](https://github.com/STM-Document-Engineering/elsarticle) |
 | `posters/cta-poster` | CTA Observatory | `MIT` | `29d81b8035` | [https://github.com/cta-observatory/cta-latex-poster](https://github.com/cta-observatory/cta-latex-poster) |
 | `books/recipebook` | itakurah | `MIT` | `312afc87f4` | [https://github.com/itakurah/latex-cookbook](https://github.com/itakurah/latex-cookbook) |
+| `diagrams/tikz-sankey` | Florian Sihler | `LPPL-1.3c` | `08e702cf16` | [https://github.com/EagleoutIce/tikz-sankey](https://github.com/EagleoutIce/tikz-sankey) |
+| `posters/uioposter` | Martin Helsø (UiO) | `MIT` | `0dda72761a` | [https://github.com/uio-latex/uioposter](https://github.com/uio-latex/uioposter) |
+| `notes/labbook` | Frank Küster | `LPPL-1.3c` | `440c0b3d72` | [https://github.com/LaTeX-Package-Repositories/labbook](https://github.com/LaTeX-Package-Repositories/labbook) |
+| `thesis/pgcomp-ufba` | PGCOMP-UFBA | `MIT` | `37195a4dd5` | [https://github.com/PGCOMP-UFBA/pgcomp-ufba-latex](https://github.com/PGCOMP-UFBA/pgcomp-ufba-latex) |
+| `papers/phd-proposal` | Noga H. Rotman | `MIT` | `e233183840` | [https://github.com/r02b/Latex-PhD_Proposal_Template](https://github.com/r02b/Latex-PhD_Proposal_Template) |
+| `slides/novabeamer` | Riccardo Martelli | `LPPL-1.3c` | `4ff5acbab2` | [https://github.com/Riccardo-Martelli/NovaBeamer-Theme](https://github.com/Riccardo-Martelli/NovaBeamer-Theme) |
