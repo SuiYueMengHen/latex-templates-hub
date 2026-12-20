@@ -165,3 +165,6 @@ All non-original templates remain licensed under their respective upstream open-
 | `books/mattynaz-notes` | Matthew Nazari | `MIT` | `33d13907c3` | [https://github.com/mattynaz/latex-notes](https://github.com/mattynaz/latex-notes) |
 | `resumes/moderncv` | Xavier Danaux & moderncv maintainers | `LPPL-1.3c` | `10c5a41671` | [https://github.com/moderncv/moderncv](https://github.com/moderncv/moderncv) |
 | `resumes/limecv` | Olivier Pieters | `LPPL-1.3c` | `4aefad7dcb` | [https://github.com/opieters/limecv](https://github.com/opieters/limecv) |
+| `slides/bilkent-beamer` | Alican Buyukcakir | `MIT` | `937cf76c74` | [https://github.com/abuyukcakir/bilkent-beamer-template](https://github.com/abuyukcakir/bilkent-beamer-template) |
+| `slides/hkust-beamer` | Arthur Morris | `MIT` | `ae651b2b4d` | [https://github.com/ArthurHowardMorris/HKUST_Beamer_Template](https://github.com/ArthurHowardMorris/HKUST_Beamer_Template) |
+| `posters/uo-poster` | Zayd Hammoudeh | `MIT` | `5a49a77f7b` | [https://github.com/ZaydH/uo_poster_template](https://github.com/ZaydH/uo_poster_template) |

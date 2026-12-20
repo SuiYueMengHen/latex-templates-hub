@@ -1417,6 +1417,27 @@ SPECS = {
             ("02-cv-p2", 2, "技能与扩展履历页", "Extended Experience Page 2"),
         ],
     ),
+    "slides/bilkent-beamer": (
+        "main.pdf",
+        [
+            ("01-title", 1, "比尔肯特大学绯红蓝字标题页", "Bilkent Crimson Title Slide"),
+            ("02-outline", 2, "演示目录页", "Outline Slide"),
+            ("03-blocks", 6, "公式与内容块展示页", "Equation & Content Blocks"),
+        ],
+    ),
+    "slides/hkust-beamer": (
+        "basicUSTBeamer.pdf",
+        [
+            ("01-title", 1, "HKUST 简洁标题页（占位徽标）", "HKUST Title Slide (Placeholder)"),
+            ("02-body", 2, "深蓝/金色底栏正文页", "Navy/Gold Footer Content Slide"),
+        ],
+    ),
+    "posters/uo-poster": (
+        "uo_poster_template.pdf",
+        [
+            ("01-full", 1, "俄勒冈大学森绿三栏 A0 海报", "Oregon Forest-Green A0 Poster"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

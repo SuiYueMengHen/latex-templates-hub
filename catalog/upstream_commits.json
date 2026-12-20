@@ -658,5 +658,17 @@
   "resumes/limecv": {
     "url": "https://github.com/opieters/limecv",
     "commit": "4aefad7dcb8a79fdc84406f3b2f9f31f9096e991"
+  },
+  "slides/bilkent-beamer": {
+    "url": "https://github.com/abuyukcakir/bilkent-beamer-template",
+    "commit": "937cf76c7435c1c15920fc6095e5e613c28a0e42"
+  },
+  "slides/hkust-beamer": {
+    "url": "https://github.com/ArthurHowardMorris/HKUST_Beamer_Template",
+    "commit": "ae651b2b4db80cf9ca74634b2d20f50c28beac4b"
+  },
+  "posters/uo-poster": {
+    "url": "https://github.com/ZaydH/uo_poster_template",
+    "commit": "5a49a77f7bd2d96fd83caae19b09dc1e14a28e1a"
   }
 }

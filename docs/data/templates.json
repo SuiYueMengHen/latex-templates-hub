@@ -19129,6 +19129,297 @@
       "build_time_s": 4.8,
       "vote_issue_number": null,
       "vote_comment_id": 7883414345
+    },
+    {
+      "id": "slides/bilkent-beamer",
+      "category": "slides",
+      "slug": "bilkent-beamer",
+      "name_zh": "土耳其比尔肯特大学 Bilkent Beamer 幻灯片主题（无校徽版）",
+      "name_en": "Bilkent University Beamer Theme (Turkey / Middle East, Logo-Free)",
+      "tagline_zh": "MIT 土耳其/中东高校代表作，绯红顶底色带与钴蓝标题层次",
+      "tagline_en": "MIT Turkish/Middle East Beamer theme with crimson bars and cobalt titles",
+      "description_zh": "库内首个土耳其/中东高校 Beamer 主题（abuyukcakir/bilkent-beamer-template，MIT 协议）。采用极具辨识度的深绯红顶/底横带与比尔肯特蓝标题层级，内置渐进演示（pause）、列表、公式与参考文献示例。本仓库已移除 logo-uni.png 与预览图目录，保持纯源码轻量分发。",
+      "description_en": "First Turkish / Middle East university Beamer theme in the hub (MIT). Features crimson top/bottom bands paired with cobalt headings, covering overlays, lists, equations, and bibliography. Removed logo-uni.png and bundled preview folder for a lightweight clean source.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Alican Buyukcakir",
+      "upstream_url": "https://github.com/abuyukcakir/bilkent-beamer-template",
+      "stars": 0,
+      "entry": "main.tex",
+      "cls_file": "beamer + beamerthemeBilkent.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex",
+      "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "幻灯片",
+        "Beamer",
+        "土耳其",
+        "中东",
+        "MIT",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "拓展中东/欧亚交界高校 Beamer 多样性（土耳其比尔肯特大学配色体系）",
+        "醒目绯红顶底栏 + 钴蓝标题，投影可读性优良",
+        "已剥离校徽与冗余截图，仅 6 个纯源码文件（35.5 KB）",
+        "pdfLaTeX 干净编译（rc=0，10 页，134.0 KB，10.9s）"
+      ],
+      "highlights_en": [
+        "Expands Middle East / Eurasia Beamer coverage",
+        "High-contrast crimson framing and cobalt titles for lecture halls",
+        "Logo-free 6-file clean source (35.5 KB)",
+        "Clean pdfLaTeX build (rc=0, 10 pages, 134.0 KB, 10.9s)"
+      ],
+      "options_table": [
+        [
+          "beamercolorthemeBilkent.sty",
+          "配色",
+          "-",
+          "集中定义绯红与比尔肯特蓝"
+        ],
+        [
+          "beamerthemeBilkent.sty",
+          "布局",
+          "-",
+          "配置页眉横条、页脚与可选右上徽标位"
+        ]
+      ],
+      "ai_tips_zh": [
+        "正式使用时可在 beamerthemeBilkent.sty 第 48 行取消注释并填入获授权徽标。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零缺字；BibTeX 参考文献开箱即用。"
+      ],
+      "pages": 10,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-title",
+          "page": 1,
+          "label_zh": "比尔肯特大学绯红蓝字标题页",
+          "label_en": "Bilkent Crimson Title Slide",
+          "png": "slides/bilkent-beamer/previews/01-title.png",
+          "webp": "assets/previews/slides--bilkent-beamer/01-title.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "02-outline",
+          "page": 2,
+          "label_zh": "演示目录页",
+          "label_en": "Outline Slide",
+          "png": "slides/bilkent-beamer/previews/02-outline.png",
+          "webp": "assets/previews/slides--bilkent-beamer/02-outline.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        },
+        {
+          "stem": "03-blocks",
+          "page": 6,
+          "label_zh": "公式与内容块展示页",
+          "label_en": "Equation & Content Blocks",
+          "png": "slides/bilkent-beamer/previews/03-blocks.png",
+          "webp": "assets/previews/slides--bilkent-beamer/03-blocks.webp",
+          "width": 1089,
+          "height": 817,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/slides--bilkent-beamer/01-title.webp",
+      "cover_png": "slides/bilkent-beamer/previews/01-title.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/bilkent-beamer/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/bilkent-beamer/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/bilkent-beamer",
+      "upstream_commit": "937cf76c7435c1c15920fc6095e5e613c28a0e42",
+      "build_time_s": 10.9,
+      "vote_issue_number": null,
+      "vote_comment_id": 7883545649
+    },
+    {
+      "id": "slides/hkust-beamer",
+      "category": "slides",
+      "slug": "hkust-beamer",
+      "name_zh": "香港科技大学 HKUST 简洁 Beamer 配色模板（无校徽版）",
+      "name_en": "HKUST Navy & Gold Minimalist Beamer Starter (Hong Kong, Logo-Free)",
+      "tagline_zh": "MIT 香港高校极简 3.7 KB 单文件幻灯片，深海蓝与鎏金经典底栏",
+      "tagline_en": "MIT Hong Kong single-file Beamer starter with classic navy & gold footer",
+      "description_zh": "面向香港科技大学（HKUST）的轻量 Beamer 起步模板（ArthurHowardMorris/HKUST_Beamer_Template，MIT 协议）。仅需单个 basicUSTBeamer.tex 文件（3.7 KB），定义经典的科大深海蓝（HKUSTblue）、鎏金（HKUSTgold）与浅灰阴影标题卡。本仓库已移除校徽目录 ustlogos/ 并替换为占位框。",
+      "description_en": "Ultra-lightweight single-file HKUST Beamer starter (MIT, 3.7 KB). Defines classic HKUST navy blue, warm gold, and shadowed silver title card without requiring external theme files. Excluded ustlogos/ in favor of a clean placeholder box.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Arthur Morris",
+      "upstream_url": "https://github.com/ArthurHowardMorris/HKUST_Beamer_Template",
+      "stars": 0,
+      "entry": "basicUSTBeamer.tex",
+      "cls_file": "beamer (Madrid)",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf basicUSTBeamer.tex",
+      "manual_cmd": "pdflatex basicUSTBeamer.tex",
+      "compile_status": "verified",
+      "tags": [
+        "幻灯片",
+        "Beamer",
+        "香港",
+        "极简",
+        "MIT",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "补齐香港高校 Beamer 模板，仅 3 个文件（3.7 KB），极易二次定制",
+        "内嵌 HKUST 深海蓝与鎏金三栏底栏色彩定义",
+        "已剥离 ustlogos/ 校徽图片，零外部依赖",
+        "pdfLaTeX 干净编译（rc=0，2 页，37.5 KB，4.6s）"
+      ],
+      "highlights_en": [
+        "Fills Hong Kong university Beamer gap in a single 3.7 KB file",
+        "Includes classic HKUST navy/gold footer color definitions",
+        "Zero external logo or image dependencies",
+        "Clean pdfLaTeX build (rc=0, 2 pages, 37.5 KB, 4.6s)"
+      ],
+      "options_table": [
+        [
+          "basicUSTBeamer.tex",
+          "单文件入口",
+          "-",
+          "集中配置配色、标题、作者与帧内容"
+        ]
+      ],
+      "ai_tips_zh": [
+        "可按需将底栏中间金底黑字微调为白字或深灰底以进一步增强投影对比度。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零缺字。"
+      ],
+      "pages": 2,
+      "pdf": "basicUSTBeamer.pdf",
+      "previews": [
+        {
+          "stem": "01-title",
+          "page": 1,
+          "label_zh": "HKUST 简洁标题页（占位徽标）",
+          "label_en": "HKUST Title Slide (Placeholder)",
+          "png": "slides/hkust-beamer/previews/01-title.png",
+          "webp": "assets/previews/slides--hkust-beamer/01-title.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "02-body",
+          "page": 2,
+          "label_zh": "深蓝/金色底栏正文页",
+          "label_en": "Navy/Gold Footer Content Slide",
+          "png": "slides/hkust-beamer/previews/02-body.png",
+          "webp": "assets/previews/slides--hkust-beamer/02-body.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/slides--hkust-beamer/01-title.webp",
+      "cover_png": "slides/hkust-beamer/previews/01-title.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/hkust-beamer/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/hkust-beamer/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/hkust-beamer",
+      "upstream_commit": "ae651b2b4db80cf9ca74634b2d20f50c28beac4b",
+      "build_time_s": 4.6,
+      "vote_issue_number": null,
+      "vote_comment_id": 7883547243
+    },
+    {
+      "id": "posters/uo-poster",
+      "category": "posters",
+      "slug": "uo-poster",
+      "name_zh": "俄勒冈大学森绿三栏 tikzposter 学术海报（无徽标版）",
+      "name_en": "University of Oregon Forest-Green tikzposter Template (Logo-Free)",
+      "tagline_zh": "MIT 北美高校优雅森绿圆角卡片 A0 海报（示例图直接调用 mwe 占位）",
+      "tagline_en": "MIT forest-green rounded-card A0 tikzposter using built-in mwe placeholders",
+      "description_zh": "基于 tikzposter 构建的俄勒冈大学科学计算学术海报模板（ZaydH/uo_poster_template，MIT 协议）。采用沉稳清新的森绿标题栏与圆角卡片布局，适合计算机科学、物理与工程领域国际会议展示。本仓库已移除 img/uo_logo.pdf 校徽与预览图，示例插图直接复用 TeX Live 内置 example-image。",
+      "description_en": "Clean forest-green academic conference poster built on tikzposter (MIT, University of Oregon style). Features refined rounded cards in a balanced three-column grid with built-in mwe example-image placeholders. Removed institutional logo PDF for clean redistribution.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Zayd Hammoudeh",
+      "upstream_url": "https://github.com/ZaydH/uo_poster_template",
+      "stars": 0,
+      "entry": "uo_poster_template.tex",
+      "cls_file": "tikzposter + uo-theme.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf uo_poster_template.tex",
+      "manual_cmd": "pdflatex uo_poster_template.tex && bibtex uo_poster_template && pdflatex uo_poster_template && pdflatex uo_poster_template",
+      "compile_status": "verified",
+      "tags": [
+        "海报",
+        "美国",
+        "北美",
+        "tikzposter",
+        "MIT",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "清爽森绿主题与白底无框页眉，打印省墨且视觉舒朗",
+        "三栏圆角卡片层次清晰，含图文、对比、备注、致谢与参考文献模块",
+        "仅 5 个文件（15.0 KB），零外部位图依赖",
+        "pdfLaTeX 干净编译（rc=0，1 页，108.0 KB）"
+      ],
+      "highlights_en": [
+        "Ink-friendly crisp white header paired with forest-green rounded cards",
+        "Balanced 3-column layout with results, comparison, remarks, and refs",
+        "Ultra-clean 5-file source (15.0 KB) with zero external images",
+        "Clean pdfLaTeX build (rc=0, 1 page, 108.0 KB)"
+      ],
+      "options_table": [
+        [
+          "uo-theme.sty",
+          "主题样式",
+          "-",
+          "集中定义森绿配色、标题栏与圆角卡片样式"
+        ],
+        [
+          "refs.bib",
+          "参考文献",
+          "-",
+          "标准 BibTeX 引用示例"
+        ]
+      ],
+      "ai_tips_zh": [
+        "可按会议尺寸要求在 \\documentclass 中调整 a0paper / portrait / landscape 参数。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零缺字；如需放置校徽可在 uo-theme.sty 顶部恢复 \\includegraphics。"
+      ],
+      "pages": 1,
+      "pdf": "uo_poster_template.pdf",
+      "previews": [
+        {
+          "stem": "01-full",
+          "page": 1,
+          "label_zh": "俄勒冈大学森绿三栏 A0 海报",
+          "label_en": "Oregon Forest-Green A0 Poster",
+          "png": "posters/uo-poster/previews/01-full.png",
+          "webp": "assets/previews/posters--uo-poster/01-full.webp",
+          "width": 1100,
+          "height": 786,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/posters--uo-poster/01-full.webp",
+      "cover_png": "posters/uo-poster/previews/01-full.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/uo-poster/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/uo-poster/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/posters/uo-poster",
+      "upstream_commit": "5a49a77f7bd2d96fd83caae19b09dc1e14a28e1a",
+      "build_time_s": 12.0,
+      "vote_issue_number": null,
+      "vote_comment_id": 7883548853
     }
   ]
 }

@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**159 套精选开源 LaTeX 模板 · 9 大分类 · 608 张真实编译截图 · 含 27 套 Beamer 主题与国内外高校汇总**
+**162 套精选开源 LaTeX 模板 · 9 大分类 · 614 张真实编译截图 · 含 29 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-159-334155?style=flat-square)](#模板总目录)
-[![Beamer](https://img.shields.io/badge/Beamer_Themes-27-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-608-64748b?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-162-334155?style=flat-square)](#模板总目录)
+[![Beamer](https://img.shields.io/badge/Beamer_Themes-29-475569?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-614-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -32,12 +32,12 @@
 
 ```text
 latex-templates-hub/
-|-- slides/              # 演示文稿 Beamer（27 套）
+|-- slides/              # 演示文稿 Beamer（29 套）
 |-- thesis/              # 学位论文（25 套）
 |-- books/               # 书籍与教材（14 套）
 |-- papers/              # 学术论文与预印本（16 套）
 |-- resumes/             # 简历与 CV（16 套）
-|-- posters/             # 学术海报（14 套）
+|-- posters/             # 学术海报（15 套）
 |-- notes/               # 笔记与速查表（15 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（17 套）
 |-- diagrams/            # 科研绘图与 TikZ（15 套）
@@ -53,7 +53,7 @@ latex-templates-hub/
 
 > 状态说明：`Verified` 表示本地 TeX Live 2025 编译通过；`Extra Pkg` 表示上游需要额外安装 `fontawesome6`（已保留上游编译 PDF 供预览）。
 
-### 演示文稿 (Beamer) (27)
+### 演示文稿 (Beamer) (29)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -84,6 +84,8 @@ latex-templates-hub/
 | <img src="slides/stanford-beamer/previews/01-title.png" width="104" alt="斯坦福大学深红经典 Beamer 幻灯片主题（原作者规范版，无校徽）"/> | **斯坦福大学深红经典 Beamer 幻灯片主题（原作者规范版，无校徽）**<br/><sub>MIT 北美高校经典深红标题带与橄榄灰页脚设计（多主题衍生源头）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/sanhacheong/stanford-beamer-presentation) | [使用/AI指南](./slides/stanford-beamer/README.md)<br/>[模块截图](./slides/stanford-beamer/README_SHOWCASE.md) |
 | <img src="slides/unsw-beamer/previews/01-title.png" width="104" alt="澳大利亚新南威尔士大学 UNSW Beamer 主题（16:9，无校徽版）"/> | **澳大利亚新南威尔士大学 UNSW Beamer 主题（16:9，无校徽版）**<br/><sub>MIT 大洋洲高校代表作，明黄方标封面与高对比三色信息块</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/lsy3/beamer-unsw-theme) | [使用/AI指南](./slides/unsw-beamer/README.md)<br/>[模块截图](./slides/unsw-beamer/README_SHOWCASE.md) |
 | <img src="slides/usyd-beamer/previews/01-title.png" width="104" alt="澳大利亚悉尼大学 USYD 赭红/炭灰分割 Beamer 主题（无校徽版）"/> | **澳大利亚悉尼大学 USYD 赭红/炭灰分割 Beamer 主题（无校徽版）**<br/><sub>MIT 大洋洲高校 16:9 现代建筑感对半分割封面与多外主题布局</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/malramsay64/usyd-beamer-theme) | [使用/AI指南](./slides/usyd-beamer/README.md)<br/>[模块截图](./slides/usyd-beamer/README_SHOWCASE.md) |
+| <img src="slides/bilkent-beamer/previews/01-title.png" width="104" alt="土耳其比尔肯特大学 Bilkent Beamer 幻灯片主题（无校徽版）"/> | **土耳其比尔肯特大学 Bilkent Beamer 幻灯片主题（无校徽版）**<br/><sub>MIT 土耳其/中东高校代表作，绯红顶底色带与钴蓝标题层次</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/abuyukcakir/bilkent-beamer-template) | [使用/AI指南](./slides/bilkent-beamer/README.md)<br/>[模块截图](./slides/bilkent-beamer/README_SHOWCASE.md) |
+| <img src="slides/hkust-beamer/previews/01-title.png" width="104" alt="香港科技大学 HKUST 简洁 Beamer 配色模板（无校徽版）"/> | **香港科技大学 HKUST 简洁 Beamer 配色模板（无校徽版）**<br/><sub>MIT 香港高校极简 3.7 KB 单文件幻灯片，深海蓝与鎏金经典底栏</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/ArthurHowardMorris/HKUST_Beamer_Template) | [使用/AI指南](./slides/hkust-beamer/README.md)<br/>[模块截图](./slides/hkust-beamer/README_SHOWCASE.md) |
 
 ### 学位论文 (25)
 
@@ -176,7 +178,7 @@ latex-templates-hub/
 | <img src="resumes/moderncv/previews/01-cv-p1.png" width="104" alt="moderncv 经典权威个人简历与求职信文档类"/> | **moderncv 经典权威个人简历与求职信文档类**<br/><sub>LPPL-1.3c 全球最具影响力的 LaTeX 简历类，内置多套经典版式与配色</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/moderncv/moderncv) | [使用/AI指南](./resumes/moderncv/README.md)<br/>[模块截图](./resumes/moderncv/README_SHOWCASE.md) |
 | <img src="resumes/limecv/previews/01-cv-p1.png" width="104" alt="limecv 清新青绿侧边栏现代简历类（CTAN）"/> | **limecv 清新青绿侧边栏现代简历类（CTAN）**<br/><sub>LPPL-1.3c 现代双栏侧边栏简历，自带语言进度条、技能点阵与项目卡片</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/opieters/limecv) | [使用/AI指南](./resumes/limecv/README.md)<br/>[模块截图](./resumes/limecv/README_SHOWCASE.md) |
 
-### 学术海报 (14)
+### 学术海报 (15)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -194,6 +196,7 @@ latex-templates-hub/
 | <img src="posters/inria-poster/previews/01-full.png" width="104" alt="Inria Chile 彩虹渐变纯矢量学术海报模板（无 minted 版）"/> | **Inria Chile 彩虹渐变纯矢量学术海报模板（无 minted 版）**<br/><sub>MIT 极高颜值双栏渐变标题条海报，内含 5 幅纯 TikZ 矢量示意图（61 KB）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Inria-Chile/inria-latex-poster) | [使用/AI指南](./posters/inria-poster/README.md)<br/>[模块截图](./posters/inria-poster/README_SHOWCASE.md) |
 | <img src="posters/aig-poster/previews/01-full.png" width="104" alt="哈根大学 AI 组学术海报模板（A1/A0 无徽标版）"/> | **哈根大学 AI 组学术海报模板（A1/A0 无徽标版）**<br/><sub>CC-BY-4.0 德国高校 tikzposter 海报，含主题底纹、图标卡片与二维码</sub> | `pdfLaTeX` | `CC-BY-4.0` | `Verified` | [上游仓库](https://github.com/aig-hagen/aig-templates) | [使用/AI指南](./posters/aig-poster/README.md)<br/>[模块截图](./posters/aig-poster/README_SHOWCASE.md) |
 | <img src="posters/aau-poster/previews/01-full.png" width="104" alt="丹麦奥尔堡大学深蓝 A0 学术海报（无徽标版）"/> | **丹麦奥尔堡大学深蓝 A0 学术海报（无徽标版）**<br/><sub>BSD-3-Clause 北欧高校 xebaposter 三栏海报，配深海蓝标题带与简洁表公式</sub> | `pdfLaTeX` | `BSD-3-Clause` | `Verified` | [上游仓库](https://github.com/jkjaer/aauLatexTemplates) | [使用/AI指南](./posters/aau-poster/README.md)<br/>[模块截图](./posters/aau-poster/README_SHOWCASE.md) |
+| <img src="posters/uo-poster/previews/01-full.png" width="104" alt="俄勒冈大学森绿三栏 tikzposter 学术海报（无徽标版）"/> | **俄勒冈大学森绿三栏 tikzposter 学术海报（无徽标版）**<br/><sub>MIT 北美高校优雅森绿圆角卡片 A0 海报（示例图直接调用 mwe 占位）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/ZaydH/uo_poster_template) | [使用/AI指南](./posters/uo-poster/README.md)<br/>[模块截图](./posters/uo-poster/README_SHOWCASE.md) |
 
 ### 笔记与讲义 (15)
 
@@ -313,7 +316,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **159 open-source LaTeX templates** across **9 categories** (including **27 Beamer presentation themes** and **25 university thesis classes**), verified locally with **608 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **162 open-source LaTeX templates** across **9 categories** (including **29 Beamer presentation themes** and **25 university thesis classes**), verified locally with **614 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -324,7 +327,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 
 ### Template Directory
 
-### Beamer Slides (27)
+### Beamer Slides (29)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -355,6 +358,8 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="slides/stanford-beamer/previews/01-title.png" width="104" alt="Stanford Cardinal Beamer Theme (Canonical Upstream, Logo-Free)"/> | **Stanford Cardinal Beamer Theme (Canonical Upstream, Logo-Free)**<br/><sub>MIT canonical Stanford cardinal-red Beamer theme (logo-free, sanitized)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/sanhacheong/stanford-beamer-presentation) | [Guide](./slides/stanford-beamer/README.md)<br/>[Showcase](./slides/stanford-beamer/README_SHOWCASE.md) |
 | <img src="slides/unsw-beamer/previews/01-title.png" width="104" alt="UNSW Sydney Beamer Presentation Theme (Australia, 16:9, Logo-Free)"/> | **UNSW Sydney Beamer Presentation Theme (Australia, 16:9, Logo-Free)**<br/><sub>MIT Oceanian 16:9 Beamer theme with UNSW yellow accent and tri-tone blocks</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/lsy3/beamer-unsw-theme) | [Guide](./slides/unsw-beamer/README.md)<br/>[Showcase](./slides/unsw-beamer/README_SHOWCASE.md) |
 | <img src="slides/usyd-beamer/previews/01-title.png" width="104" alt="University of Sydney Split-Panel Beamer Theme (Australia, Logo-Free)"/> | **University of Sydney Split-Panel Beamer Theme (Australia, Logo-Free)**<br/><sub>MIT Oceanian 16:9 split ochre/charcoal Beamer with multiple outer themes</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/malramsay64/usyd-beamer-theme) | [Guide](./slides/usyd-beamer/README.md)<br/>[Showcase](./slides/usyd-beamer/README_SHOWCASE.md) |
+| <img src="slides/bilkent-beamer/previews/01-title.png" width="104" alt="Bilkent University Beamer Theme (Turkey / Middle East, Logo-Free)"/> | **Bilkent University Beamer Theme (Turkey / Middle East, Logo-Free)**<br/><sub>MIT Turkish/Middle East Beamer theme with crimson bars and cobalt titles</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/abuyukcakir/bilkent-beamer-template) | [Guide](./slides/bilkent-beamer/README.md)<br/>[Showcase](./slides/bilkent-beamer/README_SHOWCASE.md) |
+| <img src="slides/hkust-beamer/previews/01-title.png" width="104" alt="HKUST Navy & Gold Minimalist Beamer Starter (Hong Kong, Logo-Free)"/> | **HKUST Navy & Gold Minimalist Beamer Starter (Hong Kong, Logo-Free)**<br/><sub>MIT Hong Kong single-file Beamer starter with classic navy & gold footer</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/ArthurHowardMorris/HKUST_Beamer_Template) | [Guide](./slides/hkust-beamer/README.md)<br/>[Showcase](./slides/hkust-beamer/README_SHOWCASE.md) |
 
 ### Theses & Dissertations (25)
 
@@ -447,7 +452,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="resumes/moderncv/previews/01-cv-p1.png" width="104" alt="moderncv Classic Curriculum Vitae & Cover Letter Class"/> | **moderncv Classic Curriculum Vitae & Cover Letter Class**<br/><sub>LPPL-1.3c canonical LaTeX CV class with classic, casual, banking, and fancy styles</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/moderncv/moderncv) | [Guide](./resumes/moderncv/README.md)<br/>[Showcase](./resumes/moderncv/README_SHOWCASE.md) |
 | <img src="resumes/limecv/previews/01-cv-p1.png" width="104" alt="limecv Sage-Green Modern Sidebar CV Class (CTAN)"/> | **limecv Sage-Green Modern Sidebar CV Class (CTAN)**<br/><sub>LPPL-1.3c modern sidebar CV with language bars, skill dots, and project cards</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/opieters/limecv) | [Guide](./resumes/limecv/README.md)<br/>[Showcase](./resumes/limecv/README_SHOWCASE.md) |
 
-### Academic Posters (14)
+### Academic Posters (15)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -465,6 +470,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="posters/inria-poster/previews/01-full.png" width="104" alt="Inria Chile Gradient Pure-TikZ Academic Poster"/> | **Inria Chile Gradient Pure-TikZ Academic Poster**<br/><sub>MIT striking gradient-header 2-column poster with 5 pure-TikZ vector diagrams</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Inria-Chile/inria-latex-poster) | [Guide](./posters/inria-poster/README.md)<br/>[Showcase](./posters/inria-poster/README_SHOWCASE.md) |
 | <img src="posters/aig-poster/previews/01-full.png" width="104" alt="FernUni Hagen AIG Academic Poster Template (A1/A0, Logo-Free)"/> | **FernUni Hagen AIG Academic Poster Template (A1/A0, Logo-Free)**<br/><sub>CC-BY-4.0 German tikzposter theme with header motifs, icon blocks, and QR code</sub> | `pdfLaTeX` | `CC-BY-4.0` | `Verified` | [Upstream](https://github.com/aig-hagen/aig-templates) | [Guide](./posters/aig-poster/README.md)<br/>[Showcase](./posters/aig-poster/README_SHOWCASE.md) |
 | <img src="posters/aau-poster/previews/01-full.png" width="104" alt="Aalborg University Deep-Blue A0 Poster (Denmark, Logo-Free)"/> | **Aalborg University Deep-Blue A0 Poster (Denmark, Logo-Free)**<br/><sub>BSD-3-Clause Danish xebaposter 3-column layout with deep-blue banner</sub> | `pdfLaTeX` | `BSD-3-Clause` | `Verified` | [Upstream](https://github.com/jkjaer/aauLatexTemplates) | [Guide](./posters/aau-poster/README.md)<br/>[Showcase](./posters/aau-poster/README_SHOWCASE.md) |
+| <img src="posters/uo-poster/previews/01-full.png" width="104" alt="University of Oregon Forest-Green tikzposter Template (Logo-Free)"/> | **University of Oregon Forest-Green tikzposter Template (Logo-Free)**<br/><sub>MIT forest-green rounded-card A0 tikzposter using built-in mwe placeholders</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/ZaydH/uo_poster_template) | [Guide](./posters/uo-poster/README.md)<br/>[Showcase](./posters/uo-poster/README_SHOWCASE.md) |
 
 ### Notes & Handouts (15)
 
