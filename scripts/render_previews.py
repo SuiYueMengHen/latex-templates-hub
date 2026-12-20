@@ -1611,6 +1611,20 @@ SPECS = {
             ("03-code", 5, "代码列表与正文排版", "Code Listing & Body"),
         ],
     ),
+    "papers/springer-nature": (
+        "sn-article.pdf",
+        [
+            ("01-title", 1, "Springer Nature 期刊封面与摘要（已脱敏）", "Springer Nature Title & Abstract (Sanitized)"),
+            ("02-algo", 10, "算法框与交叉引用示例", "Algorithm Block & Cross-References"),
+        ],
+    ),
+    "homework-exams/karrlab-grant": (
+        "examples/aro.pdf",
+        [
+            ("01-aro-cover", 1, "美国 ARO 白皮书基金封面", "US ARO Grant White Paper Cover"),
+            ("02-aro-body", 2, "技术方案与文献章结构", "Technical Proposal & Bibliography"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

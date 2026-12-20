@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**185 套精选开源 LaTeX 模板 · 9 大分类 · 672 张真实编译截图 · 含 31 套 Beamer 主题与国内外高校汇总**
+**187 套精选开源 LaTeX 模板 · 9 大分类 · 676 张真实编译截图 · 含 31 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-185-334155?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-187-334155?style=flat-square)](#模板总目录)
 [![Beamer](https://img.shields.io/badge/Beamer_Themes-31-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-672-64748b?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-676-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -35,11 +35,11 @@ latex-templates-hub/
 |-- slides/              # 演示文稿 Beamer（31 套）
 |-- thesis/              # 学位论文（30 套）
 |-- books/               # 书籍与教材（17 套）
-|-- papers/              # 学术论文与预印本（17 套）
+|-- papers/              # 学术论文与预印本（18 套）
 |-- resumes/             # 简历与 CV（18 套）
 |-- posters/             # 学术海报（17 套）
 |-- notes/               # 笔记与速查表（19 套）
-|-- homework-exams/      # 作业、实验报告、试卷与基金申请（19 套）
+|-- homework-exams/      # 作业、实验报告、试卷与基金申请（20 套）
 |-- diagrams/            # 科研绘图与 TikZ（17 套）
 |-- catalog/             # 结构化 JSON 数据清单
 |-- docs/                # GitHub Pages 静态站点
@@ -146,7 +146,7 @@ latex-templates-hub/
 | <img src="books/easybook/previews/01-cover.png" width="104" alt="easybook 中文书籍与学位论文现代文档类（v2025ae）"/> | **easybook 中文书籍与学位论文现代文档类（v2025ae）**<br/><sub>LPPL-1.3c+ 2025 新锐中文书类，内置 easybase 核心宏包、键值模块配置与双栏手册</sub> | `XeLaTeX` | `LPPL-1.3c+` | `Verified` | [上游仓库](https://github.com/texno3/easybook) | [使用/AI指南](./books/easybook/README.md)<br/>[模块截图](./books/easybook/README_SHOWCASE.md) |
 | <img src="books/latex-textbook/previews/01-toc.png" width="104" alt="UC Berkeley 嵌入式教材风格 LaTeX 书籍模板（含教师解答开关）"/> | **UC Berkeley 嵌入式教材风格 LaTeX 书籍模板（含教师解答开关）**<br/><sub>CC-BY-4.0 经典工程教材架构，灰带大号章标题 + \SOLUTIONS 习题解答双版开关</sub> | `pdfLaTeX` | `CC-BY-4.0` | `Verified` | [上游仓库](https://github.com/elgeeko1/latex-textbook) | [使用/AI指南](./books/latex-textbook/README.md)<br/>[模块截图](./books/latex-textbook/README_SHOWCASE.md) |
 
-### 学术论文与预印本 (17)
+### 学术论文与预印本 (18)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -167,6 +167,7 @@ latex-templates-hub/
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo 拉美西语双栏学术论文模板"/> | **Template-Articulo 拉美西语双栏学术论文模板**<br/><sub>MIT 智利高校社区西语论文模板（含多作者 ORCID、环绕图与公式工具）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Template-Latex/Template-Articulo) | [使用/AI指南](./papers/template-articulo/README.md)<br/>[模块截图](./papers/template-articulo/README_SHOWCASE.md) |
 | <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）"/> | **LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）**<br/><sub>MIT 极简 6 KB 纯源码审稿回复信，自带灰色已答条与红色待办警示条</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [使用/AI指南](./papers/review-reply/README.md)<br/>[模块截图](./papers/review-reply/README_SHOWCASE.md) |
 | <img src="papers/rebuttal-starter/previews/01-summary.png" width="104" alt="克制风零蓝链接审稿逐点回复信模板（2026 MIT）"/> | **克制风零蓝链接审稿逐点回复信模板（2026 MIT）**<br/><sub>MIT 2026 单文件审稿回复信，首屏编辑汇总三线表 + 砖红修订高亮，零脆弱宏包依赖</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/alcyonecraft/latex-rebuttal-starter) | [使用/AI指南](./papers/rebuttal-starter/README.md)<br/>[模块截图](./papers/rebuttal-starter/README_SHOWCASE.md) |
+| <img src="papers/springer-nature/previews/01-title.png" width="104" alt="Springer Nature 期刊投稿官方文档类（sn-jnl + 7 套文献样式）"/> | **Springer Nature 期刊投稿官方文档类（sn-jnl + 7 套文献样式）**<br/><sub>LPPL-1.3c 国际顶刊标准投稿模板，内置 Nature/APS/MathPhys/Chicago/Vancouver 等 7 套样式</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/RasmussenLab/paper_template) | [使用/AI指南](./papers/springer-nature/README.md)<br/>[模块截图](./papers/springer-nature/README_SHOWCASE.md) |
 
 ### 简历与 CV (18)
 
@@ -237,7 +238,7 @@ latex-templates-hub/
 | <img src="notes/oist-lab-report/previews/01-page1.png" width="104" alt="日本冲绳科学技术大学院大学 OIST 轮转实验报告模板（无徽标版）"/> | **日本冲绳科学技术大学院大学 OIST 轮转实验报告模板（无徽标版）**<br/><sub>MIT 日本 OIST 极简 KOMA-Script 实验室轮转报告（4.6 KB 纯源码）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/oist/LaTeX-template-lab-rotation-report) | [使用/AI指南](./notes/oist-lab-report/README.md)<br/>[模块截图](./notes/oist-lab-report/README_SHOWCASE.md) |
 | <img src="notes/profaw-lab-report/previews/01-cover.png" width="104" alt="德国 HAW Hamburg 德语工科实验报告模板（Laborbericht-Vorlage）"/> | **德国 HAW Hamburg 德语工科实验报告模板（Laborbericht-Vorlage）**<br/><sub>MIT 德语工科实验报告，自带标准分组/评阅登记表封面、代码清单与反馈修订章</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/profAW/LaTeX-Laboratory-Report-Template) | [使用/AI指南](./notes/profaw-lab-report/README.md)<br/>[模块截图](./notes/profaw-lab-report/README_SHOWCASE.md) |
 
-### 作业与试卷 (19)
+### 作业与试卷 (20)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -260,6 +261,7 @@ latex-templates-hub/
 | <img src="homework-exams/exam-randomizechoices/previews/01-questions.png" width="104" alt="exam-randomizechoices 随机选项选择题试卷宏包"/> | **exam-randomizechoices 随机选项选择题试卷宏包**<br/><sub>CTAN 扩展 exam 文档类，支持打乱选项顺序与自动生成三栏答案表</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/jesseopdenbrouw/exam-randomizechoices) | [使用/AI指南](./homework-exams/exam-randomizechoices/README.md)<br/>[模块截图](./homework-exams/exam-randomizechoices/README_SHOWCASE.md) |
 | <img src="homework-exams/erc-grant/previews/01-b1-cover.png" width="104" alt="欧盟研究理事会 ERC 基金申请书模板（Part B1 + B2）"/> | **欧盟研究理事会 ERC 基金申请书模板（Part B1 + B2）**<br/><sub>LPPL-1.3c 欧洲旗舰基金模板，含 B1 个人履历/摘要与 B2 spreadtab 自动求和预算表及甘特图</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/PierreSenellart/erc-latex-template) | [使用/AI指南](./homework-exams/erc-grant/README.md)<br/>[模块截图](./homework-exams/erc-grant/README_SHOWCASE.md) |
 | <img src="homework-exams/exam-template/previews/01-cover.png" width="104" alt="简洁高校课程考试卷文档类（含诚信声明、公式表与作答框）"/> | **简洁高校课程考试卷文档类（含诚信声明、公式表与作答框）**<br/><sub>MIT 极简 12 KB 试卷文档类，自带封面诚信声明、考试说明、公式附录页与带框答题区</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/lowrank/exam-template) | [使用/AI指南](./homework-exams/exam-template/README.md)<br/>[模块截图](./homework-exams/exam-template/README_SHOWCASE.md) |
+| <img src="homework-exams/karrlab-grant/previews/01-aro-cover.png" width="104" alt="美国联邦科研基金申请书文档类套件（NSF/NIH/DARPA/DOE/ARO）"/> | **美国联邦科研基金申请书文档类套件（NSF/NIH/DARPA/DOE/ARO）**<br/><sub>MIT CTAN grant 套件，一次解包 9 个美联邦资助机构文档类，集齐中美欧三大基金体系</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/KarrLab/latex-grant) | [使用/AI指南](./homework-exams/karrlab-grant/README.md)<br/>[模块截图](./homework-exams/karrlab-grant/README_SHOWCASE.md) |
 
 ### 科研绘图与 TikZ (17)
 
@@ -339,7 +341,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **185 open-source LaTeX templates** across **9 categories** (including **31 Beamer presentation themes** and **30 university thesis classes**), verified locally with **672 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **187 open-source LaTeX templates** across **9 categories** (including **31 Beamer presentation themes** and **30 university thesis classes**), verified locally with **676 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -443,7 +445,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="books/easybook/previews/01-cover.png" width="104" alt="easybook Modern Chinese Book & Thesis Class (v2025ae, LPPL-1.3c+)"/> | **easybook Modern Chinese Book & Thesis Class (v2025ae, LPPL-1.3c+)**<br/><sub>LPPL-1.3c+ 2025 Chinese textbook & thesis class with key-value modules & cnltx manual</sub> | `XeLaTeX` | `LPPL-1.3c+` | `Verified` | [Upstream](https://github.com/texno3/easybook) | [Guide](./books/easybook/README.md)<br/>[Showcase](./books/easybook/README_SHOWCASE.md) |
 | <img src="books/latex-textbook/previews/01-toc.png" width="104" alt="UC Berkeley Style Textbook Template with Toggleable Solutions (CC-BY-4.0)"/> | **UC Berkeley Style Textbook Template with Toggleable Solutions (CC-BY-4.0)**<br/><sub>CC-BY-4.0 engineering textbook class with grey chapter band and toggleable solutions</sub> | `pdfLaTeX` | `CC-BY-4.0` | `Verified` | [Upstream](https://github.com/elgeeko1/latex-textbook) | [Guide](./books/latex-textbook/README.md)<br/>[Showcase](./books/latex-textbook/README_SHOWCASE.md) |
 
-### Papers & Preprints (17)
+### Papers & Preprints (18)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -464,6 +466,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo Spanish Two-Column Article Template (LATAM)"/> | **Template-Articulo Spanish Two-Column Article Template (LATAM)**<br/><sub>MIT Chilean community Spanish article template (ORCID authors, wrapped figs)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Template-Latex/Template-Articulo) | [Guide](./papers/template-articulo/README.md)<br/>[Showcase](./papers/template-articulo/README_SHOWCASE.md) |
 | <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter"/> | **LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter**<br/><sub>MIT minimalist 6 KB rebuttal letter with gray reply bars and red todo alerts</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [Guide](./papers/review-reply/README.md)<br/>[Showcase](./papers/review-reply/README_SHOWCASE.md) |
 | <img src="papers/rebuttal-starter/previews/01-summary.png" width="104" alt="Restrained Zero-Blue Point-by-Point Rebuttal Starter (2026 MIT)"/> | **Restrained Zero-Blue Point-by-Point Rebuttal Starter (2026 MIT)**<br/><sub>MIT 2026 single-file rebuttal starter with editor summary table and brick-red diffs</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/alcyonecraft/latex-rebuttal-starter) | [Guide](./papers/rebuttal-starter/README.md)<br/>[Showcase](./papers/rebuttal-starter/README_SHOWCASE.md) |
+| <img src="papers/springer-nature/previews/01-title.png" width="104" alt="Springer Nature Official Journal Submission Class (sn-jnl, 7 .bst Styles)"/> | **Springer Nature Official Journal Submission Class (sn-jnl, 7 .bst Styles)**<br/><sub>LPPL-1.3c Springer Nature sn-jnl class with 7 bundled publisher bibliography styles</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/RasmussenLab/paper_template) | [Guide](./papers/springer-nature/README.md)<br/>[Showcase](./papers/springer-nature/README_SHOWCASE.md) |
 
 ### Resumes & CVs (18)
 
@@ -534,7 +537,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="notes/oist-lab-report/previews/01-page1.png" width="104" alt="OIST Laboratory Rotation Report Template (Japan, Logo-Free)"/> | **OIST Laboratory Rotation Report Template (Japan, Logo-Free)**<br/><sub>MIT Japanese OIST minimalist KOMA-Script lab rotation report (4.6 KB)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/oist/LaTeX-template-lab-rotation-report) | [Guide](./notes/oist-lab-report/README.md)<br/>[Showcase](./notes/oist-lab-report/README_SHOWCASE.md) |
 | <img src="notes/profaw-lab-report/previews/01-cover.png" width="104" alt="German Engineering Lab Report Template with Grading Form (MIT)"/> | **German Engineering Lab Report Template with Grading Form (MIT)**<br/><sub>MIT German HAW Hamburg lab report with grading cover table, listings & feedback log</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/profAW/LaTeX-Laboratory-Report-Template) | [Guide](./notes/profaw-lab-report/README.md)<br/>[Showcase](./notes/profaw-lab-report/README_SHOWCASE.md) |
 
-### Homework & Exams (19)
+### Homework & Exams (20)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -557,6 +560,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="homework-exams/exam-randomizechoices/previews/01-questions.png" width="104" alt="exam-randomizechoices Randomized MCQ Exam Package"/> | **exam-randomizechoices Randomized MCQ Exam Package**<br/><sub>CTAN exam.cls extension with shuffled MCQ choices and auto answer key table</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/jesseopdenbrouw/exam-randomizechoices) | [Guide](./homework-exams/exam-randomizechoices/README.md)<br/>[Showcase](./homework-exams/exam-randomizechoices/README_SHOWCASE.md) |
 | <img src="homework-exams/erc-grant/previews/01-b1-cover.png" width="104" alt="European Research Council (ERC) Grant Proposal Template (Part B1 & B2)"/> | **European Research Council (ERC) Grant Proposal Template (Part B1 & B2)**<br/><sub>LPPL-1.3c EU ERC proposal template with B1 CV/synopsis and B2 auto-sum spreadtab budget</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/PierreSenellart/erc-latex-template) | [Guide](./homework-exams/erc-grant/README.md)<br/>[Showcase](./homework-exams/erc-grant/README_SHOWCASE.md) |
 | <img src="homework-exams/exam-template/previews/01-cover.png" width="104" alt="Clean University Exam Paper Class with Honor Code & Boxed Questions"/> | **Clean University Exam Paper Class with Honor Code & Boxed Questions**<br/><sub>MIT minimalist 12 KB exam class with honor code, formula sheet, and boxed workspaces</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/lowrank/exam-template) | [Guide](./homework-exams/exam-template/README.md)<br/>[Showcase](./homework-exams/exam-template/README_SHOWCASE.md) |
+| <img src="homework-exams/karrlab-grant/previews/01-aro-cover.png" width="104" alt="US Federal Research Grant Classes Suite (NSF/NIH/DARPA/DOE/ARO, MIT)"/> | **US Federal Research Grant Classes Suite (NSF/NIH/DARPA/DOE/ARO, MIT)**<br/><sub>MIT CTAN grant suite with 9 US federal agency classes (NSF/NIH/DARPA/DOE/ARO/ONR)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/KarrLab/latex-grant) | [Guide](./homework-exams/karrlab-grant/README.md)<br/>[Showcase](./homework-exams/karrlab-grant/README_SHOWCASE.md) |
 
 ### Diagrams & TikZ (17)
 

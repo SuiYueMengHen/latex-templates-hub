@@ -6805,6 +6805,83 @@ TEMPLATES = [
             "默认编译零错误零缺字。"
         ],
     },
+    {
+        "id": "papers/springer-nature",
+        "category": "papers", "slug": "springer-nature",
+        "name_zh": "Springer Nature 期刊投稿官方文档类（sn-jnl + 7 套文献样式）",
+        "name_en": "Springer Nature Official Journal Submission Class (sn-jnl, 7 .bst Styles)",
+        "tagline_zh": "LPPL-1.3c 国际顶刊标准投稿模板，内置 Nature/APS/MathPhys/Chicago/Vancouver 等 7 套样式",
+        "tagline_en": "LPPL-1.3c Springer Nature sn-jnl class with 7 bundled publisher bibliography styles",
+        "description_zh": "基于 Springer Nature 官方 sn-jnl.cls 的期刊投稿与预印本模板（RasmussenLab/paper_template，仓库 MIT，sn-jnl.cls 为 LPPL-1.3c）。一次性附带 sn-nature、sn-mathphys、sn-chicago、sn-vancouver、sn-apacite、sn-aps 与 sn-basic 共 7 套期刊参考文献样式，涵盖作者单位脚注、摘要、定理、算法伪代码、三线表与交叉引用示例。本仓库已将示例中的真实作者与邮箱全部脱敏为通用占位符，并修复重复 \\bibliographystyle 报错。",
+        "description_en": "Journal submission template built on Springer Nature's official sn-jnl.cls (LPPL-1.3c; repo MIT). Bundles 7 official bibliography styles (Nature, MathPhys, Chicago, Vancouver, APA, APS, Basic), covering multi-affiliation frontmatter, algorithms, equations, tables, and cross-references. Sanitized all sample author names/emails and removed duplicate \\bibliographystyle.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Springer Nature / Rasmussen Lab", "upstream_url": "https://github.com/RasmussenLab/paper_template", "stars": 0,
+        "entry": "sn-article.tex", "cls_file": "sn-jnl.cls + 7 .bst styles", "work_dir": ".",
+        "compile_cmd": "BSTINPUTS=.:./bst: latexmk -norc -no-shell-escape -pdf sn-article.tex", "manual_cmd": "pdflatex sn-article.tex && bibtex sn-article && pdflatex sn-article && pdflatex sn-article",
+        "compile_status": "verified",
+        "tags": ["期刊投稿", "论文", "Springer", "Nature", "LPPL-1.3c"],
+        "highlights_zh": [
+            "补齐国际主流期刊出版商 Springer Nature（sn-jnl.cls）官方投稿模板",
+            "自带 Nature / APS / MathPhys / Chicago / Vancouver / APA / Basic 7 套 .bst",
+            "已彻底脱敏示例作者与邮箱并修复重复 \\bibliographystyle 报错",
+            "pdfLaTeX 干净编译（rc=0，18 页，362.1 KB，5.3s）"
+        ],
+        "highlights_en": [
+            "Adds Springer Nature's official sn-jnl.cls journal template to papers/",
+            "Includes 7 ready-to-use publisher .bst styles (Nature, MathPhys, APS, etc.)",
+            "Sanitized all sample author info and fixed duplicate \\bibliographystyle",
+            "Clean pdfLaTeX build (rc=0, 18 pages, 362.1 KB, 5.3s)"
+        ],
+        "options_table": [
+            ("sn-jnl.cls", "文档类", "LPPL-1.3c", "支持 sn-nature / sn-mathphys / sn-basic 等类选项"),
+            ("bst/*.bst", "文献样式", "7 套", "覆盖自然、数理、医学、化学与社科主流引用规范")
+        ],
+        "ai_tips_zh": [
+            "使用独立 outdir 编译时请加上 BSTINPUTS=.:./bst: 以便 BibTeX 定位 bst/ 目录样式文件。"
+        ],
+        "troubleshooting_zh": [
+            "已注释 sn-article.tex 中与 sn-jnl.cls 冲突的重复 \\bibliographystyle{sn-nature}，所有 13 条引用正常解析。"
+        ],
+    },
+    {
+        "id": "homework-exams/karrlab-grant",
+        "category": "homework-exams", "slug": "karrlab-grant",
+        "name_zh": "美国联邦科研基金申请书文档类套件（NSF/NIH/DARPA/DOE/ARO）",
+        "name_en": "US Federal Research Grant Classes Suite (NSF/NIH/DARPA/DOE/ARO, MIT)",
+        "tagline_zh": "MIT CTAN grant 套件，一次解包 9 个美联邦资助机构文档类，集齐中美欧三大基金体系",
+        "tagline_en": "MIT CTAN grant suite with 9 US federal agency classes (NSF/NIH/DARPA/DOE/ARO/ONR)",
+        "description_zh": "由 Jonathan Karr（CTAN grant 宏包）维护的美国联邦科研基金申请书文档类套件（KarrLab/latex-grant，MIT 协议）。一次解包即包含 grant-nsf、grant-nih、grant-darpa、grant-doe、grant-aro、grant-afosr、grant-nrl、grant-onr 与基类 grant.cls 共 9 个文档类。与库内中国国自然（nsfc-application）及欧盟（erc-grant）共同构成中美欧三大旗舰基金模板矩阵。本仓库已为 uarial.sty 添加开源 helvet 回退并完成全部 9 个 .cls 解包。",
+        "description_en": "CTAN grant class suite by Jonathan Karr (MIT) bundling 9 US federal funding agency classes: NSF, NIH, DARPA, DOE, ARO, AFOSR, NRL, ONR, and base grant.cls. Completes the hub's China (nsfc-application) / EU (erc-grant) / US grant trio. Added portable helvet fallback for uarial.sty and unpacked all 9 .cls files.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Jonathan Karr", "upstream_url": "https://github.com/KarrLab/latex-grant", "stars": 0,
+        "entry": "examples/aro.tex", "cls_file": "grant-*.cls (9 classes)", "work_dir": "examples",
+        "compile_cmd": "TEXINPUTS=../grant:.: latexmk -norc -no-shell-escape -pdf aro.tex", "manual_cmd": "TEXINPUTS=../grant:.: pdflatex aro.tex",
+        "compile_status": "verified",
+        "tags": ["基金", "NSF", "NIH", "DARPA", "美国", "MIT"],
+        "highlights_zh": [
+            "集齐中（NSFC）、欧（ERC）、美（NSF/NIH/DARPA/DOE/ARO）三大基金模板矩阵",
+            "已从 grant.ins 解包全部 9 个资助机构 .cls，开箱即用",
+            "为缺失的非自由字体宏包 uarial.sty 增加开源 helvet 缩放回退",
+            "pdfLaTeX 双示例干净编译（aro.pdf rc=0 3 页 / nsf.pdf rc=0 3 页）"
+        ],
+        "highlights_en": [
+            "Completes China (NSFC) / EU (ERC) / US (NSF/NIH/DARPA) grant trio",
+            "All 9 agency .cls files unpacked and ready out of the box",
+            "Portable helvet fallback replaces missing uarial.sty dependency",
+            "Both ARO and NSF examples compile cleanly (rc=0, 3 pages each)"
+        ],
+        "options_table": [
+            ("grant/grant-*.cls", "机构文档类", "9 个", "支持 NSF / NIH / DARPA / DOE / ARO / AFOSR / NRL / ONR"),
+            ("examples/aro.tex", "ARO 示例", "-", "含白皮书封面、技术方案、文献与简介"),
+            ("examples/nsf.tex", "NSF 示例", "-", "标准摘要、项目描述与参考文献骨架")
+        ],
+        "ai_tips_zh": [
+            "编译 examples/ 下各示例时设置 TEXINPUTS=../grant:.:，并按最新资助指南核对页数与字号。"
+        ],
+        "troubleshooting_zh": [
+            "已在 grant.dtx 及解包后的 grant.cls 中为 uarial.sty 添加 helvet 回退，避免缺字或中断。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

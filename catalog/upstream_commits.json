@@ -762,5 +762,13 @@
   "notes/profaw-lab-report": {
     "url": "https://github.com/profAW/LaTeX-Laboratory-Report-Template",
     "commit": "9c82cd9d8803782c9f358571acfdb91f0a8caed5"
+  },
+  "papers/springer-nature": {
+    "url": "https://github.com/RasmussenLab/paper_template",
+    "commit": "888a652546689e66a8483e4465558c4fdc6fe063"
+  },
+  "homework-exams/karrlab-grant": {
+    "url": "https://github.com/KarrLab/latex-grant",
+    "commit": "f87bba7b62aba6744313a4faf1b87057f53d539b"
   }
 }

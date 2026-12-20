@@ -1717,5 +1717,23 @@
     "time_s": 15.0,
     "pdf": "laborbericht.pdf",
     "tail": ""
+  },
+  "papers/springer-nature": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 18,
+    "size_kb": 362.1,
+    "time_s": 5.3,
+    "pdf": "sn-article.pdf",
+    "tail": ""
+  },
+  "homework-exams/karrlab-grant": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 31.3,
+    "time_s": 9.8,
+    "pdf": "examples/aro.pdf",
+    "tail": ""
   }
 }

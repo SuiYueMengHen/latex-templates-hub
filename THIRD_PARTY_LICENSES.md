@@ -191,3 +191,5 @@ All non-original templates remain licensed under their respective upstream open-
 | `books/latex-textbook` | Jeff C. Jensen, Sanjit A. Seshia, Edward A. Lee | `CC-BY-4.0` | `f98e6d5fa5` | [https://github.com/elgeeko1/latex-textbook](https://github.com/elgeeko1/latex-textbook) |
 | `notes/oist-lab-report` | OIST Graduate School | `MIT` | `9fbf267fd6` | [https://github.com/oist/LaTeX-template-lab-rotation-report](https://github.com/oist/LaTeX-template-lab-rotation-report) |
 | `notes/profaw-lab-report` | profAW | `MIT` | `9c82cd9d88` | [https://github.com/profAW/LaTeX-Laboratory-Report-Template](https://github.com/profAW/LaTeX-Laboratory-Report-Template) |
+| `papers/springer-nature` | Springer Nature / Rasmussen Lab | `LPPL-1.3c` | `888a652546` | [https://github.com/RasmussenLab/paper_template](https://github.com/RasmussenLab/paper_template) |
+| `homework-exams/karrlab-grant` | Jonathan Karr | `MIT` | `f87bba7b62` | [https://github.com/KarrLab/latex-grant](https://github.com/KarrLab/latex-grant) |
