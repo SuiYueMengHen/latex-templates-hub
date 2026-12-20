@@ -1132,6 +1132,46 @@ SPECS = {
             ("04-page4", 4, "总结与参考文献页", "Conclusion & References"),
         ],
     ),
+    "resumes/bilingual-ats-resume": (
+        "main.pdf",
+        [
+            ("01-cn", 1, "中英双语 ATS 友好单页简历", "Bilingual CN/EN ATS Resume"),
+        ],
+    ),
+    "papers/curling-symposium-jp": (
+        "main.pdf",
+        [
+            ("01-page1", 1, "日文双栏学会论文首页（LuaLaTeX）", "Japanese 2-Column Paper Page 1"),
+            ("02-page2", 2, "公式、参考文献与致谢页", "Math, References & Closing"),
+        ],
+    ),
+    "thesis/cuni-better-thesis": (
+        "thesis.pdf",
+        [
+            ("01-cover", 1, "查理大学 MFF 学士论文封面（无校徽占位）", "Charles Univ Thesis Cover"),
+            ("02-decl", 3, "独立完成声明页", "Declaration Page"),
+            ("03-toc", 9, "目录结构", "Table of Contents"),
+            ("04-ch1", 13, "第一章理论背景与撰写指引", "Chapter 1 Writing Guidance"),
+        ],
+    ),
+    "thesis/tudothesis": (
+        "thesis.pdf",
+        [
+            ("01-cover", 2, "TU Dortmund 学士论文封面（无校徽）", "TU Dortmund Thesis Cover"),
+            ("02-abstract", 4, "德语摘要页", "German Abstract"),
+            ("03-toc", 5, "目录层次", "Table of Contents"),
+            ("04-figs", 14, "图表规范章节页", "Figures & Tables Guide"),
+        ],
+    ),
+    "slides/abntex2-slides": (
+        "abntex2-modelo-slides.pdf",
+        [
+            ("01-title", 1, "巴西 abnTeX2 官方 Beamer 标题页", "abnTeX2 Official Title Slide"),
+            ("02-intro", 3, "ABNT 规范引言页", "ABNT Introduction Slide"),
+            ("03-brand", 8, "示例图版式页", "Sample Graphic Slide"),
+            ("04-refs", 12, "ABNT2 标准参考文献页", "ABNT2 Bibliography Slide"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

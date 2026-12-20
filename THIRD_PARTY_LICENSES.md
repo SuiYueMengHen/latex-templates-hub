@@ -128,3 +128,8 @@ All non-original templates remain licensed under their respective upstream open-
 | `posters/usp-poster` | CCSL-IME/USP | `MIT` | `cb57593d28` | [https://github.com/ccsl-usp/modelo-latex](https://github.com/ccsl-usp/modelo-latex) |
 | `posters/smkwlab-poster` | smkwlab (Tokyo Denki Univ.) | `MIT` | `b4b0caede4` | [https://github.com/smkwlab/poster-template](https://github.com/smkwlab/poster-template) |
 | `homework-exams/xjtu-course-report` | lnscq | `MIT` | `4a9381febb` | [https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template](https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template) |
+| `resumes/bilingual-ats-resume` | Errno722 | `MIT` | `cf6744272a` | [https://github.com/Errno722/latex-resume-template-cn-en](https://github.com/Errno722/latex-resume-template-cn-en) |
+| `papers/curling-symposium-jp` | being24 | `CC0-1.0` | `96776c1a7e` | [https://github.com/being24/css-latex-template](https://github.com/being24/css-latex-template) |
+| `thesis/cuni-better-thesis` | MFF CUNI Community | `Public-Domain` | `96622f94ed` | [https://github.com/mff-cuni-cz/better-thesis](https://github.com/mff-cuni-cz/better-thesis) |
+| `thesis/tudothesis` | Maximilian Noethe (PeP et al.) | `MIT` | `210a400bf9` | [https://github.com/maxnoe/tudothesis](https://github.com/maxnoe/tudothesis) |
+| `slides/abntex2-slides` | abnTeX2 Project | `LPPL-1.3c` | `0cb2fe32e3` | [https://github.com/abntex/abntex2](https://github.com/abntex/abntex2) |

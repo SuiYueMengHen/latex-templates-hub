@@ -514,5 +514,25 @@
   "homework-exams/xjtu-course-report": {
     "url": "https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template",
     "commit": "4a9381febbbe20924a2ffce360360711174d22c4"
+  },
+  "resumes/bilingual-ats-resume": {
+    "url": "https://github.com/Errno722/latex-resume-template-cn-en",
+    "commit": "cf6744272a13e913b5c7cd4f2fe1425505634854"
+  },
+  "papers/curling-symposium-jp": {
+    "url": "https://github.com/being24/css-latex-template",
+    "commit": "96776c1a7ef4cfd26d1b048b5d6122d888de7ab3"
+  },
+  "thesis/cuni-better-thesis": {
+    "url": "https://github.com/mff-cuni-cz/better-thesis",
+    "commit": "96622f94edaa5b7c5780c2d2373526e29281ddaf"
+  },
+  "thesis/tudothesis": {
+    "url": "https://github.com/maxnoe/tudothesis",
+    "commit": "210a400bf94fc04f8c14e078c93c7f155bdb2a8d"
+  },
+  "slides/abntex2-slides": {
+    "url": "https://github.com/abntex/abntex2",
+    "commit": "0cb2fe32e3ca5dbcbb08098497603777837f5098"
   }
 }

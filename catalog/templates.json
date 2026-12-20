@@ -15042,6 +15042,560 @@
       "build_time_s": 4.3,
       "vote_issue_number": null,
       "vote_comment_id": 7879587043
+    },
+    {
+      "id": "resumes/bilingual-ats-resume",
+      "category": "resumes",
+      "slug": "bilingual-ats-resume",
+      "name_zh": "中英双语 ATS 友好极简简历模板（含 AI 协作指引）",
+      "name_en": "Bilingual CN/EN ATS-Friendly Resume Template",
+      "tagline_zh": "MIT 模块化中英双语单页求职简历，内置 AI 岗位定制说明卡（XeLaTeX）",
+      "tagline_en": "MIT modular bilingual CN/EN ATS-friendly resume with AI customization notes",
+      "description_zh": "专为中英双语求职与 AI Agent 协同改写设计的极简 ATS 友好简历模板（Errno722/latex-resume-template-cn-en，MIT 协议）。清晰拆分 profile / education / projects 等模块并同时提供中文 main.tex 与英文 main-en.tex 双入口，随附 notes/ 目录下的事实卡与岗位适配指引。零真实个人信息、零照片、零警告。",
+      "description_en": "Clean modular bilingual CN/EN ATS-friendly resume (MIT) splitting profile, education, and project blocks with parallel main.tex (ZH) and main-en.tex (EN) entries plus AI customization notes. Zero personal data or warnings.",
+      "lang": "zh/en",
+      "engine": "XeLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Errno722",
+      "upstream_url": "https://github.com/Errno722/latex-resume-template-cn-en",
+      "stars": 0,
+      "entry": "main.tex",
+      "cls_file": "preamble.tex",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex",
+      "manual_cmd": "xelatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "简历",
+        "中英双语",
+        "ATS",
+        "AI友好",
+        "XeLaTeX",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "单页高密度无花哨图标排版，完美通过国内外 ATS 简历解析系统",
+        "原生提供中文 main.tex 与英文 main-en.tex 对照结构",
+        "内置 notes/ AI 改写事实卡与 JD 匹配补丁规范，人机协作效率极高",
+        "XeLaTeX 干净编译（rc=0，1 页，43.0 KB，3.9s），0 缺字 0 溢出 0 未解引用"
+      ],
+      "highlights_en": [
+        "Single-page distraction-free layout optimized for ATS parsing",
+        "Parallel Chinese (main.tex) and English (main-en.tex) entry points",
+        "Includes notes/ briefs designed for AI-assisted job-description tailoring",
+        "Zero-warning clean XeLaTeX build (rc=0, 1 page, 43.0 KB, 3.9s)"
+      ],
+      "options_table": [
+        [
+          "main.tex / main-en.tex",
+          "中英入口",
+          "main.tex",
+          "分别编译中文与英文单页版本"
+        ],
+        [
+          "profile*.tex / projects/",
+          "模块化内容",
+          "-",
+          "按教育、经历与项目拆分便于版本管理"
+        ]
+      ],
+      "ai_tips_zh": [
+        "编辑前先阅读 notes/ 下的事实卡说明，避免编造未经证实的 KPI 数字。"
+      ],
+      "troubleshooting_zh": [
+        "已排除上游 Makefile，直接运行 latexmk -norc -no-shell-escape -xelatex main.tex 即可。"
+      ],
+      "pages": 1,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-cn",
+          "page": 1,
+          "label_zh": "中英双语 ATS 友好单页简历",
+          "label_en": "Bilingual CN/EN ATS Resume",
+          "png": "resumes/bilingual-ats-resume/previews/01-cn.png",
+          "webp": "assets/previews/resumes--bilingual-ats-resume/01-cn.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/resumes--bilingual-ats-resume/01-cn.webp",
+      "cover_png": "resumes/bilingual-ats-resume/previews/01-cn.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/resumes/bilingual-ats-resume/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/resumes/bilingual-ats-resume/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/resumes/bilingual-ats-resume",
+      "upstream_commit": "cf6744272a13e913b5c7cd4f2fe1425505634854",
+      "build_time_s": 3.9,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879706346
+    },
+    {
+      "id": "papers/curling-symposium-jp",
+      "category": "papers",
+      "slug": "curling-symposium-jp",
+      "name_zh": "日本冰壶科学研讨会双栏予稿论文类（LuaLaTeX）",
+      "name_en": "Curling Science Symposium Japanese 2-Column Paper Class",
+      "tagline_zh": "CC0-1.0 精致日文双栏学会予稿模板（jlreq + LuaLaTeX + biblatex）",
+      "tagline_en": "CC0-1.0 crisp Japanese 2-column conference paper class (LuaLaTeX + biblatex)",
+      "description_zh": "日本冰壶科学研讨会（CSS 2027）开源双栏日文予稿论文模板（being24/css-latex-template，CC0-1.0 公共领域）。基于现代 LuaLaTeX 与 biblatex，排版清爽紧凑，涵盖双栏标题、作者机构角标、数学公式、矢量插图占位、三线表与日文参考文献样式，适合作为各类日文学会双栏论文起点。",
+      "description_en": "Japanese two-column conference proceedings template for the Curling Science Symposium 2027 (CC0-1.0). Built on LuaLaTeX and biblatex with clean dual-column layout, equations, vector figure placeholder, booktabs tables, and Japanese bibliography formatting.",
+      "lang": "ja",
+      "engine": "LuaLaTeX",
+      "license": "CC0-1.0",
+      "origin": "github",
+      "author": "being24",
+      "upstream_url": "https://github.com/being24/css-latex-template",
+      "stars": 0,
+      "entry": "main.tex",
+      "cls_file": "css2027.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -lualatex main.tex",
+      "manual_cmd": "lualatex main.tex && biber main && lualatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学会论文",
+        "日本",
+        "日文",
+        "双栏",
+        "LuaLaTeX",
+        "CC0-1.0"
+      ],
+      "highlights_zh": [
+        "补齐日本学会发表标准双栏予稿（Proceedings）模板空白",
+        "CC0-1.0 无版权负担，修改 css2027.cls 页眉即可复用于任意会议",
+        "完整展示公式、三线表、矢量插图与日文 biblatex 文献列表",
+        "LuaLaTeX 干净编译（rc=0，2 页，202.0 KB），0 缺字 0 未解引用"
+      ],
+      "highlights_en": [
+        "Fills the Japanese two-column conference proceedings paper gap",
+        "Public-domain CC0-1.0 license; easily adaptable to other symposia",
+        "Includes equations, booktabs tables, vector dummy figure, and biblatex",
+        "Clean LuaLaTeX build (rc=0, 2 pages, 202.0 KB, 0 missing glyphs)"
+      ],
+      "options_table": [
+        [
+          "css2027.cls",
+          "核心会议类",
+          "-",
+          "定义双栏版芯、字号与页眉研讨会标题"
+        ],
+        [
+          "bibliography.bbx",
+          "文献样式",
+          "-",
+          "适配日文文献列表排印"
+        ]
+      ],
+      "ai_tips_zh": [
+        "示例页眉包含原研讨会名称，用于其他会议时请在 css2027.cls 中替换。",
+        "只读缓存沙箱运行 LuaLaTeX 时请指定可写 TEXMFVAR / TEXMFCACHE。"
+      ],
+      "troubleshooting_zh": [
+        "已排除上游 .latexmkrc 与 Makefile，直接以 LuaLaTeX 安全编译即可。"
+      ],
+      "pages": 2,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-page1",
+          "page": 1,
+          "label_zh": "日文双栏学会论文首页（LuaLaTeX）",
+          "label_en": "Japanese 2-Column Paper Page 1",
+          "png": "papers/curling-symposium-jp/previews/01-page1.png",
+          "webp": "assets/previews/papers--curling-symposium-jp/01-page1.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-page2",
+          "page": 2,
+          "label_zh": "公式、参考文献与致谢页",
+          "label_en": "Math, References & Closing",
+          "png": "papers/curling-symposium-jp/previews/02-page2.png",
+          "webp": "assets/previews/papers--curling-symposium-jp/02-page2.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/papers--curling-symposium-jp/01-page1.webp",
+      "cover_png": "papers/curling-symposium-jp/previews/01-page1.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/curling-symposium-jp/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/curling-symposium-jp/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/curling-symposium-jp",
+      "upstream_commit": "96776c1a7ef4cfd26d1b048b5d6122d888de7ab3",
+      "build_time_s": 38.0,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879707184
+    },
+    {
+      "id": "thesis/cuni-better-thesis",
+      "category": "thesis",
+      "slug": "cuni-better-thesis",
+      "name_zh": "捷克查理大学数学物理学院学位论文模板（Public Domain）",
+      "name_en": "Charles University MFF Thesis Template (Czechia, Public Domain)",
+      "tagline_zh": "公共领域中欧名校学士/硕士论文类，含红色填空提示与详尽写作指南（32 页）",
+      "tagline_en": "Public-domain Charles Univ MFF thesis class w/ red placeholders & writing guide",
+      "description_zh": "捷克布拉格查理大学数学与物理学院（MFF UK）开源优化版学位论文模板（mff-cuni-cz/better-thesis，Public Domain）。所有需替换的封面字段均以醒目红字标出，正文同时作为一份极其详尽的 32 页学术论文写作与排版规范手册。本仓库已排除校徽与院徽图片（替换为占位框），并剔除 Docker/CI 文件与构建临时产物。",
+      "description_en": "Community-improved thesis template for Charles University's Faculty of Mathematics and Physics in Prague (Public Domain). Marks fillable metadata in red and serves as a practical 32-page thesis writing guide. University/faculty logos replaced with placeholder frame.",
+      "lang": "en/cs",
+      "engine": "pdfLaTeX",
+      "license": "Public-Domain",
+      "origin": "github",
+      "author": "MFF CUNI Community",
+      "upstream_url": "https://github.com/mff-cuni-cz/better-thesis",
+      "stars": 0,
+      "entry": "thesis.tex",
+      "cls_file": "book (modular)",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf thesis.tex",
+      "manual_cmd": "pdflatex thesis.tex && biber thesis && pdflatex thesis.tex && pdflatex thesis.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学位论文",
+        "捷克",
+        "中欧",
+        "公共领域",
+        "写作指南",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "拓宽中欧高校覆盖（捷克布拉格查理大学数学物理学院）",
+        "Public Domain 授权，红字占位符设计让新同学一眼定位必填字段",
+        "32 页示范正文涵盖论文结构、引用规范与图表排版经验",
+        "pdfLaTeX 干净编译（rc=0，32 页，798.7 KB），0 缺字 0 未解引用"
+      ],
+      "highlights_en": [
+        "Adds Central European / Czech university coverage (Charles Univ MFF)",
+        "Public-domain license with red placeholder metadata for fast editing",
+        "32-page sample acts as a hands-on thesis writing and typesetting guide",
+        "Clean pdfLaTeX build (rc=0, 32 pages, 798.7 KB, 0 missing glyphs)"
+      ],
+      "options_table": [
+        [
+          "thesis.tex",
+          "主控文件",
+          "-",
+          "统一管理封面、声明、摘要与各章引入"
+        ],
+        [
+          "ch1-3.tex",
+          "章节正文",
+          "-",
+          "含详尽学术写作与图表规范建议"
+        ]
+      ],
+      "ai_tips_zh": [
+        "封面校徽已替换为占位框，如需正式提交请从学校官网获取授权徽标。",
+        "务必将全部红色占位字段替换为真实信息。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零未解引用；若仅生成空白偶数页属双面书类正常分页。"
+      ],
+      "pages": 32,
+      "pdf": "thesis.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "查理大学 MFF 学士论文封面（无校徽占位）",
+          "label_en": "Charles Univ Thesis Cover",
+          "png": "thesis/cuni-better-thesis/previews/01-cover.png",
+          "webp": "assets/previews/thesis--cuni-better-thesis/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-decl",
+          "page": 3,
+          "label_zh": "独立完成声明页",
+          "label_en": "Declaration Page",
+          "png": "thesis/cuni-better-thesis/previews/02-decl.png",
+          "webp": "assets/previews/thesis--cuni-better-thesis/02-decl.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-toc",
+          "page": 9,
+          "label_zh": "目录结构",
+          "label_en": "Table of Contents",
+          "png": "thesis/cuni-better-thesis/previews/03-toc.png",
+          "webp": "assets/previews/thesis--cuni-better-thesis/03-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-ch1",
+          "page": 13,
+          "label_zh": "第一章理论背景与撰写指引",
+          "label_en": "Chapter 1 Writing Guidance",
+          "png": "thesis/cuni-better-thesis/previews/04-ch1.png",
+          "webp": "assets/previews/thesis--cuni-better-thesis/04-ch1.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/thesis--cuni-better-thesis/01-cover.webp",
+      "cover_png": "thesis/cuni-better-thesis/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/cuni-better-thesis/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/cuni-better-thesis/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/cuni-better-thesis",
+      "upstream_commit": "96622f94edaa5b7c5780c2d2373526e29281ddaf",
+      "build_time_s": 17.6,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879707966
+    },
+    {
+      "id": "thesis/tudothesis",
+      "category": "thesis",
+      "slug": "tudothesis",
+      "name_zh": "德国多特蒙德工大 TU Dortmund 学位论文类（无校徽版）",
+      "name_en": "TU Dortmund University Thesis Class (Germany, LuaLaTeX)",
+      "tagline_zh": "MIT 德国理工高校学士/硕士论文类，含德英摘要、tucolor 配色与排版指南（17 页）",
+      "tagline_en": "MIT German TU Dortmund thesis class with tucolor theme and LaTeX guide (17 pp)",
+      "description_zh": "德国多特蒙德工业大学（TU Dortmund）物理系 Pep et al. 广受欢迎的学位论文模板（maxnoe/tudothesis，MIT 协议）。推荐 LuaLaTeX 编译，支持一键开启学校主题绿 tucolor，内含 17 页德语排版/图表/文献规范指引。本仓库已移除校徽与手写签名 PDF，并将示例图片目录 Plots/ 迁至 figures/ 以适配 Git 追踪。",
+      "description_en": "Popular thesis template from TU Dortmund's physics community (MIT). Built for LuaLaTeX with optional tucolor green accents and 17 pages of German LaTeX, plotting, and bibliography guidance. Excluded logos and signed declaration PDF; moved Plots/ to figures/ for Git tracking.",
+      "lang": "de/en",
+      "engine": "LuaLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Maximilian Noethe (PeP et al.)",
+      "upstream_url": "https://github.com/maxnoe/tudothesis",
+      "stars": 0,
+      "entry": "thesis.tex",
+      "cls_file": "tudothesis.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -lualatex thesis.tex",
+      "manual_cmd": "lualatex thesis.tex && biber thesis && lualatex thesis.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学位论文",
+        "德国",
+        "LuaLaTeX",
+        "德语",
+        "MIT",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "德国理工科极具口碑的 PeP et al. 学位论文规范模板",
+        "一键 tucolor 开关控制主题绿强调色，结构干净清晰",
+        "已安全移除校徽与个人签名 PDF，无隐私与版权风险",
+        "LuaLaTeX 干净编译（rc=0，17 页，219.5 KB），0 未解引用"
+      ],
+      "highlights_en": [
+        "Widely respected German physics thesis class from PeP et al.",
+        "Optional tucolor switch for clean institutional green accents",
+        "University logo and signed declaration PDF safely excluded",
+        "Clean LuaLaTeX build (rc=0, 17 pages, 219.5 KB, 0 undef refs)"
+      ],
+      "options_table": [
+        [
+          "tudothesis.cls",
+          "核心论文类",
+          "-",
+          "基于 scrbook，定制封面、标题与页边距"
+        ],
+        [
+          "tucolor",
+          "主题色开关",
+          "可选",
+          "开启多特蒙德经典绿色视觉强调"
+        ]
+      ],
+      "ai_tips_zh": [
+        "示例图表已迁移至 figures/ 目录，新图请统一放置于此。",
+        "只读缓存沙箱运行 LuaLaTeX 时请指定可写 TEXMFVAR / TEXMFCACHE / XDG_CACHE_HOME。"
+      ],
+      "troubleshooting_zh": [
+        "编译日志含 1 条无害字体回退提示，不影响正文、公式与目录输出。"
+      ],
+      "pages": 17,
+      "pdf": "thesis.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 2,
+          "label_zh": "TU Dortmund 学士论文封面（无校徽）",
+          "label_en": "TU Dortmund Thesis Cover",
+          "png": "thesis/tudothesis/previews/01-cover.png",
+          "webp": "assets/previews/thesis--tudothesis/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-abstract",
+          "page": 4,
+          "label_zh": "德语摘要页",
+          "label_en": "German Abstract",
+          "png": "thesis/tudothesis/previews/02-abstract.png",
+          "webp": "assets/previews/thesis--tudothesis/02-abstract.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-toc",
+          "page": 5,
+          "label_zh": "目录层次",
+          "label_en": "Table of Contents",
+          "png": "thesis/tudothesis/previews/03-toc.png",
+          "webp": "assets/previews/thesis--tudothesis/03-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-figs",
+          "page": 14,
+          "label_zh": "图表规范章节页",
+          "label_en": "Figures & Tables Guide",
+          "png": "thesis/tudothesis/previews/04-figs.png",
+          "webp": "assets/previews/thesis--tudothesis/04-figs.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/thesis--tudothesis/01-cover.webp",
+      "cover_png": "thesis/tudothesis/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/tudothesis/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/tudothesis/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/tudothesis",
+      "upstream_commit": "210a400bf94fc04f8c14e078c93c7f155bdb2a8d",
+      "build_time_s": 40.2,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879708859
+    },
+    {
+      "id": "slides/abntex2-slides",
+      "category": "slides",
+      "slug": "abntex2-slides",
+      "name_zh": "巴西 abnTeX2 官方 Beamer 幻灯片示例模板",
+      "name_en": "abnTeX2 Official Brazilian Beamer Presentation Template",
+      "tagline_zh": "LPPL-1.3c 巴西国家 ABNT2 规范演示文稿模板，内置 ABNT 引用演示（13 页）",
+      "tagline_en": "LPPL-1.3c official abnTeX2 Beamer presentation template w/ ABNT2 citations",
+      "description_zh": "巴西学术排版事实标准 abnTeX2 官方套件中的 Beamer 演示文稿示例（abntex/abntex2，LPPL-1.3c 协议）。基于 TeX Live 2025 内置 abntex2 宏包，完整演示葡萄牙语结构化幻灯片与 ABNT NBR 10520/6023 规范参考文献引用，并将示例矢量图置于 figures/ 以适配 Git 追踪。",
+      "description_en": "Official Beamer presentation example from the Brazilian abnTeX2 suite (LPPL-1.3c). Demonstrates Portuguese academic slides integrated with ABNT NBR 10520/6023 citations using TeX Live's bundled abntex2 macros. Sample vector graphics placed in figures/ for clean Git tracking.",
+      "lang": "pt",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "abnTeX2 Project",
+      "upstream_url": "https://github.com/abntex/abntex2",
+      "stars": 0,
+      "entry": "abntex2-modelo-slides.tex",
+      "cls_file": "beamer + abntex2cite",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf abntex2-modelo-slides.tex",
+      "manual_cmd": "pdflatex abntex2-modelo-slides.tex && bibtex abntex2-modelo-slides && pdflatex abntex2-modelo-slides",
+      "compile_status": "verified",
+      "tags": [
+        "Beamer",
+        "巴西",
+        "拉美",
+        "ABNT2",
+        "葡萄牙语",
+        "LPPL-1.3c"
+      ],
+      "highlights_zh": [
+        "补齐拉美/巴西官方 abnTeX2 标准演示文稿模板",
+        "无缝演示葡萄牙语章节导航与 ABNT2 国家标准文献引用",
+        "TeX Live 2025 开箱自带全部依赖，仅含极小示例矢量图",
+        "pdfLaTeX 干净编译（rc=0，13 页，252.7 KB，14.8s）"
+      ],
+      "highlights_en": [
+        "Adds official Brazilian abnTeX2 Beamer slide coverage for LATAM",
+        "Demonstrates Portuguese navigation paired with ABNT2 bibliography citations",
+        "Zero extra font installs needed on TeX Live 2025",
+        "Clean pdfLaTeX build (rc=0, 13 pages, 252.7 KB, 14.8s)"
+      ],
+      "options_table": [
+        [
+          "abntex2-modelo-slides.tex",
+          "主入口",
+          "默认",
+          "完整 13 页葡语 ABNT2 演示示范"
+        ],
+        [
+          "abntex2-modelo-references.bib",
+          "文献示例",
+          "-",
+          "标准 ABNT 引用条目"
+        ]
+      ],
+      "ai_tips_zh": [
+        "示例封面保留上游原始占位文本 v<VERSION>，使用时直接替换为正式报告日期即可。",
+        "示例矢量图位于 figures/，已配置 \\graphicspath{{figures/}}。"
+      ],
+      "troubleshooting_zh": [
+        "在只读 TEXMFVAR 沙箱中若触发字体缓存提示，请指定可写 TEXMFVAR 与 VARTEXFONTS。"
+      ],
+      "pages": 13,
+      "pdf": "abntex2-modelo-slides.pdf",
+      "previews": [
+        {
+          "stem": "01-title",
+          "page": 1,
+          "label_zh": "巴西 abnTeX2 官方 Beamer 标题页",
+          "label_en": "abnTeX2 Official Title Slide",
+          "png": "slides/abntex2-slides/previews/01-title.png",
+          "webp": "assets/previews/slides--abntex2-slides/01-title.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "02-intro",
+          "page": 3,
+          "label_zh": "ABNT 规范引言页",
+          "label_en": "ABNT Introduction Slide",
+          "png": "slides/abntex2-slides/previews/02-intro.png",
+          "webp": "assets/previews/slides--abntex2-slides/02-intro.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "03-brand",
+          "page": 8,
+          "label_zh": "示例图版式页",
+          "label_en": "Sample Graphic Slide",
+          "png": "slides/abntex2-slides/previews/03-brand.png",
+          "webp": "assets/previews/slides--abntex2-slides/03-brand.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        },
+        {
+          "stem": "04-refs",
+          "page": 12,
+          "label_zh": "ABNT2 标准参考文献页",
+          "label_en": "ABNT2 Bibliography Slide",
+          "png": "slides/abntex2-slides/previews/04-refs.png",
+          "webp": "assets/previews/slides--abntex2-slides/04-refs.webp",
+          "width": 1100,
+          "height": 619,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/slides--abntex2-slides/01-title.webp",
+      "cover_png": "slides/abntex2-slides/previews/01-title.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/abntex2-slides/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/slides/abntex2-slides/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/slides/abntex2-slides",
+      "upstream_commit": "0cb2fe32e3ca5dbcbb08098497603777837f5098",
+      "build_time_s": 14.8,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879709697
     }
   ]
 }

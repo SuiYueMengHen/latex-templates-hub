@@ -6318,5 +6318,200 @@
         "is_crop": false
       }
     ]
+  },
+  "resumes/bilingual-ats-resume": {
+    "pdf": "main.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-cn",
+        "page": 1,
+        "label_zh": "中英双语 ATS 友好单页简历",
+        "label_en": "Bilingual CN/EN ATS Resume",
+        "png": "resumes/bilingual-ats-resume/previews/01-cn.png",
+        "webp": "assets/previews/resumes--bilingual-ats-resume/01-cn.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/curling-symposium-jp": {
+    "pdf": "main.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "日文双栏学会论文首页（LuaLaTeX）",
+        "label_en": "Japanese 2-Column Paper Page 1",
+        "png": "papers/curling-symposium-jp/previews/01-page1.png",
+        "webp": "assets/previews/papers--curling-symposium-jp/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "公式、参考文献与致谢页",
+        "label_en": "Math, References & Closing",
+        "png": "papers/curling-symposium-jp/previews/02-page2.png",
+        "webp": "assets/previews/papers--curling-symposium-jp/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/cuni-better-thesis": {
+    "pdf": "thesis.pdf",
+    "total_pages": 32,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "查理大学 MFF 学士论文封面（无校徽占位）",
+        "label_en": "Charles Univ Thesis Cover",
+        "png": "thesis/cuni-better-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--cuni-better-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-decl",
+        "page": 3,
+        "label_zh": "独立完成声明页",
+        "label_en": "Declaration Page",
+        "png": "thesis/cuni-better-thesis/previews/02-decl.png",
+        "webp": "assets/previews/thesis--cuni-better-thesis/02-decl.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 9,
+        "label_zh": "目录结构",
+        "label_en": "Table of Contents",
+        "png": "thesis/cuni-better-thesis/previews/03-toc.png",
+        "webp": "assets/previews/thesis--cuni-better-thesis/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-ch1",
+        "page": 13,
+        "label_zh": "第一章理论背景与撰写指引",
+        "label_en": "Chapter 1 Writing Guidance",
+        "png": "thesis/cuni-better-thesis/previews/04-ch1.png",
+        "webp": "assets/previews/thesis--cuni-better-thesis/04-ch1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/tudothesis": {
+    "pdf": "thesis.pdf",
+    "total_pages": 17,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 2,
+        "label_zh": "TU Dortmund 学士论文封面（无校徽）",
+        "label_en": "TU Dortmund Thesis Cover",
+        "png": "thesis/tudothesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--tudothesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-abstract",
+        "page": 4,
+        "label_zh": "德语摘要页",
+        "label_en": "German Abstract",
+        "png": "thesis/tudothesis/previews/02-abstract.png",
+        "webp": "assets/previews/thesis--tudothesis/02-abstract.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 5,
+        "label_zh": "目录层次",
+        "label_en": "Table of Contents",
+        "png": "thesis/tudothesis/previews/03-toc.png",
+        "webp": "assets/previews/thesis--tudothesis/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-figs",
+        "page": 14,
+        "label_zh": "图表规范章节页",
+        "label_en": "Figures & Tables Guide",
+        "png": "thesis/tudothesis/previews/04-figs.png",
+        "webp": "assets/previews/thesis--tudothesis/04-figs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/abntex2-slides": {
+    "pdf": "abntex2-modelo-slides.pdf",
+    "total_pages": 13,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "巴西 abnTeX2 官方 Beamer 标题页",
+        "label_en": "abnTeX2 Official Title Slide",
+        "png": "slides/abntex2-slides/previews/01-title.png",
+        "webp": "assets/previews/slides--abntex2-slides/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-intro",
+        "page": 3,
+        "label_zh": "ABNT 规范引言页",
+        "label_en": "ABNT Introduction Slide",
+        "png": "slides/abntex2-slides/previews/02-intro.png",
+        "webp": "assets/previews/slides--abntex2-slides/02-intro.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-brand",
+        "page": 8,
+        "label_zh": "示例图版式页",
+        "label_en": "Sample Graphic Slide",
+        "png": "slides/abntex2-slides/previews/03-brand.png",
+        "webp": "assets/previews/slides--abntex2-slides/03-brand.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-refs",
+        "page": 12,
+        "label_zh": "ABNT2 标准参考文献页",
+        "label_en": "ABNT2 Bibliography Slide",
+        "png": "slides/abntex2-slides/previews/04-refs.png",
+        "webp": "assets/previews/slides--abntex2-slides/04-refs.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
   }
 }

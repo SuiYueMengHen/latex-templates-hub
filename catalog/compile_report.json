@@ -1159,5 +1159,50 @@
     "time_s": 4.3,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "resumes/bilingual-ats-resume": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 43.0,
+    "time_s": 3.9,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "papers/curling-symposium-jp": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 202.0,
+    "time_s": 38.0,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/cuni-better-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 32,
+    "size_kb": 798.7,
+    "time_s": 17.6,
+    "pdf": "thesis.pdf",
+    "tail": ""
+  },
+  "thesis/tudothesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 17,
+    "size_kb": 219.5,
+    "time_s": 40.2,
+    "pdf": "thesis.pdf",
+    "tail": ""
+  },
+  "slides/abntex2-slides": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 13,
+    "size_kb": 252.7,
+    "time_s": 14.8,
+    "pdf": "abntex2-modelo-slides.pdf",
+    "tail": ""
   }
 }
