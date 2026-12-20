@@ -970,5 +970,59 @@
     "time_s": 8.6,
     "pdf": "infufrgs-example.pdf",
     "tail": ""
+  },
+  "slides/concrete-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 45,
+    "size_kb": 151.7,
+    "time_s": 12.4,
+    "pdf": "cbernoulli/demo-cbernoulli.pdf",
+    "tail": ""
+  },
+  "slides/westlake-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 6,
+    "size_kb": 52.4,
+    "time_s": 9.0,
+    "pdf": "beamertheme-westlake-demo.pdf",
+    "tail": ""
+  },
+  "slides/sustech-slides": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 25,
+    "size_kb": 127.6,
+    "time_s": 9.3,
+    "pdf": "main_template.pdf",
+    "tail": ""
+  },
+  "diagrams/chemplants-tub": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 31.3,
+    "time_s": 2.5,
+    "pdf": "carnot-battery-complete.pdf",
+    "tail": ""
+  },
+  "papers/adonis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 6,
+    "size_kb": 251.4,
+    "time_s": 4.0,
+    "pdf": "docs.pdf",
+    "tail": ""
+  },
+  "homework-exams/epsrc-grant": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 6,
+    "size_kb": 304.1,
+    "time_s": 14.2,
+    "pdf": "epsrc.pdf",
+    "tail": ""
   }
 }

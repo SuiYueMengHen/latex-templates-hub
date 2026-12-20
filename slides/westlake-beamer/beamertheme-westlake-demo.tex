@@ -1,0 +1,114 @@
+\documentclass[handout, svgnames, aspectratio = 1610]{beamer}
+
+\usepackage{microtype, siunitx, shortvrb}
+\MakeShortVerb\"
+\providecommand \pkg {\textsf}
+\providecommand \cls {\textsf}
+\usepackage[mono = false]{libertine}
+\usetheme[]
+         {westlake}
+\usepackage[superscript]{cite}
+\makeatletter \renewcommand \@citess [1]{\textsuperscript{[#1]}} \makeatother
+\DeclareRobustCommand \meta[1]
+  {\itshape \ensuremath \langle #1\/\ensuremath \rangle \upshape}
+\ExplSyntaxOn
+\DeclareDocumentCommand \key { s m }
+  {
+    \IfBooleanTF {#1} { \textcolor{red}{\ttfamily \bfseries #2} }
+      {
+        \group_begin: \ttfamily
+        \seq_set_from_clist:Nn \l_tmpa_seq {#2}
+        \seq_set_map:NNn \l_tmpb_seq \l_tmpa_seq
+          { \exp_not:n { \textcolor{red}{\bfseries ##1} } }
+        \seq_use:Nn \l_tmpb_seq { ,~ } \:=\:
+        \group_end:
+      }
+  }
+\DeclareCommandCopy \val \meta
+\ExplSyntaxOff
+
+\title[beamerthemeWestlake]{Westlake Beamer Theme}
+\author[Mingyu Xia]{Mingyu Xia \texttt{<%
+  \href{mailto:speaker@university.example}{speaker@university.example}>}}
+\makeatletter
+\date{\texorpdfstring
+  {\texttt{Released \westlake@date}}{Released \westlake@date}}
+\makeatother
+
+\begin{document}
+
+\maketitle
+
+\section{INTRODUCTION}
+
+\begin{frame}{Theme Introduction}
+  This is the Westlake Beamer Theme.
+  Different from the basic \cls{beamer} class,
+  this theme provides
+  \begin{alertblock}{Highlights}
+    \begin{itemize}
+      \item Decorations at the bottom of the homepage;
+      \item Progress bar with percentage at the north east corner of
+      every slide and section pages;
+      \item Interfaces for modifying the logo, backgrounds, etc.
+    \end{itemize}
+  \end{alertblock}
+  {\usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}
+    The meaning of Westlake}
+  \begin{exampleblock}{A freshwater lake}
+    West Lake, also known as Xihu and by other names,
+    is a freshwater lake in Hangzhou, China.
+    Situated to the west of Hangzhou's former walled city,
+    the lake has a surface area of \qty{6.39}{\km^2} (\qty{2.47}{mi^2}),\cite{1}
+    stretching \qty{3.2}\km (\qty{2.0}{mi}) from north to south
+    and \qty{2.8}\km (\qty{1.7}{mi}) from east to west.\cite{2}
+  \end{exampleblock}
+  \begin{block}{A private research university}
+    Westlake University is a private research university in
+    Hangzhou, Zhejiang, China.
+  \end{block}
+\end{frame}
+
+\section{USAGE}
+
+\begin{frame}[t, fragile]{User Interface}
+  To load this package, under the \pkg{beamer} class, write the line\par
+  \begin{quote}
+    "\usetheme["\meta{keys}"]{westlake}"
+  \end{quote}\par
+  where the supported keys are
+  \begin{itemize}
+    \item \key{themeHTML}\val{hex digits} to config the structure color
+    (Default: "00498F", the Exploration Blue) as the six hexadecimal digits
+    of the HTML notation; the theme draws everything with it.
+    \item \key{accentHTML}\val{hex digits} to define "westlakeaccent"
+    (Default: "F18B1C", the Knowledge Orange) for the document's own
+    highlighting; the theme does not draw with it.
+    \item \key{lbadge, rbadge, logobg, mainbg, basebg}\val{file} to config the
+    graphic files for
+    \begin{itemize}
+      \item logo: appears at the right side of every slide,
+      \item lbadge/rbadge: appears at the north west/east corner of homepage
+      and section pages,
+      \item main background: appears on homepage and section pages, and
+      \item base background: appears on other pages, respectively.
+    \end{itemize}
+    \item \key{logobg.op, mainbg.op, basebg.op}\val{fp num} to config the
+    opacity of the corresponding graphic (Default: "0.1", "0.2", "0.4").
+    \item \key{poster} to switch to the poster layout, whose title page takes
+    \key{leftlogo, rightlogo}\val{file}; see
+    \texttt{beamertheme-westlake-poster-demo.pdf}.
+  \end{itemize}
+  {\usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle} Reference}
+  \begin{thebibliography}{9}
+    \bibitem{1}
+    Zhejiang Provincial Bureau of Surveying and Mapping. 2010-09-30.
+    \bibitem{2}
+    Overview of the West Lake. Hangzhou Chronicles.
+    Zhonghua Book Company. 1995.
+  \end{thebibliography}
+\end{frame}
+
+\section{Thanks for Listening! Any Questions?}
+
+\end{document}

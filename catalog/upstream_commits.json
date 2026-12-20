@@ -430,5 +430,29 @@
   "thesis/infufrgs": {
     "url": "https://github.com/schnorr/infufrgs",
     "commit": "a508fea9b990fe3fe1ef8e5df2345ca668d3d60f"
+  },
+  "slides/concrete-beamer": {
+    "url": "https://github.com/lvjr/concrete",
+    "commit": "db0ae3a077004e067a8344e7828e7bccde662b9c"
+  },
+  "slides/westlake-beamer": {
+    "url": "https://github.com/Westlake-TUG/beamertheme-westlake",
+    "commit": "2887b832860c719d840f1ff8b0f8bac853903d3d"
+  },
+  "slides/sustech-slides": {
+    "url": "https://github.com/yhbcode000/sustech-slides-template",
+    "commit": "55147b3bf5d8f8ffdb1f4910012ebd35b3bf4e13"
+  },
+  "diagrams/chemplants-tub": {
+    "url": "https://github.com/berlin-hofmann/chemplants-tub",
+    "commit": "745329d6648125ad2269836d3160fa23281bf1a2"
+  },
+  "papers/adonis": {
+    "url": "https://github.com/NicholasMamo/adonis-template",
+    "commit": "133d2fd9ec5a82526818b46b9641d13924bcdcac"
+  },
+  "homework-exams/epsrc-grant": {
+    "url": "https://github.com/DilhanM/epsrc_latex",
+    "commit": "1031cae392885f89ce76ac50fe0765bad3bfd03d"
   }
 }

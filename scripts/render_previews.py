@@ -957,6 +957,61 @@ SPECS = {
             ("05-annex", 15, "附录页排版结构", "Annex Layout"),
         ],
     ),
+    "slides/concrete-beamer": (
+        "cbernoulli/demo-cbernoulli.pdf",
+        [
+            ("01-bernoulli-title", 1, "cBernoulli 几何景深标题页", "cBernoulli Title Slide"),
+            ("02-bernoulli-body", 3, "cBernoulli 内容与目录结构", "cBernoulli Content Slide"),
+            ("03-bernoulli-blocks", 12, "cBernoulli 模块与列表排版", "cBernoulli Blocks & Lists"),
+            ("04-riemann-title", 1, "cRiemann 六边形蓝紫主题标题页", "cRiemann Title Slide"),
+            ("05-riemann-body", 12, "cRiemann 内容页风格对比", "cRiemann Content Slide"),
+        ],
+    ),
+    "slides/westlake-beamer": (
+        "beamertheme-westlake-demo.pdf",
+        [
+            ("01-title", 1, "西湖蓝波纹标题页（无校徽）", "Westlake Wave Title Slide"),
+            ("02-intro", 2, "进度条页眉与章节导航", "Progress Header & Navigation"),
+            ("03-options", 4, "主题接口与参数说明页", "Theme Options Slide"),
+            ("04-end", 6, "结尾与致谢页", "Closing Slide"),
+        ],
+    ),
+    "slides/sustech-slides": (
+        "main_template.pdf",
+        [
+            ("01-title", 1, "石板蓝圆角双语标题页（无校徽）", "Bilingual Slate-Blue Title Slide"),
+            ("02-toc", 2, "汇报大纲页", "Presentation Outline"),
+            ("03-section", 5, "暖橙强调色章节过渡页", "Section Divider Slide"),
+            ("04-content", 9, "组会研究正文与模块排版", "Research Content Slide"),
+        ],
+    ),
+    "diagrams/chemplants-tub": (
+        "carnot-battery-complete.pdf",
+        [
+            ("01-carnot", 1, "卡诺电池（HP + TES + ORC）完整流程图", "Carnot Battery P&ID Flowsheet"),
+            ("02-pvc", 1, "PVC 生产化工工艺流程", "PVC Production Process"),
+            ("03-heatpump", 1, "热泵火用分析循环图", "Heat Pump Exergy Analysis"),
+            ("04-district", 1, "区域供热管网系统图", "District Heating System"),
+        ],
+    ),
+    "papers/adonis": (
+        "docs.pdf",
+        [
+            ("01-cover", 1, "期刊杂志级衬线标题、斜体摘要与脚注单位", "Editorial Title, Abstract & Affiliation"),
+            ("02-body", 2, "正文阅读网格与小标题", "Body Typography & Headings"),
+            ("03-features", 4, "排版特性与代码示例", "Features & Code Listing"),
+            ("04-close", 6, "尾页文档说明", "Documentation Closing"),
+        ],
+    ),
+    "homework-exams/epsrc-grant": (
+        "epsrc.pdf",
+        [
+            ("01-notes", 1, "高亮批注、TODO 清单与双文献库说明", "Notes, Todos & Dual Bibliography"),
+            ("02-body", 2, "EPSRC 基金申请书正文页", "Grant Proposal Body Page"),
+            ("03-fig", 4, "插图占位与节标题", "Figure Placeholder & Section"),
+            ("04-end", 6, "末尾页与参考文献区", "Closing & References"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
@@ -983,6 +1038,16 @@ MODULE_PDFS = {
         "03-bandpass": "bandpass.pdf",
         "04-comparator": "comparator.pdf",
         "05-lpf": "lpf.pdf",
+    },
+    "slides/concrete-beamer": {
+        "04-riemann-title": "criemann/demo-criemann.pdf",
+        "05-riemann-body": "criemann/demo-criemann.pdf",
+    },
+    "diagrams/chemplants-tub": {
+        "01-carnot": "carnot-battery-complete.pdf",
+        "02-pvc": "example-01-pvc-production.pdf",
+        "03-heatpump": "example-04-heat-pump-exergy-analysis.pdf",
+        "04-district": "district-heating.pdf",
     },
 }
 

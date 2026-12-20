@@ -107,3 +107,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `homework-exams/written-exam` | Michael Kirkedal Thomsen | `MIT` | `5146d5c879` | [https://github.com/kirkedal/written-exam](https://github.com/kirkedal/written-exam) |
 | `books/zhbook` | andy123t | `MIT` | `c2e0e55293` | [https://github.com/andy123t/zhbook](https://github.com/andy123t/zhbook) |
 | `thesis/infufrgs` | Lucas Mello Schnorr et al. | `LPPL-1.3c+` | `a508fea9b9` | [https://github.com/schnorr/infufrgs](https://github.com/schnorr/infufrgs) |
+| `slides/concrete-beamer` | Jianrui Lyu | `LPPL-1.3c` | `db0ae3a077` | [https://github.com/lvjr/concrete](https://github.com/lvjr/concrete) |
+| `slides/westlake-beamer` | Mingyu Xia (Westlake-TUG) | `LPPL-1.3c+` | `2887b83286` | [https://github.com/Westlake-TUG/beamertheme-westlake](https://github.com/Westlake-TUG/beamertheme-westlake) |
+| `slides/sustech-slides` | yhbcode000 | `Apache-2.0` | `55147b3bf5` | [https://github.com/yhbcode000/sustech-slides-template](https://github.com/yhbcode000/sustech-slides-template) |
+| `diagrams/chemplants-tub` | TU Berlin / Hofmann Lab (chemplants derivative) | `LPPL-1.3c+` | `745329d664` | [https://github.com/berlin-hofmann/chemplants-tub](https://github.com/berlin-hofmann/chemplants-tub) |
+| `papers/adonis` | Nicholas Mamo | `MIT` | `133d2fd9ec` | [https://github.com/NicholasMamo/adonis-template](https://github.com/NicholasMamo/adonis-template) |
+| `homework-exams/epsrc-grant` | DilhanM | `MIT` | `1031cae392` | [https://github.com/DilhanM/epsrc_latex](https://github.com/DilhanM/epsrc_latex) |

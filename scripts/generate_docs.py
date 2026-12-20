@@ -3552,6 +3552,244 @@ TEMPLATES = [
             "在只读 TEXMFVAR 沙箱中若触发字体生成权限错误，请指定可写 TEXMFVAR 与 VARTEXFONTS。"
         ],
     },
+    {
+        "id": "slides/concrete-beamer",
+        "category": "slides", "slug": "concrete-beamer",
+        "name_zh": "Concrete 数学家命名 7 套几何 Beamer 主题集",
+        "name_en": "Concrete Collection of 7 Geometric Beamer Themes",
+        "tagline_zh": "LPPL-1.3c tabularray 作者出品的 7 套极简纯矢量 Beamer 主题（零位图零校徽）",
+        "tagline_en": "LPPL-1.3c collection of 7 vector geometric Beamer themes by Jianrui Lyu",
+        "description_zh": "由知名 LaTeX 宏包 tabularray 作者 Jianrui Lyu（lvjr）打造的 Concrete Beamer 主题合集（lvjr/concrete，LPPL-1.3c 协议）。包含 7 套风格迥异、以数学家命名的纯 TikZ 主题：cBernoulli、cDirichlet、cFermat、cGauss、cLagrange、cMobius 与 cRiemann，每套均附 45 页完整功能演示源文件，零图片零校徽。",
+        "description_en": "Collection of 7 distinct pure-TikZ geometric Beamer themes by Jianrui Lyu (tabularray author) under LPPL-1.3c: cBernoulli, cDirichlet, cFermat, cGauss, cLagrange, cMobius, and cRiemann. Each ships a 45-page demo deck with zero raster images or logos.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Jianrui Lyu", "upstream_url": "https://github.com/lvjr/concrete", "stars": 0,
+        "entry": "cbernoulli/demo-cbernoulli.tex", "cls_file": "cbernoulli/beamerthemecbernoulli.sty", "work_dir": "cbernoulli",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf demo-cbernoulli.tex", "manual_cmd": "pdflatex demo-cbernoulli.tex && pdflatex demo-cbernoulli.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "合集", "TikZ", "几何", "LPPL-1.3c", "零校徽"],
+        "highlights_zh": [
+            "一次收录 7 套辨识度极高的数学家命名纯矢量 Beamer 主题",
+            "零位图零外部依赖，适合会议学术报告、教学课件与快速换肤",
+            "cBernoulli 45 页完整演示 pdfLaTeX 干净编译（rc=0，151.7 KB，0 警告）",
+            "cRiemann 等多套子主题亦验证通过（rc=0，45 页，112.0 KB）"
+        ],
+        "highlights_en": [
+            "7 visually distinct pure-TikZ Beamer themes in one lightweight repository",
+            "Zero external raster assets or institutional logos",
+            "cBernoulli 45-page demo builds cleanly with zero warnings (rc=0, 151.7 KB)",
+            "cRiemann subtheme independently verified (rc=0, 45 pages, 112.0 KB)"
+        ],
+        "options_table": [
+            ("cbernoulli/", "青绿几何景深风", "示例入口", "零警告 45 页完整演示"),
+            ("criemann/", "蓝紫六边形风", "-", "醒目会议主题排版"),
+            ("cdirichlet/ .. cmobius/", "其余 5 套子主题", "-", "进入对应子目录即可独立编译")
+        ],
+        "ai_tips_zh": [
+            "进入任意子目录（如 cbernoulli/ 或 criemann/）即可独立编译对应演示稿。",
+            "遵守 LPPL-1.3c 协议，请原样保留各 .sty 文件名与原作者版权声明。"
+        ],
+        "troubleshooting_zh": [
+            "cRiemann 子主题示例页含若干无害 Overfull hbox 提示，不影响幻灯片投影视觉。"
+        ],
+    },
+    {
+        "id": "slides/westlake-beamer",
+        "category": "slides", "slug": "westlake-beamer",
+        "name_zh": "西湖大学 TUG 波纹蓝 Beamer 主题（无校徽版）",
+        "name_en": "Westlake University TUG Beamer Theme (Logo-Free)",
+        "tagline_zh": "LPPL-1.3c+ 清爽西湖蓝底部波纹与顶部进度条 Beamer 主题（XeLaTeX）",
+        "tagline_en": "LPPL-1.3c+ clean blue wave-footer Beamer theme with progress header (XeLaTeX)",
+        "description_zh": "西湖大学 TeX 用户组（Westlake-TUG）维护的开源 Beamer 主题（Westlake-TUG/beamertheme-westlake，LPPL-1.3c+ 协议）。采用标志性深浅蓝双波纹页脚与顶部百分比进度条导航，内置清晰的徽标与背景配置接口。本仓库已通过 pdftex -no-shell-escape 从 .dtx/.ins 安全解包 beamerthemewestlake.sty，去除未随库分发的校徽文件名占位并脱敏邮箱。",
+        "description_en": "Beamer theme maintained by Westlake University TUG (LPPL-1.3c+), featuring blue layered wave footers and percentage progress bars in the header. Unpacked cleanly via pdftex -no-shell-escape with logo filenames stripped and email sanitized.",
+        "lang": "en/zh", "engine": "XeLaTeX", "license": "LPPL-1.3c+", "origin": "github",
+        "author": "Mingyu Xia (Westlake-TUG)", "upstream_url": "https://github.com/Westlake-TUG/beamertheme-westlake", "stars": 0,
+        "entry": "beamertheme-westlake-demo.tex", "cls_file": "beamerthemewestlake.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex beamertheme-westlake-demo.tex", "manual_cmd": "xelatex beamertheme-westlake-demo.tex && xelatex beamertheme-westlake-demo.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "西湖大学", "中国高校", "进度条", "XeLaTeX", "LPPL-1.3c+"],
+        "highlights_zh": [
+            "清爽现代的西湖蓝波纹封面与顶部实时百分比进度条导航",
+            "零真实校徽文件，提供 logobg / lbadge / rbadge 灵活配置接口",
+            "由官方 .dtx/.ins 安全解包，保留完整 LPPL-1.3c+ 版权头",
+            "XeLaTeX 干净编译通过（rc=0，6 页，52.4 KB，9.0s），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Distinctive layered blue wave footer and live percentage progress header",
+            "Zero bundled logos; exposes clean logobg / lbadge / rbadge options",
+            "Safely unpacked from upstream .dtx/.ins preserving LPPL-1.3c+ notice",
+            "Clean XeLaTeX build (rc=0, 6 pages, 52.4 KB) with zero missing glyphs or undef refs"
+        ],
+        "options_table": [
+            ("logobg / lbadge / rbadge", "徽标文件路径", "空", "默认留空，按需填入本地授权徽标"),
+            ("mainbg / basebg", "背景插图", "空", "可配置封面与正文淡水印背景")
+        ],
+        "ai_tips_zh": [
+            "如需插入学校或课题组徽标，请确认授权后通过 \\usetheme[lbadge=your-logo.pdf]{westlake} 配置。",
+            "示例已将演示邮箱脱敏为 speaker@university.example。"
+        ],
+        "troubleshooting_zh": [
+            "请勿直接运行上游未审查的 build.lua 或 scripts/ 脚本，直接用 XeLaTeX 编译即可。"
+        ],
+    },
+    {
+        "id": "slides/sustech-slides",
+        "category": "slides", "slug": "sustech-slides",
+        "name_zh": "南科大风格双语组会与论文汇报 Beamer（无校徽版）",
+        "name_en": "SUSTech-Style Bilingual Research Group Beamer (Logo-Free)",
+        "tagline_zh": "Apache-2.0 石板蓝圆角标题+暖橙强调色中文科研组会/论文分享模板（25 页）",
+        "tagline_en": "Apache-2.0 slate-blue and amber bilingual Chinese research group slides (25 pp)",
+        "description_zh": "高颜值的中文双语科研组会与论文分享 Beamer 模板（yhbcode000/sustech-slides-template，Apache-2.0 协议）。采用沉稳石板蓝圆角标题卡与暖橙色强调条，内置完整的 25 页结构化演示（研究背景、动机、方法、实验、消融、结论与致谢）。本仓库已移除 sustech_logo.png、image.png、预编译 PDF 与 latexmkrc，并在主题内将 \\setlogo 改为默认留空且带 \\IfFileExists 保护。",
+        "description_en": "Refined bilingual Chinese research-group and paper-reading Beamer template (Apache-2.0). Pairs slate-blue rounded title cards with crisp amber accents across a complete 25-page narrative structure. Removed university logo, preview PNG, prebuilt PDF, and latexmkrc; guarded \\setlogo with \\IfFileExists defaulting to empty.",
+        "lang": "zh/en", "engine": "XeLaTeX", "license": "Apache-2.0", "origin": "github",
+        "author": "yhbcode000", "upstream_url": "https://github.com/yhbcode000/sustech-slides-template", "stars": 0,
+        "entry": "main_template.tex", "cls_file": "sustech-theme/beamerthemesustech.sty", "work_dir": ".",
+        "compile_cmd": "TEXINPUTS=.:./sustech-theme//: latexmk -norc -no-shell-escape -xelatex main_template.tex", "manual_cmd": "TEXINPUTS=.:./sustech-theme//: xelatex main_template.tex && TEXINPUTS=.:./sustech-theme//: xelatex main_template.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "组会汇报", "中英双语", "XeLaTeX", "Apache-2.0", "无校徽"],
+        "highlights_zh": [
+            "专为中文论文分享与物理/AI 组会打磨，25 页骨架开箱即用",
+            "石板蓝 + 暖橙配色克制高级，双语主副标题与领域标签层次分明",
+            "已安全移除校徽并加入 \\IfFileExists 容错，零警告零溢出",
+            "XeLaTeX 干净编译（rc=0，25 页，127.6 KB，9.3s），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Purpose-built 25-page narrative deck for bilingual AI/physics lab seminars",
+            "Calm slate-blue cards paired with warm amber accents and domain tags",
+            "Logo safely stripped with \\IfFileExists guard; zero warnings or overfulls",
+            "Zero-warning clean XeLaTeX build (rc=0, 25 pages, 127.6 KB, 9.3s)"
+        ],
+        "options_table": [
+            ("\\setlogo{file}", "封面徽标", "空", "默认留空；填入本地授权图自动显示"),
+            ("\\fitfigure{file}", "自适应插图", "-", "自动按画幅限制缩放插入实验图")
+        ],
+        "ai_tips_zh": [
+            "编译时务必附加 TEXINPUTS=.:./sustech-theme//: 以加载子目录中的主题样式。",
+            "将 main_template.tex 中尖括号占位符替换为实际论文标题、作者、会议与图表即可出稿。"
+        ],
+        "troubleshooting_zh": [
+            "本仓库未随附上游 latexmkrc 与 sustech_logo.png，请勿依赖上游构建脚本。"
+        ],
+    },
+    {
+        "id": "diagrams/chemplants-tub",
+        "category": "diagrams", "slug": "chemplants-tub",
+        "name_zh": "chemplants-tub 化工与热力学工艺流程图包",
+        "name_en": "chemplants-tub Chemical & Thermodynamics P&ID Diagrams",
+        "tagline_zh": "LPPL-1.3c+ 柏林工大化工/能源工程纯 TikZ 工艺流程包（卡诺电池/热泵/PVC）",
+        "tagline_en": "LPPL-1.3c+ TU Berlin TikZ package for chemical and energy-system P&ID flowsheets",
+        "description_zh": "柏林工业大学（TU Berlin）能源工程团队扩展的 chemplants-tub 纯 TikZ 工艺流程图宏包（berlin-hofmann/chemplants-tub，LPPL-1.3c+ 协议，衍生自 chemplants）。内置压缩机、膨胀机、换热器、储热罐、阀门与管网流向等大量工业组件，本仓库精选收录 4 个已验证代表流程图：卡诺电池（HP+TES+ORC）、PVC 生产、热泵火用分析与区域供热系统。",
+        "description_en": "Pure-TikZ chemical and thermodynamics P&ID flowsheet package extended at TU Berlin (LPPL-1.3c+, derived from chemplants). Provides compressors, expanders, heat exchangers, thermal storage tanks, valves, and colored streams. Includes 4 verified flagship diagrams: Carnot battery, PVC production, heat-pump exergy, and district heating.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c+", "origin": "github",
+        "author": "TU Berlin / Hofmann Lab (chemplants derivative)", "upstream_url": "https://github.com/berlin-hofmann/chemplants-tub", "stars": 0,
+        "entry": "carnot-battery-complete.tex", "cls_file": "chemplants-tub.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf carnot-battery-complete.tex", "manual_cmd": "pdflatex carnot-battery-complete.tex",
+        "compile_status": "verified",
+        "tags": ["TikZ", "化工", "热力学", "流程图", "能源工程", "LPPL-1.3c+"],
+        "highlights_zh": [
+            "填补化工、能源与热力学 P&ID 系统流程矢量绘图空白",
+            "精选 4 套完整工程示例（卡诺电池、PVC、热泵火用、区域供热）全部 rc=0",
+            "附带完整 extensions/ 扩展组件库，彩色物流箭头与图例规范清晰",
+            "pdfLaTeX 秒级独立编译（2.0–2.9s），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Fills the chemical engineering and thermodynamics P&ID diagram gap",
+            "4 curated engineering flowsheets verified independently (rc=0, 2.0-2.9s each)",
+            "Includes full extensions/ component library with crisp stream arrows and legends",
+            "Zero warnings, zero missing glyphs, pure vector TikZ output"
+        ],
+        "options_table": [
+            ("carnot-battery-complete.tex", "卡诺电池系统", "默认示例", "HP + TES + ORC 耦合完整流程"),
+            ("example-01-pvc-production.tex", "PVC 化工流程", "-", "典型反应与分离单元操作"),
+            ("example-04-heat-pump-exergy-analysis.tex", "热泵火用分析", "-", "制冷剂与冷热源双回路"),
+            ("district-heating.tex", "区域供热管网", "-", "集中供热站与管网耦合")
+        ],
+        "ai_tips_zh": [
+            "编译时需保持 extensions/ 目录与 chemplants-tub.sty 同级。",
+            "在论文中直接 \\input 或 \\includegraphics 引入生成的单页矢量 PDF 即可。"
+        ],
+        "troubleshooting_zh": [
+            "注意上游包文件已命名为 chemplants-tub.sty（遵循 LPPL 衍生命名规范）。"
+        ],
+    },
+    {
+        "id": "papers/adonis",
+        "category": "papers", "slug": "adonis",
+        "name_zh": "Adonis 杂志级极简衬线学术文章类",
+        "name_en": "Adonis Editorial Serif Academic Article Class",
+        "tagline_zh": "MIT 极优雅单栏/双栏现代期刊衬线排版类，含斜体摘要与底部机构栏",
+        "tagline_en": "MIT editorial-grade serif article class with italic abstract and footer metadata",
+        "description_zh": "马耳他开发者 Nicholas Mamo 设计的优雅学术文章文档类（NicholasMamo/adonis-template，MIT 协议）。以“简洁、可读、美观”为原则，搭配醒目衬线标题、优雅斜体摘要、小大写节标题与首页底端机构/通讯邮箱/版本元数据栏，提供 quickstart.tex 最小起步例与 6 页说明示例 docs.tex（已脱敏邮箱并排除screenshots/大文件）。",
+        "description_en": "Elegant editorial-grade academic article class by Nicholas Mamo (MIT). Combines refined serif titles, italic abstracts, small-caps section headers, and a grounded affiliation/correspondence/version footer. Ships quickstart.tex and 6-page docs.tex (author email sanitized; screenshots/ omitted).",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Nicholas Mamo", "upstream_url": "https://github.com/NicholasMamo/adonis-template", "stars": 0,
+        "entry": "docs.tex", "cls_file": "adonis.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf docs.tex", "manual_cmd": "pdflatex docs.tex && pdflatex docs.tex",
+        "compile_status": "verified",
+        "tags": ["学术文章", "极简", "衬线", "杂志风", "MIT", "双栏可选"],
+        "highlights_zh": [
+            "人文社科与技术长文皆宜的杂志级极简排版审美",
+            "自带 quickstart.tex 极简起步文件，1 分钟即可开写",
+            "支持单栏与双栏自由切换，首页底部信息栏精致克制",
+            "pdfLaTeX 干净编译（rc=0，6 页，251.4 KB，4.0s），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Magazine-grade editorial aesthetic suited for preprints and essays",
+            "Includes minimal quickstart.tex alongside 6-page docs.tex guide",
+            "Supports clean 1- or 2-column layouts with grounded metadata footer",
+            "Clean pdfLaTeX build (rc=0, 6 pages, 251.4 KB, 4.0s)"
+        ],
+        "options_table": [
+            ("adonis.cls", "核心文档类", "-", "基于 article，集中定制字体、摘要与页脚"),
+            ("quickstart.tex", "最小起步例", "-", "适合新文章快速套用"),
+            ("docs.tex", "说明与演示", "示例入口", "6 页完整排印样例与用法说明")
+        ],
+        "ai_tips_zh": [
+            "替换 docs.tex 中占位通讯邮箱 author@university.example 为真实联系邮箱。",
+            "如需中文长文排版，建议改用 XeLaTeX 并引入 ctex 宏包。"
+        ],
+        "troubleshooting_zh": [
+            "示例仅产生 1 条无害 Overfull hbox 提示，正文阅读与打印清晰无碍。"
+        ],
+    },
+    {
+        "id": "homework-exams/epsrc-grant",
+        "category": "homework-exams", "slug": "epsrc-grant",
+        "name_zh": "英国 EPSRC 科研基金申报书模板",
+        "name_en": "UK EPSRC Research Grant Proposal Template",
+        "tagline_zh": "MIT 英国工程与自然科学研究委员会基金类，内置高亮批注、TODO 与双文献库",
+        "tagline_en": "MIT UK EPSRC grant proposal class with highlight/todo notes and dual bibliographies",
+        "description_zh": "面向英国工程与自然科学研究委员会（EPSRC）基金申报的简洁 LaTeX 文档类（DilhanM/epsrc_latex，MIT 协议）。支持高亮批注（\\hl）、橙色侧边待办（\\todo）、自动待办清单（listoftodos）及双独立参考文献分组（\\citeA 与 \\citeB）。本仓库已将 placeholder_image.pdf 移入 figures/ 以适配 Git 追踪，零改动 .gitignore。",
+        "description_en": "Clean UK EPSRC research grant proposal class (MIT) featuring inline highlights (\\hl), margin todos (\\todo), automatic todo listing, and dual bibliographies (\\citeA / \\citeB). Relocated placeholder_image.pdf to figures/ for clean Git tracking.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "DilhanM", "upstream_url": "https://github.com/DilhanM/epsrc_latex", "stars": 0,
+        "entry": "epsrc.tex", "cls_file": "epsrc.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf epsrc.tex", "manual_cmd": "pdflatex epsrc.tex && bibtex epsrc && pdflatex epsrc.tex && pdflatex epsrc.tex",
+        "compile_status": "verified",
+        "tags": ["基金申请", "EPSRC", "英国", "双文献库", "TODO", "MIT"],
+        "highlights_zh": [
+            "补齐欧洲/英国科研基金申报模板（与美式 NIH R01 互补）",
+            "内置 \\citeA / \\citeB 双文献分组与草稿期高亮/侧边待办清单",
+            "无真实机构徽标，默认采用清晰页眉标题与草稿日期页脚",
+            "pdfLaTeX 干净编译（rc=0，6 页，304.1 KB），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Adds UK/European grant proposal coverage alongside NIH R01",
+            "Built-in dual bibliographies (\\citeA / \\citeB) and drafting todo/highlight tools",
+            "Logo-free layout with crisp running headers and draft-date footer",
+            "Zero-warning clean pdfLaTeX build (rc=0, 6 pages, 304.1 KB)"
+        ],
+        "options_table": [
+            ("\\citeA / \\citeB", "双文献引用", "-", "分别归入首页与文末两份参考文献表"),
+            ("\\hl / \\todo", "审校辅助宏", "-", "高亮正文并生成橙色侧边待办清单")
+        ],
+        "ai_tips_zh": [
+            "定稿提交前请移除全部 \\todo / \\hl 批注并对照最新 EPSRC / UKRI 篇幅指南。",
+            "如需插入申报图表，将文件放入 figures/ 目录并用 \\includegraphics 引用。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零警告，多遍运行 pdfLaTeX 与 bibtex 后双文献表自动就位。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

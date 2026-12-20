@@ -5422,5 +5422,316 @@
         "is_crop": false
       }
     ]
+  },
+  "slides/concrete-beamer": {
+    "pdf": "cbernoulli/demo-cbernoulli.pdf",
+    "total_pages": 45,
+    "previews": [
+      {
+        "stem": "01-bernoulli-title",
+        "page": 1,
+        "label_zh": "cBernoulli 几何景深标题页",
+        "label_en": "cBernoulli Title Slide",
+        "png": "slides/concrete-beamer/previews/01-bernoulli-title.png",
+        "webp": "assets/previews/slides--concrete-beamer/01-bernoulli-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-bernoulli-body",
+        "page": 3,
+        "label_zh": "cBernoulli 内容与目录结构",
+        "label_en": "cBernoulli Content Slide",
+        "png": "slides/concrete-beamer/previews/02-bernoulli-body.png",
+        "webp": "assets/previews/slides--concrete-beamer/02-bernoulli-body.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-bernoulli-blocks",
+        "page": 12,
+        "label_zh": "cBernoulli 模块与列表排版",
+        "label_en": "cBernoulli Blocks & Lists",
+        "png": "slides/concrete-beamer/previews/03-bernoulli-blocks.png",
+        "webp": "assets/previews/slides--concrete-beamer/03-bernoulli-blocks.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "04-riemann-title",
+        "page": 1,
+        "label_zh": "cRiemann 六边形蓝紫主题标题页",
+        "label_en": "cRiemann Title Slide",
+        "png": "slides/concrete-beamer/previews/04-riemann-title.png",
+        "webp": "assets/previews/slides--concrete-beamer/04-riemann-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "05-riemann-body",
+        "page": 12,
+        "label_zh": "cRiemann 内容页风格对比",
+        "label_en": "cRiemann Content Slide",
+        "png": "slides/concrete-beamer/previews/05-riemann-body.png",
+        "webp": "assets/previews/slides--concrete-beamer/05-riemann-body.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/westlake-beamer": {
+    "pdf": "beamertheme-westlake-demo.pdf",
+    "total_pages": 6,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "西湖蓝波纹标题页（无校徽）",
+        "label_en": "Westlake Wave Title Slide",
+        "png": "slides/westlake-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--westlake-beamer/01-title.webp",
+        "width": 1100,
+        "height": 688,
+        "is_crop": false
+      },
+      {
+        "stem": "02-intro",
+        "page": 2,
+        "label_zh": "进度条页眉与章节导航",
+        "label_en": "Progress Header & Navigation",
+        "png": "slides/westlake-beamer/previews/02-intro.png",
+        "webp": "assets/previews/slides--westlake-beamer/02-intro.webp",
+        "width": 1100,
+        "height": 688,
+        "is_crop": false
+      },
+      {
+        "stem": "03-options",
+        "page": 4,
+        "label_zh": "主题接口与参数说明页",
+        "label_en": "Theme Options Slide",
+        "png": "slides/westlake-beamer/previews/03-options.png",
+        "webp": "assets/previews/slides--westlake-beamer/03-options.webp",
+        "width": 1100,
+        "height": 688,
+        "is_crop": false
+      },
+      {
+        "stem": "04-end",
+        "page": 6,
+        "label_zh": "结尾与致谢页",
+        "label_en": "Closing Slide",
+        "png": "slides/westlake-beamer/previews/04-end.png",
+        "webp": "assets/previews/slides--westlake-beamer/04-end.webp",
+        "width": 1100,
+        "height": 688,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/sustech-slides": {
+    "pdf": "main_template.pdf",
+    "total_pages": 25,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "石板蓝圆角双语标题页（无校徽）",
+        "label_en": "Bilingual Slate-Blue Title Slide",
+        "png": "slides/sustech-slides/previews/01-title.png",
+        "webp": "assets/previews/slides--sustech-slides/01-title.webp",
+        "width": 1100,
+        "height": 688,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "汇报大纲页",
+        "label_en": "Presentation Outline",
+        "png": "slides/sustech-slides/previews/02-toc.png",
+        "webp": "assets/previews/slides--sustech-slides/02-toc.webp",
+        "width": 1100,
+        "height": 688,
+        "is_crop": false
+      },
+      {
+        "stem": "03-section",
+        "page": 5,
+        "label_zh": "暖橙强调色章节过渡页",
+        "label_en": "Section Divider Slide",
+        "png": "slides/sustech-slides/previews/03-section.png",
+        "webp": "assets/previews/slides--sustech-slides/03-section.webp",
+        "width": 1100,
+        "height": 688,
+        "is_crop": false
+      },
+      {
+        "stem": "04-content",
+        "page": 9,
+        "label_zh": "组会研究正文与模块排版",
+        "label_en": "Research Content Slide",
+        "png": "slides/sustech-slides/previews/04-content.png",
+        "webp": "assets/previews/slides--sustech-slides/04-content.webp",
+        "width": 1100,
+        "height": 688,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/chemplants-tub": {
+    "pdf": "carnot-battery-complete.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-carnot",
+        "page": 1,
+        "label_zh": "卡诺电池（HP + TES + ORC）完整流程图",
+        "label_en": "Carnot Battery P&ID Flowsheet",
+        "png": "diagrams/chemplants-tub/previews/01-carnot.png",
+        "webp": "assets/previews/diagrams--chemplants-tub/01-carnot.webp",
+        "width": 1100,
+        "height": 399,
+        "is_crop": false
+      },
+      {
+        "stem": "02-pvc",
+        "page": 1,
+        "label_zh": "PVC 生产化工工艺流程",
+        "label_en": "PVC Production Process",
+        "png": "diagrams/chemplants-tub/previews/02-pvc.png",
+        "webp": "assets/previews/diagrams--chemplants-tub/02-pvc.webp",
+        "width": 1100,
+        "height": 430,
+        "is_crop": false
+      },
+      {
+        "stem": "03-heatpump",
+        "page": 1,
+        "label_zh": "热泵火用分析循环图",
+        "label_en": "Heat Pump Exergy Analysis",
+        "png": "diagrams/chemplants-tub/previews/03-heatpump.png",
+        "webp": "assets/previews/diagrams--chemplants-tub/03-heatpump.webp",
+        "width": 971,
+        "height": 513,
+        "is_crop": false
+      },
+      {
+        "stem": "04-district",
+        "page": 1,
+        "label_zh": "区域供热管网系统图",
+        "label_en": "District Heating System",
+        "png": "diagrams/chemplants-tub/previews/04-district.png",
+        "webp": "assets/previews/diagrams--chemplants-tub/04-district.webp",
+        "width": 1100,
+        "height": 652,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/adonis": {
+    "pdf": "docs.pdf",
+    "total_pages": 6,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "期刊杂志级衬线标题、斜体摘要与脚注单位",
+        "label_en": "Editorial Title, Abstract & Affiliation",
+        "png": "papers/adonis/previews/01-cover.png",
+        "webp": "assets/previews/papers--adonis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "正文阅读网格与小标题",
+        "label_en": "Body Typography & Headings",
+        "png": "papers/adonis/previews/02-body.png",
+        "webp": "assets/previews/papers--adonis/02-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-features",
+        "page": 4,
+        "label_zh": "排版特性与代码示例",
+        "label_en": "Features & Code Listing",
+        "png": "papers/adonis/previews/03-features.png",
+        "webp": "assets/previews/papers--adonis/03-features.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-close",
+        "page": 6,
+        "label_zh": "尾页文档说明",
+        "label_en": "Documentation Closing",
+        "png": "papers/adonis/previews/04-close.png",
+        "webp": "assets/previews/papers--adonis/04-close.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/epsrc-grant": {
+    "pdf": "epsrc.pdf",
+    "total_pages": 6,
+    "previews": [
+      {
+        "stem": "01-notes",
+        "page": 1,
+        "label_zh": "高亮批注、TODO 清单与双文献库说明",
+        "label_en": "Notes, Todos & Dual Bibliography",
+        "png": "homework-exams/epsrc-grant/previews/01-notes.png",
+        "webp": "assets/previews/homework-exams--epsrc-grant/01-notes.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "EPSRC 基金申请书正文页",
+        "label_en": "Grant Proposal Body Page",
+        "png": "homework-exams/epsrc-grant/previews/02-body.png",
+        "webp": "assets/previews/homework-exams--epsrc-grant/02-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-fig",
+        "page": 4,
+        "label_zh": "插图占位与节标题",
+        "label_en": "Figure Placeholder & Section",
+        "png": "homework-exams/epsrc-grant/previews/03-fig.png",
+        "webp": "assets/previews/homework-exams--epsrc-grant/03-fig.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-end",
+        "page": 6,
+        "label_zh": "末尾页与参考文献区",
+        "label_en": "Closing & References",
+        "png": "homework-exams/epsrc-grant/previews/04-end.png",
+        "webp": "assets/previews/homework-exams--epsrc-grant/04-end.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }
