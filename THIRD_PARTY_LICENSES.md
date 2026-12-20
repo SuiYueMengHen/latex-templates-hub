@@ -184,3 +184,6 @@ All non-original templates remain licensed under their respective upstream open-
 | `homework-exams/erc-grant` | Pierre Senellart | `LPPL-1.3c` | `b271b6eef1` | [https://github.com/PierreSenellart/erc-latex-template](https://github.com/PierreSenellart/erc-latex-template) |
 | `homework-exams/exam-template` | Yimin Zhong | `MIT` | `26547c3fe2` | [https://github.com/lowrank/exam-template](https://github.com/lowrank/exam-template) |
 | `diagrams/tikz-optics` | Michel Fruchart | `LPPL-1.3` | `6f54dbdccd` | [https://github.com/fruchart/tikz-optics](https://github.com/fruchart/tikz-optics) |
+| `books/easybook` | Qu Yi | `LPPL-1.3c+` | `3783d0ca86` | [https://github.com/texno3/easybook](https://github.com/texno3/easybook) |
+| `resumes/azhar-resume` | Azhar Sayyad | `MIT` | `fdcf9ed139` | [https://github.com/azhar-sayyad/resume-template](https://github.com/azhar-sayyad/resume-template) |
+| `resumes/europasscv2025` | Supercaly | `LPPL-1.3c` | `8b21ddf0b7` | [https://github.com/Supercaly/europasscv2025](https://github.com/Supercaly/europasscv2025) |

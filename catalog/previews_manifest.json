@@ -8304,5 +8304,67 @@
         "is_crop": false
       }
     ]
+  },
+  "books/easybook": {
+    "pdf": "easybook.pdf",
+    "total_pages": 42,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "EASYBOOK 使用手册封面与双栏目录",
+        "label_en": "EASYBOOK Manual Cover & 2-Col TOC",
+        "png": "books/easybook/previews/01-cover.png",
+        "webp": "assets/previews/books--easybook/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-theorem",
+        "page": 10,
+        "label_zh": "参考文献接口与定理模块示例",
+        "label_en": "Bibliography & Theorem Module Docs",
+        "png": "books/easybook/previews/02-theorem.png",
+        "webp": "assets/previews/books--easybook/02-theorem.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "resumes/azhar-resume": {
+    "pdf": "main.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "现代双栏胶囊技能标签单页简历",
+        "label_en": "Modern 2-Col Pill-Badge Resume",
+        "png": "resumes/azhar-resume/previews/01-full.png",
+        "webp": "assets/previews/resumes--azhar-resume/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "resumes/europasscv2025": {
+    "pdf": "europasscv2025_en.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "欧盟 Europass 2025 简历与 CEFR 语言表",
+        "label_en": "Europass 2025 CV & CEFR Grid",
+        "png": "resumes/europasscv2025/previews/01-page1.png",
+        "webp": "assets/previews/resumes--europasscv2025/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

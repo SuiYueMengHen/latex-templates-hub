@@ -1654,5 +1654,32 @@
     "time_s": 27.8,
     "pdf": "doc/tikz-optics.en.pdf",
     "tail": ""
+  },
+  "books/easybook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 42,
+    "size_kb": 643.1,
+    "time_s": 52.8,
+    "pdf": "easybook.pdf",
+    "tail": ""
+  },
+  "resumes/azhar-resume": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 172.1,
+    "time_s": 4.5,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "resumes/europasscv2025": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 49.9,
+    "time_s": 4.8,
+    "pdf": "europasscv2025_en.pdf",
+    "tail": ""
   }
 }

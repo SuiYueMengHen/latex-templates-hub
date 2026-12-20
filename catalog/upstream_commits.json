@@ -734,5 +734,17 @@
   "diagrams/tikz-optics": {
     "url": "https://github.com/fruchart/tikz-optics",
     "commit": "6f54dbdccd0dddb02825394021f769eef1bce51b"
+  },
+  "books/easybook": {
+    "url": "https://github.com/texno3/easybook",
+    "commit": "3783d0ca861e31cfb3c62bf5a12ab4b8db0087d2"
+  },
+  "resumes/azhar-resume": {
+    "url": "https://github.com/azhar-sayyad/resume-template",
+    "commit": "fdcf9ed1393ad5d09b912b6cfbb18d3f0a96bf71"
+  },
+  "resumes/europasscv2025": {
+    "url": "https://github.com/Supercaly/europasscv2025",
+    "commit": "8b21ddf0b7d25a03ff8b9d81e10af292807a2551"
   }
 }

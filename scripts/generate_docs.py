@@ -6538,6 +6538,121 @@ TEMPLATES = [
             "按 LPPL 记录本地修改：doc/tikz-optics.en.tex 中将与 TL2025 fourier-orns 递归冲突的 \\warning / \\danger 做了重定义与文本替换。"
         ],
     },
+    {
+        "id": "books/easybook",
+        "category": "books", "slug": "easybook",
+        "name_zh": "easybook 中文书籍与学位论文现代文档类（v2025ae）",
+        "name_en": "easybook Modern Chinese Book & Thesis Class (v2025ae, LPPL-1.3c+)",
+        "tagline_zh": "LPPL-1.3c+ 2025 新锐中文书类，内置 easybase 核心宏包、键值模块配置与双栏手册",
+        "tagline_en": "LPPL-1.3c+ 2025 Chinese textbook & thesis class with key-value modules & cnltx manual",
+        "description_zh": "由瞿毅维护的现代中文书籍、教材与学位论文文档类（texno3/easybook，v2025ae，LPPL-1.3c+ 协议）。基于 ctexbook 构建，通过统一 \\ctexset 键值接口按需配置字体、超链接、页眉页脚、定理（thmt/keytheorems）、参考文献（biblatex-gb7714）、边注与附录；另附兼容 elegantbook 样式的 eb-elegantbook.sty。本仓库已从 .ins/.dtx 解包生成 easybook.cls 并省略非 ASCII 旧版兼容目录。",
+        "description_en": "Modern Chinese textbook, monograph, and thesis class by Qu Yi (v2025ae, LPPL-1.3c+). Built on ctexbook with unified key-value modules for fonts, headers/footers, theorems, gb7714 bibliography, margin notes, and appendices, plus an optional eb-elegantbook style layer. Unpacked easybook.cls from .ins/.dtx and omitted the legacy non-ASCII compat directory.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "LPPL-1.3c+", "origin": "github",
+        "author": "Qu Yi", "upstream_url": "https://github.com/texno3/easybook", "stars": 0,
+        "entry": "easybook.tex", "cls_file": "easybook.cls (from .dtx)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex easybook.tex", "manual_cmd": "xelatex easybook.tex && biber easybook && xelatex easybook.tex && xelatex easybook.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "教材", "中文", "学位论文", "LPPL-1.3c+"],
+        "highlights_zh": [
+            "补强 books 分类稀缺的 2025 新锐中文原创书籍文档类",
+            "统一 \\ctexset 键值接口管理定理、图表题注、脚注、页眉与文献",
+            "已从 easybook.ins 解包生成 easybook.cls，默认使用 Fandol 开源中文字体",
+            "XeLaTeX 干净编译（rc=0，42 页，643.1 KB，52.8s）"
+        ],
+        "highlights_en": [
+            "Adds a maintained 2025 Chinese book & thesis class to books/",
+            "Unified key-value modules for theorems, captions, footnotes, headers, and refs",
+            "Unpacked easybook.cls with portable Fandol CJK defaults",
+            "Clean XeLaTeX build (rc=0, 42 pages, 643.1 KB, 52.8s)"
+        ],
+        "options_table": [
+            ("easybook.cls", "主文档类", "v2025ae", "已从 easybook.dtx 解包就位"),
+            ("eb-elegantbook/", "扩展样式", "-", "可选兼容 elegantbook 视觉风格的宏包"),
+            ("cnltx-doc/", "手册依赖", "-", "编译 easybook.tex 42 页手册时需加入 TEXINPUTS")
+        ],
+        "ai_tips_zh": [
+            "编写新书时直接使用 \\documentclass[fontset=fandol]{easybook}，无需加载 cnltx-doc 目录。"
+        ],
+        "troubleshooting_zh": [
+            "编译 42 页手册时请设置 TEXINPUTS=.:./cnltx-doc: 与 BIBINPUTS=./cnltx-doc:。"
+        ],
+    },
+    {
+        "id": "resumes/azhar-resume",
+        "category": "resumes", "slug": "azhar-resume",
+        "name_zh": "现代双栏胶囊技能标签单页简历（2026 MIT，ATS 友好）",
+        "name_en": "Modern 2-Column Pill-Badge ATS Resume (2026 MIT)",
+        "tagline_zh": "MIT 2026 清爽青灰双栏 paracol 单页工程师简历，带圆角胶囊技能徽章",
+        "tagline_en": "MIT 2026 teal/slate two-column paracol resume with rounded pill skill badges",
+        "description_zh": "2026 年新版极简工程师单页简历模板（azhar-sayyad/resume-template，MIT 协议）。基于 paracol 实现清爽双栏比例布局，配合青灰配色与圆角胶囊技能标签（tcolorbox/TikZ 风格徽章），兼顾视觉层次与 ATS 文本解析友好度。仅 3 个纯源码文件（9.2 KB），全部联系信息均为 example.com 占位符。",
+        "description_en": "Sleek 2026 one-page software engineer resume (MIT). Uses paracol for crisp asymmetric two-column balance paired with teal accents and rounded grey pill badges for technical skills. Ultra-clean 3-file pure source (9.2 KB) with safe placeholder contact info.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Azhar Sayyad", "upstream_url": "https://github.com/azhar-sayyad/resume-template", "stars": 0,
+        "entry": "main.tex", "cls_file": "article + paracol", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "双栏", "ATS", "MIT", "极简"],
+        "highlights_zh": [
+            "区别于经典单栏工程师简历，采用清爽青灰双栏 + 胶囊技能标签",
+            "文本层顺序清晰，兼容主流 ATS 解析",
+            "仅 3 个纯源码文件（9.2 KB），零外部图像依赖",
+            "pdfLaTeX 极速编译（rc=0，1 页，172.1 KB，4.5s）"
+        ],
+        "highlights_en": [
+            "Fresh teal/slate two-column layout with pill-shaped skill badges",
+            "Clean selectable text layer friendly to ATS parsers",
+            "Tiny 3-file pure source (9.2 KB) with zero external images",
+            "Fast pdfLaTeX build (rc=0, 1 page, 172.1 KB, 4.5s)"
+        ],
+        "options_table": [
+            ("main.tex", "单文件入口", "-", "集中维护个人信息、配色、双栏内容与胶囊标签")
+        ],
+        "ai_tips_zh": [
+            "使用 \\skilltag{...} 宏即可快速增删或重排技术栈胶囊徽章。"
+        ],
+        "troubleshooting_zh": [
+            "已清理 UPSTREAM_README.md 中的 Emoji，默认编译零错误零缺字。"
+        ],
+    },
+    {
+        "id": "resumes/europasscv2025",
+        "category": "resumes", "slug": "europasscv2025",
+        "name_zh": "欧盟 Europass 2025 规范多语言简历（无徽标版）",
+        "name_en": "Europass 2025 Multilingual EU CV Template (Logo-Free)",
+        "tagline_zh": "LPPL-1.3c 欧洲申请标准简历，含 CEFR 语言能力网格、7 套配色与 5 国语言包",
+        "tagline_en": "LPPL-1.3c European CV class with CEFR language grid, 7 color themes, and 5 locales",
+        "description_zh": "面向欧洲高校与机构申请的 2025 新版 Europass 风格 LaTeX 简历文档类（Supercaly/europasscv2025，LPPL-1.3c 协议）。内置标准 CEFR 语言能力对照表（听/读/说/写）、7 套配色方案（colors/ecv_*.def）与英/德/匈/意/罗 5 套多语言本地化定义（locale/ecv_*.def）。本仓库启用内置 nologo 选项并移除官方徽标与头像 SVG。",
+        "description_en": "2025 Europass-style CV class tailored for European academic and institutional applications (LPPL-1.3c). Includes the signature CEFR language skills grid, 7 color definitions, and 5 locale packs (EN/DE/HU/IT/RO). Enabled built-in nologo option and excluded bundled logo/avatar SVGs.",
+        "lang": "en", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Supercaly", "upstream_url": "https://github.com/Supercaly/europasscv2025", "stars": 0,
+        "entry": "europasscv2025_en.tex", "cls_file": "europasscv2025.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex europasscv2025_en.tex", "manual_cmd": "xelatex europasscv2025_en.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "欧洲", "Europass", "多语言", "LPPL-1.3c", "无校徽"],
+        "highlights_zh": [
+            "补齐欧盟/欧洲申请标准 Europass 2025 规范简历空白",
+            "内置 CEFR 语言水平矩阵、7 套配色与 5 国语言本地化文件",
+            "直接启用文档类原生 nologo 选项，零外部徽标/照片依赖",
+            "XeLaTeX 干净编译（rc=0，2 页，49.9 KB，4.8s）"
+        ],
+        "highlights_en": [
+            "Fills official-style EU Europass 2025 CV gap in resumes/",
+            "Includes CEFR language matrix, 7 color themes, and 5 European locales",
+            "Uses native nologo class option with zero external logo or photo assets",
+            "Clean XeLaTeX build (rc=0, 2 pages, 49.9 KB, 4.8s)"
+        ],
+        "options_table": [
+            ("nologo", "文档类选项", "启用", "隐藏页脚官方徽标以避免商标依赖"),
+            ("colors/ecv_*.def", "配色主题", "default", "支持蓝/深蓝/绿/深绿/紫/深紫等 7 套配色"),
+            ("locale/ecv_*.def", "界面语言", "english", "内置英/德/匈/意/罗 5 种欧洲语言包")
+        ],
+        "ai_tips_zh": [
+            "如需生成带参考文献的学术版 Europass 简历，改用同目录 europasscv2025_bib_en.tex 作为入口。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字；已移除 europass_logo.svg 与 photo.svg。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

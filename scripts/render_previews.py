@@ -1562,6 +1562,25 @@ SPECS = {
             ("03-mirror", 13, "平面镜装饰与锚点定位图", "Mirror Decoration & Anchors"),
         ],
     ),
+    "books/easybook": (
+        "easybook.pdf",
+        [
+            ("01-cover", 1, "EASYBOOK 使用手册封面与双栏目录", "EASYBOOK Manual Cover & 2-Col TOC"),
+            ("02-theorem", 10, "参考文献接口与定理模块示例", "Bibliography & Theorem Module Docs"),
+        ],
+    ),
+    "resumes/azhar-resume": (
+        "main.pdf",
+        [
+            ("01-full", 1, "现代双栏胶囊技能标签单页简历", "Modern 2-Col Pill-Badge Resume"),
+        ],
+    ),
+    "resumes/europasscv2025": (
+        "europasscv2025_en.pdf",
+        [
+            ("01-page1", 1, "欧盟 Europass 2025 简历与 CEFR 语言表", "Europass 2025 CV & CEFR Grid"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
