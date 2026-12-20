@@ -1555,5 +1555,32 @@
     "time_s": 26.3,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "books/subook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 29,
+    "size_kb": 212.1,
+    "time_s": 32.1,
+    "pdf": "subook.pdf",
+    "tail": ""
+  },
+  "thesis/naist-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 14,
+    "size_kb": 128.5,
+    "time_s": 12.9,
+    "pdf": "thesis.pdf",
+    "tail": ""
+  },
+  "thesis/ummto-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 47,
+    "size_kb": 141.7,
+    "time_s": 16.6,
+    "pdf": "main.pdf",
+    "tail": ""
   }
 }

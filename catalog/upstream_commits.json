@@ -690,5 +690,17 @@
   "notes/lecture-note-subfiles": {
     "url": "https://github.com/kurabirko/latex-lecture-note-template",
     "commit": "8876fb38d5ffaa9342d4bf2ee67ccb201c01aecf"
+  },
+  "books/subook": {
+    "url": "https://github.com/ChangxingSu/subook",
+    "commit": "1b5f5025a611bb1cfbcee2c4adad3ab1237c5eee"
+  },
+  "thesis/naist-thesis": {
+    "url": "https://github.com/kmiya/naist-thesis-tmpl-en",
+    "commit": "46b1b53886a2e466ad746659b7f787ffc32e1ac5"
+  },
+  "thesis/ummto-thesis": {
+    "url": "https://github.com/samysadi/ummto-latex",
+    "commit": "cb2f660692b2e13ac121149bfdf05a94dcdca964"
   }
 }

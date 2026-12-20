@@ -6113,6 +6113,123 @@ TEMPLATES = [
             "已在 main.tex 补全 \\courseName 等宏并将 tex/cover.tex 改为 \\providecommand，主文件与单节均可编译。"
         ],
     },
+    {
+        "id": "books/subook",
+        "category": "books", "slug": "subook",
+        "name_zh": "SuBook 牛津风格宽边注教材与专著文档类",
+        "name_en": "SuBook Oxford-Style Margin-Note Textbook & Book Class",
+        "tagline_zh": "LPPL-1.3c 教材代表作，支持分部自动变色章徽、1.5 栏旁注、通栏图表与多彩定理框",
+        "tagline_en": "LPPL-1.3c textbook class with part-colored chapter badges, sidenotes, and theorem boxes",
+        "description_zh": "由 Changxing Su 开发的精致教材、讲义与专著文档类（ChangxingSu/subook，LPPL-1.3c 协议）。特色包括牛津大学出版社风格圆角章徽（随 Part 自动切换绯红/紫红等主色）、右侧本章导读、宽边注/旁注（sidenote/marginnote/marginfigure）、跨栏 fullpage 环境以及成套彩色定理/定义/备注框。本仓库已移除未引用的 README 截图目录，将双缝干涉矢量图迁至 images/ 并用 mwe 占位图替代其余示例位图，同时为 DejaVu Sans Mono 增加可移植回退。",
+        "description_en": "Polished textbook, monograph, and lecture-note class by Changxing Su (LPPL-1.3c). Features Oxford-style rounded chapter badges that shift color per Part, margin mini-TOCs, rich sidenotes/marginnotes/marginfigures, a full-width page environment, and colorful theorem/definition/remark boxes. Stripped unused README screenshots, relocated f08Young.pdf to images/, replaced sample rasters with mwe placeholders, and added a portable fallback for DejaVu Sans Mono.",
+        "lang": "en", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Changxing Su", "upstream_url": "https://github.com/ChangxingSu/subook", "stars": 0,
+        "entry": "subook.tex", "cls_file": "subook.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex subook.tex", "manual_cmd": "xelatex subook.tex && biber subook && xelatex subook.tex && xelatex subook.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "教材", "边注", "定理框", "LPPL-1.3c"],
+        "highlights_zh": [
+            "补强最稀缺的 books（教材/专著）分类，排版辨识度极高",
+            "牛津风格圆角章徽随 Part 自动变色，自带边栏本章导读",
+            "内置 sidenote/marginnote/fullpage 及成套 amsthm + tcolorbox 环境",
+            "XeLaTeX 干净编译（rc=0，29 页，212.1 KB，32.1s）"
+        ],
+        "highlights_en": [
+            "Strengthens the underrepresented books category with distinctive editorial polish",
+            "Oxford-style rounded chapter badges shift hue automatically across Parts",
+            "Rich sidenote, marginnote, fullpage, and colored theorem/definition/remark environments",
+            "Clean XeLaTeX build (rc=0, 29 pages, 212.1 KB, 32.1s)"
+        ],
+        "options_table": [
+            ("Partcolor", "分部主色", "按 Part 切换", "在 subook.tex 中自定义各部主题色（红/蓝/紫/黄/棕）"),
+            ("subook.cls", "主文档类", "-", "已为 DejaVu Sans Mono 添加 \\IfFontExistsTF 回退"),
+            ("fullpage", "通栏环境", "-", "将公式或大图横跨正文栏与边注栏排版")
+        ],
+        "ai_tips_zh": [
+            "启用中文正文时取消 subook.tex 中 \\usepackage{ctex} 注释并配置可用 CJK 字体。"
+        ],
+        "troubleshooting_zh": [
+            "按 LPPL-1.3c 要求记录本地修改：subook.cls 第 76 行增加 DejaVu Sans Mono 缺失回退，章节内示例 PNG 替换为 mwe example-image-a/b/c，f08Young.pdf 迁至 images/。"
+        ],
+    },
+    {
+        "id": "thesis/naist-thesis",
+        "category": "thesis", "slug": "naist-thesis",
+        "name_zh": "日本奈良先端科学技术大学院大学 NAIST 英文学位论文模板",
+        "name_en": "NAIST Graduate School of Information Science Thesis Template (Japan)",
+        "tagline_zh": "MIT 日本高校极简 KOMA-Script 博士/硕士论文纯源码架构（15 KB）",
+        "tagline_en": "MIT Japanese university minimalist KOMA-Script thesis template (15 KB)",
+        "description_zh": "面向日本奈良先端科学技术大学院大学（NAIST）情报科学研究科博士/硕士论文的英文模板（kmiya/naist-thesis-tmpl-en，MIT 协议）。完全基于标准 KOMA-Script（scrreprt）与模块化 .tex 文件构建，不依赖定制 .sty 宏包，易于阅读与按学校规范快速魔改。内置封面、委员会页、英文摘要、目录、图表清单、分章与论文列表。",
+        "description_en": "Clean English doctoral/master's thesis template for NAIST Graduate School of Information Science in Japan (MIT). Built purely on KOMA-Script scrreprt and modular .tex files without opaque custom .sty wrappers, making it effortless to read and customize. Includes title, committee page, abstract, TOC, LOF, chapters, and publication list.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Kazuki Miyahara", "upstream_url": "https://github.com/kmiya/naist-thesis-tmpl-en", "stars": 0,
+        "entry": "thesis.tex", "cls_file": "scrreprt (KOMA-Script)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf thesis.tex", "manual_cmd": "pdflatex thesis.tex && pdflatex thesis.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "日本", "NAIST", "KOMA-Script", "MIT"],
+        "highlights_zh": [
+            "补齐日本奈良先端大（NAIST）英文学位论文模板",
+            "零定制 .sty 黑盒，纯 scrreprt + 清晰分文件目录结构",
+            "极致轻量，15 个纯源码文件仅 15.0 KB",
+            "pdfLaTeX 干净编译（rc=0，14 页，128.5 KB，12.9s）"
+        ],
+        "highlights_en": [
+            "Adds NAIST Japan English thesis formatting to the collection",
+            "Pure scrreprt + modular .tex files with zero opaque custom .sty wrappers",
+            "Ultra-lightweight 15-file pure source (15.0 KB)",
+            "Clean pdfLaTeX build (rc=0, 14 pages, 128.5 KB, 12.9s)"
+        ],
+        "options_table": [
+            ("tex/personal_setting.tex", "个人信息", "-", "集中填写论文类型、学位、专业、标题、作者与摘要"),
+            ("tex/setting.tex", "版式与宏", "-", "配置 KOMA-Script 边距、hyperref 与交叉引用短宏"),
+            ("tex/cmembers.tex", "答辩委员会", "-", "配置导师与审查委员表格")
+        ],
+        "ai_tips_zh": [
+            "如需目录页包含目录自身，按上游 FAQ 将 tocbibind 的 nottoc 选项移除。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字。"
+        ],
+    },
+    {
+        "id": "thesis/ummto-thesis",
+        "category": "thesis", "slug": "ummto-thesis",
+        "name_zh": "阿尔及利亚 UMMTO 法语硕士论文模板（Memoire de Master，无校徽版）",
+        "name_en": "UMMTO Algeria French Master's Thesis Template (Logo-Free)",
+        "tagline_zh": "MIT 库内首个北非/马格里布及法语学位论文模板，含双语摘要、委员会页与法语 IEEE 样式",
+        "tagline_en": "MIT first North African / Maghreb French memoire template with bilingual abstracts & IEEE-fr",
+        "description_zh": "库内第二个非洲国家（阿尔及利亚/北非）及首个法语硕士毕业论文（Memoire de Master）模板（samysadi/ummto-latex，上游 README 明确声明 MIT 协议），面向提济乌祖莫鲁德·马梅里大学（UMMTO）计算机系。采用 XeLaTeX + polyglossia（法英双语），涵盖委员会封面、致谢、法英双语摘要、分部/分章、附录、缩略语表与本地化法语 IEEEtranS-fr.bst 参考文献样式。本仓库已移除校徽与本地重复字体文件、修复封面 tcolorbox 缺逗号与参考文献路径，并以 mwe 占位图替换示例 EPS。",
+        "description_en": "Second African country (Algeria / Maghreb) and first French Master's thesis (Memoire) template in the hub (MIT declared in upstream README). Built on XeLaTeX + polyglossia (French/English) with jury cover, bilingual abstracts, parts/chapters, appendices, acronyms, and localized IEEEtranS-fr.bst. Removed logo and bundled duplicate math font, replaced sample EPS with mwe, and fixed a cover box comma and bibliography path.",
+        "lang": "fr", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Samy Sadi", "upstream_url": "https://github.com/samysadi/ummto-latex", "stars": 0,
+        "entry": "main.tex", "cls_file": "book + preamble/preamble.tex", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "法语", "阿尔及利亚", "非洲", "北非", "MIT", "无校徽"],
+        "highlights_zh": [
+            "实现北非/马格里布高校与法语 Memoire 学位论文零的突破",
+            "内置法英双语 polyglossia、答辩委员会封面与法语 IEEEtranS-fr.bst",
+            "修复上游封面 tcolorbox 语法缺逗号与 BibTeX 路径，引用完整解析（[1]/[2]）",
+            "XeLaTeX 干净编译（rc=0，47 页，141.7 KB，16.6s）"
+        ],
+        "highlights_en": [
+            "Expands African coverage to North Africa / Maghreb and adds French Memoire layout",
+            "Includes bilingual polyglossia, jury cover page, and localized IEEEtranS-fr.bst",
+            "Fixes upstream cover box comma and bibliography path so all citations resolve cleanly",
+            "Clean XeLaTeX build (rc=0, 47 pages, 141.7 KB, 16.6s)"
+        ],
+        "options_table": [
+            ("frontmatter/definitions.tex", "论文元数据", "-", "集中定义法英标题、关键词、作者、导师与答辩日期"),
+            ("frontmatter/title-page.tex", "答辩封面", "-", "已将 univ-logo.png 替换为规整占位框"),
+            ("preamble/IEEEtranS-fr.bst", "法语文献样式", "-", "本地化法语排序型 IEEE 参考文献样式")
+        ],
+        "ai_tips_zh": [
+            "正式使用独立 outdir 构建时，建议设置 BSTINPUTS 与 BIBINPUTS 指向模板根目录以便 BibTeX 读取 preamble/IEEEtranS-fr.bst。"
+        ],
+        "troubleshooting_zh": [
+            "已修复上游 title-page.tex 的 outer arc=4pt 缺少逗号问题，并为 Latin Modern / EB Garamond 增加 \\IfFontExistsTF 回退。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

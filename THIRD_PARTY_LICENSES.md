@@ -173,3 +173,6 @@ All non-original templates remain licensed under their respective upstream open-
 | `thesis/iitd-thesis` | Saipraneet Reddy K | `MIT` | `fc490ac233` | [https://github.com/Saipraneet/iitdthesis](https://github.com/Saipraneet/iitdthesis) |
 | `posters/oist-poster` | Jeremie Gillet (OIST) | `MIT` | `201bed791c` | [https://github.com/oist/LaTeX-template-OIST-posters](https://github.com/oist/LaTeX-template-OIST-posters) |
 | `notes/lecture-note-subfiles` | Utku Birkan | `MIT` | `8876fb38d5` | [https://github.com/kurabirko/latex-lecture-note-template](https://github.com/kurabirko/latex-lecture-note-template) |
+| `books/subook` | Changxing Su | `LPPL-1.3c` | `1b5f5025a6` | [https://github.com/ChangxingSu/subook](https://github.com/ChangxingSu/subook) |
+| `thesis/naist-thesis` | Kazuki Miyahara | `MIT` | `46b1b53886` | [https://github.com/kmiya/naist-thesis-tmpl-en](https://github.com/kmiya/naist-thesis-tmpl-en) |
+| `thesis/ummto-thesis` | Samy Sadi | `MIT` | `cb2f660692` | [https://github.com/samysadi/ummto-latex](https://github.com/samysadi/ummto-latex) |

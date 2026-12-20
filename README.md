@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**167 套精选开源 LaTeX 模板 · 9 大分类 · 628 张真实编译截图 · 含 29 套 Beamer 主题与国内外高校汇总**
+**170 套精选开源 LaTeX 模板 · 9 大分类 · 642 张真实编译截图 · 含 29 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-167-334155?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-170-334155?style=flat-square)](#模板总目录)
 [![Beamer](https://img.shields.io/badge/Beamer_Themes-29-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-628-64748b?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-642-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -33,8 +33,8 @@
 ```text
 latex-templates-hub/
 |-- slides/              # 演示文稿 Beamer（29 套）
-|-- thesis/              # 学位论文（28 套）
-|-- books/               # 书籍与教材（14 套）
+|-- thesis/              # 学位论文（30 套）
+|-- books/               # 书籍与教材（15 套）
 |-- papers/              # 学术论文与预印本（16 套）
 |-- resumes/             # 简历与 CV（16 套）
 |-- posters/             # 学术海报（16 套）
@@ -87,7 +87,7 @@ latex-templates-hub/
 | <img src="slides/bilkent-beamer/previews/01-title.png" width="104" alt="土耳其比尔肯特大学 Bilkent Beamer 幻灯片主题（无校徽版）"/> | **土耳其比尔肯特大学 Bilkent Beamer 幻灯片主题（无校徽版）**<br/><sub>MIT 土耳其/中东高校代表作，绯红顶底色带与钴蓝标题层次</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/abuyukcakir/bilkent-beamer-template) | [使用/AI指南](./slides/bilkent-beamer/README.md)<br/>[模块截图](./slides/bilkent-beamer/README_SHOWCASE.md) |
 | <img src="slides/hkust-beamer/previews/01-title.png" width="104" alt="香港科技大学 HKUST 简洁 Beamer 配色模板（无校徽版）"/> | **香港科技大学 HKUST 简洁 Beamer 配色模板（无校徽版）**<br/><sub>MIT 香港高校极简 3.7 KB 单文件幻灯片，深海蓝与鎏金经典底栏</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/ArthurHowardMorris/HKUST_Beamer_Template) | [使用/AI指南](./slides/hkust-beamer/README.md)<br/>[模块截图](./slides/hkust-beamer/README_SHOWCASE.md) |
 
-### 学位论文 (28)
+### 学位论文 (30)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -119,8 +119,10 @@ latex-templates-hub/
 | <img src="thesis/ntu-sg-thesis/previews/01-cover.png" width="104" alt="新加坡南洋理工大学 NTU 学位论文模板（无校徽版）"/> | **新加坡南洋理工大学 NTU 学位论文模板（无校徽版）**<br/><sub>MIT 新加坡南大博士/硕士论文完整架构，含原创声明、符号缩略语与定理环境</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/wang-chen/thesis_template_ntu) | [使用/AI指南](./thesis/ntu-sg-thesis/README.md)<br/>[模块截图](./thesis/ntu-sg-thesis/README_SHOWCASE.md) |
 | <img src="thesis/nus-thesis/previews/01-cover.png" width="104" alt="新加坡国立大学 NUS 学位论文模板（示例图占位版）"/> | **新加坡国立大学 NUS 学位论文模板（示例图占位版）**<br/><sub>MIT 新加坡国大博士/硕士论文模板，含 algorithm2e 伪代码与幽默演示正文</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/streamjoin/nusthesis) | [使用/AI指南](./thesis/nus-thesis/README.md)<br/>[模块截图](./thesis/nus-thesis/README_SHOWCASE.md) |
 | <img src="thesis/iitd-thesis/previews/01-cover.png" width="104" alt="印度理工学院德里分校 IIT Delhi 学位论文模板（无校徽版）"/> | **印度理工学院德里分校 IIT Delhi 学位论文模板（无校徽版）**<br/><sub>MIT 库内首个南亚/印度高校模板，支持 PhD/MS/MTech/BTech 与摘要模式</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Saipraneet/iitdthesis) | [使用/AI指南](./thesis/iitd-thesis/README.md)<br/>[模块截图](./thesis/iitd-thesis/README_SHOWCASE.md) |
+| <img src="thesis/naist-thesis/previews/01-cover.png" width="104" alt="日本奈良先端科学技术大学院大学 NAIST 英文学位论文模板"/> | **日本奈良先端科学技术大学院大学 NAIST 英文学位论文模板**<br/><sub>MIT 日本高校极简 KOMA-Script 博士/硕士论文纯源码架构（15 KB）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/kmiya/naist-thesis-tmpl-en) | [使用/AI指南](./thesis/naist-thesis/README.md)<br/>[模块截图](./thesis/naist-thesis/README_SHOWCASE.md) |
+| <img src="thesis/ummto-thesis/previews/01-cover.png" width="104" alt="阿尔及利亚 UMMTO 法语硕士论文模板（Memoire de Master，无校徽版）"/> | **阿尔及利亚 UMMTO 法语硕士论文模板（Memoire de Master，无校徽版）**<br/><sub>MIT 库内首个北非/马格里布及法语学位论文模板，含双语摘要、委员会页与法语 IEEE 样式</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/samysadi/ummto-latex) | [使用/AI指南](./thesis/ummto-thesis/README.md)<br/>[模块截图](./thesis/ummto-thesis/README_SHOWCASE.md) |
 
-### 书籍与教材 (14)
+### 书籍与教材 (15)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -138,6 +140,7 @@ latex-templates-hub/
 | <img src="books/reledmac-critical-edition/previews/01-critical-apparatus.png" width="104" alt="reledmac / reledpar 古籍校勘与双语对勘示例"/> | **reledmac / reledpar 古籍校勘与双语对勘示例**<br/><sub>CTAN 权威四层校勘记与双栏/对页平行文本排版（LPPL-1.3+）</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/maieul/ledmac) | [使用/AI指南](./books/reledmac-critical-edition/README.md)<br/>[模块截图](./books/reledmac-critical-edition/README_SHOWCASE.md) |
 | <img src="books/dnd-5e-book/previews/01-cover.png" width="104" alt="DND-5e-LaTeX-Template 羊皮纸双栏手册与书类模板"/> | **DND-5e-LaTeX-Template 羊皮纸双栏手册与书类模板**<br/><sub>MIT 极高人气复古手册书类，含羊皮纸纹理、花体首字下沉、卷轴页脚与双栏卡片</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/rpgtex/DND-5e-LaTeX-Template) | [使用/AI指南](./books/dnd-5e-book/README.md)<br/>[模块截图](./books/dnd-5e-book/README_SHOWCASE.md) |
 | <img src="books/mattynaz-notes/previews/01-page1.png" width="104" alt="mattynaz/latex-notes 哈佛风格边注教材与讲义书类"/> | **mattynaz/latex-notes 哈佛风格边注教材与讲义书类**<br/><sub>MIT 精致 Palatino 边注书类，含边栏课程信息、边注小图与浅灰定理框</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/mattynaz/latex-notes) | [使用/AI指南](./books/mattynaz-notes/README.md)<br/>[模块截图](./books/mattynaz-notes/README_SHOWCASE.md) |
+| <img src="books/subook/previews/01-cover.png" width="104" alt="SuBook 牛津风格宽边注教材与专著文档类"/> | **SuBook 牛津风格宽边注教材与专著文档类**<br/><sub>LPPL-1.3c 教材代表作，支持分部自动变色章徽、1.5 栏旁注、通栏图表与多彩定理框</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/ChangxingSu/subook) | [使用/AI指南](./books/subook/README.md)<br/>[模块截图](./books/subook/README_SHOWCASE.md) |
 
 ### 学术论文与预印本 (16)
 
@@ -321,7 +324,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **167 open-source LaTeX templates** across **9 categories** (including **29 Beamer presentation themes** and **28 university thesis classes**), verified locally with **628 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **170 open-source LaTeX templates** across **9 categories** (including **29 Beamer presentation themes** and **30 university thesis classes**), verified locally with **642 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -366,7 +369,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="slides/bilkent-beamer/previews/01-title.png" width="104" alt="Bilkent University Beamer Theme (Turkey / Middle East, Logo-Free)"/> | **Bilkent University Beamer Theme (Turkey / Middle East, Logo-Free)**<br/><sub>MIT Turkish/Middle East Beamer theme with crimson bars and cobalt titles</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/abuyukcakir/bilkent-beamer-template) | [Guide](./slides/bilkent-beamer/README.md)<br/>[Showcase](./slides/bilkent-beamer/README_SHOWCASE.md) |
 | <img src="slides/hkust-beamer/previews/01-title.png" width="104" alt="HKUST Navy & Gold Minimalist Beamer Starter (Hong Kong, Logo-Free)"/> | **HKUST Navy & Gold Minimalist Beamer Starter (Hong Kong, Logo-Free)**<br/><sub>MIT Hong Kong single-file Beamer starter with classic navy & gold footer</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/ArthurHowardMorris/HKUST_Beamer_Template) | [Guide](./slides/hkust-beamer/README.md)<br/>[Showcase](./slides/hkust-beamer/README_SHOWCASE.md) |
 
-### Theses & Dissertations (28)
+### Theses & Dissertations (30)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -398,8 +401,10 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="thesis/ntu-sg-thesis/previews/01-cover.png" width="104" alt="Nanyang Technological University (NTU Singapore) Thesis Template (Logo-Free)"/> | **Nanyang Technological University (NTU Singapore) Thesis Template (Logo-Free)**<br/><sub>MIT NTU Singapore thesis class with declarations, nomenclature, and theorems</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/wang-chen/thesis_template_ntu) | [Guide](./thesis/ntu-sg-thesis/README.md)<br/>[Showcase](./thesis/ntu-sg-thesis/README_SHOWCASE.md) |
 | <img src="thesis/nus-thesis/previews/01-cover.png" width="104" alt="National University of Singapore (NUS) Thesis Template (Placeholder Figures)"/> | **National University of Singapore (NUS) Thesis Template (Placeholder Figures)**<br/><sub>MIT NUS thesis class featuring algorithm2e pseudocode and clean chapter layout</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/streamjoin/nusthesis) | [Guide](./thesis/nus-thesis/README.md)<br/>[Showcase](./thesis/nus-thesis/README_SHOWCASE.md) |
 | <img src="thesis/iitd-thesis/previews/01-cover.png" width="104" alt="IIT Delhi Thesis & Synopsis Template (India / South Asia, Logo-Free)"/> | **IIT Delhi Thesis & Synopsis Template (India / South Asia, Logo-Free)**<br/><sub>MIT first South Asian / Indian university template (PhD/MS/MTech/BTech & synopsis)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Saipraneet/iitdthesis) | [Guide](./thesis/iitd-thesis/README.md)<br/>[Showcase](./thesis/iitd-thesis/README_SHOWCASE.md) |
+| <img src="thesis/naist-thesis/previews/01-cover.png" width="104" alt="NAIST Graduate School of Information Science Thesis Template (Japan)"/> | **NAIST Graduate School of Information Science Thesis Template (Japan)**<br/><sub>MIT Japanese university minimalist KOMA-Script thesis template (15 KB)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/kmiya/naist-thesis-tmpl-en) | [Guide](./thesis/naist-thesis/README.md)<br/>[Showcase](./thesis/naist-thesis/README_SHOWCASE.md) |
+| <img src="thesis/ummto-thesis/previews/01-cover.png" width="104" alt="UMMTO Algeria French Master's Thesis Template (Logo-Free)"/> | **UMMTO Algeria French Master's Thesis Template (Logo-Free)**<br/><sub>MIT first North African / Maghreb French memoire template with bilingual abstracts & IEEE-fr</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/samysadi/ummto-latex) | [Guide](./thesis/ummto-thesis/README.md)<br/>[Showcase](./thesis/ummto-thesis/README_SHOWCASE.md) |
 
-### Books & Textbooks (14)
+### Books & Textbooks (15)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -417,6 +422,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="books/reledmac-critical-edition/previews/01-critical-apparatus.png" width="104" alt="reledmac / reledpar Critical Edition and Parallel Text Examples"/> | **reledmac / reledpar Critical Edition and Parallel Text Examples**<br/><sub>Canonical CTAN four-tier critical apparatus and parallel text (LPPL-1.3+)</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/maieul/ledmac) | [Guide](./books/reledmac-critical-edition/README.md)<br/>[Showcase](./books/reledmac-critical-edition/README_SHOWCASE.md) |
 | <img src="books/dnd-5e-book/previews/01-cover.png" width="104" alt="DND-5e-LaTeX-Template Parchment Two-Column Book & Manual Class"/> | **DND-5e-LaTeX-Template Parchment Two-Column Book & Manual Class**<br/><sub>MIT iconic parchment two-column rulebook class with drop caps and scrolls</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/rpgtex/DND-5e-LaTeX-Template) | [Guide](./books/dnd-5e-book/README.md)<br/>[Showcase](./books/dnd-5e-book/README_SHOWCASE.md) |
 | <img src="books/mattynaz-notes/previews/01-page1.png" width="104" alt="mattynaz/latex-notes Margin-Note Textbook & Lecture Notes Class"/> | **mattynaz/latex-notes Margin-Note Textbook & Lecture Notes Class**<br/><sub>MIT refined Palatino lecture-notes class with margin metadata, figures, and theorems</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/mattynaz/latex-notes) | [Guide](./books/mattynaz-notes/README.md)<br/>[Showcase](./books/mattynaz-notes/README_SHOWCASE.md) |
+| <img src="books/subook/previews/01-cover.png" width="104" alt="SuBook Oxford-Style Margin-Note Textbook & Book Class"/> | **SuBook Oxford-Style Margin-Note Textbook & Book Class**<br/><sub>LPPL-1.3c textbook class with part-colored chapter badges, sidenotes, and theorem boxes</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/ChangxingSu/subook) | [Guide](./books/subook/README.md)<br/>[Showcase](./books/subook/README_SHOWCASE.md) |
 
 ### Papers & Preprints (16)
 

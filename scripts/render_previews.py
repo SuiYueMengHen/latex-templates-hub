@@ -1477,6 +1477,35 @@ SPECS = {
             ("02-plot3d", 3, "subfiles 分节与 3D pgfplots 曲面图", "Subfiles Section & 3D pgfplots"),
         ],
     ),
+    "books/subook": (
+        "subook.pdf",
+        [
+            ("01-cover", 1, "SuBook 简洁书名扉页", "SuBook Title Page"),
+            ("02-chapter1", 9, "牛津出版社风格绯红章徽", "Oxford-Style Crimson Chapter Opener"),
+            ("03-fullpage", 11, "边注图与通栏衍射光路示例", "Margin Figure & Fullpage Diagram"),
+            ("04-margin", 14, "1.5 栏边注与旁注排版", "1.5-Column Sidenotes & Marginnotes"),
+            ("05-part2-ch4", 20, "分部变色紫红章头与本章导读", "Part-Shifted Violet Chapter & Minitoc"),
+            ("06-theorem", 24, "琥珀定理框与绿边备注框", "Amber Theorem & Green Remark Boxes"),
+        ],
+    ),
+    "thesis/naist-thesis": (
+        "thesis.pdf",
+        [
+            ("01-cover", 1, "日本 NAIST 学位论文封面", "NAIST Thesis Cover Page"),
+            ("02-committee", 2, "答辩委员会与学位页", "Committee & Degree Page"),
+            ("03-toc", 4, "目录层次", "Table of Contents"),
+            ("04-chapter1", 6, "KOMA-Script 正文章节排版", "KOMA-Script Chapter Typography"),
+        ],
+    ),
+    "thesis/ummto-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "阿尔及利亚 UMMTO 法语硕士论文封面", "UMMTO Algeria French Memoire Cover"),
+            ("02-toc", 7, "法语目录页（Table des matieres）", "French Table of Contents"),
+            ("03-chapter1", 18, "法语章节与已解析文献引用", "Chapter Opener & Resolved Citations"),
+            ("04-table", 21, "多行表头数据表格与正文", "Structured Data Table & Body"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

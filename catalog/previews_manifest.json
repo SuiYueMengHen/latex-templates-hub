@@ -7908,5 +7908,177 @@
         "is_crop": false
       }
     ]
+  },
+  "books/subook": {
+    "pdf": "subook.pdf",
+    "total_pages": 29,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "SuBook 简洁书名扉页",
+        "label_en": "SuBook Title Page",
+        "png": "books/subook/previews/01-cover.png",
+        "webp": "assets/previews/books--subook/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-chapter1",
+        "page": 9,
+        "label_zh": "牛津出版社风格绯红章徽",
+        "label_en": "Oxford-Style Crimson Chapter Opener",
+        "png": "books/subook/previews/02-chapter1.png",
+        "webp": "assets/previews/books--subook/02-chapter1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-fullpage",
+        "page": 11,
+        "label_zh": "边注图与通栏衍射光路示例",
+        "label_en": "Margin Figure & Fullpage Diagram",
+        "png": "books/subook/previews/03-fullpage.png",
+        "webp": "assets/previews/books--subook/03-fullpage.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-margin",
+        "page": 14,
+        "label_zh": "1.5 栏边注与旁注排版",
+        "label_en": "1.5-Column Sidenotes & Marginnotes",
+        "png": "books/subook/previews/04-margin.png",
+        "webp": "assets/previews/books--subook/04-margin.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-part2-ch4",
+        "page": 20,
+        "label_zh": "分部变色紫红章头与本章导读",
+        "label_en": "Part-Shifted Violet Chapter & Minitoc",
+        "png": "books/subook/previews/05-part2-ch4.png",
+        "webp": "assets/previews/books--subook/05-part2-ch4.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "06-theorem",
+        "page": 24,
+        "label_zh": "琥珀定理框与绿边备注框",
+        "label_en": "Amber Theorem & Green Remark Boxes",
+        "png": "books/subook/previews/06-theorem.png",
+        "webp": "assets/previews/books--subook/06-theorem.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/naist-thesis": {
+    "pdf": "thesis.pdf",
+    "total_pages": 14,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "日本 NAIST 学位论文封面",
+        "label_en": "NAIST Thesis Cover Page",
+        "png": "thesis/naist-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--naist-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-committee",
+        "page": 2,
+        "label_zh": "答辩委员会与学位页",
+        "label_en": "Committee & Degree Page",
+        "png": "thesis/naist-thesis/previews/02-committee.png",
+        "webp": "assets/previews/thesis--naist-thesis/02-committee.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 4,
+        "label_zh": "目录层次",
+        "label_en": "Table of Contents",
+        "png": "thesis/naist-thesis/previews/03-toc.png",
+        "webp": "assets/previews/thesis--naist-thesis/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-chapter1",
+        "page": 6,
+        "label_zh": "KOMA-Script 正文章节排版",
+        "label_en": "KOMA-Script Chapter Typography",
+        "png": "thesis/naist-thesis/previews/04-chapter1.png",
+        "webp": "assets/previews/thesis--naist-thesis/04-chapter1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/ummto-thesis": {
+    "pdf": "main.pdf",
+    "total_pages": 47,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "阿尔及利亚 UMMTO 法语硕士论文封面",
+        "label_en": "UMMTO Algeria French Memoire Cover",
+        "png": "thesis/ummto-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--ummto-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 7,
+        "label_zh": "法语目录页（Table des matieres）",
+        "label_en": "French Table of Contents",
+        "png": "thesis/ummto-thesis/previews/02-toc.png",
+        "webp": "assets/previews/thesis--ummto-thesis/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-chapter1",
+        "page": 18,
+        "label_zh": "法语章节与已解析文献引用",
+        "label_en": "Chapter Opener & Resolved Citations",
+        "png": "thesis/ummto-thesis/previews/03-chapter1.png",
+        "webp": "assets/previews/thesis--ummto-thesis/03-chapter1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-table",
+        "page": 21,
+        "label_zh": "多行表头数据表格与正文",
+        "label_en": "Structured Data Table & Body",
+        "png": "thesis/ummto-thesis/previews/04-table.png",
+        "webp": "assets/previews/thesis--ummto-thesis/04-table.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }
