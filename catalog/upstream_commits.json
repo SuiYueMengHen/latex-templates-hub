@@ -478,5 +478,25 @@
   "papers/cs-techrep": {
     "url": "https://github.com/cyberlytics/cs-techrep",
     "commit": "33ef5cd961b73081511fc97a89a6bbd065062af9"
+  },
+  "papers/lapreprint": {
+    "url": "https://github.com/LaPreprint/LaPreprint",
+    "commit": "4c482f5299e99720c280a0a1a5b7dfcacd2fad82"
+  },
+  "papers/jphilart": {
+    "url": "https://github.com/vtex-soft/texsupport.jphilart",
+    "commit": "899de02e67d69945330b562986e7f71a586350b3"
+  },
+  "notes/latex-year": {
+    "url": "https://github.com/lukehsiao/latex-year",
+    "commit": "5e654300979b220e8e7dc90fc0c1fcdd97c25eca"
+  },
+  "books/sleek-template": {
+    "url": "https://github.com/francois-rozet/sleek-template",
+    "commit": "97a26fc083cc0c640252bf160bf3f63328b62a88"
+  },
+  "thesis/se2thesis": {
+    "url": "https://github.com/se2p/se2thesis",
+    "commit": "4b2cd6e2f8c66425c172e058ee00c2bdbd93c41e"
   }
 }

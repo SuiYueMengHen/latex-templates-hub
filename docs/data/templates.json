@@ -14027,6 +14027,590 @@
       "build_time_s": 13.2,
       "vote_issue_number": null,
       "vote_comment_id": 7879364340
+    },
+    {
+      "id": "papers/lapreprint",
+      "category": "papers",
+      "slug": "lapreprint",
+      "name_zh": "LaPreprint 现代预印本论文类（bioRxiv / eLife 风）",
+      "name_en": "LaPreprint Modern Scientific Preprint Class",
+      "tagline_zh": "MIT 极高颜值边栏元数据+审稿行号现代预印本模板（零警告）",
+      "tagline_en": "MIT eLife/bioRxiv-inspired preprint class with sidebar metadata & line numbers",
+      "description_zh": "面向生命科学、认知科学与交叉学科的高颜值现代预印本模板（LaPreprint/LaPreprint，MIT 协议）。借鉴 eLife / bioRxiv 排版风格，左侧边栏集中呈现通讯作者、共一说明、数据可用性、基金资助与利益冲突声明，正文配备连续行号与跨栏图表环境。本仓库已将上游 1.35 MB 照片替换为 LaTeX 内置 example-image-a 占位图。",
+      "description_en": "Modern open-science preprint class (MIT) inspired by eLife and bioRxiv. Places correspondence, equal-contribution notes, data availability, funding, and competing interests in a clean left sidebar alongside line-numbered body prose and full-width floats. Replaced bulky upstream JPEG with example-image-a.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Mikkel Roald-Arboel",
+      "upstream_url": "https://github.com/LaPreprint/LaPreprint",
+      "stars": 0,
+      "entry": "main.tex",
+      "cls_file": "lapreprint.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex",
+      "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "预印本",
+        "bioRxiv",
+        "eLife",
+        "边栏",
+        "行号",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "极具现代开放科学辨识度的左侧边栏元数据设计（基金/数据/利益冲突）",
+        "内置连续行号、全宽浮动体 \\begin{fullwidth} 与特色框 Box 环境",
+        "支持一键切换 bioRxiv / medRxiv / arXiv 等预印本页脚标识",
+        "pdfLaTeX 干净编译（rc=0，9 页，206.0 KB），0 缺字 0 溢出 0 未解引用"
+      ],
+      "highlights_en": [
+        "Distinctive open-science sidebar for funding, data availability, and COI",
+        "Built-in line numbers, \\begin{fullwidth} floats, and shaded feature boxes",
+        "Switchable preprint footer branding (bioRxiv, medRxiv, etc.)",
+        "Zero-warning clean pdfLaTeX build (rc=0, 9 pages, 206.0 KB)"
+      ],
+      "options_table": [
+        [
+          "lapreprint.cls",
+          "核心预印本类",
+          "-",
+          "集中管理边栏元数据、主题色与字体"
+        ],
+        [
+          "src/chapters/*.tex",
+          "分节正文",
+          "-",
+          "按 IMRaD 结构组织章节"
+        ],
+        [
+          "src/tables/*.tex",
+          "三线表文件",
+          "-",
+          "独立存放实验表格"
+        ]
+      ],
+      "ai_tips_zh": [
+        "替换 \\includegraphics{example-image-a} 为你的授权高清实验图即可。",
+        "在只读 TEXMFVAR 沙箱中若触发字体生成提示，请指定可写 TEXMFVAR 与 VARTEXFONTS。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零警告，适合快速产出符合开放科学规范的预印本 PDF。"
+      ],
+      "pages": 9,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-page1",
+          "page": 1,
+          "label_zh": "eLife/bioRxiv 风格左侧元数据栏与摘要",
+          "label_en": "Sidebar Metadata, Title & Abstract",
+          "png": "papers/lapreprint/previews/01-page1.png",
+          "webp": "assets/previews/papers--lapreprint/01-page1.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-page2",
+          "page": 2,
+          "label_zh": "全宽图表与双栏阅读体验",
+          "label_en": "Full-Width Float & Reading Flow",
+          "png": "papers/lapreprint/previews/02-page2.png",
+          "webp": "assets/previews/papers--lapreprint/02-page2.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "03-methods",
+          "page": 5,
+          "label_zh": "方法与结果行号审稿排版",
+          "label_en": "Methods, Results & Line Numbers",
+          "png": "papers/lapreprint/previews/03-methods.png",
+          "webp": "assets/previews/papers--lapreprint/03-methods.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "04-refs",
+          "page": 8,
+          "label_zh": "参考文献与致谢栏",
+          "label_en": "References & Acknowledgments",
+          "png": "papers/lapreprint/previews/04-refs.png",
+          "webp": "assets/previews/papers--lapreprint/04-refs.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/papers--lapreprint/01-page1.webp",
+      "cover_png": "papers/lapreprint/previews/01-page1.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/lapreprint/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/lapreprint/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/lapreprint",
+      "upstream_commit": "4c482f5299e99720c280a0a1a5b7dfcacd2fad82",
+      "build_time_s": 33.1,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879476548
+    },
+    {
+      "id": "papers/jphilart",
+      "category": "papers",
+      "slug": "jphilart",
+      "name_zh": "Journal of Philosophy 人文哲学期刊论文类",
+      "name_en": "Journal of Philosophy Article Class (CTAN / VTeX)",
+      "tagline_zh": "LPPL-1.3c 经典 Baskerville 衬线与首字下沉人文学科期刊类（零图片）",
+      "tagline_en": "LPPL-1.3c classic Baskerville humanities journal class with drop caps",
+      "description_zh": "由 VTeX 维护并收录于 CTAN 的哲学与人文学科期刊文档类（vtex-soft/texsupport.jphilart，LPPL-1.3c 协议）。使用优雅的 NewBaskerville/Baskerville 衬线字体、经典首字下沉（lettrine）、精致脚注与罗马数字节标题，零外部图片零徽标，pdfLaTeX 极速编译。",
+      "description_en": "Humanities and philosophy journal class maintained by VTeX on CTAN (LPPL-1.3c). Features refined Baskerville serif typography, classic lettrine drop caps, crisp footnotes, and Roman-numeral sectioning with zero external images.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "VTeX Lithuania",
+      "upstream_url": "https://github.com/vtex-soft/texsupport.jphilart",
+      "stars": 0,
+      "entry": "sample.tex",
+      "cls_file": "jphilart.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf sample.tex",
+      "manual_cmd": "pdflatex sample.tex && bibtex sample && pdflatex sample.tex && pdflatex sample.tex",
+      "compile_status": "verified",
+      "tags": [
+        "人文社科",
+        "哲学",
+        "期刊论文",
+        "Baskerville",
+        "首字下沉",
+        "LPPL-1.3c"
+      ],
+      "highlights_zh": [
+        "填补哲学与人文社科经典期刊排版空白，与理工科双栏形成鲜明互补",
+        "自动加载 Baskerville 衬线、首字下沉 lettrine 与典雅脚注样式",
+        "零外部位图依赖，同时提供完整 sample.tex 与精简 template.tex",
+        "pdfLaTeX 极速编译（rc=0，4 页，195.8 KB，3.4s），0 缺字 0 未解引用"
+      ],
+      "highlights_en": [
+        "Covers classic humanities/philosophy journal typography",
+        "Automatic Baskerville serif, drop caps (lettrine), and scholarly footnotes",
+        "Zero image dependencies; includes both sample.tex and minimal template.tex",
+        "Fast clean pdfLaTeX build (rc=0, 4 pages, 195.8 KB, 3.4s)"
+      ],
+      "options_table": [
+        [
+          "jphilart.cls",
+          "核心期刊类",
+          "-",
+          "内置 amsmath、lettrine、baskerville 等配置"
+        ],
+        [
+          "jphil.bst",
+          "哲学文献样式",
+          "-",
+          "配合 bibtex 生成人文规范引用"
+        ],
+        [
+          "template.tex",
+          "精简起步文件",
+          "-",
+          "快速创建新论文草稿"
+        ]
+      ],
+      "ai_tips_zh": [
+        "遵守 LPPL-1.3c 协议，请原样保留 jphilart.cls 与 jphil.bst 文件名。",
+        "示例仅产生 2 条无害 Overfull hbox，不影响正文印刷与阅读。"
+      ],
+      "troubleshooting_zh": [
+        "无需额外安装商业字体，TeX Live 2025 自带回退字体可自动完成排印。"
+      ],
+      "pages": 4,
+      "pdf": "sample.pdf",
+      "previews": [
+        {
+          "stem": "01-page1",
+          "page": 1,
+          "label_zh": "Journal of Philosophy 首字下沉 Baskerville 首页",
+          "label_en": "Drop-Cap Baskerville Front Page",
+          "png": "papers/jphilart/previews/01-page1.png",
+          "webp": "assets/previews/papers--jphilart/01-page1.webp",
+          "width": 1100,
+          "height": 1650,
+          "is_crop": false
+        },
+        {
+          "stem": "02-page2",
+          "page": 2,
+          "label_zh": "人文哲学正文与脚注规范",
+          "label_en": "Humanities Body & Footnotes",
+          "png": "papers/jphilart/previews/02-page2.png",
+          "webp": "assets/previews/papers--jphilart/02-page2.webp",
+          "width": 1100,
+          "height": 1650,
+          "is_crop": false
+        },
+        {
+          "stem": "03-page4",
+          "page": 4,
+          "label_zh": "文献引用与结语排版",
+          "label_en": "Citations & Closing",
+          "png": "papers/jphilart/previews/03-page4.png",
+          "webp": "assets/previews/papers--jphilart/03-page4.webp",
+          "width": 1100,
+          "height": 1650,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/papers--jphilart/01-page1.webp",
+      "cover_png": "papers/jphilart/previews/01-page1.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/jphilart/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/jphilart/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/jphilart",
+      "upstream_commit": "899de02e67d69945330b562986e7f71a586350b3",
+      "build_time_s": 3.4,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879477418
+    },
+    {
+      "id": "notes/latex-year",
+      "category": "notes",
+      "slug": "latex-year",
+      "name_zh": "Year-at-a-Glance 年度日历与重要节点规划图",
+      "name_en": "Year-at-a-Glance Annual Calendar & Milestones Planner",
+      "tagline_zh": "BlueOak-1.0.0 极简一页全年日历规划工具（彩色事件徽标与时间表）",
+      "tagline_en": "BlueOak-1.0.0 clean single-page annual calendar with color-coded milestones",
+      "description_zh": "极具实用价值的跨学科效率工具模板（lukehsiao/latex-year，BlueOak-1.0.0 协议）。单文件零外部图片即可生成高颜值单页 A4/Letter 全年日历总览，左侧按月排列全部星期与彩色圆点事件标记，右侧汇总重要截止日期与分类图例，适合课题组年度计划、课程安排与个人时间管理。",
+      "description_en": "Practical single-file annual calendar planner (BlueOak-1.0.0) rendering a crisp year-at-a-glance schedule with color-coded milestone dots, categorized date list, legend, and clean footer. Ideal for lab roadmaps, academic years, and personal planning.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "BlueOak-1.0.0",
+      "origin": "github",
+      "author": "Luke Hsiao",
+      "upstream_url": "https://github.com/lukehsiao/latex-year",
+      "stars": 0,
+      "entry": "year.tex",
+      "cls_file": "article (single-file)",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf year.tex",
+      "manual_cmd": "pdflatex year.tex",
+      "compile_status": "verified",
+      "tags": [
+        "日历",
+        "年度规划",
+        "效率工具",
+        "单文件",
+        "BlueOak-1.0.0",
+        "零警告"
+      ],
+      "highlights_zh": [
+        "拓宽实用跨学科排版工具场景（全年日程海报/学术年度一览表）",
+        "彩色圆点自动关联左侧月份日期网格与右侧重要节点列表",
+        "纯单文件 year.tex，零外部图片、零徽标、零个人隐私数据",
+        "pdfLaTeX 干净编译（rc=0，1 页，90.5 KB，6.8s），0 缺字 0 溢出 0 未解引用"
+      ],
+      "highlights_en": [
+        "Adds a practical academic/lab annual calendar planner tool to the hub",
+        "Color-coded milestone dots tie calendar grid dates to summary list",
+        "Single-file year.tex with zero images, logos, or personal data",
+        "Zero-warning clean pdfLaTeX build (rc=0, 1 page, 90.5 KB)"
+      ],
+      "options_table": [
+        [
+          "year.tex",
+          "单文件配置",
+          "默认入口",
+          "直接修改年份、事件列表与分类色"
+        ],
+        [
+          "www.example.com",
+          "页脚网址占位",
+          "-",
+          "替换为实验室或课程日历链接"
+        ]
+      ],
+      "ai_tips_zh": [
+        "修改顶部年份与事件列表时，确保日期与实际星期对齐即可一键导出印刷级日历。",
+        "如需中文月份与标题，请切换为 XeLaTeX 并引入 ctex 宏包。"
+      ],
+      "troubleshooting_zh": [
+        "默认编译零错误零警告，适合打印张贴于工位或实验室公告栏。"
+      ],
+      "pages": 1,
+      "pdf": "year.pdf",
+      "previews": [
+        {
+          "stem": "01-full",
+          "page": 1,
+          "label_zh": "年度日历规划图（Year-at-a-Glance）",
+          "label_en": "Full Year-at-a-Glance Calendar",
+          "png": "notes/latex-year/previews/01-full.png",
+          "webp": "assets/previews/notes--latex-year/01-full.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/notes--latex-year/01-full.webp",
+      "cover_png": "notes/latex-year/previews/01-full.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/latex-year/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/latex-year/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/notes/latex-year",
+      "upstream_commit": "5e654300979b220e8e7dc90fc0c1fcdd97c25eca",
+      "build_time_s": 6.8,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879478416
+    },
+    {
+      "id": "books/sleek-template",
+      "category": "books",
+      "slug": "sleek-template",
+      "name_zh": "Sleek 现代模块化教材与报告套件（Libertine 风）",
+      "name_en": "Sleek Modular Academic Book & Report Template",
+      "tagline_zh": "MIT 比利时列日风格四件套宏包（title/theorems/listings/sleek，15 页）",
+      "tagline_en": "MIT clean 4-package academic template with Libertine, theorems, and listings",
+      "description_zh": "比利时列日学者 Francois Rozet 设计的极简模块化文档套件（francois-rozet/sleek-template，MIT 协议）。将排版拆分为 sleek.sty、sleek-title.sty、sleek-theorems.sty 与 sleek-listings.sty 四个清晰宏包，搭配 Linux Libertine 衬线字体、双线精致封面、彩色定理/问题框与语法高亮代码清单。本仓库已移除校徽并将封面占位图替换为 example-image。",
+      "description_en": "Clean modular academic book/report suite (MIT) splitting styling across sleek.sty, sleek-title.sty, sleek-theorems.sty, and sleek-listings.sty. Features Linux Libertine typography, ruled title cover, theorem/question boxes, and syntax-highlighted code listings. Logo replaced with example-image.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Francois Rozet",
+      "upstream_url": "https://github.com/francois-rozet/sleek-template",
+      "stars": 0,
+      "entry": "main.tex",
+      "cls_file": "packages/sleek.sty",
+      "work_dir": ".",
+      "compile_cmd": "TEXINPUTS=.:./packages//: latexmk -norc -no-shell-escape -pdf main.tex",
+      "manual_cmd": "TEXINPUTS=.:./packages//: pdflatex main.tex && biber main && TEXINPUTS=.:./packages//: pdflatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "书籍",
+        "讲义",
+        "Libertine",
+        "定理环境",
+        "代码高亮",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "模块化四宏包设计，可按需单独抽取定理框或代码高亮包复用",
+        "经典 Linux Libertine 字体搭配清爽双线封面与附录参考表",
+        "零真实校徽文件，开箱展示数学公式、定理、问题与代码清单",
+        "pdfLaTeX 干净编译（rc=0，15 页，555.5 KB），0 未解引用"
+      ],
+      "highlights_en": [
+        "Cleanly modularized into 4 reusable .sty packages (title/theorems/listings)",
+        "Refined Linux Libertine typography with ruled cover and appendix tables",
+        "Logo-free showcase covering math, theorems, exercises, and code",
+        "Clean pdfLaTeX build (rc=0, 15 pages, 555.5 KB, 0 undef refs)"
+      ],
+      "options_table": [
+        [
+          "header / french",
+          "sleek 选项",
+          "-",
+          "开启章节页眉或切换法语排版习惯"
+        ],
+        [
+          "packages/sleek-theorems.sty",
+          "定理模块",
+          "-",
+          "独立提供定理、定义、引理与问题框"
+        ],
+        [
+          "packages/sleek-listings.sty",
+          "代码模块",
+          "-",
+          "内置清爽配色与语言高亮样式"
+        ]
+      ],
+      "ai_tips_zh": [
+        "编译时务必附加 TEXINPUTS=.:./packages//: 以找到 packages/ 下的宏包。",
+        "如需插入机构校徽，将授权图片放入项目后在 main.tex 中重新配置 \\logo{}。"
+      ],
+      "troubleshooting_zh": [
+        "日志中会出现 3 条 libertinust1-mathbb 字体回退提示，不影响正文公式与阅读。"
+      ],
+      "pages": 15,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "Libertine 极简双线标题封面",
+          "label_en": "Sleek Ruled Title Cover",
+          "png": "books/sleek-template/previews/01-cover.png",
+          "webp": "assets/previews/books--sleek-template/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-features",
+          "page": 4,
+          "label_zh": "sleek 特性说明与代码块",
+          "label_en": "Features & Code Listings",
+          "png": "books/sleek-template/previews/02-features.png",
+          "webp": "assets/previews/books--sleek-template/02-features.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-theorems",
+          "page": 9,
+          "label_zh": "sleek-theorems 定理环境展示",
+          "label_en": "Theorem Environments",
+          "png": "books/sleek-template/previews/03-theorems.png",
+          "webp": "assets/previews/books--sleek-template/03-theorems.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-listings",
+          "page": 11,
+          "label_zh": "sleek-listings 代码样式与表格",
+          "label_en": "Listings & Styling",
+          "png": "books/sleek-template/previews/04-listings.png",
+          "webp": "assets/previews/books--sleek-template/04-listings.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/books--sleek-template/01-cover.webp",
+      "cover_png": "books/sleek-template/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/sleek-template/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/sleek-template/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/sleek-template",
+      "upstream_commit": "97a26fc083cc0c640252bf160bf3f63328b62a88",
+      "build_time_s": 27.1,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879479274
+    },
+    {
+      "id": "thesis/se2thesis",
+      "category": "thesis",
+      "slug": "se2thesis",
+      "name_zh": "德国帕绍大学 SE2 学位论文类（含 AI 声明表）",
+      "name_en": "University of Passau SE2 Thesis Class (w/ AI Tools Table)",
+      "tagline_zh": "LPPL-1.3c 德国计算机学位论文类，原生内置 AI 辅助工具使用声明页",
+      "tagline_en": "LPPL-1.3c German CS thesis class featuring a modern AI-tools declaration table",
+      "description_zh": "德国帕绍大学软件工程实验室（SE2）维护的现代学位论文文档类（se2p/se2thesis，LPPL-1.3c 协议）。除标准德英双语摘要、学术诚信声明与参考文献外，独具特色地内置了“Use of AI-Based Tools”声明表，契合当下高校毕业论文规范。本仓库已通过 pdftex -no-shell-escape 安全解包全部 .cls/.sty，默认关闭 minted（免 shell-escape）并留空校徽。",
+      "description_en": "Modern German CS thesis class from the SE2 lab at University of Passau (LPPL-1.3c). Alongside bilingual EN/DE abstracts and declarations, it includes a contemporary 'Use of AI-Based Tools' disclosure table. Safely unpacked from .dtx/.ins with minted=false and empty logofile.",
+      "lang": "en/de",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "Stephan Lukasczyk (SE2 Passau)",
+      "upstream_url": "https://github.com/se2p/se2thesis",
+      "stars": 0,
+      "entry": "se2thesis-master-thesis-example.tex",
+      "cls_file": "se2thesis.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf se2thesis-master-thesis-example.tex",
+      "manual_cmd": "pdflatex se2thesis-master-thesis-example.tex && biber se2thesis-master-thesis-example && pdflatex se2thesis-master-thesis-example",
+      "compile_status": "verified",
+      "tags": [
+        "学位论文",
+        "德国",
+        "AI声明",
+        "双语摘要",
+        "LPPL-1.3c",
+        "无校徽"
+      ],
+      "highlights_zh": [
+        "紧跟现代学术规范，原生内置 AI 辅助工具使用情况披露声明表",
+        "安全解包 se2thesis.cls / se2colors.sty / se2fonts.sty / se2packages.sty",
+        "默认关闭 minted 免 shell-escape，零校徽文件，可直接安全复编",
+        "pdfLaTeX 干净编译（rc=0，17 页，506.8 KB），0 缺字 0 未解引用"
+      ],
+      "highlights_en": [
+        "Includes a modern 'Use of AI-Based Tools' academic disclosure table",
+        "Cleanly unpacked 4-file LPPL class/style bundle",
+        "Safe minted=false default (zero shell-escape) and empty logofile",
+        "Clean pdfLaTeX build (rc=0, 17 pages, 506.8 KB) with zero missing glyphs"
+      ],
+      "options_table": [
+        [
+          "minted=false",
+          "代码高亮开关",
+          "false",
+          "保持关闭以兼容 -no-shell-escape"
+        ],
+        [
+          "logofile={}",
+          "封面徽标",
+          "空",
+          "默认留空，按需填入本地授权徽标"
+        ]
+      ],
+      "ai_tips_zh": [
+        "遵守 LPPL-1.3c 协议，请原样保留四个 .cls/.sty 文件名与版权声明。",
+        "实际论文写作时建议保留并如实填写第 15 页的 AI 辅助工具使用声明表。"
+      ],
+      "troubleshooting_zh": [
+        "不要运行上游 build.lua，直接使用 latexmk -norc -no-shell-escape -pdf 即可。"
+      ],
+      "pages": 17,
+      "pdf": "se2thesis-master-thesis-example.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "Passau SE2 硕士论文封面（无校徽）",
+          "label_en": "SE2 Master's Thesis Cover",
+          "png": "thesis/se2thesis/previews/01-cover.png",
+          "webp": "assets/previews/thesis--se2thesis/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-abstract",
+          "page": 5,
+          "label_zh": "英德双语摘要页",
+          "label_en": "Bilingual EN/DE Abstract",
+          "png": "thesis/se2thesis/previews/02-abstract.png",
+          "webp": "assets/previews/thesis--se2thesis/02-abstract.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-ch1",
+          "page": 11,
+          "label_zh": "第一章正文版式",
+          "label_en": "Chapter 1 Typography",
+          "png": "thesis/se2thesis/previews/03-ch1.png",
+          "webp": "assets/previews/thesis--se2thesis/03-ch1.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-ai-decl",
+          "page": 15,
+          "label_zh": "AI 辅助工具使用声明表",
+          "label_en": "Use of AI-Based Tools Table",
+          "png": "thesis/se2thesis/previews/04-ai-decl.png",
+          "webp": "assets/previews/thesis--se2thesis/04-ai-decl.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/thesis--se2thesis/01-cover.webp",
+      "cover_png": "thesis/se2thesis/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/se2thesis/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/se2thesis/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/se2thesis",
+      "upstream_commit": "4b2cd6e2f8c66425c172e058ee00c2bdbd93c41e",
+      "build_time_s": 26.1,
+      "vote_issue_number": null,
+      "vote_comment_id": 7879480137
     }
   ]
 }

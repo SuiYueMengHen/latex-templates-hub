@@ -119,3 +119,8 @@ All non-original templates remain licensed under their respective upstream open-
 | `homework-exams/msca-grant` | dglez91 | `CC0-1.0` | `5bde6bcd70` | [https://github.com/dglez91/MSCA-LaTex-template](https://github.com/dglez91/MSCA-LaTex-template) |
 | `homework-exams/nstc-proposal` | L-TChen | `LPPL-1.3c+` | `50e9dd665d` | [https://github.com/L-TChen/nstc-proposal](https://github.com/L-TChen/nstc-proposal) |
 | `papers/cs-techrep` | Christoph P. Neumann | `LPPL-1.3c` | `33ef5cd961` | [https://github.com/cyberlytics/cs-techrep](https://github.com/cyberlytics/cs-techrep) |
+| `papers/lapreprint` | Mikkel Roald-Arboel | `MIT` | `4c482f5299` | [https://github.com/LaPreprint/LaPreprint](https://github.com/LaPreprint/LaPreprint) |
+| `papers/jphilart` | VTeX Lithuania | `LPPL-1.3c` | `899de02e67` | [https://github.com/vtex-soft/texsupport.jphilart](https://github.com/vtex-soft/texsupport.jphilart) |
+| `notes/latex-year` | Luke Hsiao | `BlueOak-1.0.0` | `5e65430097` | [https://github.com/lukehsiao/latex-year](https://github.com/lukehsiao/latex-year) |
+| `books/sleek-template` | Francois Rozet | `MIT` | `97a26fc083` | [https://github.com/francois-rozet/sleek-template](https://github.com/francois-rozet/sleek-template) |
+| `thesis/se2thesis` | Stephan Lukasczyk (SE2 Passau) | `LPPL-1.3c` | `4b2cd6e2f8` | [https://github.com/se2p/se2thesis](https://github.com/se2p/se2thesis) |

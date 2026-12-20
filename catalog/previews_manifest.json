@@ -5956,5 +5956,211 @@
         "is_crop": false
       }
     ]
+  },
+  "papers/lapreprint": {
+    "pdf": "main.pdf",
+    "total_pages": 9,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "eLife/bioRxiv 风格左侧元数据栏与摘要",
+        "label_en": "Sidebar Metadata, Title & Abstract",
+        "png": "papers/lapreprint/previews/01-page1.png",
+        "webp": "assets/previews/papers--lapreprint/01-page1.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "全宽图表与双栏阅读体验",
+        "label_en": "Full-Width Float & Reading Flow",
+        "png": "papers/lapreprint/previews/02-page2.png",
+        "webp": "assets/previews/papers--lapreprint/02-page2.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-methods",
+        "page": 5,
+        "label_zh": "方法与结果行号审稿排版",
+        "label_en": "Methods, Results & Line Numbers",
+        "png": "papers/lapreprint/previews/03-methods.png",
+        "webp": "assets/previews/papers--lapreprint/03-methods.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-refs",
+        "page": 8,
+        "label_zh": "参考文献与致谢栏",
+        "label_en": "References & Acknowledgments",
+        "png": "papers/lapreprint/previews/04-refs.png",
+        "webp": "assets/previews/papers--lapreprint/04-refs.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/jphilart": {
+    "pdf": "sample.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "Journal of Philosophy 首字下沉 Baskerville 首页",
+        "label_en": "Drop-Cap Baskerville Front Page",
+        "png": "papers/jphilart/previews/01-page1.png",
+        "webp": "assets/previews/papers--jphilart/01-page1.webp",
+        "width": 1100,
+        "height": 1650,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "人文哲学正文与脚注规范",
+        "label_en": "Humanities Body & Footnotes",
+        "png": "papers/jphilart/previews/02-page2.png",
+        "webp": "assets/previews/papers--jphilart/02-page2.webp",
+        "width": 1100,
+        "height": 1650,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page4",
+        "page": 4,
+        "label_zh": "文献引用与结语排版",
+        "label_en": "Citations & Closing",
+        "png": "papers/jphilart/previews/03-page4.png",
+        "webp": "assets/previews/papers--jphilart/03-page4.webp",
+        "width": 1100,
+        "height": 1650,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/latex-year": {
+    "pdf": "year.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "年度日历规划图（Year-at-a-Glance）",
+        "label_en": "Full Year-at-a-Glance Calendar",
+        "png": "notes/latex-year/previews/01-full.png",
+        "webp": "assets/previews/notes--latex-year/01-full.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "books/sleek-template": {
+    "pdf": "main.pdf",
+    "total_pages": 15,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "Libertine 极简双线标题封面",
+        "label_en": "Sleek Ruled Title Cover",
+        "png": "books/sleek-template/previews/01-cover.png",
+        "webp": "assets/previews/books--sleek-template/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-features",
+        "page": 4,
+        "label_zh": "sleek 特性说明与代码块",
+        "label_en": "Features & Code Listings",
+        "png": "books/sleek-template/previews/02-features.png",
+        "webp": "assets/previews/books--sleek-template/02-features.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-theorems",
+        "page": 9,
+        "label_zh": "sleek-theorems 定理环境展示",
+        "label_en": "Theorem Environments",
+        "png": "books/sleek-template/previews/03-theorems.png",
+        "webp": "assets/previews/books--sleek-template/03-theorems.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-listings",
+        "page": 11,
+        "label_zh": "sleek-listings 代码样式与表格",
+        "label_en": "Listings & Styling",
+        "png": "books/sleek-template/previews/04-listings.png",
+        "webp": "assets/previews/books--sleek-template/04-listings.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/se2thesis": {
+    "pdf": "se2thesis-master-thesis-example.pdf",
+    "total_pages": 17,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "Passau SE2 硕士论文封面（无校徽）",
+        "label_en": "SE2 Master's Thesis Cover",
+        "png": "thesis/se2thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--se2thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-abstract",
+        "page": 5,
+        "label_zh": "英德双语摘要页",
+        "label_en": "Bilingual EN/DE Abstract",
+        "png": "thesis/se2thesis/previews/02-abstract.png",
+        "webp": "assets/previews/thesis--se2thesis/02-abstract.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-ch1",
+        "page": 11,
+        "label_zh": "第一章正文版式",
+        "label_en": "Chapter 1 Typography",
+        "png": "thesis/se2thesis/previews/03-ch1.png",
+        "webp": "assets/previews/thesis--se2thesis/03-ch1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-ai-decl",
+        "page": 15,
+        "label_zh": "AI 辅助工具使用声明表",
+        "label_en": "Use of AI-Based Tools Table",
+        "png": "thesis/se2thesis/previews/04-ai-decl.png",
+        "webp": "assets/previews/thesis--se2thesis/04-ai-decl.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

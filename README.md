@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**113 套精选开源 LaTeX 模板 · 9 大分类 · 480 张真实编译截图 · 含 20 套 Beamer 主题与国内外高校汇总**
+**118 套精选开源 LaTeX 模板 · 9 大分类 · 496 张真实编译截图 · 含 20 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-113-334155?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-118-334155?style=flat-square)](#模板总目录)
 [![Beamer](https://img.shields.io/badge/Beamer_Themes-20-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-480-64748b?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-496-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -33,12 +33,12 @@
 ```text
 latex-templates-hub/
 |-- slides/              # 演示文稿 Beamer（20 套）
-|-- thesis/              # 学位论文（20 套）
-|-- books/               # 书籍与教材（9 套）
-|-- papers/              # 学术论文与预印本（10 套）
+|-- thesis/              # 学位论文（21 套）
+|-- books/               # 书籍与教材（10 套）
+|-- papers/              # 学术论文与预印本（12 套）
 |-- resumes/             # 简历与 CV（12 套）
 |-- posters/             # 学术海报（8 套）
-|-- notes/               # 笔记与速查表（9 套）
+|-- notes/               # 笔记与速查表（10 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（15 套）
 |-- diagrams/            # 科研绘图与 TikZ（10 套）
 |-- catalog/             # 结构化 JSON 数据清单
@@ -78,7 +78,7 @@ latex-templates-hub/
 | <img src="slides/westlake-beamer/previews/01-title.png" width="104" alt="西湖大学 TUG 波纹蓝 Beamer 主题（无校徽版）"/> | **西湖大学 TUG 波纹蓝 Beamer 主题（无校徽版）**<br/><sub>LPPL-1.3c+ 清爽西湖蓝底部波纹与顶部进度条 Beamer 主题（XeLaTeX）</sub> | `XeLaTeX` | `LPPL-1.3c+` | `Verified` | [上游仓库](https://github.com/Westlake-TUG/beamertheme-westlake) | [使用/AI指南](./slides/westlake-beamer/README.md)<br/>[模块截图](./slides/westlake-beamer/README_SHOWCASE.md) |
 | <img src="slides/sustech-slides/previews/01-title.png" width="104" alt="南科大风格双语组会与论文汇报 Beamer（无校徽版）"/> | **南科大风格双语组会与论文汇报 Beamer（无校徽版）**<br/><sub>Apache-2.0 石板蓝圆角标题+暖橙强调色中文科研组会/论文分享模板（25 页）</sub> | `XeLaTeX` | `Apache-2.0` | `Verified` | [上游仓库](https://github.com/yhbcode000/sustech-slides-template) | [使用/AI指南](./slides/sustech-slides/README.md)<br/>[模块截图](./slides/sustech-slides/README_SHOWCASE.md) |
 
-### 学位论文 (20)
+### 学位论文 (21)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -102,8 +102,9 @@ latex-templates-hub/
 | <img src="thesis/infufrgs/previews/01-cover.png" width="104" alt="巴西南里奥格兰德联邦大学计算机学院学位论文类"/> | **巴西南里奥格兰德联邦大学计算机学院学位论文类**<br/><sub>LPPL-1.3c+ 巴西高校经典 ABNT2 标准学位论文类（无校徽纯文本版）</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [上游仓库](https://github.com/schnorr/infufrgs) | [使用/AI指南](./thesis/infufrgs/README.md)<br/>[模块截图](./thesis/infufrgs/README_SHOWCASE.md) |
 | <img src="thesis/jaist-thesis/previews/01-cover.png" width="104" alt="日本北陆先端科学技术大学院大学学位论文模板"/> | **日本北陆先端科学技术大学院大学学位论文模板**<br/><sub>MIT 日本国立先端研英文版学位论文类，模块化结构且零校徽（XeLaTeX）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/xuing/jaist-thesis-latex) | [使用/AI指南](./thesis/jaist-thesis/README.md)<br/>[模块截图](./thesis/jaist-thesis/README_SHOWCASE.md) |
 | <img src="thesis/hosei-thesis/previews/01-cover.png" width="104" alt="日本法政大学理工学研究科双语修士论文模板"/> | **日本法政大学理工学研究科双语修士论文模板**<br/><sub>MIT 日英双语封面（含振假名）与写作指引框修士论文模板（LuaLaTeX + upBibTeX）</sub> | `LuaLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/zi-ang-liu/hosei-thesis-template) | [使用/AI指南](./thesis/hosei-thesis/README.md)<br/>[模块截图](./thesis/hosei-thesis/README_SHOWCASE.md) |
+| <img src="thesis/se2thesis/previews/01-cover.png" width="104" alt="德国帕绍大学 SE2 学位论文类（含 AI 声明表）"/> | **德国帕绍大学 SE2 学位论文类（含 AI 声明表）**<br/><sub>LPPL-1.3c 德国计算机学位论文类，原生内置 AI 辅助工具使用声明页</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/se2p/se2thesis) | [使用/AI指南](./thesis/se2thesis/README.md)<br/>[模块截图](./thesis/se2thesis/README_SHOWCASE.md) |
 
-### 书籍与教材 (9)
+### 书籍与教材 (10)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -116,8 +117,9 @@ latex-templates-hub/
 | <img src="books/tufte-latex/previews/01-cover.png" width="104" alt="Tufte-LaTeX 经典边注书籍与讲义类"/> | **Tufte-LaTeX 经典边注书籍与讲义类**<br/><sub>Apache-2.0 经典宽边注、边栏引用与全宽图表学术书/讲义类（官方上游）</sub> | `pdfLaTeX` | `Apache-2.0` | `Verified` | [上游仓库](https://github.com/Tufte-LaTeX/tufte-latex) | [使用/AI指南](./books/tufte-latex/README.md)<br/>[模块截图](./books/tufte-latex/README_SHOWCASE.md) |
 | <img src="books/pmichaillat-latex-book/previews/01-cover.png" width="104" alt="极简现代学术专著与教材模板（Michaillat）"/> | **极简现代学术专著与教材模板（Michaillat）**<br/><sub>MIT 极简克制的经济学/社科专著类，含 9 章+3 附录+定理证明完整范例（69 页）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/pmichaillat/latex-book) | [使用/AI指南](./books/pmichaillat-latex-book/README.md)<br/>[模块截图](./books/pmichaillat-latex-book/README_SHOWCASE.md) |
 | <img src="books/zhbook/previews/01-cover.png" width="104" alt="zhbook 简洁中文学术书籍模板"/> | **zhbook 简洁中文学术书籍模板**<br/><sub>MIT 清爽中文教材与专著文档类，含定理/例题/证明/三线表与双摘要（27 页）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/andy123t/zhbook) | [使用/AI指南](./books/zhbook/README.md)<br/>[模块截图](./books/zhbook/README_SHOWCASE.md) |
+| <img src="books/sleek-template/previews/01-cover.png" width="104" alt="Sleek 现代模块化教材与报告套件（Libertine 风）"/> | **Sleek 现代模块化教材与报告套件（Libertine 风）**<br/><sub>MIT 比利时列日风格四件套宏包（title/theorems/listings/sleek，15 页）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/francois-rozet/sleek-template) | [使用/AI指南](./books/sleek-template/README.md)<br/>[模块截图](./books/sleek-template/README_SHOWCASE.md) |
 
-### 学术论文与预印本 (10)
+### 学术论文与预印本 (12)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -131,6 +133,8 @@ latex-templates-hub/
 | <img src="papers/scipaper/previews/01-title.png" width="104" alt="SciPaper 现代双栏科研期刊论文类"/> | **SciPaper 现代双栏科研期刊论文类**<br/><sub>MIT 极简现代化学/材料/物理通信双栏类，含行号、ORCID 与跨栏图表</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/pauliacomi/scipaper-latex-class) | [使用/AI指南](./papers/scipaper/README.md)<br/>[模块截图](./papers/scipaper/README_SHOWCASE.md) |
 | <img src="papers/adonis/previews/01-cover.png" width="104" alt="Adonis 杂志级极简衬线学术文章类"/> | **Adonis 杂志级极简衬线学术文章类**<br/><sub>MIT 极优雅单栏/双栏现代期刊衬线排版类，含斜体摘要与底部机构栏</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/NicholasMamo/adonis-template) | [使用/AI指南](./papers/adonis/README.md)<br/>[模块截图](./papers/adonis/README_SHOWCASE.md) |
 | <img src="papers/cs-techrep/previews/01-page1.png" width="104" alt="cs-techrep 计算机科学 IMRaD 技术报告类"/> | **cs-techrep 计算机科学 IMRaD 技术报告类**<br/><sub>LPPL-1.3c 德国 CTAN 收录计算机学院技术报告与实验规范文档类（IEEE 风格）</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/cyberlytics/cs-techrep) | [使用/AI指南](./papers/cs-techrep/README.md)<br/>[模块截图](./papers/cs-techrep/README_SHOWCASE.md) |
+| <img src="papers/lapreprint/previews/01-page1.png" width="104" alt="LaPreprint 现代预印本论文类（bioRxiv / eLife 风）"/> | **LaPreprint 现代预印本论文类（bioRxiv / eLife 风）**<br/><sub>MIT 极高颜值边栏元数据+审稿行号现代预印本模板（零警告）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/LaPreprint/LaPreprint) | [使用/AI指南](./papers/lapreprint/README.md)<br/>[模块截图](./papers/lapreprint/README_SHOWCASE.md) |
+| <img src="papers/jphilart/previews/01-page1.png" width="104" alt="Journal of Philosophy 人文哲学期刊论文类"/> | **Journal of Philosophy 人文哲学期刊论文类**<br/><sub>LPPL-1.3c 经典 Baskerville 衬线与首字下沉人文学科期刊类（零图片）</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/vtex-soft/texsupport.jphilart) | [使用/AI指南](./papers/jphilart/README.md)<br/>[模块截图](./papers/jphilart/README_SHOWCASE.md) |
 
 ### 简历与 CV (12)
 
@@ -162,7 +166,7 @@ latex-templates-hub/
 | <img src="posters/modernposter/previews/01-full.png" width="104" alt="Modernposter Metropolis 风格双栏 A0 海报类"/> | **Modernposter Metropolis 风格双栏 A0 海报类**<br/><sub>CC-BY-SA-4.0 极简现代 Metropolis 配色双栏 a0poster 类（22 KB 零位图）</sub> | `pdfLaTeX` | `CC-BY-SA-4.0` | `Verified` | [上游仓库](https://github.com/derlerd/modernposter) | [使用/AI指南](./posters/modernposter/README.md)<br/>[模块截图](./posters/modernposter/README_SHOWCASE.md) |
 | <img src="posters/msp-poster/previews/01-full.png" width="104" alt="MSP 多主题无校徽学术海报宏包"/> | **MSP 多主题无校徽学术海报宏包**<br/><sub>LPPL-1.3c 支持 10 套内置配色的极简分栏学术海报包（零真实校徽）</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/m2ci-msp/msp-poster-package) | [使用/AI指南](./posters/msp-poster/README.md)<br/>[模块截图](./posters/msp-poster/README_SHOWCASE.md) |
 
-### 笔记与讲义 (9)
+### 笔记与讲义 (10)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -175,6 +179,7 @@ latex-templates-hub/
 | <img src="notes/project-logbook/previews/01-cover.png" width="104" alt="Project Logbook 科研实验与会议日志类"/> | **Project Logbook 科研实验与会议日志类**<br/><sub>Apache-2.0 多协作者科研日志类，含会议纪要、分级待办与实验表格</sub> | `pdfLaTeX` | `Apache-2.0` | `Verified` | [上游仓库](https://github.com/apalha/project-logbook) | [使用/AI指南](./notes/project-logbook/README.md)<br/>[模块截图](./notes/project-logbook/README_SHOWCASE.md) |
 | <img src="notes/latex-datasheet/previews/01-overview.png" width="104" alt="电子器件与工程数据手册类（Datasheet）"/> | **电子器件与工程数据手册类（Datasheet）**<br/><sub>LPPL-1.3c 经典芯片与硬件产品规格书文档类，含引脚框图、曲线与电气表</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/PetteriAimonen/latex-datasheet-template) | [使用/AI指南](./notes/latex-datasheet/README.md)<br/>[模块截图](./notes/latex-datasheet/README_SHOWCASE.md) |
 | <img src="notes/cheatsheet-template/previews/01-full.png" width="104" alt="三栏横向数学与课程速查表模板"/> | **三栏横向数学与课程速查表模板**<br/><sub>MIT 清爽蓝白高密度三栏横向速查表（单页 A4 零溢出零警告）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/HuberNicolas/cheatsheet-template) | [使用/AI指南](./notes/cheatsheet-template/README.md)<br/>[模块截图](./notes/cheatsheet-template/README_SHOWCASE.md) |
+| <img src="notes/latex-year/previews/01-full.png" width="104" alt="Year-at-a-Glance 年度日历与重要节点规划图"/> | **Year-at-a-Glance 年度日历与重要节点规划图**<br/><sub>BlueOak-1.0.0 极简一页全年日历规划工具（彩色事件徽标与时间表）</sub> | `pdfLaTeX` | `BlueOak-1.0.0` | `Verified` | [上游仓库](https://github.com/lukehsiao/latex-year) | [使用/AI指南](./notes/latex-year/README.md)<br/>[模块截图](./notes/latex-year/README_SHOWCASE.md) |
 
 ### 作业与试卷 (15)
 
@@ -267,7 +272,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **113 open-source LaTeX templates** across **9 categories** (including **20 Beamer presentation themes** and **20 university thesis classes**), verified locally with **480 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **118 open-source LaTeX templates** across **9 categories** (including **20 Beamer presentation themes** and **21 university thesis classes**), verified locally with **496 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -303,7 +308,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="slides/westlake-beamer/previews/01-title.png" width="104" alt="Westlake University TUG Beamer Theme (Logo-Free)"/> | **Westlake University TUG Beamer Theme (Logo-Free)**<br/><sub>LPPL-1.3c+ clean blue wave-footer Beamer theme with progress header (XeLaTeX)</sub> | `XeLaTeX` | `LPPL-1.3c+` | `Verified` | [Upstream](https://github.com/Westlake-TUG/beamertheme-westlake) | [Guide](./slides/westlake-beamer/README.md)<br/>[Showcase](./slides/westlake-beamer/README_SHOWCASE.md) |
 | <img src="slides/sustech-slides/previews/01-title.png" width="104" alt="SUSTech-Style Bilingual Research Group Beamer (Logo-Free)"/> | **SUSTech-Style Bilingual Research Group Beamer (Logo-Free)**<br/><sub>Apache-2.0 slate-blue and amber bilingual Chinese research group slides (25 pp)</sub> | `XeLaTeX` | `Apache-2.0` | `Verified` | [Upstream](https://github.com/yhbcode000/sustech-slides-template) | [Guide](./slides/sustech-slides/README.md)<br/>[Showcase](./slides/sustech-slides/README_SHOWCASE.md) |
 
-### Theses & Dissertations (20)
+### Theses & Dissertations (21)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -327,8 +332,9 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="thesis/infufrgs/previews/01-cover.png" width="104" alt="UFRGS Institute of Informatics Thesis Class (Brazil, ABNT2)"/> | **UFRGS Institute of Informatics Thesis Class (Brazil, ABNT2)**<br/><sub>LPPL-1.3c+ Brazilian ABNT2-compliant thesis class from UFRGS INF (logo-free)</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [Upstream](https://github.com/schnorr/infufrgs) | [Guide](./thesis/infufrgs/README.md)<br/>[Showcase](./thesis/infufrgs/README_SHOWCASE.md) |
 | <img src="thesis/jaist-thesis/previews/01-cover.png" width="104" alt="JAIST Master's/Doctoral Thesis Template (Japan)"/> | **JAIST Master's/Doctoral Thesis Template (Japan)**<br/><sub>MIT clean English thesis class for JAIST (XeLaTeX, modular, logo-free)</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/xuing/jaist-thesis-latex) | [Guide](./thesis/jaist-thesis/README.md)<br/>[Showcase](./thesis/jaist-thesis/README_SHOWCASE.md) |
 | <img src="thesis/hosei-thesis/previews/01-cover.png" width="104" alt="Hosei University Bilingual Thesis Template (LuaLaTeX)"/> | **Hosei University Bilingual Thesis Template (LuaLaTeX)**<br/><sub>MIT bilingual thesis class with furigana cover and chapter guidance boxes</sub> | `LuaLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/zi-ang-liu/hosei-thesis-template) | [Guide](./thesis/hosei-thesis/README.md)<br/>[Showcase](./thesis/hosei-thesis/README_SHOWCASE.md) |
+| <img src="thesis/se2thesis/previews/01-cover.png" width="104" alt="University of Passau SE2 Thesis Class (w/ AI Tools Table)"/> | **University of Passau SE2 Thesis Class (w/ AI Tools Table)**<br/><sub>LPPL-1.3c German CS thesis class featuring a modern AI-tools declaration table</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/se2p/se2thesis) | [Guide](./thesis/se2thesis/README.md)<br/>[Showcase](./thesis/se2thesis/README_SHOWCASE.md) |
 
-### Books & Textbooks (9)
+### Books & Textbooks (10)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -341,8 +347,9 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="books/tufte-latex/previews/01-cover.png" width="104" alt="Tufte-LaTeX Book & Handout Classes"/> | **Tufte-LaTeX Book & Handout Classes**<br/><sub>Apache-2.0 Tufte-inspired sidenote, margin-citation, and full-width figure classes</sub> | `pdfLaTeX` | `Apache-2.0` | `Verified` | [Upstream](https://github.com/Tufte-LaTeX/tufte-latex) | [Guide](./books/tufte-latex/README.md)<br/>[Showcase](./books/tufte-latex/README_SHOWCASE.md) |
 | <img src="books/pmichaillat-latex-book/previews/01-cover.png" width="104" alt="Minimalist Academic Monograph & Book Template"/> | **Minimalist Academic Monograph & Book Template**<br/><sub>MIT minimalist academic book template with 9 chapters, 3 appendices, and theorems (69 pp)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/pmichaillat/latex-book) | [Guide](./books/pmichaillat-latex-book/README.md)<br/>[Showcase](./books/pmichaillat-latex-book/README_SHOWCASE.md) |
 | <img src="books/zhbook/previews/01-cover.png" width="104" alt="zhbook Minimalist Chinese Academic Book Template"/> | **zhbook Minimalist Chinese Academic Book Template**<br/><sub>MIT clean Chinese textbook/monograph class with theorems, examples, and tables (27 pp)</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/andy123t/zhbook) | [Guide](./books/zhbook/README.md)<br/>[Showcase](./books/zhbook/README_SHOWCASE.md) |
+| <img src="books/sleek-template/previews/01-cover.png" width="104" alt="Sleek Modular Academic Book & Report Template"/> | **Sleek Modular Academic Book & Report Template**<br/><sub>MIT clean 4-package academic template with Libertine, theorems, and listings</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/francois-rozet/sleek-template) | [Guide](./books/sleek-template/README.md)<br/>[Showcase](./books/sleek-template/README_SHOWCASE.md) |
 
-### Papers & Preprints (10)
+### Papers & Preprints (12)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -356,6 +363,8 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="papers/scipaper/previews/01-title.png" width="104" alt="SciPaper Modern Two-Column Journal Article Class"/> | **SciPaper Modern Two-Column Journal Article Class**<br/><sub>MIT clean two-column scientific communication class with line numbers & ORCID</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/pauliacomi/scipaper-latex-class) | [Guide](./papers/scipaper/README.md)<br/>[Showcase](./papers/scipaper/README_SHOWCASE.md) |
 | <img src="papers/adonis/previews/01-cover.png" width="104" alt="Adonis Editorial Serif Academic Article Class"/> | **Adonis Editorial Serif Academic Article Class**<br/><sub>MIT editorial-grade serif article class with italic abstract and footer metadata</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/NicholasMamo/adonis-template) | [Guide](./papers/adonis/README.md)<br/>[Showcase](./papers/adonis/README_SHOWCASE.md) |
 | <img src="papers/cs-techrep/previews/01-page1.png" width="104" alt="cs-techrep Computer Science Technical Report Class (CTAN)"/> | **cs-techrep Computer Science Technical Report Class (CTAN)**<br/><sub>LPPL-1.3c CTAN CS technical report class in clean IEEE-style IMRaD layout</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/cyberlytics/cs-techrep) | [Guide](./papers/cs-techrep/README.md)<br/>[Showcase](./papers/cs-techrep/README_SHOWCASE.md) |
+| <img src="papers/lapreprint/previews/01-page1.png" width="104" alt="LaPreprint Modern Scientific Preprint Class"/> | **LaPreprint Modern Scientific Preprint Class**<br/><sub>MIT eLife/bioRxiv-inspired preprint class with sidebar metadata & line numbers</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/LaPreprint/LaPreprint) | [Guide](./papers/lapreprint/README.md)<br/>[Showcase](./papers/lapreprint/README_SHOWCASE.md) |
+| <img src="papers/jphilart/previews/01-page1.png" width="104" alt="Journal of Philosophy Article Class (CTAN / VTeX)"/> | **Journal of Philosophy Article Class (CTAN / VTeX)**<br/><sub>LPPL-1.3c classic Baskerville humanities journal class with drop caps</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/vtex-soft/texsupport.jphilart) | [Guide](./papers/jphilart/README.md)<br/>[Showcase](./papers/jphilart/README_SHOWCASE.md) |
 
 ### Resumes & CVs (12)
 
@@ -387,7 +396,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="posters/modernposter/previews/01-full.png" width="104" alt="Modernposter 2-Column A0 Poster Class (CTAN)"/> | **Modernposter 2-Column A0 Poster Class (CTAN)**<br/><sub>CC-BY-SA-4.0 minimalist Metropolis-inspired 2-column a0poster class (zero assets)</sub> | `pdfLaTeX` | `CC-BY-SA-4.0` | `Verified` | [Upstream](https://github.com/derlerd/modernposter) | [Guide](./posters/modernposter/README.md)<br/>[Showcase](./posters/modernposter/README_SHOWCASE.md) |
 | <img src="posters/msp-poster/previews/01-full.png" width="104" alt="MSP Multi-Theme Academic Poster Package"/> | **MSP Multi-Theme Academic Poster Package**<br/><sub>LPPL-1.3c flexible academic poster package with 10 switchable color themes (logo-free)</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/m2ci-msp/msp-poster-package) | [Guide](./posters/msp-poster/README.md)<br/>[Showcase](./posters/msp-poster/README_SHOWCASE.md) |
 
-### Notes & Handouts (9)
+### Notes & Handouts (10)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -400,6 +409,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="notes/project-logbook/previews/01-cover.png" width="104" alt="Project Logbook Research & Meeting Diary Class"/> | **Project Logbook Research & Meeting Diary Class**<br/><sub>Apache-2.0 multi-contributor research logbook with meeting boxes and priority todos</sub> | `pdfLaTeX` | `Apache-2.0` | `Verified` | [Upstream](https://github.com/apalha/project-logbook) | [Guide](./notes/project-logbook/README.md)<br/>[Showcase](./notes/project-logbook/README_SHOWCASE.md) |
 | <img src="notes/latex-datasheet/previews/01-overview.png" width="104" alt="Electronics & Hardware Datasheet Class"/> | **Electronics & Hardware Datasheet Class**<br/><sub>LPPL-1.3c classic semiconductor-style datasheet class with pinout, plot, and spec tables</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/PetteriAimonen/latex-datasheet-template) | [Guide](./notes/latex-datasheet/README.md)<br/>[Showcase](./notes/latex-datasheet/README_SHOWCASE.md) |
 | <img src="notes/cheatsheet-template/previews/01-full.png" width="104" alt="3-Column Landscape Math & Exam Cheatsheet"/> | **3-Column Landscape Math & Exam Cheatsheet**<br/><sub>MIT crisp blue-and-white 3-column landscape A4 cheatsheet (zero warnings)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/HuberNicolas/cheatsheet-template) | [Guide](./notes/cheatsheet-template/README.md)<br/>[Showcase](./notes/cheatsheet-template/README_SHOWCASE.md) |
+| <img src="notes/latex-year/previews/01-full.png" width="104" alt="Year-at-a-Glance Annual Calendar & Milestones Planner"/> | **Year-at-a-Glance Annual Calendar & Milestones Planner**<br/><sub>BlueOak-1.0.0 clean single-page annual calendar with color-coded milestones</sub> | `pdfLaTeX` | `BlueOak-1.0.0` | `Verified` | [Upstream](https://github.com/lukehsiao/latex-year) | [Guide](./notes/latex-year/README.md)<br/>[Showcase](./notes/latex-year/README_SHOWCASE.md) |
 
 ### Homework & Exams (15)
 

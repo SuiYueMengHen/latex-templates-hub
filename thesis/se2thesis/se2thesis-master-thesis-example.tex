@@ -1,0 +1,121 @@
+\documentclass[%
+  chapterprefix=false,%
+  open=right,%
+  twoside=true,%
+  paper=a4,%
+  logofile={},%
+  logoalignment=right,%
+  thesistype=master,%
+  UKenglish,%
+]{se2thesis}
+\listfiles
+\usepackage[ngerman,main=UKenglish]{babel}
+\usepackage{blindtext}
+\usepackage[%
+  csquotes=true,%
+  booktabs=true,%
+  siunitx=true,%
+  minted=false,%
+  selnolig=true,%
+  widowcontrol=false,%
+  microtype=true,%
+  biblatex=numeric,%
+  cleveref=true,%
+]{se2packages}
+
+\begin{filecontents}{\jobname.bib}
+  @book{Knu86,
+    author = {Knuth, Donald E.},
+    year = {1986},
+    title = {The \TeX book},
+  }
+\end{filecontents}
+\addbibresource{\jobname.bib}
+
+\usepackage{hyperref}
+
+\author{Stephan Lukasczyk}
+\title{A Master Thesis Example Document}
+\degreeprogramme{Computer Science}
+\matrnumber{0815}
+\supervisor{Prof.\,Dr.~Max Mustermann}
+\external{Prof.~John Doe,~PhD}
+\advisor{Marianne Musterfrau}
+\department{Faculty of Examples}
+\institute{Chair of Example}
+\location{Passau}
+
+\usepackage[capitalise]{cleveref}
+%\crefname{resq}{research question}{research questions}
+\Crefname{resq}{Research Question}{Research Questions}
+
+\begin{document}
+
+\frontmatter
+
+\maketitle
+
+\authorshipDeclaration
+
+\begin{abstract}
+  An English abstract to the thesis.
+\end{abstract}
+
+\begin{abstract}[german]
+  Eine deutschsprachige Zusammenfassung der Arbeit.
+\end{abstract}
+
+\begin{acknowledgements}
+  Some acknowledgements.
+\end{acknowledgements}
+
+\tableofcontents
+
+\mainmatter
+
+\blinddocument
+
+\section{Further Examples}
+
+We could reference the \TeX{} book~\autocite{Knu86}.  And we want to reference
+\cref{rq:1} and \cref{hyp:1} here.
+
+\begin{resq}\label{rq:1}
+    What is \(41 + 1\)?
+\end{resq}
+
+\begin{hyp}\label{hyp:1}
+  We hypothesise that the answer to \cref{rq:1} is 42!
+\end{hyp}
+
+And using the auto-cite functionality to cite Knuth~\autocite{Knu86}.
+
+\backmatter
+
+\begin{aiusagetable}
+  \aitool{DeepL Translator}
+    \aiusage{
+      use   = {Translation of text passages},
+      parts = {Entire thesis},
+    }
+  \aitool{ChatGPT (OpenAI)}
+    \aiusage{
+      use   = {Generation of text suggestions, marked in the text},
+      parts = {Chapter 1, Section 1.1},
+    }
+    \aiusage{
+      use     = {Questions on the topic of the thesis},
+      parts   = {Chapter 2},
+      remarks = {Answers were verified with own literature research},
+    }
+  \aitool{GitHub Copilot}
+    \aiusage{
+      use     = {Code completion while implementing the prototype},
+      parts   = {Implementation},
+      remarks = {All suggestions were reviewed and tested},
+    }
+\end{aiusagetable}
+
+\printbibliography
+
+\end{document}

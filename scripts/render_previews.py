@@ -1059,6 +1059,47 @@ SPECS = {
             ("02-page2", 2, "结论段落与参考文献排版", "Conclusion & References"),
         ],
     ),
+    "papers/lapreprint": (
+        "main.pdf",
+        [
+            ("01-page1", 1, "eLife/bioRxiv 风格左侧元数据栏与摘要", "Sidebar Metadata, Title & Abstract"),
+            ("02-page2", 2, "全宽图表与双栏阅读体验", "Full-Width Float & Reading Flow"),
+            ("03-methods", 5, "方法与结果行号审稿排版", "Methods, Results & Line Numbers"),
+            ("04-refs", 8, "参考文献与致谢栏", "References & Acknowledgments"),
+        ],
+    ),
+    "papers/jphilart": (
+        "sample.pdf",
+        [
+            ("01-page1", 1, "Journal of Philosophy 首字下沉 Baskerville 首页", "Drop-Cap Baskerville Front Page"),
+            ("02-page2", 2, "人文哲学正文与脚注规范", "Humanities Body & Footnotes"),
+            ("03-page4", 4, "文献引用与结语排版", "Citations & Closing"),
+        ],
+    ),
+    "notes/latex-year": (
+        "year.pdf",
+        [
+            ("01-full", 1, "年度日历规划图（Year-at-a-Glance）", "Full Year-at-a-Glance Calendar"),
+        ],
+    ),
+    "books/sleek-template": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "Libertine 极简双线标题封面", "Sleek Ruled Title Cover"),
+            ("02-features", 4, "sleek 特性说明与代码块", "Features & Code Listings"),
+            ("03-theorems", 9, "sleek-theorems 定理环境展示", "Theorem Environments"),
+            ("04-listings", 11, "sleek-listings 代码样式与表格", "Listings & Styling"),
+        ],
+    ),
+    "thesis/se2thesis": (
+        "se2thesis-master-thesis-example.pdf",
+        [
+            ("01-cover", 1, "Passau SE2 硕士论文封面（无校徽）", "SE2 Master's Thesis Cover"),
+            ("02-abstract", 5, "英德双语摘要页", "Bilingual EN/DE Abstract"),
+            ("03-ch1", 11, "第一章正文版式", "Chapter 1 Typography"),
+            ("04-ai-decl", 15, "AI 辅助工具使用声明表", "Use of AI-Based Tools Table"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
