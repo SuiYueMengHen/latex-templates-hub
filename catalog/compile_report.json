@@ -306,13 +306,13 @@
     "tail": ""
   },
   "slides/scu-beamer": {
-    "status": "PDF_WITH_WARN",
-    "rc": 12,
-    "pages": 45,
-    "size_kb": 2922.6,
-    "time_s": 22.0,
+    "status": "OK",
+    "rc": 0,
+    "pages": 46,
+    "size_kb": 2749.7,
+    "time_s": 172.1,
     "pdf": "main.pdf",
-    "tail": "  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: Missing input file 'main.toc' (or dependence on it) from following:\n  No file main.toc.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Reference `fig:ZhangmenBtdzt' on page 24 undefined on input line 18\n  Reference `fig:ZhangmenWsdzt' on page 24 undefined on input line 18"
+    "tail": ""
   },
   "slides/thubeamer-yang": {
     "status": "OK",
@@ -1617,6 +1617,42 @@
     "size_kb": 80.0,
     "time_s": 6.4,
     "pdf": "example.pdf",
+    "tail": ""
+  },
+  "slides/epfl-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 30,
+    "size_kb": 124.6,
+    "time_s": 15.6,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "homework-exams/erc-grant": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 99.7,
+    "time_s": 17.8,
+    "pdf": "part-B1/erc-B1.pdf",
+    "tail": ""
+  },
+  "homework-exams/exam-template": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 99.2,
+    "time_s": 2.9,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "diagrams/tikz-optics": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 34,
+    "size_kb": 320.2,
+    "time_s": 27.8,
+    "pdf": "doc/tikz-optics.en.pdf",
     "tail": ""
   }
 }

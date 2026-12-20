@@ -718,5 +718,21 @@
   "posters/ucla-poster": {
     "url": "https://github.com/wusunlab/beamerposter-ucla",
     "commit": "1791fd3246537d076428ebd19f011f72ac554824"
+  },
+  "slides/epfl-beamer": {
+    "url": "https://github.com/jupall/EPFLtemplate",
+    "commit": "058f4877f55460d8ff28e83aae19adb52d661ad6"
+  },
+  "homework-exams/erc-grant": {
+    "url": "https://github.com/PierreSenellart/erc-latex-template",
+    "commit": "b271b6eef121987187b8f2988e77b069d9ab0726"
+  },
+  "homework-exams/exam-template": {
+    "url": "https://github.com/lowrank/exam-template",
+    "commit": "26547c3fe2d22ba151198da0398a48de839a5548"
+  },
+  "diagrams/tikz-optics": {
+    "url": "https://github.com/fruchart/tikz-optics",
+    "commit": "6f54dbdccd0dddb02825394021f769eef1bce51b"
   }
 }

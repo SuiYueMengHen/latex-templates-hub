@@ -147,35 +147,13 @@
       }
     { Fandol }
       {
-        \setsansfont { Latin~Modern~Sans }%                    sans      - Latin Modern Sans
-          [%
-            UprightFeatures = {%
-              SmallCapsFont = { NewCMSans10-Regular },%        (sc)      - New Computer Modern Sans Regular
-              SmallCapsFeatures = { Letters = SmallCaps }%
-            },%
-            ItalicFeatures = {%
-              SmallCapsFont = { NewCMSans08-Oblique },%        (it-sc)   - New Computer Modern Sans Oblique
-              SmallCapsFeatures = { Letters = SmallCaps }%
-            },%
-            BoldFeatures = {%
-              SmallCapsFont = { NewCMSans10-Regular },%        (bold-sc) - New Computer Modern Sans Regular(FakeBold)
-              SmallCapsFeatures = { Letters = SmallCaps, FakeBold = 3.6 }%
-            },%
-            BoldItalicFeatures = {%
-              SmallCapsFont = { NewCMSans08-Oblique },%        (bf-itsc) - New Computer Modern Sans Oblique(FakeBold)
-              SmallCapsFeatures = { Letters = SmallCaps, FakeBold = 2.8 }%
-            }%
-          ]%
-        \setmonofont { Latin~Modern~Mono }%                    mono      - Latin Modern Mono
-          [%
-            ItalicFont = { Latin~Modern~Mono~Slanted }%        (italic)  - Latin Modern Mono Slanted
-          ]%
-        \ctexset { fontset=fandol }%                           CJK       - Fandol(CTeX)
-        \setCJKsansfont { FandolHei }%                         CJKsans   - FandolHei
-          [%
-            BoldFont   = { *-Bold },%                          (bold)    - FandolHei Bold
-            ItalicFont = { FandolKai }%                        (italic)  - FandolKai
-          ]%
+        \IfFontExistsTF{Latin Modern Sans}
+          { \setsansfont { Latin~Modern~Sans } }
+          { \setsansfont { lmsans10-regular.otf } [ BoldFont = lmsans10-bold.otf, ItalicFont = lmsans10-oblique.otf, BoldItalicFont = lmsans10-boldoblique.otf ] }
+        \IfFontExistsTF{Latin Modern Mono}
+          { \setmonofont { Latin~Modern~Mono } [ ItalicFont = { Latin~Modern~Mono~Slanted } ] }
+          { \setmonofont { lmmono10-regular.otf } [ ItalicFont = lmmonoslant10-regular.otf ] }
+        \ctexset { fontset=fandol }%
       }
     { Source-Han }
       {
@@ -285,7 +263,7 @@
 \str_case:VnF \l__scu_math_font_tl
   {
     { XITS } { \setmathfont { XITS~Math } }%              math      - XITS
-    { LM }   { \setmathfont { Latin~Modern~Math } }%      math      - Latin Modern
+    { LM }   { \IfFontExistsTF{Latin Modern Math}{\setmathfont{Latin~Modern~Math}}{\setmathfont{latinmodern-math.otf}} }%      math      - Latin Modern
   }
   { \exp_args:NV \setmathfont \l__scu_math_font_tl }%     math      - <custom>
 % ----------------

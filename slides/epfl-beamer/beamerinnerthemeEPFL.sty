@@ -1,0 +1,422 @@
+% ============================================================
+% beamerinnerthemeEPFL.sty
+% Inner theme: two title page styles, itemize, blocks.
+%
+% TITLE PAGE STYLES
+%   Style A  (default) -- white background, red title box,
+%                          dark-gray role box.
+%   Style B  (photo)   -- full-bleed background image,
+%                          red title strip, semi-transparent
+%                          author box.
+%
+% Switch with:  \titlepagestyle{A}  or  \titlepagestyle{B}
+% ============================================================
+\ProvidesPackage{beamerinnerthemeEPFL}[2025/10/17 EPFL inner theme]
+
+\RequirePackage{tikz}
+\RequirePackage{graphicx}
+
+% natbib (numeric IEEE mode). Loaded with [numbers,square,
+% sort&compress] so \cite{a,b,c} renders as [1,3,7]. The
+% bibliography uses IEEEtranN.bst (full IEEE journal style).
+\RequirePackage[numbers,square,sort&compress]{natbib}
+% bibentry lets \bibentry{key} expand to the full bibliography
+% entry of <key>, which we use inside footnotes for \citefoot.
+% \nobibliography* primes bibentry without emitting \bibdata, so
+% the regular \bibliography{ref} call in \bibliographyframe still
+% works; without the star we'd get a duplicate-\bibdata error.
+\RequirePackage{bibentry}
+\AtBeginDocument{\nobibliography*}
+
+% ---- style selector (A or B) ----
+\def\epfl@titlestyle{A}
+\newcommand{\titlepagestyle}[1]{\def\epfl@titlestyle{#1}}
+
+% ---- optional background-image path ----
+\newif\ifepfl@hasbg\epfl@hasbgfalse
+\newcommand{\epfl@titlebg}{}
+\newcommand{\titlepageimage}[1]{%
+  \renewcommand{\epfl@titlebg}{#1}%
+  \epfl@hasbgtrue
+}
+
+% ---- bottom-left logo strip (Style B title page) ----
+% Each \titlepagelogo[opts]{file} appends one image to a horizontal
+% strip drawn in the bottom-left corner of the Style B title page.
+% Call multiple times to stack logos side by side. Default height
+% is 0.9cm; override per-logo with the optional argument, e.g.
+%   \titlepagelogo[height=0.7cm]{nccr-automation-logo}
+%   \titlepagelogo{another-funder-logo}
+% The strip is vertically centred so logos of different aspect
+% ratios sit on the same baseline.
+\newcommand{\epfl@logos}{}
+\newcommand{\titlepagelogo}[2][height=0.9cm]{%
+  \g@addto@macro\epfl@logos{%
+    \raisebox{-0.5\height}{\includegraphics[#1]{#2}}\hspace{0.35cm}%
+  }%
+}
+
+% ---- Itemize templates ----
+\setbeamertemplate{itemize item}{\raisebox{0.12ex}{\small$\bullet$}}
+\setbeamertemplate{itemize subitem}{\raisebox{0.1ex}{\scriptsize$\blacksquare$}}
+\setbeamertemplate{itemize subsubitem}{\raisebox{0.12ex}{\tiny$\bullet$}}
+
+% ---- Enumerate templates ----
+\setbeamertemplate{enumerate items}[default]
+
+% ---------------------------------------------------------------
+% Title page dispatcher
+% ---------------------------------------------------------------
+\setbeamertemplate{title page}{%
+  \def\epfl@tmp{A}%
+  \ifx\epfl@titlestyle\epfl@tmp
+    \epfl@titlepageA
+  \else
+    \epfl@titlepageB
+  \fi
+}
+
+% ---------------------------------------------------------------
+% STYLE A -- white bg, red title box, dark-gray role box
+% (matches Moonshot_Opponent.pptx)
+% ---------------------------------------------------------------
+\newcommand{\epfl@titlepageA}{%
+  \begin{tikzpicture}[remember picture, overlay]
+
+    % EPFL logo top-left
+    \node[anchor=north west, inner sep=0pt]
+      at ([xshift=0.3cm, yshift=-0.2cm]current page.north west)
+      {\fbox{\scriptsize\color{EPFLRed}\textbf{LOGO}}};
+
+    % Red title box (right side, upper area)
+    \fill[EPFLRed]
+      ([xshift=4.2cm, yshift=-0.8cm]current page.north west)
+      rectangle
+      ([xshift=0cm, yshift=-5.4cm]current page.north east);
+
+    % Title text
+    \node[anchor=north west, text width=10cm,
+          font=\fontsize{18}{24}\selectfont\bfseries\color{white},
+          inner xsep=0.5cm, inner ysep=0.35cm]
+      at ([xshift=4.2cm, yshift=-0.8cm]current page.north west)
+      {\inserttitle};
+
+    % Author + institute (bottom of red box). Single node so the
+    % content stacks vertically and grows upward from the anchor;
+    % text width is set so \\ in \institute is legal (avoids the
+    % "Not allowed in LR mode" error you'd get without it).
+    \node[anchor=south west, text width=11cm, align=left,
+          inner xsep=0.5cm, inner ysep=0.3cm,
+          color=white]
+      at ([xshift=4.2cm, yshift=-5.4cm]current page.north west)
+      {%
+        {\fontsize{11}{13}\selectfont\bfseries\insertauthor}\\[4pt]
+        {\fontsize{9}{11}\selectfont\insertinstitute}%
+      };
+
+    % Dark gray subtitle / role box (bottom-left)
+    \fill[EPFLDarkGray]
+      ([yshift=2.8cm]current page.south west)
+      rectangle
+      ([xshift=4.0cm]current page.south west);
+
+    \node[anchor=center, text width=3.4cm, align=center,
+          font=\fontsize{16}{19}\selectfont\color{white}]
+      at ([xshift=2.0cm, yshift=1.4cm]current page.south west)
+      {\insertsubtitle};
+
+    % Bottom-left logo strip (populated via \titlepagelogo).
+    % Sits in the white band below the red box and to the right
+    % of the dark-gray subtitle box.
+    \node[anchor=south west, inner sep=0pt]
+      at ([xshift=4.2cm, yshift=0.4cm]current page.south west)
+      {\epfl@logos};
+
+    % Date bottom-right
+    \node[anchor=south east,
+          font=\fontsize{8}{10}\selectfont\color{EPFLDarkGray},
+          inner sep=0.3cm]
+      at (current page.south east)
+      {\insertdate};
+
+  \end{tikzpicture}%
+}
+
+% ---------------------------------------------------------------
+% STYLE B -- full-bleed photo, red title strip, dark author box
+% (matches CDC_contraction_2024.pptx)
+%
+% Set the background image with:
+%   \titlepageimage{your-photo.jpg}
+% ---------------------------------------------------------------
+\newcommand{\epfl@titlepageB}{%
+  \begin{tikzpicture}[remember picture, overlay]
+
+    % Full-bleed background image
+    \ifepfl@hasbg
+      \node[anchor=center, inner sep=0pt]
+        at (current page.center)
+        {\includegraphics[width=\paperwidth, height=\paperheight,
+          keepaspectratio=false]{\epfl@titlebg}};
+    \else
+      % Fallback: dark gradient
+      \fill[top color=EPFLDarkGray!60, bottom color=EPFLDarkGray]
+        (current page.south west) rectangle (current page.north east);
+    \fi
+
+    % EPFL logo top-left (white version for photo bg)
+    \node[anchor=north west, inner sep=0pt]
+      at ([xshift=0.3cm, yshift=-0.2cm]current page.north west)
+      {\fbox{\scriptsize\color{white}\textbf{LOGO}}};
+
+    % Red title strip (full width, ~upper-middle of slide)
+    \fill[EPFLRed]
+      ([yshift=-2.5cm]current page.north west)
+      rectangle
+      ([yshift=-4.0cm]current page.north east);
+
+    % Title text inside the red strip
+    \node[anchor=west, text width=14.5cm,
+          font=\fontsize{15}{20}\selectfont\bfseries\color{white},
+          inner xsep=0.5cm]
+      at ([xshift=0.7cm, yshift=-3.25cm]current page.north west)
+      {\inserttitle};
+
+    % Semi-transparent dark author box (below title strip).
+    % The box is a single tikz node so its height grows with the
+    % author/affiliation text -- no more overflow when there are
+    % many lines. The fill is translucent (fill opacity) while the
+    % text stays fully opaque (text opacity=1). Width is fixed at
+    % ~11.2cm to match the previous visual; only the height varies.
+    \node[anchor=north west,
+          text width=10.2cm, align=left,
+          fill=EPFLDarkGray, fill opacity=0.60, text opacity=1,
+          inner xsep=0.5cm, inner ysep=0.35cm,
+          font=\fontsize{11}{14}\selectfont\color{white}]
+      at ([xshift=4.0cm, yshift=-4.2cm]current page.north west)
+      {\textbf{\insertauthor}\\[3pt]\insertinstitute};
+
+    % Bottom-left logo strip (populated via \titlepagelogo)
+    \node[anchor=south west, inner sep=0pt]
+      at ([xshift=0.3cm, yshift=0.35cm]current page.south west)
+      {\epfl@logos};
+
+    % Date bottom-right
+    \node[anchor=south east,
+          font=\fontsize{8}{10}\selectfont\color{white},
+          inner sep=0.3cm]
+      at (current page.south east)
+      {\insertdate};
+
+  \end{tikzpicture}%
+}
+
+% ---- Block environments ----
+\setbeamertemplate{blocks}[rounded][shadow=false]
+
+% ---------------------------------------------------------------
+% FIGURE / TABLE NUMBERING
+%
+% Beamer suppresses caption numbering by default (figures and
+% tables show "Figure:" / "Table:" with no counter). Re-enable
+% the standard LaTeX numbering so \caption{...} produces
+% "Figure 1: ...", "Table 2: ...", etc.
+% ---------------------------------------------------------------
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+
+% ---------------------------------------------------------------
+% THEOREM ENVIRONMENTS -- numbered, plain (not in blocks)
+%
+% Beamer's default wraps theorem/lemma/corollary/definition/
+% example in coloured block boxes and omits numbers. The
+% [ams style] template renders them inline like amsthm
+% (bold "Theorem 1." header, italic body) and enables
+% numbering across all standard theorem-like environments
+% (theorem, lemma, corollary, proposition, definition,
+% example, fact, etc.).
+% ---------------------------------------------------------------
+\setbeamertemplate{theorems}[ams style]
+\setbeamertemplate{theorem begin}{%
+  \normalfont
+  \textbf{\inserttheoremname\ \inserttheoremnumber%
+    \ifx\inserttheoremaddition\@empty\else\ (\inserttheoremaddition)\fi%
+  .}\ \itshape%
+}
+\setbeamertemplate{theorem end}{\par\normalfont}
+
+% ---------------------------------------------------------------
+% SECTION PAGE -- shown automatically at every \section{...}
+%
+% Minimalist layout: section title centered in the middle of the
+% slide, with a thin progress bar just underneath that tracks the
+% reader's position through the *body* of the talk. Appendices
+% and the references section are excluded from the denominator.
+%
+% Mark the boundary between body and back-matter with
+%   \mainend
+% (typically placed just before \appendix or \section{References}).
+% If \mainend is never called, the progress bar uses
+% \inserttotalframenumber as the denominator.
+% ---------------------------------------------------------------
+
+% --- counter that freezes the "main content" frame count ------
+\newcounter{epfl@mainend}
+\setcounter{epfl@mainend}{0}
+\newcommand{\mainend}{%
+  \immediate\write\@auxout{%
+    \string\setcounter{epfl@mainend}{\the\value{framenumber}}%
+  }%
+}
+
+% --- progress fraction in [0,1] -------------------------------
+\newcommand{\epfl@progress}{%
+  \ifnum\value{epfl@mainend}>0
+    \pgfmathparse{\value{framenumber}/\value{epfl@mainend}}%
+  \else
+    \pgfmathparse{\value{framenumber}/\inserttotalframenumber}%
+  \fi
+  \ifdim\pgfmathresult pt>1pt \def\pgfmathresult{1}\fi
+}
+
+\setbeamertemplate{section page}{%
+  \begin{tikzpicture}[remember picture, overlay]
+    % Section title, centered on the slide
+    \node[anchor=center, text width=0.85\paperwidth, align=center,
+          font=\fontsize{15}{15}\selectfont\bfseries\color{EPFLDarkGray}, yshift=0.4cm]
+      at (current page.center)
+      {\insertsection};
+
+    % Progress bar: thin, just underneath the title
+    \epfl@progress
+    \pgfmathsetmacro{\epfl@barW}{0.4*\the\paperwidth/1cm}%
+    \pgfmathsetmacro{\epfl@fillW}{\pgfmathresult*\epfl@barW}%
+    % Background track
+    \fill[EPFLLightGray!60]
+      ([xshift=-0.5*\epfl@barW cm, yshift=-0.2cm]current page.center)
+      rectangle ++(\epfl@barW cm, 0.08cm);
+    % Filled portion
+    \fill[EPFLRed]
+      ([xshift=-0.5*\epfl@barW cm, yshift=-0.2cm]current page.center)
+      rectangle ++(\epfl@fillW cm, 0.08cm);
+  \end{tikzpicture}%
+}
+
+% ---------------------------------------------------------------
+% TABLE OF CONTENTS (outline slide)
+%
+% Used for both the outline slide (\outlineframe) and the small
+% section list embedded in the section page above. EPFL styling:
+% red section number, dark-gray title; no boxes.
+% ---------------------------------------------------------------
+\setbeamertemplate{section in toc}{%
+  \leavevmode%
+  \hbox to 0.6cm{\color{EPFLTeal}\textbf{\inserttocsectionnumber.}\hss}%
+  \hspace{0.0cm}%
+  \color{EPFLDarkGray}\inserttocsection\par
+  \vskip2pt
+}
+\setbeamertemplate{section in toc shaded}[default][45]
+\setbeamertemplate{subsection in toc}{%
+  \leavevmode\leftskip=1.0cm%
+  \color{EPFLLightGray}\textbullet\ %
+  \color{EPFLDarkGray}\inserttocsubsection\par
+}
+
+% ---------------------------------------------------------------
+% \outlineframe[Title] -- shorthand for an outline slide that
+% lists the sections in the order they appear in the document.
+% ---------------------------------------------------------------
+\newcommand{\outlineframe}[1][Outline of the presentation]{%
+  \begin{frame}{#1}%
+    \tableofcontents%
+  \end{frame}%
+}
+
+% ---------------------------------------------------------------
+% BIBLIOGRAPHY FRAME -- multi-slide references (metropolis-style)
+%
+%   \bibliographyframe[Title]{ref}
+%
+% Renders \bibliography{<arg>} inside a frame with
+% [allowframebreaks], so long bibliographies overflow onto extra
+% pages automatically. Items are typeset with a triangle marker
+% in EPFL red and the EPFLDarkGray body colour. Frame numbering
+% is suppressed (noframenumbering) so the slide-number sequence
+% in the headline is unaffected by reference pages.
+%
+% Example:
+%   \bibliographyframe{ref}
+%   \bibliographyframe[Further reading]{ref}
+% ---------------------------------------------------------------
+\setbeamertemplate{bibliography item}{%
+  \color{EPFLRed}\raisebox{0.05ex}{\scriptsize$\blacktriangleright$}%
+}
+\setbeamercolor{bibliography entry author}{fg=EPFLDarkGray}
+\setbeamercolor{bibliography entry title}{fg=EPFLDarkGray}
+\setbeamercolor{bibliography entry location}{fg=EPFLDarkGray}
+\setbeamercolor{bibliography entry note}{fg=EPFLLightGray}
+\setbeamerfont{bibliography item}{size=\footnotesize}
+\setbeamerfont{bibliography entry author}{size=\footnotesize, series=\mdseries}
+\setbeamerfont{bibliography entry title}{size=\footnotesize}
+\setbeamerfont{bibliography entry location}{size=\footnotesize}
+\setbeamerfont{bibliography entry note}{size=\scriptsize}
+
+% ---------------------------------------------------------------
+% Bibliography style file used by \bibliographyframe.
+% IEEEtranN is IEEE numeric formatted for natbib; pairs with the
+% [numbers,square,sort&compress] options above so the in-text
+% [n] markers and the final reference list agree.
+% ---------------------------------------------------------------
+\newcommand{\epfl@bibstyle}{IEEEtranN}
+
+% ---------------------------------------------------------------
+% Bibliography frame -- ONLY entries actually cited in the talk
+% are listed (no \nocite{*}). Pages overflow automatically thanks
+% to [allowframebreaks].
+% ---------------------------------------------------------------
+\newcommand{\bibliographyframe}[2][References]{%
+  \begin{frame}[allowframebreaks,noframenumbering]{#1}%
+    \bibliographystyle{\epfl@bibstyle}%
+    \bibliography{#2}%
+  \end{frame}%
+}
+
+% ---------------------------------------------------------------
+% \citefoot{key}  -- inline [n] citation + small light-gray
+%                    footnote at the bottom of the slide carrying
+%                    the FULL bibliography entry of <key>.
+%
+% Implementation notes:
+%   - \cite{key} prints the IEEE-style [n] inline.
+%   - \footnotetext (no marker thanks to renewcommand of
+%     \thefootnote) places the entry at the bottom of the frame.
+%   - \bibentry{key} (from the bibentry package) expands to the
+%     formatted bibliography entry of <key>; \nobibliography
+%     above primes it for the whole document.
+%   - The footnote is rendered \tiny in EPFLLightGray, with no
+%     reference mark, no rule, and no leading hspace.
+% ---------------------------------------------------------------
+\newcommand{\citefoot}[1]{%
+  \cite{#1}%
+  \begingroup
+    \renewcommand\thefootnote{}%
+    \footnotetext{%
+      {\tiny\color{EPFLLightGray}[\citenum{#1}]~\bibentry{#1}}%
+    }%
+  \endgroup
+}
+
+% Short light-gray footnote separator, ~3cm wide, drawn flush left.
+\renewcommand{\footnoterule}{%
+  \kern-3pt%
+  \hbox to \textwidth{\color{EPFLLightGray}%
+    \vrule width 3cm height 0.4pt\hfil}%
+  \kern2.6pt%
+}
+\setbeamertemplate{footnote}{%
+  \parindent 0em\noindent%
+  \raggedright\insertfootnotetext\par
+}
+
+\endinput

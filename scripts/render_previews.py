@@ -1533,6 +1533,35 @@ SPECS = {
             ("01-full", 1, "UCLA 晴空蓝白卡片 A0 横版海报", "UCLA Sky-Blue White-Card Poster"),
         ],
     ),
+    "slides/epfl-beamer": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "瑞士 EPFL 非对称红灰现代封面（无校徽占位）", "EPFL Asymmetric Red/Charcoal Cover (Logo-Free)"),
+            ("02-table", 11, "booktabs 收敛率三线表页", "booktabs Convergence Rate Table Slide"),
+        ],
+    ),
+    "homework-exams/erc-grant": (
+        "part-B1/erc-B1.pdf",
+        [
+            ("01-b1-cover", 1, "欧盟 ERC Part B1 申请书封面", "ERC Grant Part B1 Cover"),
+            ("02-b2-budget", 2, "Part B2 自动汇总预算表（spreadtab）", "Part B2 Auto-Sum Budget (spreadtab)"),
+        ],
+    ),
+    "homework-exams/exam-template": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "考试封面、诚信声明与考场说明", "Exam Cover, Honor Code & Instructions"),
+            ("02-question", 3, "带作答框试题页", "Boxed Question & Workspace Page"),
+        ],
+    ),
+    "diagrams/tikz-optics": (
+        "doc/tikz-optics.en.pdf",
+        [
+            ("01-setup", 4, "HeNe 激光分光与色散光路示例", "HeNe Interferometer & Dispersion Setups"),
+            ("02-lenses", 8, "偏振片、狭缝与透镜焦距光路图", "Polarizers, Slits & Lenses"),
+            ("03-mirror", 13, "平面镜装饰与锚点定位图", "Mirror Decoration & Anchors"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
@@ -1552,6 +1581,10 @@ MODULE_PDFS = {
         "04-conv2d": "2D Convolution/2d_convolution.pdf",
         "05-cae": "Convolutional autoencoder/convolutional_autoencoder.pdf",
         "06-a3c": "A3C neural network/a3c_neural_network.pdf",
+    },
+    "homework-exams/erc-grant": {
+        "01-b1-cover": "part-B1/erc-B1.pdf",
+        "02-b2-budget": "part-B2/erc-B2.pdf",
     },
     "diagrams/circuitikz-examples": {
         "01-phaseshiftosc": "phaseshiftosc.pdf",

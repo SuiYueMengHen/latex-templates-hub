@@ -180,3 +180,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `diagrams/tikz-cd` | Augusto Stoffel | `LPPL-1.3+` | `ca0b856c01` | [https://github.com/astoff/tikz-cd](https://github.com/astoff/tikz-cd) |
 | `notes/research-logbook` | Jose Javier Gonzalez | `MIT` | `c124423711` | [https://github.com/JJGO/research-logbook](https://github.com/JJGO/research-logbook) |
 | `posters/ucla-poster` | Wu Sun | `MIT` | `1791fd3246` | [https://github.com/wusunlab/beamerposter-ucla](https://github.com/wusunlab/beamerposter-ucla) |
+| `slides/epfl-beamer` | Julien Pallage | `MIT` | `058f4877f5` | [https://github.com/jupall/EPFLtemplate](https://github.com/jupall/EPFLtemplate) |
+| `homework-exams/erc-grant` | Pierre Senellart | `LPPL-1.3c` | `b271b6eef1` | [https://github.com/PierreSenellart/erc-latex-template](https://github.com/PierreSenellart/erc-latex-template) |
+| `homework-exams/exam-template` | Yimin Zhong | `MIT` | `26547c3fe2` | [https://github.com/lowrank/exam-template](https://github.com/lowrank/exam-template) |
+| `diagrams/tikz-optics` | Michel Fruchart | `LPPL-1.3` | `6f54dbdccd` | [https://github.com/fruchart/tikz-optics](https://github.com/fruchart/tikz-optics) |

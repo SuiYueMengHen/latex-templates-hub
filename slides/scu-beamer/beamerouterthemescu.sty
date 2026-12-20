@@ -627,11 +627,15 @@
   % #1:: 未放映部分颜色.
   % #2:: 已放映部分颜色.
   % #3:: 辅助色.
-  \scu@len@probartmp=\scu@wd@probar%
-  \divide\scu@len@probartmp by 1000%
-  \multiply\scu@len@probartmp by \scu@count@currentframe%
-  \divide\scu@len@probartmp by \scu@count@totalframe%
-  \multiply\scu@len@probartmp by 1000%
+  \ifnum\scu@count@totalframe>0%
+    \scu@len@probartmp=\scu@wd@probar%
+    \divide\scu@len@probartmp by 1000%
+    \multiply\scu@len@probartmp by \scu@count@currentframe%
+    \divide\scu@len@probartmp by \scu@count@totalframe%
+    \multiply\scu@len@probartmp by 1000%
+  \else%
+    \scu@len@probartmp=0pt%
+  \fi%
   \begin{tikzpicture}[very thin, overlay, remember picture]%
     % 绘图辅助节点定义.
     \coordinate (SouthEast) at (current page.south east);% dong南节点

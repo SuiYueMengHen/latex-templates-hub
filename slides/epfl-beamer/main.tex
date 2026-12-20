@@ -1,0 +1,618 @@
+% ============================================================
+%  EPFL Beamer Template -- Walkthrough & Command Reference
+% This template was iteratively created by Julien Pallage with the help of Claude Code. 
+%
+% Feel free to fork it, modify it to your taste, and propose new features on the GitHub page. 
+% Best, - Julien
+% ============================================================
+%
+%  Compile with:   pdflatex main.tex   (run TWICE for overlays)
+%
+%  Required files alongside this .tex:
+%
+%      beamerthemeEPFL.sty          (master theme)
+%      beamercolorthemeEPFL.sty     (EPFL colour palette)
+%      beamerouterthemeEPFL.sty     (logo, headline, footline)
+%      beamerinnerthemeEPFL.sty     (title pages, blocks, items)
+%      logos/                       (EPFL + funder/lab logos)
+%      pictures/                    (background photos for Style B)
+%
+% ============================================================
+
+\documentclass[aspectratio=169, 12pt]{beamer}
+
+% ---- Load the EPFL theme ----
+\usetheme{EPFL}
+
+% ---- Useful packages ----
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, calc}
+
+% Where \includegraphics looks. Bare filenames in main.tex and in
+% the .sty files (e.g. {epfl-logo-red}, {nccr-automation-logo},
+% {example-image-b}) are resolved against these
+% directories in order. To add a new asset folder, append it here.
+\graphicspath{{logos/}{pictures/}{./}}
+
+% ---- Code listing style ----
+\lstset{
+  basicstyle=\ttfamily\scriptsize,
+  keywordstyle=\color{EPFLDarkTeal}\bfseries,
+  commentstyle=\color{EPFLLightGray},
+  stringstyle=\color{EPFLRed},
+  backgroundcolor=\color{EPFLDarkGray!5},
+  frame=single,
+  rulecolor=\color{EPFLLightGray},
+  breaklines=true,
+}
+
+% ---- Metadata ----
+\title{Template Walkthrough:\\Beamer for EPFL Presentations}
+\subtitle{Subtitle}
+\author{Julien Pallage$^{\text{1}}$ and Second Author$^{\text{2}}$}
+\institute{ $^{\text{1}}$Laboratoire d'Automatique -- EPFL, Switzerland\\
+ $^{\text{2}}$Institute of Second Author -- University, Country}
+\date{Date and place}
+
+% Bottom-left funder/affiliation logos. Add one line per logo;
+% the optional [height=...] controls the per-logo height. These
+% appear on BOTH title page styles (A and B), so declare them
+% once here in the preamble.
+% 	itlepagelogo{...} (omitted for logo-free redistribution)
+% 	itlepagelogo{...} (omitted for logo-free redistribution)
+
+
+% ============================================================
+\begin{document}
+
+% ============================================================
+% SLIDE 1 -- TITLE PAGE STYLE A (white background)
+% ============================================================
+% Style A reproduces the template: white bg, red title
+% box on the right, dark-gray role box bottom-left.
+%
+% Commands:
+%   \titlepagestyle{A}            -- select Style A (default)
+%   \title{...}  \author{...}    -- set content
+%   \subtitle{Presenter}         -- text in the gray box
+% ============================================================
+\titlepagestyle{A}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+
+% ============================================================
+% SLIDE 2 -- TITLE PAGE STYLE B (photo background)
+% ============================================================
+% Style B reproduces the template: full-bleed photo, red
+% title strip across the middle, semi-transparent author box.
+%
+% Commands:
+%   \titlepagestyle{B}            -- select Style B
+%   \titlepageimage{photo.jpg}    -- set the background image
+%   % 	itlepagelogo{...} (omitted for logo-free redistribution)    -- append a logo to the bottom-
+%                                    left strip (call once per logo)
+%   The white EPFL logo is used automatically on dark backgrounds.
+% ============================================================
+\titlepagestyle{B}
+\titlepageimage{example-image-b}
+% This picture has been taken by me, you should add your best picture from Switzerland. :-)
+
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+
+% ============================================================
+% OUTLINE SLIDE
+% ============================================================
+% \outlineframe[Title] is provided by the EPFL inner theme.
+% It renders a styled \tableofcontents that lists every
+% \section{...} declared anywhere in the document, in the order
+% they appear. No manual maintenance required.
+%
+% Default title is "Outline"; override via the optional argument.
+% ============================================================
+\outlineframe
+
+
+% ============================================================
+% SECTION 1 -- The \section command auto-inserts an EPFL-styled
+% section page (red strip with the section title plus a small
+% mini-outline that highlights the current section). This mimics
+% the metropolis theme's section slides.
+% ============================================================
+\section{Content Slides}
+
+
+% ============================================================
+% SLIDE -- Basic text and bullet points
+% ============================================================
+\begin{frame}
+  \frametitle{Basic Slide with Bullet Points}
+
+  \begin{itemize}
+    \item First-level item with \textbf{bold emphasis}
+      \begin{itemize}
+        \item Second-level sub-item (square bullet)
+        \item Another sub-item with \textit{italic text}
+          \begin{itemize}
+            \item Third-level detail
+          \end{itemize}
+      \end{itemize}
+
+    \item Use \texttt{\textbackslash alert\{text\}} to
+          \alert{highlight key terms} in EPFL red
+
+    \item Teal for examples: \textcolor{EPFLTeal}{positive result}
+  \end{itemize}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 4 -- Mathematics
+% ============================================================
+\begin{frame}
+  \frametitle{Mathematics}
+
+  \begin{itemize}
+    \item Expected risk minimisation~\cite{robbins1951stochastic}:
+  \end{itemize}
+
+  \begin{equation*}
+    \min f(w) \;:=\; \mathbb{E}_{i \sim p}\bigl[f_i(w)\bigr].
+  \end{equation*}
+
+  \begin{itemize}
+    \item One-step MAML reformulation, following
+          \cite{finn2017maml,fallah2020convergence}:
+  \end{itemize}
+
+  \begin{equation*}
+    \min F(w) \;:=\; \mathbb{E}_{i \sim p}\bigl[F_i(w)\bigr]
+    \;:=\; \mathbb{E}_{i \sim p}
+    \bigl[f_i\!\bigl(w - \alpha \nabla f_i(w)\bigr)\bigr],
+  \end{equation*}
+
+  \vfill
+  \begin{itemize}
+    \item Convergence bound on the expected gradient norm:
+  \end{itemize}
+
+  \begin{equation*}
+    \frac{1}{K}\sum_{k=0}^{K-1}
+    \mathbb{E}\bigl[\|\nabla F(w_k)\|^2\bigr]
+    \;\leq\;
+    \mathcal{O}\!\left(\frac{1}{\sqrt{K}}\right).
+  \end{equation*}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{Mathematics}
+
+\begin{theorem}
+    This is a Theorem
+\end{theorem}
+
+
+\end{frame}
+
+
+
+% ============================================================
+% SLIDE 5 -- Blocks (theorem, alert, example)
+% ============================================================
+\begin{frame}
+  \frametitle{Block Environments}
+
+  \begin{block}{Theorem (Convergence)}
+    Under $L$-smoothness and bounded variance $\sigma^2$,
+    gradient descent converges at rate
+    $\mathcal{O}(1/\sqrt{K})$.
+  \end{block}
+
+  \begin{alertblock}{Warning}
+    The smoothness parameter $L(w)$ can be unbounded ---
+    verify assumptions before applying.
+  \end{alertblock}
+
+  \begin{exampleblock}{Example}
+    For LQR problems, gradient dominance ensures
+    \emph{global} convergence of policy gradient methods.
+  \end{exampleblock}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 6 -- Columns layout
+% ============================================================
+\begin{frame}
+  \frametitle{Two-Column Layout}
+
+  \begin{columns}[T]
+
+    \begin{column}{0.48\textwidth}
+      \textbf{\textcolor{EPFLRed}{Left Column}}
+
+      \begin{itemize}
+        \item Point~A with supporting detail
+        \item Point~B for context
+        \item Point~C with a reference
+      \end{itemize}
+    \end{column}
+
+    \begin{column}{0.48\textwidth}
+      \textbf{\textcolor{EPFLTeal}{Right Column}}
+
+      \begin{enumerate}
+        \item Step one of the method
+        \item Step two: iterate
+        \item Step three: converge
+      \end{enumerate}
+    \end{column}
+
+  \end{columns}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 7 -- TikZ diagram
+% ============================================================
+\begin{frame}
+  \frametitle{TikZ Diagrams with EPFL Colours}
+
+  \centering
+  \begin{tikzpicture}[
+      node distance=1.8cm,
+      box/.style={rectangle, rounded corners, draw=EPFLDarkGray,
+                  fill=EPFLRed!8, minimum height=0.9cm,
+                  minimum width=2.2cm, font=\small},
+      arr/.style={-{Stealth[length=3mm]}, thick, EPFLDarkGray}
+    ]
+
+    \node[box] (data)  {Data};
+    \node[box, right=of data] (model) {Model};
+    \node[box, right=of model] (train) {Training};
+    \node[box, right=of train] (eval)  {Evaluation};
+
+    \draw[arr] (data)  -- (model);
+    \draw[arr] (model) -- (train);
+    \draw[arr] (train) -- (eval);
+    \draw[arr, EPFLRed, bend right=30]
+      (eval.north) to node[below, font=\scriptsize]{feedback} (model.north);
+
+  \end{tikzpicture}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 8 -- Tables
+% ============================================================
+\begin{frame}
+  \frametitle{Tables with \texttt{booktabs}}
+
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    \textbf{Method} & \textbf{Steps} & \textbf{Rate} \\
+    \midrule
+    Vanilla GD     & $K$   & $\mathcal{O}(1/K)$      \\
+    MAML (1-step)  & $K$   & $\mathcal{O}(1/\sqrt{K})$\\
+    HF-MAML        & $K$   & $\mathcal{O}(1/\sqrt{K})$\\
+    Multi-step GD  & $K$   & $\mathcal{O}(1/K)$       \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.5cm}
+  {\small\textcolor{EPFLDarkGray}{%
+    Comparison of convergence rates for non-convex objectives.}}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 9 -- Code listing
+% ============================================================
+\begin{frame}[fragile]
+  \frametitle{Code Listings}
+
+\begin{lstlisting}[language=Python]
+import torch
+
+def maml_inner_loop(model, task, alpha=0.01):
+    #One step of gradient descent on a task.
+    loss = task.loss(model)
+    grads = torch.autograd.grad(loss, model.parameters())
+    adapted = [p - alpha * g for p, g in
+               zip(model.parameters(), grads)]
+    return adapted
+\end{lstlisting}
+
+  \vspace{0.3cm}
+  \begin{itemize}
+    \item Use \texttt{[fragile]} on frames containing listings
+    \item Colours are mapped to
+          \texttt{EPFLDarkTeal}, \texttt{EPFLRed}
+  \end{itemize}
+\end{frame}
+
+
+\section{Animations}
+
+
+% ============================================================
+% SLIDE -- Overlay / animation (PowerPoint-like reveal)
+% ============================================================
+% The slide-number in the headline does NOT advance while the
+% audience steps through these overlays: \insertframenumber
+% returns the FRAME index, not the page index. This is what
+% makes the effect feel like a single animated slide.
+% ============================================================
+\begin{frame}{Simple animation}
+
+The simplest animation involves using the command \texttt{\textbackslash pause}.\vspace{1em}\pause 
+
+This allows you to \alert{pause} the appearance of different blocks of content.
+    
+\end{frame}
+
+\begin{frame}
+  \frametitle{Step-by-Step Overlays}
+
+  Overlays let you reveal content incrementally on a single slide:
+
+  \begin{enumerate}
+    \item<1-> Define the task distribution $p$
+    \item<2-> Sample a batch of tasks $\{\mathcal{T}_i\}$
+    \item<3-> Run inner-loop GD on each task
+    \item<4-> \alert{Update the meta-parameters $w$}
+  \end{enumerate}
+
+  \only<4>{%
+    \vspace{0.4cm}
+    \begin{block}{Key Insight}
+      The meta-update aggregates information across all
+      sampled tasks to find a good initialisation.
+    \end{block}
+  }
+\end{frame}
+
+
+% ============================================================
+% SLIDE -- Animation toolkit
+% ============================================================
+% Three overlay primitives, all sharing one frame number:
+%   \uncover<n->{...}  reserves space, fades content in
+%   \only<n>{...}      shows only on listed overlays (no space)
+%   \alt<n>{A}{B}      swaps content A->B at overlay n
+%   [<+->]             auto-incrementing per item (metropolis-style)
+% ============================================================
+\begin{frame}
+  \frametitle{Animation Toolkit}
+
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{\textcolor{EPFLRed}{Auto-stepping list}}\\
+      {\small\texttt{[<+->]} reveals one item per click:}
+
+      \begin{itemize}[<+->]
+        \item Compute gradient $\nabla f_i(w)$
+        \item Inner update $w' = w - \alpha \nabla f_i(w)$
+        \item Outer loss $f_i(w')$
+        \item Meta-gradient backprop
+      \end{itemize}
+    \end{column}
+
+    \begin{column}{0.48\textwidth}
+      \textbf{\textcolor{EPFLTeal}{In-place swap}}\\
+      {\small\texttt{\textbackslash alt<n>\{A\}\{B\}} swaps text:}
+
+      \vspace{0.2cm}
+      Status: \alt<2->{\alert{converged}}{running\dots}
+
+      \vspace{0.4cm}
+      \textbf{\textcolor{EPFLTeal}{Reserve vs.\ skip space}}\\
+      {\small\texttt{\textbackslash uncover} keeps the slot;
+              \texttt{\textbackslash only} doesn't:}
+
+      \vspace{0.2cm}
+      \uncover<3->{\fbox{visible from overlay 3}}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.3cm}
+  {\footnotesize\textcolor{EPFLDarkGray}{%
+    The slide-number in the top-right stays the same while you
+    click through these overlays --- the audience perceives one
+    animated slide.}}
+\end{frame}
+
+
+% ============================================================
+% SLIDE -- Citations with footnoted full entry
+% ============================================================
+% \citefoot{key} is provided by the EPFL inner theme. It prints
+% the IEEE [n] marker INLINE (just like \cite{key}) AND places
+% the full bibliography entry as a tiny, light-gray footnote at
+% the bottom of the current frame. Useful when you want the
+% audience to see the reference without flipping to the back.
+%
+% Usage:
+%   Plain inline only:           \cite{key}
+%   Inline + bottom-of-slide:    \citefoot{key}
+%
+% Multiple keys: call \citefoot once per key (one footnote each),
+% or fall back to \cite{a,b,c} if you only want the [n] markers.
+% ============================================================
+\begin{frame}
+  \frametitle{Citations with Footnoted Reference}
+
+  \begin{itemize}
+    \item Use \texttt{\textbackslash cite\{key\}} for a plain
+          IEEE-style \texttt{[n]} marker.
+    \item Use \texttt{\textbackslash citefoot\{key\}} when you
+          want the marker \emph{and} the full reference printed
+          as a small footnote at the bottom of the slide.
+  \end{itemize}
+
+  \vspace{0.4cm}
+  Example: the attention mechanism was popularised
+  by~\citefoot{vaswani2017attention}, while Adam~\citefoot{kingma2015adam}
+  remains a default optimiser. See \cite{boyd2004convex, nesterov1983accelerated} for background.
+
+  \vspace{0.3cm}
+  \begin{itemize}
+    \item Footnotes appear in \textcolor{EPFLLightGray}{\tiny light-gray tiny font},
+          prefixed with the matching \texttt{[n]} marker.
+    \item A short light-gray rule separates the footnotes from the slide body.
+    \item Reference numbers stay synchronised with the bibliography
+          slide at the end of the deck.
+  \end{itemize}
+\end{frame}
+
+
+\section*{Reference}
+
+
+% ============================================================
+% SLIDE -- Colour palette reference
+% ============================================================
+\begin{frame}
+  \frametitle{EPFL Colour Palette Reference}
+
+  All brand colours are available as named colours:
+
+  \vspace{0.3cm}
+  \centering
+  \begin{tikzpicture}
+    \foreach \col/\name/\hex [count=\i from 0] in {
+      EPFLRed/EPFLRed/E30613,
+      EPFLDarkGray/EPFLDarkGray/413C3A,
+      EPFLTeal/EPFLTeal/00A79F,
+      EPFLDarkTeal/EPFLDarkTeal/007480,
+      EPFLSalmon/EPFLSalmon/F39869,
+      EPFLDarkRed/EPFLDarkRed/B51F1F,
+      EPFLLightGray/EPFLLightGray/CAC7C7,
+      EPFLPink/EPFLPink/ED6E9C,
+      EPFLBlue/EPFLBlue/4F8FCC%
+    }{
+      \pgfmathtruncatemacro{\row}{int(\i/3)}
+      \pgfmathtruncatemacro{\column}{mod(\i,3)}
+      \fill[\col]
+        (\column*4.2, -\row*1.2) rectangle ++(0.6,0.6);
+      \node[anchor=west, font=\scriptsize\ttfamily]
+        at (\column*4.2+0.75, -\row*1.2+0.3)
+        {\name{} \textcolor{EPFLLightGray}{\#\hex}};
+    }
+  \end{tikzpicture}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 12 -- Quick-reference cheat sheet
+% ============================================================
+\begin{frame}
+  \frametitle{Quick Reference (i)}
+
+  \footnotesize
+  \begin{tabular}{@{}p{4.5cm} p{8.5cm}@{}}
+    \toprule
+    \textbf{What} & \textbf{Command} \\
+    \midrule
+    Load theme
+      & \texttt{\textbackslash usetheme\{EPFL\}} \\
+    Title A (white bg)
+      & \texttt{\textbackslash titlepagestyle\{A\}} \\
+    Title B (photo bg)
+      & \texttt{\textbackslash titlepagestyle\{B\}}
+        then \texttt{\textbackslash titlepageimage\{img.jpg\}} \\
+    Highlight (red)
+      & \texttt{\textbackslash alert\{text\}} \\
+    Teal text
+      & \texttt{\textbackslash textcolor\{EPFLTeal\}\{...\}} \\
+    Block
+      & \texttt{\textbackslash begin\{block\}\{Title\}...} \\
+    Alert block
+      & \texttt{\textbackslash begin\{alertblock\}\{...\}...} \\
+    Two columns
+      & \texttt{\textbackslash begin\{columns\}[T]...} \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Quick Reference (ii)}
+
+  \footnotesize
+  \begin{tabular}{@{}p{4.5cm} p{8.5cm}@{}}
+    \toprule
+    \textbf{What} & \textbf{Command} \\
+    \midrule
+    Overlays
+      & \texttt{\textbackslash item<2->} or
+        \texttt{\textbackslash only<3>\{...\}} \\
+    Frametitle size
+      & edit \texttt{beamerthemeEPFL.sty}, line
+        with \texttt{frametitle} \\
+    Section slide (auto)
+      & \texttt{\textbackslash section\{Title\}} \\
+    Outline slide
+      & \texttt{\textbackslash outlineframe} or
+        \texttt{\textbackslash outlineframe[Plan]} \\
+    Auto-stepping list
+      & \texttt{\textbackslash begin\{itemize\}[<+->]} \\
+    Reserve space (fade)
+      & \texttt{\textbackslash uncover<2->\{...\}} \\
+    Replace content
+      & \texttt{\textbackslash alt<2->\{new\}\{old\}} \\
+    Bibliography (multi-slide)
+      & \texttt{\textbackslash bibliographyframe\{ref\}} \\
+    Cite (inline only)
+      & \texttt{\textbackslash cite\{key\}} \\
+    Cite + footnote entry
+      & \texttt{\textbackslash citefoot\{key\}} \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+
+% ============================================================
+% MARK END OF MAIN CONTENT
+% ============================================================
+% \mainend freezes the frame count used as the denominator of
+% the section-page progress bar. Place it just before the
+% references / appendix so they don't inflate the bar.
+% ============================================================
+\mainend
+
+
+% ============================================================
+% REFERENCES SECTION
+% ============================================================
+% \bibliographyframe[Title]{bibfile} renders the bibliography
+% inside a frame with [allowframebreaks], so a long reference
+% list automatically flows onto additional slides.
+%
+% \nocite{*} (inside the helper) includes every entry in
+% ref.bib, even those not cited in the body.
+%
+% Build sequence:
+%   pdflatex main      -> writes main.aux
+%   bibtex   main      -> resolves citations
+%   pdflatex main      -> typesets bibliography
+%   pdflatex main      -> resolves cross-references
+% ============================================================
+\section{References}
+
+\bibliographyframe{ref}
+
+
+\end{document}

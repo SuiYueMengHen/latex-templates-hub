@@ -6383,6 +6383,161 @@ TEMPLATES = [
             "默认编译零错误零缺字。"
         ],
     },
+    {
+        "id": "slides/epfl-beamer",
+        "category": "slides", "slug": "epfl-beamer",
+        "name_zh": "瑞士洛桑联邦理工 EPFL 现代极简 Beamer 主题（2026 MIT，无校徽版）",
+        "name_en": "EPFL Modern Asymmetric Beamer Theme (Switzerland, 2026 MIT, Logo-Free)",
+        "tagline_zh": "MIT 2026 瑞士高校设计代表作，非对称红灰封面、顶部同行标题与极简页脚进度点",
+        "tagline_en": "MIT 2026 Swiss modernist EPFL Beamer theme with asymmetric red/charcoal cover",
+        "description_zh": "遵循瑞士洛桑联邦理工学院（EPFL）2019 视觉规范的 2026 新版 Beamer 主题（jupall/EPFLtemplate，MIT 协议）。采用极具瑞士现代主义美感的非对称 EPFL 红主块 + 深炭灰副标题块封面、极简同行标题栏、极细页脚与清晰三线表样式。本仓库已移除校徽图片、个人照片与 README 截图（改用轻量 LOGO 占位框与 mwe 占位图），并修复了样式内 EPFLRed 色值大小写一致性。",
+        "description_en": "Modern 2026 EPFL Beamer theme inspired by EPFL's Swiss visual identity (MIT). Features an iconic asymmetric red/charcoal title layout, crisp inline header typography, clean booktabs tables, and minimal slide progress dot. Removed logos, personal photos, and preview snapshots in favor of clean LOGO boxes and mwe placeholders.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Julien Pallage", "upstream_url": "https://github.com/jupall/EPFLtemplate", "stars": 0,
+        "entry": "main.tex", "cls_file": "beamer + beamerthemeEPFL.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["幻灯片", "Beamer", "瑞士", "欧洲", "EPFL", "MIT", "无校徽"],
+        "highlights_zh": [
+            "新增瑞士洛桑联邦理工（EPFL）2026 现代极简视觉方案",
+            "模块化拆分为 color / inner / outer / main 四个样式文件",
+            "仅 8 个纯源码文件（50.1 KB），零外部位图依赖",
+            "XeLaTeX 干净编译（rc=0，30 页，124.6 KB，15.6s）"
+        ],
+        "highlights_en": [
+            "Adds 2026 Swiss modernist EPFL Beamer design to slides/",
+            "Cleanly modularized into color, inner, outer, and theme style files",
+            "Pure 8-file source (50.1 KB) with zero external bitmap dependencies",
+            "Clean XeLaTeX build (rc=0, 30 pages, 124.6 KB, 15.6s)"
+        ],
+        "options_table": [
+            ("beamercolorthemeEPFL.sty", "配色", "-", "定义 EPFLRed / EPFLDarkGray / EPFLTeal 等标准色"),
+            ("beamerinnerthemeEPFL.sty", "封面与区块", "-", "已将校徽替换为空白 LOGO 占位框"),
+            ("beamerouterthemeEPFL.sty", "页眉页脚", "-", "极简同行标题栏、页码与进度点")
+        ],
+        "ai_tips_zh": [
+            "正式汇报如需使用背景图封面（Style B），请在 main.tex 传入获授权图片路径。"
+        ],
+        "troubleshooting_zh": [
+            "已将 inner/outer 样式中的 epflred 修正为与配色表一致的 EPFLRed，example-image 去除冗余后缀。"
+        ],
+    },
+    {
+        "id": "homework-exams/erc-grant",
+        "category": "homework-exams", "slug": "erc-grant",
+        "name_zh": "欧盟研究理事会 ERC 基金申请书模板（Part B1 + B2）",
+        "name_en": "European Research Council (ERC) Grant Proposal Template (Part B1 & B2)",
+        "tagline_zh": "LPPL-1.3c 欧洲旗舰基金模板，含 B1 个人履历/摘要与 B2 spreadtab 自动求和预算表及甘特图",
+        "tagline_en": "LPPL-1.3c EU ERC proposal template with B1 CV/synopsis and B2 auto-sum spreadtab budget",
+        "description_zh": "源自 Pierre Senellart 的欧盟研究理事会（ERC Consolidator）基金申请书模板（PierreSenellart/erc-latex-template，LPPL-1.3c 协议）。清晰拆分为 Part B1（扩展摘要、PI 履历、在研项目表与前期成果）和 Part B2（科学方案、自动求和 spreadtab 欧元预算表与 pgfgantt 甘特图），与库内 nsfc-application 形成中欧基金双壁互补。",
+        "description_en": "EU European Research Council (ERC) Consolidator grant proposal template by Pierre Senellart (LPPL-1.3c). Separates Part B1 (synopsis, PI CV, ongoing projects, track record) and Part B2 (methodology, auto-calculating spreadtab EUR budget table, and pgfgantt chart), complementing nsfc-application.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Pierre Senellart", "upstream_url": "https://github.com/PierreSenellart/erc-latex-template", "stars": 0,
+        "entry": "part-B1/erc-B1.tex", "cls_file": "erc.cls + erc-B1.cls / erc-B2.cls", "work_dir": "part-B1",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf erc-B1.tex", "manual_cmd": "pdflatex erc-B1.tex && biber erc-B1 && pdflatex erc-B1.tex && pdflatex erc-B1.tex",
+        "compile_status": "verified",
+        "tags": ["基金", "ERC", "欧洲", "预算表", "甘特图", "LPPL-1.3c"],
+        "highlights_zh": [
+            "补齐欧盟/国际大型科研基金申请书空白（与国自然 nsfc-application 互补）",
+            "Part B2 内置 spreadtab 欧元自动汇总预算表与 pgfgantt 进度甘特图",
+            "迁移 orcid.pdf 至 images/，修复 TL2025 \\FPmessagesfalse 兼容性",
+            "pdfLaTeX 双部分干净编译（B1 rc=0 5 页 / B2 rc=0 2 页）"
+        ],
+        "highlights_en": [
+            "Fills major international research grant gap alongside nsfc-application",
+            "Part B2 features auto-calculating spreadtab EUR budget and pgfgantt timeline",
+            "Relocated orcid.pdf to images/ and removed obsolete TL2025 \\FPmessagesfalse",
+            "Both parts compile cleanly with pdfLaTeX (B1 5p / B2 2p, rc=0)"
+        ],
+        "options_table": [
+            ("part-B1/erc-B1.tex", "Part B1 入口", "-", "封面、扩展摘要、CV、在研项目与前期成果"),
+            ("part-B2/erc-B2.tex", "Part B2 入口", "-", "科学方案、spreadtab 预算表与 pgfgantt 甘特图"),
+            ("erc-common.tex", "公共配置", "-", "集中维护 PI 姓名、缩写、标题与参考文献设置")
+        ],
+        "ai_tips_zh": [
+            "编译 Part B1/B2 时请在各自子目录运行（或设置 TEXINPUTS/BIBINPUTS 指向根目录），并按最新年份资助指南核对页数与字号限制。"
+        ],
+        "troubleshooting_zh": [
+            "已修复 part-B1/parts/cv.tex 中 orcid 相对路径，并注释 TL2025 已移除的 \\FPmessagesfalse。"
+        ],
+    },
+    {
+        "id": "homework-exams/exam-template",
+        "category": "homework-exams", "slug": "exam-template",
+        "name_zh": "简洁高校课程考试卷文档类（含诚信声明、公式表与作答框）",
+        "name_en": "Clean University Exam Paper Class with Honor Code & Boxed Questions",
+        "tagline_zh": "MIT 极简 12 KB 试卷文档类，自带封面诚信声明、考试说明、公式附录页与带框答题区",
+        "tagline_en": "MIT minimalist 12 KB exam class with honor code, formula sheet, and boxed workspaces",
+        "description_zh": "专为高校期中/期末笔试试卷设计的轻量自定义文档类（lowrank/exam-template，MIT 协议）。仅 5 个纯源码文件（12.3 KB），开箱提供标准化封面（课程名、课号、日期时间、姓名栏、学术诚信声明与考场规则）、可拆卸公式参考页（formula.tex）、带分值标签与大面积留白作答框的题目环境（\\boxquestion）以及草稿页。",
+        "description_en": "Lightweight custom university exam document class (MIT, 5 clean files, 12.3 KB). Provides a clean cover with student name line, honor code pledge, exam instructions, optional formula sheet, boxed point-labeled questions with generous writing space, and scratch paper.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Yimin Zhong", "upstream_url": "https://github.com/lowrank/exam-template", "stars": 0,
+        "entry": "main.tex", "cls_file": "exam.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["试卷", "课程作业", "考试", "MIT", "极简"],
+        "highlights_zh": [
+            "补强英文大学期中/期末笔试试卷极简模板（与中文 exam-zh 互补）",
+            "内置学术诚信声明、考场须知、公式页与带分值作答框",
+            "仅 5 个纯源码文件（12.3 KB），零外部图像依赖",
+            "pdfLaTeX 极速编译（rc=0，5 页，99.2 KB，2.9s）"
+        ],
+        "highlights_en": [
+            "Clean English printable exam class complementing Chinese exam-zh",
+            "Includes honor code, instructions, formula sheet, and boxed workspaces",
+            "Ultra-clean 5-file pure source (12.3 KB) with zero external images",
+            "Fast pdfLaTeX build (rc=0, 5 pages, 99.2 KB, 2.9s)"
+        ],
+        "options_table": [
+            ("exam.cls", "试卷文档类", "-", "定义 \\cover、\\honorcode、examinfo 与 \\boxquestion"),
+            ("formula.tex", "公式附录", "-", "可选附页，在 main.tex 注释即可移除")
+        ],
+        "ai_tips_zh": [
+            "复制 \\boxquestion{题号}{分值}{内容} 即可快速编排整套闭卷/半开卷试卷。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字。"
+        ],
+    },
+    {
+        "id": "diagrams/tikz-optics",
+        "category": "diagrams", "slug": "tikz-optics",
+        "name_zh": "tikz-optics 物理光学实验光路矢量绘图库与手册",
+        "name_en": "tikz-optics Physics Optical Bench Vector Library & Manual",
+        "tagline_zh": "LPPL-1.3 物理科研绘图经典，内置激光器、透镜、面镜、棱镜、狭缝、偏振片与 CCD 元件",
+        "tagline_en": "LPPL-1.3 optical setup library with lasers, lenses, mirrors, prisms, slits, and detectors",
+        "description_zh": "由 Michel Fruchart 编写的物理光学实验光路 TikZ 库与英文示例手册（fruchart/tikz-optics，代码与文档均采用 LPPL-1.3 / GPL-2 或 GFDL 双许可，本仓库选用 LPPL-1.3）。涵盖 HeNe 激光分光/迈克耳孙干涉光路、棱镜/透镜色散、偏振片、狭缝、各类反射镜/球面镜与探测器锚点定位，图例与完整源码左右对照。",
+        "description_en": "Vector TikZ library and English manual for physics optical setups by Michel Fruchart (dual-licensed; redistributed here under LPPL-1.3). Provides ready-to-use laser, lens, semi-transparent mirror, prism, slit, polarizer, and CCD sensor shapes with anchor guides and side-by-side code snippets.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3", "origin": "github",
+        "author": "Michel Fruchart", "upstream_url": "https://github.com/fruchart/tikz-optics", "stars": 0,
+        "entry": "doc/tikz-optics.en.tex", "cls_file": "tikzlibraryoptics.code.tex", "work_dir": "doc",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf tikz-optics.en.tex", "manual_cmd": "pdflatex tikz-optics.en.tex && pdflatex tikz-optics.en.tex",
+        "compile_status": "verified",
+        "tags": ["科研绘图", "物理", "光学", "TikZ", "LPPL-1.3"],
+        "highlights_zh": [
+            "补强物理实验/光学工程矢量光路绘图空白（激光、透镜、分光镜、CCD）",
+            "34 页权威英文图例手册，左右对照展示光路图与源码及锚点",
+            "纯文本 10 个文件（280.7 KB），无外部位图依赖",
+            "修复 TL2025 fourier-orns \\danger 递归报错后 pdfLaTeX 干净编译（rc=0，34 页）"
+        ],
+        "highlights_en": [
+            "Fills physics/optics experimental bench diagram gap (lasers, lenses, mirrors, CCD)",
+            "34-page English manual with side-by-side rendered optics and exact TikZ code",
+            "Pure 10-file source (280.7 KB) with zero external bitmap dependencies",
+            "Clean pdfLaTeX build on TL2025 after fixing \\danger recursion (rc=0, 34 pages)"
+        ],
+        "options_table": [
+            ("tikzlibraryoptics.code.tex", "核心库", "-", "提供 \\usetikzlibrary{optics} 全部光学元件形状"),
+            ("doc/tikz-optics.en.tex", "英文手册", "-", "34 页光路示例与完整参数参考"),
+            ("examples/minimal.tex", "最小示例", "-", "两行代码快速上手透镜与反射镜")
+        ],
+        "ai_tips_zh": [
+            "在独立项目中使用时将 tikzlibraryoptics.code.tex 放入项目根目录或 TEXINPUTS 即可直接 \\usetikzlibrary{optics}。"
+        ],
+        "troubleshooting_zh": [
+            "按 LPPL 记录本地修改：doc/tikz-optics.en.tex 中将与 TL2025 fourier-orns 递归冲突的 \\warning / \\danger 做了重定义与文本替换。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):
