@@ -77,3 +77,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `thesis/fau-book` | Tim Roith (FAU-AMMN) | `MIT` | `5d708da902` | [https://github.com/FAU-AMMN/fau-book](https://github.com/FAU-AMMN/fau-book) |
 | `thesis/snu-ece-thesis` | ylemkimon | `Unlicense` | `e84b04b34a` | [https://github.com/ylemkimon/SNU-ECE-BSc-thesis-LaTeX-template](https://github.com/ylemkimon/SNU-ECE-BSc-thesis-LaTeX-template) |
 | `diagrams/annotate-equations` | ST John (st--) | `MIT` | `ff0d770b55` | [https://github.com/st--/annotate-equations](https://github.com/st--/annotate-equations) |
+| `posters/betterposterv2` | M4a1x | `LPPL-1.3c` | `4a6d331f26` | [https://github.com/M4a1x/betterposterv2](https://github.com/M4a1x/betterposterv2) |
+| `diagrams/tikz-bayesnet` | Laura Dietz & Jaakko Luttinen | `MIT` | `6c6d1176d8` | [https://github.com/jluttine/tikz-bayesnet](https://github.com/jluttine/tikz-bayesnet) |
+| `diagrams/petarv-tikz` | Petar Veličković (PetarV-) | `MIT` | `86aee049f5` | [https://github.com/PetarV-/TikZ](https://github.com/PetarV-/TikZ) |
+| `thesis/itam-thesis` | Victor R. Martínez (vrmpx) | `MIT` | `b91372a410` | [https://github.com/vrmpx/templateTesisITAM](https://github.com/vrmpx/templateTesisITAM) |

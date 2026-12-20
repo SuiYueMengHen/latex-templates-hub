@@ -2339,6 +2339,172 @@ TEMPLATES = [
             "如需在 Beamer 中复用，请参考 examples/demo_manual_annotate_beamer.tex。"
         ],
     },
+    {
+        "id": "posters/betterposterv2",
+        "category": "posters", "slug": "betterposterv2",
+        "name_zh": "Better Poster v2 现代学术海报文档类",
+        "name_en": "Better Poster v2 Scientific Poster Class",
+        "tagline_zh": "LPPL-1.3c 开源 #betterposter v2 学术海报类（高信息密度横幅 + 双栏结果 + 代码区）",
+        "tagline_en": "LPPL-1.3c LaTeX class for Mike Morrison's Better Poster v2 scientific layout",
+        "description_zh": "基于 Mike Morrison #betterposter v2 理念设计的独立 LaTeX 文档类（M4a1x/betterposterv2，LPPL-1.3c 协议）。摒弃老式 GPL 模板限制，提供顶部大号核心结论横幅、灰色/白色卡片分区、双栏图表与代码展示、实验不确定度排版以及底部作者与二维码占位栏，零外部位图依赖，A0 竖版开箱即编。",
+        "description_en": "LPPL-1.3c LaTeX class implementing the Better Poster v2 scientific poster layout (alternative to GPL-3.0 templates). Features a prominent top takeaway banner, modular background/results/methods/limitations panels, embedded code styling, and a footer author/QR zone with zero external image dependencies.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "M4a1x", "upstream_url": "https://github.com/M4a1x/betterposterv2", "stars": 7,
+        "entry": "poster.tex", "cls_file": "betterposterv2.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf poster.tex", "manual_cmd": "pdflatex poster.tex && pdflatex poster.tex",
+        "compile_status": "verified",
+        "tags": ["学术海报", "BetterPoster", "A0", "科研展示", "LPPL-1.3c"],
+        "highlights_zh": [
+            "仓库首套 LPPL-1.3c 授权的 Better Poster v2 现代海报类（替代常见 GPL-3.0 版本）",
+            "顶部 5 秒核心结论横幅 + 双栏结果/代码 + 底部作者/二维码区层次分明",
+            "完全使用内置占位图，零第三方校徽或位图依赖，pdfLaTeX 直接 rc=0",
+            "原样保留 betterposterv2.cls 遵循 LPPL-1.3c 协议"
+        ],
+        "highlights_en": [
+            "LPPL-1.3c Better Poster v2 class (permissive alternative to GPL-3.0 versions)",
+            "5-second takeaway hero banner, balanced result/code columns, and QR footer zone",
+            "Uses built-in example placeholders with zero external asset or logo dependencies",
+            "Preserves betterposterv2.cls verbatim under LPPL-1.3c"
+        ],
+        "options_table": [
+            ("betterposterv2.cls", "核心文档类", "-", "定义海报尺寸、网格、配色与横幅宏（请勿直接改名修改）"),
+            ("poster.tex", "示例入口", "-", "完整 A0 竖版学术海报范例，直接替换文字与图片即可")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL-1.3c：不要修改 betterposterv2.cls，所有内容、颜色覆盖与图片路径均在 poster.tex 中调整。",
+            "示例中使用 example-image-a/b 与 example-image 占位图，生成正式海报时替换为高分辨率矢量 PDF 或 300dpi PNG。"
+        ],
+        "troubleshooting_zh": [
+            "如切换为 A0 横版或修改主色，请查阅 betterposterv2.cls 支持的类选项。",
+            "如含代码块，请保留脆弱环境配置并避免引入 shell-escape 依赖。"
+        ],
+    },
+    {
+        "id": "diagrams/tikz-bayesnet",
+        "category": "diagrams", "slug": "tikz-bayesnet",
+        "name_zh": "TikZ BayesNet 贝叶斯网络与概率图模型库",
+        "name_en": "TikZ BayesNet & Graphical Models Library",
+        "tagline_zh": "864 星标 MIT 协议贝叶斯网络、有向因子图与盘记号（Plate）TikZ 宏库",
+        "tagline_en": "MIT-licensed TikZ library for Bayesian networks, plate notation, and factor graphs",
+        "description_zh": "由 Laura Dietz 与 Jaakko Luttinen 维护的经典概率图模型 TikZ 库（jluttine/tikz-bayesnet，MIT 协议，864 星）。内置潜变量（latent）、观测变量（obs）、确定节点（det）、常量（const）、因子节点（factor）、盘记号（plate）与因子边（\\factoredge），附 5 页完整速查表与 LDA/PCA/引用网络示例。",
+        "description_en": "Classic MIT-licensed TikZ library (864 stars) for drawing Bayesian networks, probabilistic graphical models, plate notation, and directed factor graphs. Provides latent, obs, det, const, factor nodes, \\plate, and \\factoredge with a 5-page reference sheet covering LDA, PCA, and citation influence models.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Laura Dietz & Jaakko Luttinen", "upstream_url": "https://github.com/jluttine/tikz-bayesnet", "stars": 864,
+        "entry": "example.tex", "cls_file": "tikzlibrarybayesnet.code.tex", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex", "manual_cmd": "pdflatex example.tex && pdflatex example.tex",
+        "compile_status": "verified",
+        "tags": ["科研绘图", "TikZ", "贝叶斯网络", "概率图模型", "机器学习", "MIT"],
+        "highlights_zh": [
+            "单文件 tikzlibrarybayesnet.code.tex，直接复制到任意论文项目即可 \\usetikzlibrary{bayesnet}",
+            "涵盖节点/边类型速查表、LDA、概率 PCA 与引用影响力网络等经典示例",
+            "纯矢量 TikZ 绘制，零外部位图依赖，pdfLaTeX 本地 rc=0（5 页）",
+            "与 PlotNeuralNet、Annotate Equations 形成机器学习绘图完整互补"
+        ],
+        "highlights_en": [
+            "Drop-in single-file tikzlibrarybayesnet.code.tex ready for \\usetikzlibrary{bayesnet}",
+            "Includes node/edge reference sheet, LDA, probabilistic PCA, and citation network models",
+            "Pure vector TikZ with zero raster dependencies; compiles cleanly (rc=0, 5p)",
+            "Complements PlotNeuralNet and Annotate Equations for ML/stats figures"
+        ],
+        "options_table": [
+            ("\\node[latent|obs|det|const|factor]", "节点类型", "-", "自动区分空心圆、灰底观测圆、菱形、常数与因子方框"),
+            ("\\plate{name}{nodes}{caption}", "盘记号", "-", "绘制重复变量板框（如 N 篇文档、K 个主题）"),
+            ("\\edge[opts]{in}{out}", "有向/无向边", "-", "一键连接多对多节点"),
+            ("\\factoredge[opts]{in}{via}{out}", "因子图边", "-", "通过因子节点连接变量")
+        ],
+        "ai_tips_zh": [
+            "仅 example.tex 为独立可编译入口；model_lda.tex / model_pca.tex 等为被 \\input 引用的片段文件，不要单独编译。",
+            "在其他论文项目中使用时，仅需将 tikzlibrarybayesnet.code.tex 置于同目录并声明 \\usetikzlibrary{bayesnet}。"
+        ],
+        "troubleshooting_zh": [
+            "直接编译 model_lda.tex 会因缺少 \\documentclass 报错，请编译 example.tex 或将其嵌入 standalone 文档。"
+        ],
+    },
+    {
+        "id": "diagrams/petarv-tikz",
+        "category": "diagrams", "slug": "petarv-tikz",
+        "name_zh": "PetarV-/TikZ 图神经网络与算法纯矢量图集",
+        "name_en": "PetarV-/TikZ ML, GNN & CS Figure Collection",
+        "tagline_zh": "1,429 星标 MIT 协议 65 套独立纯 PGF/TikZ 矢量图（GNN/GAT/CycleGAN/BiLSTM/图算法）",
+        "tagline_en": "1,429-star MIT collection of 65 standalone pure PGF/TikZ figures for ML, GNNs, and CS",
+        "description_zh": "由图神经网络先驱 Petar Veličković 开源的 65 套纯 PGF/TikZ 独立矢量插图合集（PetarV-/TikZ，MIT 协议，1,429 星）。覆盖 Deep Graph Infomax、GAT、MPNN、CycleGAN、BiLSTM、二维卷积、卷积自编码器、A3C、DNA、最大流、最短路与系统架构等经典计算机与机器学习主题，全部纯文本 .tex 源码，无任何外部位图依赖。",
+        "description_en": "Iconic 1,429-star MIT-licensed archive of 65 standalone pure PGF/TikZ figures by Petar Veličković covering GNNs (DGI, GAT, MPNN), CycleGAN, BiLSTM, 2D Convolution, autoencoders, A3C, bioinformatics, and graph algorithms. Contains pure .tex sources only with zero raster dependencies.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Petar Veličković (PetarV-)", "upstream_url": "https://github.com/PetarV-/TikZ", "stars": 1429,
+        "entry": "Deep Graph Infomax/deep_graph_infomax.tex", "cls_file": "Deep Graph Infomax/deep_graph_infomax.tex", "work_dir": "Deep Graph Infomax",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf deep_graph_infomax.tex", "manual_cmd": "pdflatex deep_graph_infomax.tex",
+        "compile_status": "verified",
+        "tags": ["科研绘图", "TikZ", "图神经网络", "深度学习", "算法图", "MIT"],
+        "highlights_zh": [
+            "收录全部 65 个独立纯 TikZ .tex 文件，体积轻量且零位图依赖",
+            "6 套代表图（DGI / CycleGAN / BiLSTM / 2D Conv / CAE / A3C）全部实测 rc=0 编译通过",
+            "适合直接复制进 NeurIPS/ICML/ICLR 论文与答辩幻灯片并自由改色缩放",
+            "与 PlotNeuralNet、tikz-bayesnet 构成完整的开源 ML/CS 矢量绘图矩阵"
+        ],
+        "highlights_en": [
+            "Includes all 65 standalone pure-TikZ .tex sources with zero raster assets",
+            "6 flagship diagrams (DGI, CycleGAN, BiLSTM, 2D Conv, CAE, A3C) verified rc=0",
+            "Easy to recolor and adapt directly for ML conference papers and talks",
+            "Completes a comprehensive open-source vector diagram stack with PlotNeuralNet and tikz-bayesnet"
+        ],
+        "options_table": [
+            ("Deep Graph Infomax/deep_graph_infomax.tex", "DGI 图神经网络", "-", "正负样本图对比表示学习结构图"),
+            ("CycleGAN/cyclegan.tex", "CycleGAN 结构", "-", "双向循环一致生成对抗网络"),
+            ("Bidirectional long short-term memory/", "BiLSTM", "-", "双向长短期记忆时序结构"),
+            ("2D Convolution/2d_convolution.tex", "二维卷积", "-", "卷积核滑窗计算示意图"),
+            ("Convolutional autoencoder/", "卷积自编码器", "-", "对称编解码特征压缩图"),
+            ("A3C neural network/", "A3C 强化学习", "-", "异步优势 Actor-Critic 架构")
+        ],
+        "ai_tips_zh": [
+            "每张图均为独立目录中的 standalone .tex 文件，进入对应子目录用 pdflatex 或 latexmk -pdf 编译即可。",
+            "文件夹名称含空格（如 Deep Graph Infomax），终端命令中请务必用引号包裹路径。"
+        ],
+        "troubleshooting_zh": [
+            "若在论文中嵌入，建议先单独编译生成裁切紧致的矢量 PDF，再用 \\includegraphics 引入以加快主论文编译。"
+        ],
+    },
+    {
+        "id": "thesis/itam-thesis",
+        "category": "thesis", "slug": "itam-thesis",
+        "name_zh": "ITAM 墨西哥自治理工学院西语学位论文模板（非官方）",
+        "name_en": "ITAM Spanish Thesis Template (Unofficial)",
+        "tagline_zh": "本库首套拉美/西班牙语学位论文模板（MIT 仓库 / 含封面、声明、西英摘要与目录）",
+        "tagline_en": "First Latin American Spanish thesis template in the hub (MIT repo, unofficial)",
+        "description_zh": "墨西哥自治理工学院（ITAM）非官方本科/硕士学位论文与 Tesina 模板（vrmpx/templateTesisITAM）。完整涵盖西班牙语封面、版权与法律声明页（derechos.tex）、西语摘要（Resumen）、英文摘要（Abstract）、目录/表目录/图目录及章节正文。本收录副本已移除上游校徽 LOGO_ITAM.jpg 并替换为简洁矢量占位框。（注：仓库根 LICENSE 为 MIT，示例摘要正文另注明 CC BY-SA 3.0，再分发时请同时遵守两处声明。）",
+        "description_en": "Unofficial Spanish-language thesis template for Instituto Tecnológico Autónomo de México (ITAM). Covers title page, legal/copyright page, Spanish Resumen, English Abstract, TOC/LOT/LOF, and chapter layout. Upstream logo image (LOGO_ITAM.jpg) omitted and replaced with a framed placeholder box. Note: repository LICENSE is MIT while the sample abstract mentions CC BY-SA 3.0.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Victor R. Martínez (vrmpx)", "upstream_url": "https://github.com/vrmpx/templateTesisITAM", "stars": 9,
+        "entry": "main.tex", "cls_file": "tesisITAM.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "拉美", "墨西哥", "西班牙语", "非官方", "MIT"],
+        "highlights_zh": [
+            "本仓库首套拉丁美洲/西班牙语高校学位论文模板，显著扩展地域与语种覆盖",
+            "结构清晰的 tesisITAM.cls + portada/derechos/Chapters/macros 分离架构",
+            "已移除校徽 LOGO_ITAM.jpg 并替换为干净占位框，避免商标风险",
+            "pdfLaTeX 本地干净构建 rc=0（12 页），西语重音符号渲染正常"
+        ],
+        "highlights_en": [
+            "First Latin American / Spanish thesis template in the hub",
+            "Cleanly separates tesisITAM.cls, title page, legal page, macros, and chapters",
+            "Omitted LOGO_ITAM.jpg and replaced with a framed placeholder box",
+            "Verified clean pdfLaTeX build (rc=0, 12 pages) with proper Spanish accents"
+        ],
+        "options_table": [
+            ("main.tex", "主入口", "-", "组织前置页、摘要、目录与各章节"),
+            ("tesisITAM.cls", "核心类文件", "-", "页边距、页眉与标题样式"),
+            ("portada.tex", "封面信息", "-", "填写校名、论文标题、学位、作者与导师"),
+            ("derechos.tex", "版权声明页", "-", "墨西哥学位论文法定授权页"),
+            ("macros.sty", "常用宏定义", "-", "数学与排版简写宏")
+        ],
+        "ai_tips_zh": [
+            "使用 pdfLaTeX 编译 main.tex；如需插入机构徽标，请替换 portada.tex 中的占位框为自有授权图片。",
+            "示例 Resumen 正文中提及 CC BY-SA 3.0，仓库根 LICENSE 为 MIT；对外分发修改版时请保留原作者署名与双说明。"
+        ],
+        "troubleshooting_zh": [
+            "若西班牙语重音或断词异常，请确认 TeX Live 已安装 collection-langspanish（babel spanish）。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

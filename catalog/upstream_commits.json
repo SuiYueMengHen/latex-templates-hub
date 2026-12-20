@@ -310,5 +310,21 @@
   "diagrams/annotate-equations": {
     "url": "https://github.com/st--/annotate-equations",
     "commit": "ff0d770b55d53142613b8001c21c7ed9b8361edc"
+  },
+  "posters/betterposterv2": {
+    "url": "https://github.com/M4a1x/betterposterv2",
+    "commit": "4a6d331f269bca46e2b07ece3958f721d8ba6b9d"
+  },
+  "diagrams/tikz-bayesnet": {
+    "url": "https://github.com/jluttine/tikz-bayesnet",
+    "commit": "6c6d1176d85dae6bb249d221b545d4e6b390f4f2"
+  },
+  "diagrams/petarv-tikz": {
+    "url": "https://github.com/PetarV-/TikZ",
+    "commit": "86aee049f5355d77c598b936399e42caf8941e60"
+  },
+  "thesis/itam-thesis": {
+    "url": "https://github.com/vrmpx/templateTesisITAM",
+    "commit": "b91372a41054e3cc340693694083dbdcb6e2b02c"
   }
 }

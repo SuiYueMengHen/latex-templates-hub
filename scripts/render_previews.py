@@ -682,6 +682,46 @@ SPECS = {
             ("05-examples", 7, "多方程变量跟踪示例", "Multi-Equation Tracking Example"),
         ],
     ),
+    "posters/betterposterv2": (
+        "poster.pdf",
+        [
+            ("01-full", 1, "Better Poster v2 完整 A0 竖版海报", "Better Poster v2 Full A0 Portrait"),
+            ("02-header", 1, "顶部核心结论横幅", "Top Takeaway Banner", (0.0, 0.0, 1.0, 0.20)),
+            ("03-results", 1, "双栏结果与代码模块", "Two-Column Results & Code", (0.0, 0.28, 1.0, 0.52)),
+            ("04-footer", 1, "底部作者与二维码占位栏", "Footer Author & QR Zone", (0.0, 0.88, 1.0, 1.0)),
+        ],
+    ),
+    "diagrams/tikz-bayesnet": (
+        "example.pdf",
+        [
+            ("01-reference", 1, "节点与边类型速查表", "Node & Edge Types Reference"),
+            ("02-plate-models", 2, "LDA 与隐变量盘记号图", "LDA & Plate Notation Models"),
+            ("03-pca", 3, "概率 PCA 图模型", "Probabilistic PCA Graphical Model"),
+            ("04-citation", 4, "引用影响力网络图", "Citation Influence Network"),
+            ("05-appendix", 5, "更多图模型语法示例", "Additional Graphical Model Examples"),
+        ],
+    ),
+    "diagrams/petarv-tikz": (
+        "Deep Graph Infomax/deep_graph_infomax.pdf",
+        [
+            ("01-dgi", 1, "Deep Graph Infomax 图神经网络", "Deep Graph Infomax (GNN)"),
+            ("02-cyclegan", 1, "CycleGAN 循环对抗网络", "CycleGAN Architecture"),
+            ("03-bilstm", 1, "双向长短期记忆网络 (BiLSTM)", "Bidirectional LSTM"),
+            ("04-conv2d", 1, "二维卷积操作示意图", "2D Convolution Operation"),
+            ("05-cae", 1, "卷积自编码器", "Convolutional Autoencoder"),
+            ("06-a3c", 1, "A3C 强化学习网络结构", "A3C Neural Network"),
+        ],
+    ),
+    "thesis/itam-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "西语学位论文封面（占位框）", "Spanish Thesis Cover (Placeholder)"),
+            ("02-rights", 2, "版权与声明页", "Copyright Declaration"),
+            ("03-resumen", 3, "西语摘要（Resumen）", "Spanish Abstract"),
+            ("04-toc", 5, "西语目录（Índice general）", "Table of Contents"),
+            ("05-chapter", 8, "正文章节排版", "Chapter Typography"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
@@ -693,6 +733,14 @@ MODULE_PDFS = {
         "04-hed": "examples/HED/HED.pdf",
         "05-fcn32": "examples/fcn32s/fcn32.pdf",
         "06-softmax": "examples/SoftmaxLoss/SoftmaxLoss.pdf",
+    },
+    "diagrams/petarv-tikz": {
+        "01-dgi": "Deep Graph Infomax/deep_graph_infomax.pdf",
+        "02-cyclegan": "CycleGAN/cyclegan.pdf",
+        "03-bilstm": "Bidirectional long short-term memory/bidirectional_long_short-term_memory.pdf",
+        "04-conv2d": "2D Convolution/2d_convolution.pdf",
+        "05-cae": "Convolutional autoencoder/convolutional_autoencoder.pdf",
+        "06-a3c": "A3C neural network/a3c_neural_network.pdf",
     },
 }
 

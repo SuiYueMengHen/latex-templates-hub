@@ -700,5 +700,41 @@
     "time_s": 16.0,
     "pdf": "annotate-equations.pdf",
     "tail": ""
+  },
+  "posters/betterposterv2": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 69.7,
+    "time_s": 28.5,
+    "pdf": "poster.pdf",
+    "tail": ""
+  },
+  "diagrams/tikz-bayesnet": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 191.0,
+    "time_s": 5.1,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "diagrams/petarv-tikz": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 58.5,
+    "time_s": 1.8,
+    "pdf": "Deep Graph Infomax/deep_graph_infomax.pdf",
+    "tail": ""
+  },
+  "thesis/itam-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 12,
+    "size_kb": 143.2,
+    "time_s": 5.7,
+    "pdf": "main.pdf",
+    "tail": ""
   }
 }

@@ -3867,5 +3867,249 @@
         "is_crop": false
       }
     ]
+  },
+  "posters/betterposterv2": {
+    "pdf": "poster.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "Better Poster v2 完整 A0 竖版海报",
+        "label_en": "Better Poster v2 Full A0 Portrait",
+        "png": "posters/betterposterv2/previews/01-full.png",
+        "webp": "assets/previews/posters--betterposterv2/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "顶部核心结论横幅",
+        "label_en": "Top Takeaway Banner",
+        "png": "posters/betterposterv2/previews/02-header.png",
+        "webp": "assets/previews/posters--betterposterv2/02-header.webp",
+        "width": 1100,
+        "height": 312,
+        "is_crop": true
+      },
+      {
+        "stem": "03-results",
+        "page": 1,
+        "label_zh": "双栏结果与代码模块",
+        "label_en": "Two-Column Results & Code",
+        "png": "posters/betterposterv2/previews/03-results.png",
+        "webp": "assets/previews/posters--betterposterv2/03-results.webp",
+        "width": 1100,
+        "height": 374,
+        "is_crop": true
+      },
+      {
+        "stem": "04-footer",
+        "page": 1,
+        "label_zh": "底部作者与二维码占位栏",
+        "label_en": "Footer Author & QR Zone",
+        "png": "posters/betterposterv2/previews/04-footer.png",
+        "webp": "assets/previews/posters--betterposterv2/04-footer.webp",
+        "width": 1100,
+        "height": 188,
+        "is_crop": true
+      }
+    ]
+  },
+  "diagrams/tikz-bayesnet": {
+    "pdf": "example.pdf",
+    "total_pages": 5,
+    "previews": [
+      {
+        "stem": "01-reference",
+        "page": 1,
+        "label_zh": "节点与边类型速查表",
+        "label_en": "Node & Edge Types Reference",
+        "png": "diagrams/tikz-bayesnet/previews/01-reference.png",
+        "webp": "assets/previews/diagrams--tikz-bayesnet/01-reference.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-plate-models",
+        "page": 2,
+        "label_zh": "LDA 与隐变量盘记号图",
+        "label_en": "LDA & Plate Notation Models",
+        "png": "diagrams/tikz-bayesnet/previews/02-plate-models.png",
+        "webp": "assets/previews/diagrams--tikz-bayesnet/02-plate-models.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-pca",
+        "page": 3,
+        "label_zh": "概率 PCA 图模型",
+        "label_en": "Probabilistic PCA Graphical Model",
+        "png": "diagrams/tikz-bayesnet/previews/03-pca.png",
+        "webp": "assets/previews/diagrams--tikz-bayesnet/03-pca.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-citation",
+        "page": 4,
+        "label_zh": "引用影响力网络图",
+        "label_en": "Citation Influence Network",
+        "png": "diagrams/tikz-bayesnet/previews/04-citation.png",
+        "webp": "assets/previews/diagrams--tikz-bayesnet/04-citation.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-appendix",
+        "page": 5,
+        "label_zh": "更多图模型语法示例",
+        "label_en": "Additional Graphical Model Examples",
+        "png": "diagrams/tikz-bayesnet/previews/05-appendix.png",
+        "webp": "assets/previews/diagrams--tikz-bayesnet/05-appendix.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/petarv-tikz": {
+    "pdf": "Deep Graph Infomax/deep_graph_infomax.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-dgi",
+        "page": 1,
+        "label_zh": "Deep Graph Infomax 图神经网络",
+        "label_en": "Deep Graph Infomax (GNN)",
+        "png": "diagrams/petarv-tikz/previews/01-dgi.png",
+        "webp": "assets/previews/diagrams--petarv-tikz/01-dgi.webp",
+        "width": 1100,
+        "height": 377,
+        "is_crop": false
+      },
+      {
+        "stem": "02-cyclegan",
+        "page": 1,
+        "label_zh": "CycleGAN 循环对抗网络",
+        "label_en": "CycleGAN Architecture",
+        "png": "diagrams/petarv-tikz/previews/02-cyclegan.png",
+        "webp": "assets/previews/diagrams--petarv-tikz/02-cyclegan.webp",
+        "width": 934,
+        "height": 479,
+        "is_crop": false
+      },
+      {
+        "stem": "03-bilstm",
+        "page": 1,
+        "label_zh": "双向长短期记忆网络 (BiLSTM)",
+        "label_en": "Bidirectional LSTM",
+        "png": "diagrams/petarv-tikz/previews/03-bilstm.png",
+        "webp": "assets/previews/diagrams--petarv-tikz/03-bilstm.webp",
+        "width": 1014,
+        "height": 529,
+        "is_crop": false
+      },
+      {
+        "stem": "04-conv2d",
+        "page": 1,
+        "label_zh": "二维卷积操作示意图",
+        "label_en": "2D Convolution Operation",
+        "png": "diagrams/petarv-tikz/previews/04-conv2d.png",
+        "webp": "assets/previews/diagrams--petarv-tikz/04-conv2d.webp",
+        "width": 708,
+        "height": 334,
+        "is_crop": false
+      },
+      {
+        "stem": "05-cae",
+        "page": 1,
+        "label_zh": "卷积自编码器",
+        "label_en": "Convolutional Autoencoder",
+        "png": "diagrams/petarv-tikz/previews/05-cae.png",
+        "webp": "assets/previews/diagrams--petarv-tikz/05-cae.webp",
+        "width": 1100,
+        "height": 206,
+        "is_crop": false
+      },
+      {
+        "stem": "06-a3c",
+        "page": 1,
+        "label_zh": "A3C 强化学习网络结构",
+        "label_en": "A3C Neural Network",
+        "png": "diagrams/petarv-tikz/previews/06-a3c.png",
+        "webp": "assets/previews/diagrams--petarv-tikz/06-a3c.webp",
+        "width": 657,
+        "height": 599,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/itam-thesis": {
+    "pdf": "main.pdf",
+    "total_pages": 12,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "西语学位论文封面（占位框）",
+        "label_en": "Spanish Thesis Cover (Placeholder)",
+        "png": "thesis/itam-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--itam-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-rights",
+        "page": 2,
+        "label_zh": "版权与声明页",
+        "label_en": "Copyright Declaration",
+        "png": "thesis/itam-thesis/previews/02-rights.png",
+        "webp": "assets/previews/thesis--itam-thesis/02-rights.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-resumen",
+        "page": 3,
+        "label_zh": "西语摘要（Resumen）",
+        "label_en": "Spanish Abstract",
+        "png": "thesis/itam-thesis/previews/03-resumen.png",
+        "webp": "assets/previews/thesis--itam-thesis/03-resumen.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-toc",
+        "page": 5,
+        "label_zh": "西语目录（Índice general）",
+        "label_en": "Table of Contents",
+        "png": "thesis/itam-thesis/previews/04-toc.png",
+        "webp": "assets/previews/thesis--itam-thesis/04-toc.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "05-chapter",
+        "page": 8,
+        "label_zh": "正文章节排版",
+        "label_en": "Chapter Typography",
+        "png": "thesis/itam-thesis/previews/05-chapter.png",
+        "webp": "assets/previews/thesis--itam-thesis/05-chapter.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
   }
 }
