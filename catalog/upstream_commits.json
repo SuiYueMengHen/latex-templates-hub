@@ -350,5 +350,29 @@
   "posters/modernposter": {
     "url": "https://github.com/derlerd/modernposter",
     "commit": "ed15e51137f7d0fc634c060bdb34120a638db0c9"
+  },
+  "books/tufte-latex": {
+    "url": "https://github.com/Tufte-LaTeX/tufte-latex",
+    "commit": "efb8c8e836890bad71fb5834acdd316ebde6db12"
+  },
+  "papers/quantum-journal": {
+    "url": "https://github.com/quantum-journal/quantum-journal",
+    "commit": "30146606c364feb70ed2d4c267e5c75ee2db44a4"
+  },
+  "notes/project-logbook": {
+    "url": "https://github.com/apalha/project-logbook",
+    "commit": "bbe20a179122e867c95ffbb38136dd203869ce0f"
+  },
+  "thesis/tpu-master-thesis": {
+    "url": "https://github.com/tpu-kanglabs/template-master-thesis",
+    "commit": "f1858df9b765dd566fa8c69a4b32deff8fbf3cec"
+  },
+  "homework-exams/nih-r01-grant": {
+    "url": "https://github.com/Noble-Lab/nih-latex",
+    "commit": "590bf5f10bdcdbbe444ca6cccf63a4c94678037d"
+  },
+  "homework-exams/palatino-homework": {
+    "url": "https://github.com/jstrieb/homework-template",
+    "commit": "1661bbaa2a7db2d43745cb5b31a168ff5f952a3b"
   }
 }

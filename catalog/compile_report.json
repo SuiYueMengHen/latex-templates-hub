@@ -790,5 +790,59 @@
     "time_s": 5.7,
     "pdf": "demo.pdf",
     "tail": ""
+  },
+  "books/tufte-latex": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 42,
+    "size_kb": 297.2,
+    "time_s": 9.8,
+    "pdf": "sample-book.pdf",
+    "tail": ""
+  },
+  "papers/quantum-journal": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 450.2,
+    "time_s": 6.4,
+    "pdf": "quantum-template.pdf",
+    "tail": ""
+  },
+  "notes/project-logbook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 16,
+    "size_kb": 1607.8,
+    "time_s": 23.8,
+    "pdf": "logbook.pdf",
+    "tail": ""
+  },
+  "thesis/tpu-master-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 8,
+    "size_kb": 103.8,
+    "time_s": 57.8,
+    "pdf": "thesis.pdf",
+    "tail": ""
+  },
+  "homework-exams/nih-r01-grant": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 12,
+    "size_kb": 61.3,
+    "time_s": 3.9,
+    "pdf": "nih-r01.pdf",
+    "tail": ""
+  },
+  "homework-exams/palatino-homework": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 133.5,
+    "time_s": 3.1,
+    "pdf": "example.pdf",
+    "tail": ""
   }
 }

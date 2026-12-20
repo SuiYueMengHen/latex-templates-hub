@@ -10009,6 +10009,821 @@
       "build_time_s": 5.7,
       "vote_issue_number": null,
       "vote_comment_id": 7878747126
+    },
+    {
+      "id": "books/tufte-latex",
+      "category": "books",
+      "slug": "tufte-latex",
+      "name_zh": "Tufte-LaTeX 经典边注书籍与讲义类",
+      "name_en": "Tufte-LaTeX Book & Handout Classes",
+      "tagline_zh": "Apache-2.0 经典宽边注、边栏引用与全宽图表学术书/讲义类（官方上游）",
+      "tagline_en": "Apache-2.0 Tufte-inspired sidenote, margin-citation, and full-width figure classes",
+      "description_zh": "经典 Tufte-LaTeX 文档类官方仓库（Tufte-LaTeX/tufte-latex，Apache-2.0 协议；附带 tufte.bst 为 LPPL-1.0+ 协议）。受 Edward R. Tufte 著作版式启发，同时提供 tufte-book 与 tufte-handout 两大文档类，主打宽边栏注释（\\sidenote）、边栏引用（\\cite）、全宽图表（figure*）与清爽 booktabs 三线表。本仓库保留完整矢量示例图（目录名由 graphics/ 调整为 images/ 以适配仓库追踪规则），已剔除未被引用的第三方 PNG 图片。",
+      "description_en": "Canonical Tufte-LaTeX classes (tufte-book and tufte-handout) under Apache-2.0 (tufte.bst under LPPL-1.0+). Features generous sidenotes, margin citations, full-width figures, and booktabs tables. Unreferenced raster images from upstream were omitted; vector sample figures were placed in images/ so Git tracks them cleanly.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "Apache-2.0",
+      "origin": "github",
+      "author": "Kevin Godby, Bil Kleb, Bill Wood",
+      "upstream_url": "https://github.com/Tufte-LaTeX/tufte-latex",
+      "stars": 0,
+      "entry": "sample-book.tex",
+      "cls_file": "tufte-book.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf sample-book.tex",
+      "manual_cmd": "pdflatex sample-book.tex && bibtex sample-book && pdflatex sample-book && pdflatex sample-book",
+      "compile_status": "verified",
+      "tags": [
+        "书籍",
+        "边注",
+        "讲义",
+        "Tufte",
+        "Apache-2.0",
+        "学术出版"
+      ],
+      "highlights_zh": [
+        "同时包含 tufte-book.cls 书籍类与 tufte-handout.cls 讲义类，开箱可用",
+        "标志性宽边注栏与 \\sidenote、\\marginnote、边栏引用 \\cite 深度整合",
+        "提供 marginfigure、figure* 全宽浮动体与 booktabs 三线表排版范例",
+        "pdfLaTeX 干净编译通过（rc=0，42 页，297.2 KB），0 缺字 0 未解引用"
+      ],
+      "highlights_en": [
+        "Includes both tufte-book.cls and tufte-handout.cls out of the box",
+        "Signature wide margin column integrating sidenotes, marginnotes, and citations",
+        "Complete examples of marginfigure, full-width figure*, and booktabs tables",
+        "Clean pdfLaTeX build (rc=0, 42 pages, 297.2 KB) with zero missing glyphs or undef refs"
+      ],
+      "options_table": [
+        [
+          "twoside / oneside",
+          "双面 / 单面",
+          "oneside",
+          "控制书籍奇偶页边注方向"
+        ],
+        [
+          "justified",
+          "两端对齐",
+          "raggedright",
+          "默认左对齐减少窄栏词距拉伸"
+        ],
+        [
+          "notoc",
+          "关闭定制目录",
+          "false",
+          "恢复 LaTeX 默认目录样式"
+        ],
+        [
+          "\\sidenote[num][off]{text}",
+          "边注命令",
+          "-",
+          "自动编号并在右侧宽栏排印注释"
+        ]
+      ],
+      "ai_tips_zh": [
+        "需编译讲义版时将入口改为 sample-handout.tex，主类替换为 tufte-handout。",
+        "附带 tufte.bst 采用 LPPL-1.0+ 协议，请勿随意改动其原始文件名或版权声明。",
+        "浮动物体过多触发 Too many unprocessed floats 时，在文档中调用 \\morefloats。"
+      ],
+      "troubleshooting_zh": [
+        "样本中部分窄栏标题或超长网址会产生少量 Overfull hbox 提示，属正常排版现象，可配合 \\sloppy 或 microtype 微调。"
+      ],
+      "pages": 42,
+      "pdf": "sample-book.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 3,
+          "label_zh": "Tufte 风格极简扉页",
+          "label_en": "Tufte-Style Title Page",
+          "png": "books/tufte-latex/previews/01-cover.png",
+          "webp": "assets/previews/books--tufte-latex/01-cover.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-toc",
+          "page": 5,
+          "label_zh": "目录层次与版式",
+          "label_en": "Table of Contents",
+          "png": "books/tufte-latex/previews/02-toc.png",
+          "webp": "assets/previews/books--tufte-latex/02-toc.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "03-book-design",
+          "page": 17,
+          "label_zh": "经典四部著作扉页示意图",
+          "label_en": "Schematic Title Pages",
+          "png": "books/tufte-latex/previews/03-book-design.png",
+          "webp": "assets/previews/books--tufte-latex/03-book-design.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "04-sidenotes",
+          "page": 22,
+          "label_zh": "边注与边栏引用排版",
+          "label_en": "Sidenotes & Margin Citations",
+          "png": "books/tufte-latex/previews/04-sidenotes.png",
+          "webp": "assets/previews/books--tufte-latex/04-sidenotes.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "05-table",
+          "page": 24,
+          "label_zh": "三线表与边栏图注说明",
+          "label_en": "Booktabs Table & Margin Caption",
+          "png": "books/tufte-latex/previews/05-table.png",
+          "webp": "assets/previews/books--tufte-latex/05-table.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/books--tufte-latex/01-cover.webp",
+      "cover_png": "books/tufte-latex/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/tufte-latex/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/books/tufte-latex/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/books/tufte-latex",
+      "upstream_commit": "efb8c8e836890bad71fb5834acdd316ebde6db12",
+      "build_time_s": 9.8,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878935587
+    },
+    {
+      "id": "papers/quantum-journal",
+      "category": "papers",
+      "slug": "quantum-journal",
+      "name_zh": "Quantum 量子科学开放获取期刊论文类",
+      "name_en": "Quantum Open-Access Journal Article Class",
+      "tagline_zh": "LPPL-1.3c+ 量子信息领域主流开放获取期刊双栏论文类（附量子综述类）",
+      "tagline_en": "LPPL-1.3c+ official two-column class for Quantum journal (plus quantumview.cls)",
+      "description_zh": "量子信息与物理顶刊 Quantum 官方 LaTeX 文档类（quantum-journal/quantum-journal v6.1，LPPL-1.3c+ 协议）。采用紫色系学术强调色、作者 ORCID 徽标、DOI 超链接规范与 arxiv 兼容开关，同时提供 quantumarticle.cls 研究论文类、quantumview.cls 观点综述类及 quantum.bst 参考文献样式。本仓库已排除 install.sh、install.ps1 与预编译 PDF，并将示例图 example-plot.pdf 置于 figures/ 以适配仓库追踪规则。",
+      "description_en": "Official LaTeX document class (v6.1, LPPL-1.3c+) for Quantum — the open-access journal for quantum science. Includes quantumarticle.cls, quantumview.cls, quantum.bst, and a complete usage template with ORCID, DOI hyperlinks, and arXiv compatibility options. Install scripts and prebuilt PDFs excluded; example-plot.pdf placed in figures/ for clean Git tracking.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3c+",
+      "origin": "github",
+      "author": "Quantum Journal",
+      "upstream_url": "https://github.com/quantum-journal/quantum-journal",
+      "stars": 0,
+      "entry": "quantum-template.tex",
+      "cls_file": "quantumarticle.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf quantum-template.tex",
+      "manual_cmd": "pdflatex quantum-template.tex && bibtex quantum-template && pdflatex quantum-template && pdflatex quantum-template",
+      "compile_status": "verified",
+      "tags": [
+        "期刊论文",
+        "双栏",
+        "量子科学",
+        "LPPL-1.3c+",
+        "arXiv",
+        "ORCID"
+      ],
+      "highlights_zh": [
+        "同时收录 quantumarticle.cls、quantumview.cls 与 quantum.bst 官方原版文件",
+        "内置 unpublished、onecolumn、accepted 等实用出版状态开关",
+        "规范化演示 ORCID 链接、完整 DOI 参考文献与高质量矢量图排版",
+        "pdfLaTeX 干净编译通过（rc=0，5 页，450.2 KB），0 缺字 0 未解引用"
+      ],
+      "highlights_en": [
+        "Verbatim upstream quantumarticle.cls, quantumview.cls, and quantum.bst",
+        "Convenient unpublished, onecolumn, titlepage, and accepted class options",
+        "Demonstrates ORCID badges, full DOI bibliography style, and vector plot integration",
+        "Verified clean pdfLaTeX build (rc=0, 5 pages, 450.2 KB) with zero undef refs"
+      ],
+      "options_table": [
+        [
+          "twocolumn / onecolumn",
+          "双栏 / 单栏",
+          "twocolumn",
+          "切换论文栏数布局"
+        ],
+        [
+          "unpublished",
+          "未发表预印本模式",
+          "false",
+          "隐藏 Quantum 专属页脚与品牌水印"
+        ],
+        [
+          "accepted=YYYY-MM-DD",
+          "录用日期标注",
+          "-",
+          "在首页页脚生成录用与校验提示"
+        ],
+        [
+          "noarxiv",
+          "关闭 arXiv 适配",
+          "false",
+          "向非 arXiv 平台投稿时可关闭"
+        ]
+      ],
+      "ai_tips_zh": [
+        "遵守 LPPL-1.3c+ 协议，请原样保留 quantumarticle.cls、quantumview.cls 与 quantum.bst，勿改名修改后冒充官方类。",
+        "如需生成非 Quantum 投稿预印本，请在 \\documentclass 选项中添加 unpublished。"
+      ],
+      "troubleshooting_zh": [
+        "在只读 TEXMFVAR 沙箱中若触发 bbm10 mktexpk 生成失败，请指定可写 TEXMFVAR 与 VARTEXFONTS 目录后复编。"
+      ],
+      "pages": 5,
+      "pdf": "quantum-template.pdf",
+      "previews": [
+        {
+          "stem": "01-title",
+          "page": 1,
+          "label_zh": "双栏标题、作者单位与摘要",
+          "label_en": "Title, Affiliations & Abstract",
+          "png": "papers/quantum-journal/previews/01-title.png",
+          "webp": "assets/previews/papers--quantum-journal/01-title.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-figure-math",
+          "page": 2,
+          "label_zh": "矢量图、公式与定理环境",
+          "label_en": "Plot, Equations & Theorems",
+          "png": "papers/quantum-journal/previews/02-figure-math.png",
+          "webp": "assets/previews/papers--quantum-journal/02-figure-math.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-bibtex",
+          "page": 3,
+          "label_zh": "BibTeX 规范与代码排版",
+          "label_en": "BibTeX Guidance & Listing",
+          "png": "papers/quantum-journal/previews/03-bibtex.png",
+          "webp": "assets/previews/papers--quantum-journal/03-bibtex.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-refs",
+          "page": 5,
+          "label_zh": "参考文献与 DOI 链接",
+          "label_en": "References & DOI Links",
+          "png": "papers/quantum-journal/previews/04-refs.png",
+          "webp": "assets/previews/papers--quantum-journal/04-refs.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/papers--quantum-journal/01-title.webp",
+      "cover_png": "papers/quantum-journal/previews/01-title.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/quantum-journal/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/papers/quantum-journal/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/papers/quantum-journal",
+      "upstream_commit": "30146606c364feb70ed2d4c267e5c75ee2db44a4",
+      "build_time_s": 6.4,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878936518
+    },
+    {
+      "id": "notes/project-logbook",
+      "category": "notes",
+      "slug": "project-logbook",
+      "name_zh": "Project Logbook 科研实验与会议日志类",
+      "name_en": "Project Logbook Research & Meeting Diary Class",
+      "tagline_zh": "Apache-2.0 多协作者科研日志类，含会议纪要、分级待办与实验表格",
+      "tagline_en": "Apache-2.0 multi-contributor research logbook with meeting boxes and priority todos",
+      "description_zh": "荷兰 eScience Center 发布的科研项目日志文档类（apalha/project-logbook，Apache-2.0 协议，NOTICE 中完整保留原 JJGO/research-logbook MIT 版权声明）。支持主维护者与多协作者身份标识、按日期归档的会议纪要框（MeetingMinutes）、高低优先级待办框、高亮备注、算法伪代码及 booktabs 实验表格。本仓库已将上游软链接改为实体副本，移除机构徽标与来源不明的 LSTM.png 并替换为占位框，并修正了示例中的一处悬空交叉引用（sub:preprocessing -> sec:topic_A）。",
+      "description_en": "Multi-contributor research logbook class (Apache-2.0, preserving JJGO/research-logbook MIT NOTICE) for tracking meetings, prioritized todos, highlighted notes, algorithms, and booktabs experiment tables. Symlink materialized, third-party logos and unverified LSTM.png omitted with placeholder boxes, and one broken upstream ref fixed.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "Apache-2.0",
+      "origin": "github",
+      "author": "Artur Palha (Netherlands eScience Center)",
+      "upstream_url": "https://github.com/apalha/project-logbook",
+      "stars": 0,
+      "entry": "logbook.tex",
+      "cls_file": "project-logbook.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf logbook.tex",
+      "manual_cmd": "pdflatex logbook.tex && biber logbook && pdflatex logbook.tex && pdflatex logbook.tex",
+      "compile_status": "verified",
+      "tags": [
+        "实验记录",
+        "科研日志",
+        "会议纪要",
+        "Apache-2.0",
+        "biber",
+        "协作"
+      ],
+      "highlights_zh": [
+        "专为长期课题组协作设计，支持维护者与多协作者 ID 自动关联",
+        "内置交替底色的会议纪要框、高低优先级待办条与高亮备注环境",
+        "完整展示算法伪代码、代码清单、矢量实验曲线与 booktabs 三线表",
+        "已清理第三方徽标与外部图片，pdfLaTeX 干净编译 rc=0（16 页，0 未解引用）"
+      ],
+      "highlights_en": [
+        "Built for collaborative labs with maintainer and contributor ID tracking",
+        "Alternating-tint meeting minutes boxes, priority todo bars, and highlighted notes",
+        "Includes algorithm pseudocode, code listings, spectral FEM plots, and booktabs tables",
+        "Cleanly sanitized assets; verified pdfLaTeX build (rc=0, 16 pages, 0 undef refs)"
+      ],
+      "options_table": [
+        [
+          "\\SetMaintainer{name}{id}{affil}",
+          "设置主维护者",
+          "-",
+          "封面显示并自动注册为协作者"
+        ],
+        [
+          "\\CreateContributor{k}{n}{id}{a}",
+          "添加协作者",
+          "-",
+          "供纪要与待办框通过 key 引用"
+        ],
+        [
+          "\\SetInstitutionLogo{path}",
+          "封面机构徽标",
+          "空(占位)",
+          "留空自动回退至通用占位图"
+        ],
+        [
+          "HighlightedNote",
+          "高亮备注环境",
+          "-",
+          "可选标题，用于突出阶段性结论"
+        ]
+      ],
+      "ai_tips_zh": [
+        "保留根目录 NOTICE 文件以满足 Apache-2.0 与上游 JJGO/research-logbook MIT 署名义务。",
+        "如需恢复封面徽标，将授权 logo 置于 figures/ 后传入 \\SetInstitutionLogo{figures/your-logo.pdf}。"
+      ],
+      "troubleshooting_zh": [
+        "参考文献使用 biber 处理，手动编译时切勿误用 bibtex。"
+      ],
+      "pages": 16,
+      "pdf": "logbook.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "研究日志封面与贡献者清单",
+          "label_en": "Logbook Cover & Contributors",
+          "png": "notes/project-logbook/previews/01-cover.png",
+          "webp": "assets/previews/notes--project-logbook/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-toc",
+          "page": 2,
+          "label_zh": "目录与修订日期页眉",
+          "label_en": "Table of Contents & Header",
+          "png": "notes/project-logbook/previews/02-toc.png",
+          "webp": "assets/previews/notes--project-logbook/02-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-meetings",
+          "page": 5,
+          "label_zh": "会议纪要与优先级待办框",
+          "label_en": "Meeting Minutes & Priority Todos",
+          "png": "notes/project-logbook/previews/03-meetings.png",
+          "webp": "assets/previews/notes--project-logbook/03-meetings.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-tables",
+          "page": 13,
+          "label_zh": "高亮备注与三线实验表",
+          "label_en": "Highlighted Note & Booktabs Table",
+          "png": "notes/project-logbook/previews/04-tables.png",
+          "webp": "assets/previews/notes--project-logbook/04-tables.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/notes--project-logbook/01-cover.webp",
+      "cover_png": "notes/project-logbook/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/project-logbook/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/project-logbook/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/notes/project-logbook",
+      "upstream_commit": "bbe20a179122e867c95ffbb38136dd203869ce0f",
+      "build_time_s": 23.8,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878937593
+    },
+    {
+      "id": "thesis/tpu-master-thesis",
+      "category": "thesis",
+      "slug": "tpu-master-thesis",
+      "name_zh": "东京工艺大学日文修士论文模板（非官方）",
+      "name_en": "Tokyo Polytechnic University Master's Thesis (Japanese, LuaLaTeX)",
+      "tagline_zh": "MIT 日本理工科修士论文模板，基于 jlreq + LuaLaTeX + HaranoAji 日文字体",
+      "tagline_en": "MIT Japanese master's thesis template using jlreq, LuaLaTeX, and HaranoAji fonts",
+      "description_zh": "来自日本东京工艺大学 Kang 研究室的日文修士论文开源模板（tpu-kanglabs/template-master-thesis，MIT 协议）。基于日本印刷标准 jlreq 文档类与 luatexja-fontspec，调用 TeX Live 内置 HaranoAji 开源日文字体实现高水准日英混排，分离 meta.tex、latex/ 样式与 chapters/ 章节，附带双语摘要与 biblatex 参考文献。本仓库已排除 .claude/、.devcontainer/、scripts/ 与 npm/uv 工具链文件，并将校徽图片替换为占位框。",
+      "description_en": "Open-source Japanese master's thesis template (MIT) from Kang Labs at Tokyo Polytechnic University. Built on jlreq, LuaLaTeX, and TeX Live's bundled HaranoAji fonts with clean separation of metadata, styles, chapters, bilingual abstracts, and biblatex references. Tooling dotfiles and university crest image replaced/excluded.",
+      "lang": "ja",
+      "engine": "LuaLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "tpu-kanglabs",
+      "upstream_url": "https://github.com/tpu-kanglabs/template-master-thesis",
+      "stars": 0,
+      "entry": "thesis.tex",
+      "cls_file": "latex/tpu-thesis.cls",
+      "work_dir": ".",
+      "compile_cmd": "TEXINPUTS=.:./latex//: latexmk -norc -no-shell-escape -lualatex thesis.tex",
+      "manual_cmd": "TEXINPUTS=.:./latex//: lualatex thesis.tex && biber thesis && TEXINPUTS=.:./latex//: lualatex thesis.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学位论文",
+        "日本",
+        "日文",
+        "jlreq",
+        "LuaLaTeX",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "填补东亚日文学位论文空白，采用现代日本出版标准 jlreq + LuaLaTeX",
+        "直接使用 TeX Live 自带 HaranoAji 字体，无需额外安装商业日文字体",
+        "模块化结构（meta.tex、latex/、chapters/、bibliography/），含日英双摘要",
+        "LuaLaTeX 干净编译通过（rc=0，8 页，103.8 KB），0 缺字 0 溢出 0 未解引用"
+      ],
+      "highlights_en": [
+        "Modern Japanese thesis layout built on jlreq and luatexja-fontspec",
+        "Uses bundled HaranoAji OpenType fonts with zero proprietary font dependencies",
+        "Clean modular layout separating metadata, class/style files, chapters, and bibliography",
+        "Verified clean LuaLaTeX build (rc=0, 8 pages, 0 missing glyphs, 0 overfull hboxes)"
+      ],
+      "options_table": [
+        [
+          "meta.tex",
+          "论文元数据",
+          "-",
+          "统一配置日英标题、学籍号、导师与提交年月"
+        ],
+        [
+          "latex/tpu-thesis.cls",
+          "主论文文档类",
+          "-",
+          "修士论文完整封面、摘要与正文版式"
+        ],
+        [
+          "latex/tpu-abstract.cls",
+          "概要独立文档类",
+          "-",
+          "配合 abstract.tex 单独输出论文概要"
+        ]
+      ],
+      "ai_tips_zh": [
+        "必须设置 TEXINPUTS=.:./latex//: 以让 LuaLaTeX 找到 latex/ 子目录中的 .cls/.sty 文件。",
+        "如需插入校徽请自行确认学校授权后置于 figures/ 并修改 chapters/01_introduction.tex。"
+      ],
+      "troubleshooting_zh": [
+        "在只读缓存沙箱下运行 LuaLaTeX 时，需通过 TEXMFVAR、TEXMFCACHE 与 XDG_CACHE_HOME 指向可写目录。"
+      ],
+      "pages": 8,
+      "pdf": "thesis.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "日文修士论文封面（HaranoAji）",
+          "label_en": "Japanese Master's Thesis Cover",
+          "png": "thesis/tpu-master-thesis/previews/01-cover.png",
+          "webp": "assets/previews/thesis--tpu-master-thesis/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-abstract-ja",
+          "page": 2,
+          "label_zh": "日文概要页",
+          "label_en": "Japanese Abstract",
+          "png": "thesis/tpu-master-thesis/previews/02-abstract-ja.png",
+          "webp": "assets/previews/thesis--tpu-master-thesis/02-abstract-ja.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-toc",
+          "page": 4,
+          "label_zh": "日文目录结构",
+          "label_en": "Table of Contents",
+          "png": "thesis/tpu-master-thesis/previews/03-toc.png",
+          "webp": "assets/previews/thesis--tpu-master-thesis/03-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-chapter",
+          "page": 5,
+          "label_zh": "正文公式、图占位框与表格",
+          "label_en": "Chapter Math, Placeholder & Table",
+          "png": "thesis/tpu-master-thesis/previews/04-chapter.png",
+          "webp": "assets/previews/thesis--tpu-master-thesis/04-chapter.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "05-refs",
+          "page": 8,
+          "label_zh": "biblatex 参考文献页",
+          "label_en": "biblatex References",
+          "png": "thesis/tpu-master-thesis/previews/05-refs.png",
+          "webp": "assets/previews/thesis--tpu-master-thesis/05-refs.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/thesis--tpu-master-thesis/01-cover.webp",
+      "cover_png": "thesis/tpu-master-thesis/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/tpu-master-thesis/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/thesis/tpu-master-thesis/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/thesis/tpu-master-thesis",
+      "upstream_commit": "f1858df9b765dd566fa8c69a4b32deff8fbf3cec",
+      "build_time_s": 57.8,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878938613
+    },
+    {
+      "id": "homework-exams/nih-r01-grant",
+      "category": "homework-exams",
+      "slug": "nih-r01-grant",
+      "name_zh": "NIH R01 医学基金申报书模板",
+      "name_en": "NIH R01 Research Grant Proposal Template",
+      "tagline_zh": "MIT 极简规范的美国国立卫生研究院 R01 基金申报骨架（PA-20-185）",
+      "tagline_en": "MIT clean NIH R01 grant proposal scaffold following PA-20-185 structure",
+      "description_zh": "面向生命科学与生物医学研究者的 NIH R01 基金申报书模板（Noble-Lab/nih-latex，MIT 协议）。严格对齐 PA-20-185 格式规范（0.5 英寸页边距、Helvetica 无衬线字体、紧凑标题），内置从封面截止日期、PHS Assignment Request、Project Summary/Narrative、Specific Aims 到 Research Strategy（Significance/Innovation/Approach）与预算说明的完整章节骨架及可一键关闭的官方填报提示宏 \\instructions。已排除上游 makefile 与预编译 PDF。",
+      "description_en": "Lightweight NIH R01 grant proposal template (MIT) aligned with PA-20-185 formatting guidelines (0.5-in margins, Helvetica sans-serif, compact headings). Provides full scaffolding from cover deadlines through Specific Aims, Research Strategy, Bibliography, Resource Sharing, Budget Justification, and Resources with toggleable \\instructions macros.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "William Stafford Noble Lab",
+      "upstream_url": "https://github.com/Noble-Lab/nih-latex",
+      "stars": 0,
+      "entry": "nih-r01.tex",
+      "cls_file": "article (single-file)",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf nih-r01.tex",
+      "manual_cmd": "pdflatex nih-r01.tex && pdflatex nih-r01.tex",
+      "compile_status": "verified",
+      "tags": [
+        "基金申请",
+        "NIH",
+        "R01",
+        "生物医学",
+        "单文件",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "单文件极简零依赖架构，覆盖 NIH R01 全套申报章节与评审要点",
+        "提供可一键关闭的 \\instructions 官方填报提示宏与 \\fixme 待办高亮宏",
+        "严格遵循 0.5 英寸页边距、Helvetica 字体与紧凑章节间距要求",
+        "pdfLaTeX 干净编译通过（rc=0，12 页，61.3 KB），0 缺字 0 未解引用"
+      ],
+      "highlights_en": [
+        "Minimal single-file scaffold covering every NIH R01 proposal section",
+        "Toggleable \\instructions guideline text and red \\fixme drafting markers",
+        "Follows 0.5-inch margin, Helvetica, and compact heading formatting rules",
+        "Clean pdfLaTeX build (rc=0, 12 pages, 61.3 KB) with zero missing glyphs"
+      ],
+      "options_table": [
+        [
+          "\\instructions{text}",
+          "官方填报提示",
+          "开启",
+          "终稿提交前取消注释空定义即可一键隐藏"
+        ],
+        [
+          "\\fixme{text}",
+          "红字待修标记",
+          "开启",
+          "草稿审校阶段用于高亮未完段落"
+        ],
+        [
+          "\\myparagraph{title}",
+          "紧凑段首标题",
+          "-",
+          "在不浪费页数的前提下突出关键卖点"
+        ]
+      ],
+      "ai_tips_zh": [
+        "提交前务必对照最新年度 NIH 申报指南核对页数上限与字体要求（PA-20-185 为历史参考号）。",
+        "提交终稿前取消导言区 \\renewcommand{\\instructions}[1]{} 的注释以隐藏全部提示文字。"
+      ],
+      "troubleshooting_zh": [
+        "如需添加参考文献，请在文末取消 natbib \\bibliography 相关行注释并配合 bibtex 编译。"
+      ],
+      "pages": 12,
+      "pdf": "nih-r01.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "R01 基金申报封面与截止日期",
+          "label_en": "R01 Proposal Cover & Deadlines",
+          "png": "homework-exams/nih-r01-grant/previews/01-cover.png",
+          "webp": "assets/previews/homework-exams--nih-r01-grant/01-cover.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-summary",
+          "page": 3,
+          "label_zh": "项目摘要与评审指南框",
+          "label_en": "Project Summary & Guidelines",
+          "png": "homework-exams/nih-r01-grant/previews/02-summary.png",
+          "webp": "assets/previews/homework-exams--nih-r01-grant/02-summary.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "03-strategy",
+          "page": 6,
+          "label_zh": "研究策略（Significance/Innovation/Approach）",
+          "label_en": "Research Strategy Scaffold",
+          "png": "homework-exams/nih-r01-grant/previews/03-strategy.png",
+          "webp": "assets/previews/homework-exams--nih-r01-grant/03-strategy.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "04-budget",
+          "page": 11,
+          "label_zh": "预算说明与资源页结构",
+          "label_en": "Budget Justification & Resources",
+          "png": "homework-exams/nih-r01-grant/previews/04-budget.png",
+          "webp": "assets/previews/homework-exams--nih-r01-grant/04-budget.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/homework-exams--nih-r01-grant/01-cover.webp",
+      "cover_png": "homework-exams/nih-r01-grant/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/homework-exams/nih-r01-grant/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/homework-exams/nih-r01-grant/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/homework-exams/nih-r01-grant",
+      "upstream_commit": "590bf5f10bdcdbbe444ca6cccf63a4c94678037d",
+      "build_time_s": 3.9,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878939461
+    },
+    {
+      "id": "homework-exams/palatino-homework",
+      "category": "homework-exams",
+      "slug": "palatino-homework",
+      "name_zh": "Palatino 数学与计算机课程作业模板",
+      "name_en": "Palatino Math & CS Homework Template",
+      "tagline_zh": "MIT 极简优雅的 Palatino 字体课程作业类，含证明环境与高频数学宏",
+      "tagline_en": "MIT clean Palatino homework class with theorem/proof helpers and math macros",
+      "description_zh": "广受欢迎的高校数学与计算机课程作业模板（jstrieb/homework-template，MIT 协议）。使用经典 Palatino 衬线字体与小大写（small-caps）题号标题，内置姓名/学号/课程/作业号键值对类选项与 hw-shortcuts.sty 高频概率论与集合论宏命令。本仓库已将示例中的个人姓名、学号与邮箱域名脱敏为通用占位符（Alex Student / student@university.example），并排除 Makefile 与预编译 PDF/PNG。",
+      "description_en": "Clean university math and CS homework class (MIT) styled with Palatino and small-caps problem headers. Uses key-value class options for metadata and bundles hw-shortcuts.sty for common math, probability, and complexity macros. Example personal metadata sanitized to neutral placeholders; Makefile and prebuilt outputs excluded.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Jacob Strieb",
+      "upstream_url": "https://github.com/jstrieb/homework-template",
+      "stars": 0,
+      "entry": "example.tex",
+      "cls_file": "homework.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex",
+      "manual_cmd": "pdflatex example.tex && pdflatex example.tex",
+      "compile_status": "verified",
+      "tags": [
+        "课程作业",
+        "数学",
+        "计算机",
+        "Palatino",
+        "极简",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "经典 Palatino 衬线 + 小大写题号排版，视觉舒适耐读",
+        "homework.cls 采用键值对类选项，快速切换姓名、课程、编号与邮箱域名",
+        "配套 hw-shortcuts.sty 封装常见集合、期望、概率与复杂度宏",
+        "pdfLaTeX 干净编译通过（rc=0，4 页，133.5 KB），0 缺字 0 溢出 0 未解引用"
+      ],
+      "highlights_en": [
+        "Refined Palatino typography with crisp small-caps problem headers",
+        "Key-value class options for name, ID, emaildomain, course, and assignment number",
+        "Bundled hw-shortcuts.sty providing concise math and probability notation",
+        "Verified clean pdfLaTeX build (rc=0, 4 pages, 0 warnings, 0 overfull hboxes)"
+      ],
+      "options_table": [
+        [
+          "name / course / num",
+          "作业元数据",
+          "必填",
+          "通过 \\documentclass 键值传入页眉"
+        ],
+        [
+          "andrewid / emaildomain",
+          "学号与邮箱域",
+          "university.example",
+          "组合生成页眉联系邮箱"
+        ],
+        [
+          "type / probword",
+          "标题前缀",
+          "Homework / Problem",
+          "可切换为 Lab、Quiz 或中文标签"
+        ],
+        [
+          "\\todo",
+          "待办占位标记",
+          "-",
+          "草稿阶段标记尚未完成的证明步骤"
+        ]
+      ],
+      "ai_tips_zh": [
+        "复用时请将 example.tex 顶部的 name、andrewid、emaildomain、course 与 num 替换为自己的课程信息。",
+        "homework.cls 中已加载 hyperref，若需额外宏包选项请使用 \\PassOptionsToPackage。"
+      ],
+      "troubleshooting_zh": [
+        "若使用 XeLaTeX/LuaLaTeX 编译，需移除 homework.cls 中 hyperref 的 pdftex 驱动选项。"
+      ],
+      "pages": 4,
+      "pdf": "example.pdf",
+      "previews": [
+        {
+          "stem": "01-problem1",
+          "page": 1,
+          "label_zh": "首页页眉、小大写题号与证明",
+          "label_en": "Header, Small-Caps Problem & Proof",
+          "png": "homework-exams/palatino-homework/previews/01-problem1.png",
+          "webp": "assets/previews/homework-exams--palatino-homework/01-problem1.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "02-euler",
+          "page": 2,
+          "label_zh": "欧拉公式级数推导排版",
+          "label_en": "Euler's Formula Derivation",
+          "png": "homework-exams/palatino-homework/previews/02-euler.png",
+          "webp": "assets/previews/homework-exams--palatino-homework/02-euler.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "03-todo",
+          "page": 3,
+          "label_zh": "TODO 占位标记演示",
+          "label_en": "TODO Placeholder Box",
+          "png": "homework-exams/palatino-homework/previews/03-todo.png",
+          "webp": "assets/previews/homework-exams--palatino-homework/03-todo.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        },
+        {
+          "stem": "04-cards",
+          "page": 4,
+          "label_zh": "概率论包容排斥原理证明",
+          "label_en": "Probability Proof Layout",
+          "png": "homework-exams/palatino-homework/previews/04-cards.png",
+          "webp": "assets/previews/homework-exams--palatino-homework/04-cards.webp",
+          "width": 1100,
+          "height": 1424,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/homework-exams--palatino-homework/01-problem1.webp",
+      "cover_png": "homework-exams/palatino-homework/previews/01-problem1.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/homework-exams/palatino-homework/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/homework-exams/palatino-homework/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/homework-exams/palatino-homework",
+      "upstream_commit": "1661bbaa2a7db2d43745cb5b31a168ff5f952a3b",
+      "build_time_s": 3.1,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878940294
     }
   ]
 }

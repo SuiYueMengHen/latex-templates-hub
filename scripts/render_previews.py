@@ -777,6 +777,62 @@ SPECS = {
             ("04-conclusion", 1, "结论与参考文献卡片", "Conclusions & References Cards", (0.0, 0.68, 1.0, 0.99)),
         ],
     ),
+    "books/tufte-latex": (
+        "sample-book.pdf",
+        [
+            ("01-cover", 3, "Tufte 风格极简扉页", "Tufte-Style Title Page"),
+            ("02-toc", 5, "目录层次与版式", "Table of Contents"),
+            ("03-book-design", 17, "经典四部著作扉页示意图", "Schematic Title Pages"),
+            ("04-sidenotes", 22, "边注与边栏引用排版", "Sidenotes & Margin Citations"),
+            ("05-table", 24, "三线表与边栏图注说明", "Booktabs Table & Margin Caption"),
+        ],
+    ),
+    "papers/quantum-journal": (
+        "quantum-template.pdf",
+        [
+            ("01-title", 1, "双栏标题、作者单位与摘要", "Title, Affiliations & Abstract"),
+            ("02-figure-math", 2, "矢量图、公式与定理环境", "Plot, Equations & Theorems"),
+            ("03-bibtex", 3, "BibTeX 规范与代码排版", "BibTeX Guidance & Listing"),
+            ("04-refs", 5, "参考文献与 DOI 链接", "References & DOI Links"),
+        ],
+    ),
+    "notes/project-logbook": (
+        "logbook.pdf",
+        [
+            ("01-cover", 1, "研究日志封面与贡献者清单", "Logbook Cover & Contributors"),
+            ("02-toc", 2, "目录与修订日期页眉", "Table of Contents & Header"),
+            ("03-meetings", 5, "会议纪要与优先级待办框", "Meeting Minutes & Priority Todos"),
+            ("04-tables", 13, "高亮备注与三线实验表", "Highlighted Note & Booktabs Table"),
+        ],
+    ),
+    "thesis/tpu-master-thesis": (
+        "thesis.pdf",
+        [
+            ("01-cover", 1, "日文修士论文封面（HaranoAji）", "Japanese Master's Thesis Cover"),
+            ("02-abstract-ja", 2, "日文概要页", "Japanese Abstract"),
+            ("03-toc", 4, "日文目录结构", "Table of Contents"),
+            ("04-chapter", 5, "正文公式、图占位框与表格", "Chapter Math, Placeholder & Table"),
+            ("05-refs", 8, "biblatex 参考文献页", "biblatex References"),
+        ],
+    ),
+    "homework-exams/nih-r01-grant": (
+        "nih-r01.pdf",
+        [
+            ("01-cover", 1, "R01 基金申报封面与截止日期", "R01 Proposal Cover & Deadlines"),
+            ("02-summary", 3, "项目摘要与评审指南框", "Project Summary & Guidelines"),
+            ("03-strategy", 6, "研究策略（Significance/Innovation/Approach）", "Research Strategy Scaffold"),
+            ("04-budget", 11, "预算说明与资源页结构", "Budget Justification & Resources"),
+        ],
+    ),
+    "homework-exams/palatino-homework": (
+        "example.pdf",
+        [
+            ("01-problem1", 1, "首页页眉、小大写题号与证明", "Header, Small-Caps Problem & Proof"),
+            ("02-euler", 2, "欧拉公式级数推导排版", "Euler's Formula Derivation"),
+            ("03-todo", 3, "TODO 占位标记演示", "TODO Placeholder Box"),
+            ("04-cards", 4, "概率论包容排斥原理证明", "Probability Proof Layout"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

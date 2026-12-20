@@ -4422,5 +4422,327 @@
         "is_crop": true
       }
     ]
+  },
+  "books/tufte-latex": {
+    "pdf": "sample-book.pdf",
+    "total_pages": 42,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 3,
+        "label_zh": "Tufte 风格极简扉页",
+        "label_en": "Tufte-Style Title Page",
+        "png": "books/tufte-latex/previews/01-cover.png",
+        "webp": "assets/previews/books--tufte-latex/01-cover.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 5,
+        "label_zh": "目录层次与版式",
+        "label_en": "Table of Contents",
+        "png": "books/tufte-latex/previews/02-toc.png",
+        "webp": "assets/previews/books--tufte-latex/02-toc.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-book-design",
+        "page": 17,
+        "label_zh": "经典四部著作扉页示意图",
+        "label_en": "Schematic Title Pages",
+        "png": "books/tufte-latex/previews/03-book-design.png",
+        "webp": "assets/previews/books--tufte-latex/03-book-design.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-sidenotes",
+        "page": 22,
+        "label_zh": "边注与边栏引用排版",
+        "label_en": "Sidenotes & Margin Citations",
+        "png": "books/tufte-latex/previews/04-sidenotes.png",
+        "webp": "assets/previews/books--tufte-latex/04-sidenotes.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "05-table",
+        "page": 24,
+        "label_zh": "三线表与边栏图注说明",
+        "label_en": "Booktabs Table & Margin Caption",
+        "png": "books/tufte-latex/previews/05-table.png",
+        "webp": "assets/previews/books--tufte-latex/05-table.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/quantum-journal": {
+    "pdf": "quantum-template.pdf",
+    "total_pages": 5,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "双栏标题、作者单位与摘要",
+        "label_en": "Title, Affiliations & Abstract",
+        "png": "papers/quantum-journal/previews/01-title.png",
+        "webp": "assets/previews/papers--quantum-journal/01-title.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-figure-math",
+        "page": 2,
+        "label_zh": "矢量图、公式与定理环境",
+        "label_en": "Plot, Equations & Theorems",
+        "png": "papers/quantum-journal/previews/02-figure-math.png",
+        "webp": "assets/previews/papers--quantum-journal/02-figure-math.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-bibtex",
+        "page": 3,
+        "label_zh": "BibTeX 规范与代码排版",
+        "label_en": "BibTeX Guidance & Listing",
+        "png": "papers/quantum-journal/previews/03-bibtex.png",
+        "webp": "assets/previews/papers--quantum-journal/03-bibtex.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-refs",
+        "page": 5,
+        "label_zh": "参考文献与 DOI 链接",
+        "label_en": "References & DOI Links",
+        "png": "papers/quantum-journal/previews/04-refs.png",
+        "webp": "assets/previews/papers--quantum-journal/04-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/project-logbook": {
+    "pdf": "logbook.pdf",
+    "total_pages": 16,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "研究日志封面与贡献者清单",
+        "label_en": "Logbook Cover & Contributors",
+        "png": "notes/project-logbook/previews/01-cover.png",
+        "webp": "assets/previews/notes--project-logbook/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录与修订日期页眉",
+        "label_en": "Table of Contents & Header",
+        "png": "notes/project-logbook/previews/02-toc.png",
+        "webp": "assets/previews/notes--project-logbook/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-meetings",
+        "page": 5,
+        "label_zh": "会议纪要与优先级待办框",
+        "label_en": "Meeting Minutes & Priority Todos",
+        "png": "notes/project-logbook/previews/03-meetings.png",
+        "webp": "assets/previews/notes--project-logbook/03-meetings.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-tables",
+        "page": 13,
+        "label_zh": "高亮备注与三线实验表",
+        "label_en": "Highlighted Note & Booktabs Table",
+        "png": "notes/project-logbook/previews/04-tables.png",
+        "webp": "assets/previews/notes--project-logbook/04-tables.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/tpu-master-thesis": {
+    "pdf": "thesis.pdf",
+    "total_pages": 8,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "日文修士论文封面（HaranoAji）",
+        "label_en": "Japanese Master's Thesis Cover",
+        "png": "thesis/tpu-master-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--tpu-master-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-abstract-ja",
+        "page": 2,
+        "label_zh": "日文概要页",
+        "label_en": "Japanese Abstract",
+        "png": "thesis/tpu-master-thesis/previews/02-abstract-ja.png",
+        "webp": "assets/previews/thesis--tpu-master-thesis/02-abstract-ja.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-toc",
+        "page": 4,
+        "label_zh": "日文目录结构",
+        "label_en": "Table of Contents",
+        "png": "thesis/tpu-master-thesis/previews/03-toc.png",
+        "webp": "assets/previews/thesis--tpu-master-thesis/03-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-chapter",
+        "page": 5,
+        "label_zh": "正文公式、图占位框与表格",
+        "label_en": "Chapter Math, Placeholder & Table",
+        "png": "thesis/tpu-master-thesis/previews/04-chapter.png",
+        "webp": "assets/previews/thesis--tpu-master-thesis/04-chapter.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-refs",
+        "page": 8,
+        "label_zh": "biblatex 参考文献页",
+        "label_en": "biblatex References",
+        "png": "thesis/tpu-master-thesis/previews/05-refs.png",
+        "webp": "assets/previews/thesis--tpu-master-thesis/05-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/nih-r01-grant": {
+    "pdf": "nih-r01.pdf",
+    "total_pages": 12,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "R01 基金申报封面与截止日期",
+        "label_en": "R01 Proposal Cover & Deadlines",
+        "png": "homework-exams/nih-r01-grant/previews/01-cover.png",
+        "webp": "assets/previews/homework-exams--nih-r01-grant/01-cover.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-summary",
+        "page": 3,
+        "label_zh": "项目摘要与评审指南框",
+        "label_en": "Project Summary & Guidelines",
+        "png": "homework-exams/nih-r01-grant/previews/02-summary.png",
+        "webp": "assets/previews/homework-exams--nih-r01-grant/02-summary.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-strategy",
+        "page": 6,
+        "label_zh": "研究策略（Significance/Innovation/Approach）",
+        "label_en": "Research Strategy Scaffold",
+        "png": "homework-exams/nih-r01-grant/previews/03-strategy.png",
+        "webp": "assets/previews/homework-exams--nih-r01-grant/03-strategy.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-budget",
+        "page": 11,
+        "label_zh": "预算说明与资源页结构",
+        "label_en": "Budget Justification & Resources",
+        "png": "homework-exams/nih-r01-grant/previews/04-budget.png",
+        "webp": "assets/previews/homework-exams--nih-r01-grant/04-budget.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/palatino-homework": {
+    "pdf": "example.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-problem1",
+        "page": 1,
+        "label_zh": "首页页眉、小大写题号与证明",
+        "label_en": "Header, Small-Caps Problem & Proof",
+        "png": "homework-exams/palatino-homework/previews/01-problem1.png",
+        "webp": "assets/previews/homework-exams--palatino-homework/01-problem1.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-euler",
+        "page": 2,
+        "label_zh": "欧拉公式级数推导排版",
+        "label_en": "Euler's Formula Derivation",
+        "png": "homework-exams/palatino-homework/previews/02-euler.png",
+        "webp": "assets/previews/homework-exams--palatino-homework/02-euler.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-todo",
+        "page": 3,
+        "label_zh": "TODO 占位标记演示",
+        "label_en": "TODO Placeholder Box",
+        "png": "homework-exams/palatino-homework/previews/03-todo.png",
+        "webp": "assets/previews/homework-exams--palatino-homework/03-todo.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-cards",
+        "page": 4,
+        "label_zh": "概率论包容排斥原理证明",
+        "label_en": "Probability Proof Layout",
+        "png": "homework-exams/palatino-homework/previews/04-cards.png",
+        "webp": "assets/previews/homework-exams--palatino-homework/04-cards.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
   }
 }

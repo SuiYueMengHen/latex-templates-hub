@@ -87,3 +87,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `notes/lecture-notes-class` | V.H. Belvadi | `MIT` | `790d027bca` | [https://github.com/vhbelvadi/LaTeX-lecture-notes-class](https://github.com/vhbelvadi/LaTeX-lecture-notes-class) |
 | `posters/marrakech-poster` | Amine Sadikine | `MIT` | `aee990aede` | [https://github.com/asadikine/marrakech-poster](https://github.com/asadikine/marrakech-poster) |
 | `posters/modernposter` | David Derler | `CC-BY-SA-4.0` | `ed15e51137` | [https://github.com/derlerd/modernposter](https://github.com/derlerd/modernposter) |
+| `books/tufte-latex` | Kevin Godby, Bil Kleb, Bill Wood | `Apache-2.0` | `efb8c8e836` | [https://github.com/Tufte-LaTeX/tufte-latex](https://github.com/Tufte-LaTeX/tufte-latex) |
+| `papers/quantum-journal` | Quantum Journal | `LPPL-1.3c+` | `30146606c3` | [https://github.com/quantum-journal/quantum-journal](https://github.com/quantum-journal/quantum-journal) |
+| `notes/project-logbook` | Artur Palha (Netherlands eScience Center) | `Apache-2.0` | `bbe20a1791` | [https://github.com/apalha/project-logbook](https://github.com/apalha/project-logbook) |
+| `thesis/tpu-master-thesis` | tpu-kanglabs | `MIT` | `f1858df9b7` | [https://github.com/tpu-kanglabs/template-master-thesis](https://github.com/tpu-kanglabs/template-master-thesis) |
+| `homework-exams/nih-r01-grant` | William Stafford Noble Lab | `MIT` | `590bf5f10b` | [https://github.com/Noble-Lab/nih-latex](https://github.com/Noble-Lab/nih-latex) |
+| `homework-exams/palatino-homework` | Jacob Strieb | `MIT` | `1661bbaa2a` | [https://github.com/jstrieb/homework-template](https://github.com/jstrieb/homework-template) |
