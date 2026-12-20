@@ -1100,6 +1100,38 @@ SPECS = {
             ("04-ai-decl", 15, "AI 辅助工具使用声明表", "Use of AI-Based Tools Table"),
         ],
     ),
+    "posters/xebaposter": (
+        "poster.pdf",
+        [
+            ("01-full", 1, "XeBaposter 三栏多语言科研海报（完整页）", "XeBaposter Full 3-Column Poster"),
+            ("02-top", 1, "标题、流程图与核心公式区", "Header, Flowchart & Formulas", (0.0, 0.0, 1.0, 0.45)),
+            ("03-results", 1, "实验曲线、ROC 与参考文献区", "Results, ROC Plot & Refs", (0.0, 0.45, 1.0, 0.99)),
+        ],
+    ),
+    "posters/usp-poster": (
+        "poster.pdf",
+        [
+            ("01-full", 1, "巴西 USP 青绿金多栏海报（完整页，无校徽）", "USP Full Multi-Column Poster"),
+            ("02-grid", 1, "等高四栏网格与双语示例区", "Equal-Height Grid & Pangrams", (0.0, 0.08, 1.0, 0.62)),
+            ("03-bottom", 1, "非对称文献栏与三线表区", "Asymmetric Bib & Table", (0.0, 0.60, 1.0, 0.99)),
+        ],
+    ),
+    "posters/smkwlab-poster": (
+        "a0poster.pdf",
+        [
+            ("01-full", 1, "日本东京电机大学日文 A0 极简海报", "Japanese A0 TikZposter (Full)"),
+            ("02-header", 1, "天蓝顶栏与双栏章节区", "Sky-Blue Header & Columns", (0.0, 0.0, 1.0, 0.25)),
+        ],
+    ),
+    "homework-exams/xjtu-course-report": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "简约扁平风课程报告封面（占位徽标）", "Minimalist Course Report Cover"),
+            ("02-body", 2, "正文排版结构", "Body Layout"),
+            ("03-page3", 3, "代码与图表展示页", "Code & Figure Section"),
+            ("04-page4", 4, "总结与参考文献页", "Conclusion & References"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

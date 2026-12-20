@@ -498,5 +498,21 @@
   "thesis/se2thesis": {
     "url": "https://github.com/se2p/se2thesis",
     "commit": "4b2cd6e2f8c66425c172e058ee00c2bdbd93c41e"
+  },
+  "posters/xebaposter": {
+    "url": "https://github.com/javadr/xebaposter",
+    "commit": "dad28a87ec02a95cb5232e69fa7620d03dd11833"
+  },
+  "posters/usp-poster": {
+    "url": "https://github.com/ccsl-usp/modelo-latex",
+    "commit": "cb57593d28d3d441c847fec4a7c4870128d3ea3b"
+  },
+  "posters/smkwlab-poster": {
+    "url": "https://github.com/smkwlab/poster-template",
+    "commit": "b4b0caede4b5dbc399e579cb68306c91b14123c4"
+  },
+  "homework-exams/xjtu-course-report": {
+    "url": "https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template",
+    "commit": "4a9381febbbe20924a2ffce360360711174d22c4"
   }
 }

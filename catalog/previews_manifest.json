@@ -6162,5 +6162,161 @@
         "is_crop": false
       }
     ]
+  },
+  "posters/xebaposter": {
+    "pdf": "poster.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "XeBaposter 三栏多语言科研海报（完整页）",
+        "label_en": "XeBaposter Full 3-Column Poster",
+        "png": "posters/xebaposter/previews/01-full.png",
+        "webp": "assets/previews/posters--xebaposter/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-top",
+        "page": 1,
+        "label_zh": "标题、流程图与核心公式区",
+        "label_en": "Header, Flowchart & Formulas",
+        "png": "posters/xebaposter/previews/02-top.png",
+        "webp": "assets/previews/posters--xebaposter/02-top.webp",
+        "width": 1100,
+        "height": 700,
+        "is_crop": true
+      },
+      {
+        "stem": "03-results",
+        "page": 1,
+        "label_zh": "实验曲线、ROC 与参考文献区",
+        "label_en": "Results, ROC Plot & Refs",
+        "png": "posters/xebaposter/previews/03-results.png",
+        "webp": "assets/previews/posters--xebaposter/03-results.webp",
+        "width": 1100,
+        "height": 841,
+        "is_crop": true
+      }
+    ]
+  },
+  "posters/usp-poster": {
+    "pdf": "poster.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "巴西 USP 青绿金多栏海报（完整页，无校徽）",
+        "label_en": "USP Full Multi-Column Poster",
+        "png": "posters/usp-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--usp-poster/01-full.webp",
+        "width": 1100,
+        "height": 1558,
+        "is_crop": false
+      },
+      {
+        "stem": "02-grid",
+        "page": 1,
+        "label_zh": "等高四栏网格与双语示例区",
+        "label_en": "Equal-Height Grid & Pangrams",
+        "png": "posters/usp-poster/previews/02-grid.png",
+        "webp": "assets/previews/posters--usp-poster/02-grid.webp",
+        "width": 1100,
+        "height": 842,
+        "is_crop": true
+      },
+      {
+        "stem": "03-bottom",
+        "page": 1,
+        "label_zh": "非对称文献栏与三线表区",
+        "label_en": "Asymmetric Bib & Table",
+        "png": "posters/usp-poster/previews/03-bottom.png",
+        "webp": "assets/previews/posters--usp-poster/03-bottom.webp",
+        "width": 1100,
+        "height": 608,
+        "is_crop": true
+      }
+    ]
+  },
+  "posters/smkwlab-poster": {
+    "pdf": "a0poster.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "日本东京电机大学日文 A0 极简海报",
+        "label_en": "Japanese A0 TikZposter (Full)",
+        "png": "posters/smkwlab-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--smkwlab-poster/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "天蓝顶栏与双栏章节区",
+        "label_en": "Sky-Blue Header & Columns",
+        "png": "posters/smkwlab-poster/previews/02-header.png",
+        "webp": "assets/previews/posters--smkwlab-poster/02-header.webp",
+        "width": 1100,
+        "height": 389,
+        "is_crop": true
+      }
+    ]
+  },
+  "homework-exams/xjtu-course-report": {
+    "pdf": "main.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "简约扁平风课程报告封面（占位徽标）",
+        "label_en": "Minimalist Course Report Cover",
+        "png": "homework-exams/xjtu-course-report/previews/01-cover.png",
+        "webp": "assets/previews/homework-exams--xjtu-course-report/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "正文排版结构",
+        "label_en": "Body Layout",
+        "png": "homework-exams/xjtu-course-report/previews/02-body.png",
+        "webp": "assets/previews/homework-exams--xjtu-course-report/02-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page3",
+        "page": 3,
+        "label_zh": "代码与图表展示页",
+        "label_en": "Code & Figure Section",
+        "png": "homework-exams/xjtu-course-report/previews/03-page3.png",
+        "webp": "assets/previews/homework-exams--xjtu-course-report/03-page3.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-page4",
+        "page": 4,
+        "label_zh": "总结与参考文献页",
+        "label_en": "Conclusion & References",
+        "png": "homework-exams/xjtu-course-report/previews/04-page4.png",
+        "webp": "assets/previews/homework-exams--xjtu-course-report/04-page4.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

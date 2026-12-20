@@ -1123,5 +1123,41 @@
     "time_s": 26.1,
     "pdf": "se2thesis-master-thesis-example.pdf",
     "tail": ""
+  },
+  "posters/xebaposter": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 250.0,
+    "time_s": 8.5,
+    "pdf": "poster.pdf",
+    "tail": ""
+  },
+  "posters/usp-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 48.1,
+    "time_s": 35.9,
+    "pdf": "poster.pdf",
+    "tail": ""
+  },
+  "posters/smkwlab-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 18.5,
+    "time_s": 2.9,
+    "pdf": "a0poster.pdf",
+    "tail": ""
+  },
+  "homework-exams/xjtu-course-report": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 103.0,
+    "time_s": 4.3,
+    "pdf": "main.pdf",
+    "tail": ""
   }
 }

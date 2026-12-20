@@ -4223,6 +4223,159 @@ TEMPLATES = [
             "不要运行上游 build.lua，直接使用 latexmk -norc -no-shell-escape -pdf 即可。"
         ],
     },
+    {
+        "id": "posters/xebaposter",
+        "category": "posters", "slug": "xebaposter",
+        "name_zh": "XeBaposter 多语言学术海报类（支持波斯/RTL/XeLaTeX）",
+        "name_en": "XeBaposter Multilingual Poster Class (XeLaTeX / RTL)",
+        "tagline_zh": "LPPL-1.3c 经典 baposter 的 XeLaTeX 升级版，兼容多语言与从右到左排版",
+        "tagline_en": "LPPL-1.3c XeLaTeX-native baposter fork with multilingual and RTL support",
+        "description_zh": "伊朗学者 Javad Razavian 维护的经典 baposter 海报类 XeLaTeX 移植版（javadr/xebaposter，LPPL-1.3c 协议）。原生支持 XeLaTeX、阿拉伯语/波斯语等从右到左（RTL）排版及中文扩展，三栏高密度布局包含方法流程图、公式、散点曲线、ROC 曲线与参考文献。本仓库已移除校徽图片并脱敏示例邮箱，保留全部科研示例矢量图。",
+        "description_en": "XeLaTeX-native fork of the classic baposter academic poster class (LPPL-1.3c), enabling modern Unicode fonts and RTL scripts (Persian/Arabic). Full 3-column medical-imaging example featuring flowchart, equations, eigenvalue plots, ROC curve, and references. Logos removed and emails sanitized.",
+        "lang": "en/fa", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Javad Razavian (derived from baposter)", "upstream_url": "https://github.com/javadr/xebaposter", "stars": 0,
+        "entry": "poster.tex", "cls_file": "xebaposter.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex poster.tex", "manual_cmd": "xelatex poster.tex && xelatex poster.tex",
+        "compile_status": "verified",
+        "tags": ["学术海报", "伊朗", "XeLaTeX", "多语言", "RTL", "LPPL-1.3c"],
+        "highlights_zh": [
+            "填补中东/波斯语及 RTL 多语言学术海报空白（baposter 的现代 XeLaTeX 版）",
+            "高信息密度三栏排版，内置流程图、公式推导、多子图与参考文献栏",
+            "已移除机构校徽并脱敏邮箱，保留 100% 干净科研配图",
+            "XeLaTeX 干净编译（rc=0，1 页，250.0 KB，8.5s），0 未解引用"
+        ],
+        "highlights_en": [
+            "Adds Middle-East/RTL-capable XeLaTeX baposter coverage to the hub",
+            "Dense 3-column layout with flowchart, equations, curves, and bibliography",
+            "Logos removed and author emails sanitized cleanly",
+            "Clean XeLaTeX build (rc=0, 1 page, 250.0 KB, 8.5s, 0 undef refs)"
+        ],
+        "options_table": [
+            ("xebaposter.cls", "核心海报类", "-", "管理栏数、阴影边框、卡片圆角与配色"),
+            ("columns=3", "栏数选项", "3", "支持灵活跨栏 headerbox 排版")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL-1.3c 协议，请原样保留 xebaposter.cls 文件名与版权说明。",
+            "如需中文海报，可引入 xeCJK / ctex 并使用开源 CJK 字体。"
+        ],
+        "troubleshooting_zh": [
+            "日志含少量无害 nullfont 缺字符提示，实际渲染 PDF 清晰完整。"
+        ],
+    },
+    {
+        "id": "posters/usp-poster",
+        "category": "posters", "slug": "usp-poster",
+        "name_zh": "巴西圣保罗大学 CCSL-IME 多栏学术海报模板",
+        "name_en": "USP IME/CCSL Multi-Column Academic Poster (Brazil)",
+        "tagline_zh": "MIT/CC-BY-4.0/LPPL-1.3c 巴西名校青绿金等高网格 tcolorbox 海报（零校徽）",
+        "tagline_en": "Brazilian USP teal-and-gold equal-height tcolorbox poster (logo-free)",
+        "description_zh": "来自巴西圣保罗大学数学与统计研究所自由软件能力中心（CCSL-IME/USP）的多栏海报模板（ccsl-usp/modelo-latex，代码 MIT / 示例文本 CC-BY-4.0 / 辅助样式 LPPL-1.3c）。采用醒目的深青绿+暖金色标题与等高四栏网格（\\posterbox），支持葡语与英语双语及非对称参考文献/三线表布局。本仓库已排除 logos/ 校徽目录并提取全部最小编译依赖（含 beamer-ime.*）。",
+        "description_en": "Multi-column academic poster from CCSL-IME at the University of Sao Paulo (MIT code, CC-BY-4.0 sample text, LPPL-1.3c helper styles). Pairs deep teal headers with warm gold accent cards, equal-height grids, asymmetric bibliography, and booktabs tables. Logos excluded; all minimal style deps included.",
+        "lang": "en/pt", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "CCSL-IME/USP", "upstream_url": "https://github.com/ccsl-usp/modelo-latex", "stars": 0,
+        "entry": "poster.tex", "cls_file": "imelooks.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex poster.tex", "manual_cmd": "xelatex poster.tex && biber poster && xelatex poster.tex",
+        "compile_status": "verified",
+        "tags": ["学术海报", "巴西", "拉美", "tcolorbox", "XeLaTeX", "MIT"],
+        "highlights_zh": [
+            "极具设计感的深青绿 + 暖金学术海报配色与等高网格对齐系统",
+            "完美兼容葡英双语、非对称 2/3+1/3 参考文献与表格底部栏",
+            "零真实校徽文件，已自动提取全部最小运行依赖（含 beamer-ime.*）",
+            "XeLaTeX 干净编译（rc=0，1 页，48.1 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Distinctive teal-and-gold palette with equal-height multi-column grid",
+            "Bilingual PT/EN showcase with asymmetric bibliography and table strip",
+            "Zero bundled logos; exact minimal style deps bundled cleanly",
+            "Zero-warning clean XeLaTeX build (rc=0, 1 page, 48.1 KB)"
+        ],
+        "options_table": [
+            ("poster.tex", "内容入口", "-", "直接配置栏数、跨列 span 与配色主题"),
+            ("imelooks.sty / imegoodies.sty", "视觉样式", "-", "管理卡片配色、边距与字体风格")
+        ],
+        "ai_tips_zh": [
+            "遵守混合协议：代码部分为 MIT，示例文本为 CC-BY-4.0，evenragged/lstpseudocode 为 LPPL-1.3c。",
+            "如需插入机构徽标，自行放入 figures/ 后取消相关占位框注释。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零警告，使用 biber 处理参考文献。"
+        ],
+    },
+    {
+        "id": "posters/smkwlab-poster",
+        "category": "posters", "slug": "smkwlab-poster",
+        "name_zh": "东京电机大学日文 A0 极简 TikZposter 模板",
+        "name_en": "Japanese A0 Minimalist TikZposter Template (LuaLaTeX)",
+        "tagline_zh": "MIT 日本研究室单文件天蓝顶栏 A0 竖版学术海报（LuaLaTeX）",
+        "tagline_en": "MIT single-file Japanese A0 portrait tikzposter template (LuaLaTeX)",
+        "description_zh": "日本东京电机大学 SMKW 研究室开源的极简单文件日文 A0 学术海报模板（smkwlab/poster-template，MIT 协议）。基于 tikzposter 与 LuaLaTeX，采用清爽天蓝色顶部标题横幅与双栏虚线节分隔排版，零外部图片、零校徽、秒级编译，适合日本学会发表与极简中文/日文海报改造。",
+        "description_en": "Minimalist single-file Japanese A0 portrait academic poster from SMKW Lab (MIT). Built on tikzposter and LuaLaTeX with a crisp sky-blue title banner and dotted two-column section rules. Zero images or logos; builds in 3 seconds.",
+        "lang": "ja", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "smkwlab (Tokyo Denki Univ.)", "upstream_url": "https://github.com/smkwlab/poster-template", "stars": 0,
+        "entry": "a0poster.tex", "cls_file": "tikzposter (single-file)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -lualatex a0poster.tex", "manual_cmd": "lualatex a0poster.tex",
+        "compile_status": "verified",
+        "tags": ["学术海报", "日本", "日文", "tikzposter", "LuaLaTeX", "MIT"],
+        "highlights_zh": [
+            "填补日文学会发表用 LuaLaTeX A0 极简海报空白",
+            "单文件 a0poster.tex 零外部图片零校徽，极易二次定制与 AI 生成",
+            "清爽天蓝顶栏 + 虚线双栏分隔，视觉轻盈打印省墨",
+            "LuaLaTeX 极速编译（rc=0，1 页，18.5 KB，2.9s），0 未解引用"
+        ],
+        "highlights_en": [
+            "Fills the Japanese conference A0 LuaLaTeX poster niche",
+            "Tiny single-file a0poster.tex with zero images or logos",
+            "Airy ink-friendly sky-blue header with dotted section dividers",
+            "Fast clean LuaLaTeX build (rc=0, 1 page, 18.5 KB, 2.9s)"
+        ],
+        "options_table": [
+            ("a0poster.tex", "单文件入口", "默认", "配置标题、作者、机构与双栏内容块")
+        ],
+        "ai_tips_zh": [
+            "在只读缓存沙箱运行 LuaLaTeX 时，请指定可写 TEXMFVAR / TEXMFCACHE / XDG_CACHE_HOME。",
+            "将示例文本替换为中文并配合 luatexja 即可直接作为中文极简海报使用。"
+        ],
+        "troubleshooting_zh": [
+            "已排除上游 .latexmkrc 与 CI 工作流文件，直接用 LuaLaTeX 编译即可。"
+        ],
+    },
+    {
+        "id": "homework-exams/xjtu-course-report",
+        "category": "homework-exams", "slug": "xjtu-course-report",
+        "name_zh": "简约扁平风中文课程报告模板（西交风格）",
+        "name_en": "Minimalist Flat Chinese Course Report Template (XJTU-Style)",
+        "tagline_zh": "MIT 极简单文件中文课程报告/实验作业模板（无校徽占位版，XeLaTeX）",
+        "tagline_en": "MIT clean single-file flat Chinese course report template (logo-free, XeLaTeX)",
+        "description_zh": "面向中国高校本科与研究生课程作业/实验报告的扁平简约单文件模板（lnscq/XJTU-Course-Report-LaTeX-Template，MIT 协议）。采用灰底胶囊副标题、整齐元数据对齐表与现代无装饰正文排版。本仓库已排除校徽图片与截图文件，并将校徽位置替换为简洁占位框。",
+        "description_en": "Clean flat single-file Chinese course and lab report template (MIT). Features a pill-styled subtitle badge, neatly aligned metadata table, and uncluttered body typography. University logo and screenshots excluded; replaced with a clean placeholder frame.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "lnscq", "upstream_url": "https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template", "stars": 0,
+        "entry": "main.tex", "cls_file": "article (single-file)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["课程报告", "中文", "扁平风", "单文件", "XeLaTeX", "MIT"],
+        "highlights_zh": [
+            "极简现代扁平封面设计，信息字段齐整清晰且支持任意高校改用",
+            "纯单文件 main.tex，零外部图片与校徽负担，4.3s 快速出稿",
+            "内含代码、图表与总结章节基础示范，适合课程报告快速起稿",
+            "XeLaTeX 干净编译（rc=0，4 页，103.0 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Modern flat cover layout easily adaptable to any Chinese university course",
+            "Single-file main.tex with zero external images or logos (4.3s build)",
+            "Includes starter sections for body prose, code, figures, and summary",
+            "Clean XeLaTeX build (rc=0, 4 pages, 103.0 KB, 0 missing glyphs)"
+        ],
+        "options_table": [
+            ("main.tex", "单文件入口", "默认", "直接编辑封面元数据与正文章节")
+        ],
+        "ai_tips_zh": [
+            "如需插入学校徽标，请确认授权后替换封面占位框 \\fbox{}。"
+        ],
+        "troubleshooting_zh": [
+            "如遇到未安装的 SVG 转换告警可忽略，本仓库未包含 shell-escape 脚本。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

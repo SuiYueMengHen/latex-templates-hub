@@ -124,3 +124,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `notes/latex-year` | Luke Hsiao | `BlueOak-1.0.0` | `5e65430097` | [https://github.com/lukehsiao/latex-year](https://github.com/lukehsiao/latex-year) |
 | `books/sleek-template` | Francois Rozet | `MIT` | `97a26fc083` | [https://github.com/francois-rozet/sleek-template](https://github.com/francois-rozet/sleek-template) |
 | `thesis/se2thesis` | Stephan Lukasczyk (SE2 Passau) | `LPPL-1.3c` | `4b2cd6e2f8` | [https://github.com/se2p/se2thesis](https://github.com/se2p/se2thesis) |
+| `posters/xebaposter` | Javad Razavian (derived from baposter) | `LPPL-1.3c` | `dad28a87ec` | [https://github.com/javadr/xebaposter](https://github.com/javadr/xebaposter) |
+| `posters/usp-poster` | CCSL-IME/USP | `MIT` | `cb57593d28` | [https://github.com/ccsl-usp/modelo-latex](https://github.com/ccsl-usp/modelo-latex) |
+| `posters/smkwlab-poster` | smkwlab (Tokyo Denki Univ.) | `MIT` | `b4b0caede4` | [https://github.com/smkwlab/poster-template](https://github.com/smkwlab/poster-template) |
+| `homework-exams/xjtu-course-report` | lnscq | `MIT` | `4a9381febb` | [https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template](https://github.com/lnscq/XJTU-Course-Report-LaTeX-Template) |
