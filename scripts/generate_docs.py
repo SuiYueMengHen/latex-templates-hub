@@ -6882,6 +6882,160 @@ TEMPLATES = [
             "已在 grant.dtx 及解包后的 grant.cls 中为 uarial.sty 添加 helvet 回退，避免缺字或中断。"
         ],
     },
+    {
+        "id": "slides/shibui-beamer",
+        "category": "slides", "slug": "shibui-beamer",
+        "name_zh": "Shibui 涩寂极简学术 Beamer 主题（12 配色 + 7 幅 TikZ 科研图）",
+        "name_en": "Shibui Minimalist Beamer Theme (12 Palettes + 7 TikZ Research Diagrams)",
+        "tagline_zh": "MIT 纯 TeX 零位图日语美学 Beamer 主题，内置 12 套配色方案与 7 幅独立 TikZ 示意图",
+        "tagline_en": "MIT pure-TeX Japanese-aesthetic Beamer theme with 12 palettes and 7 TikZ diagrams",
+        "description_zh": "以日本美学“渋い（Shibui）”命名的极简学术演讲 Beamer 主题（AmmarMian/Shibui-beamer，MIT 协议）。全库纯 TeX 源码、零位图依赖，内置 light/dark/solarized/nord/gruvbox/inei 等 12 套配色方案、三种进度条样式与多字体切换选项，并附带 7 幅涵盖雷达场景、ADMM 循环、Huber 损失函数与深度展开网络（LCRPCA）的 TikZ 矢量科研图。本仓库已为分栏 TikZ 图添加 \\resizebox 自适应缩放、修复 lcrpca_arch.tex 分支箭头与反馈连线，并将致谢页个人邮箱脱敏为占位符。",
+        "description_en": "Minimalist academic Beamer theme inspired by the Japanese aesthetic principle of Shibui (MIT). 100% pure TeX with zero images, offering 12 color schemes, 3 progress bar modes, font options, and 7 modular TikZ research diagrams (radar scenes, ADMM cycle, Huber loss, unrolled LCRPCA). Scaled column TikZ diagrams to prevent overlap, fixed branching arrows in lcrpca_arch.tex, and sanitized the sample email.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Ammar Mian", "upstream_url": "https://github.com/AmmarMian/Shibui-beamer", "stars": 0,
+        "entry": "main.tex", "cls_file": "beamerthemeShibui.sty + tikz/*.tex", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "极简", "日式美学", "TikZ", "MIT"],
+        "highlights_zh": [
+            "纯 TeX 零位图，内置 12 套配色（含暗色、Nord、Gruvbox 与阴翳礼赞 In'ei）",
+            "附带 7 幅可复用的 TikZ 科研示意图（GPR/TWRI 场景、ADMM、Huber、深度展开）",
+            "已修复分栏 TikZ 溢出与 lcrpca_arch.tex 箭头穿模，并脱敏示例邮箱",
+            "XeLaTeX 干净编译（rc=0，84 页含动态展开，255.6 KB）"
+        ],
+        "highlights_en": [
+            "100% pure TeX with 12 palettes (light, dark, Solarized, Nord, Gruvbox, In'ei)",
+            "Includes 7 reusable TikZ research diagrams (radar, ADMM, Huber, deep unrolling)",
+            "Fixed column TikZ overflow, lcrpca_arch.tex arrows, and sanitized sample email",
+            "Clean XeLaTeX build (rc=0, 84 pages with overlays, 255.6 KB)"
+        ],
+        "options_table": [
+            ("dark / nord / inei", "配色选项", "light", "共 12 套明暗主题可选"),
+            ("progressbar=segmented", "进度条", "default", "支持 basic / segmented / none"),
+            ("tikz/*.tex", "矢量科研图", "7 幅", "可独立抽出并嵌入论文或海报")
+        ],
+        "ai_tips_zh": [
+            "如需跳过 overlay 展开导出打印讲义，可在 \\documentclass 添加 handout 选项。"
+        ],
+        "troubleshooting_zh": [
+            "已在 sec1–sec5 为多幅固定尺寸 TikZ 图补充 \\resizebox 自适应缩放，避免窄栏文字重叠。"
+        ],
+    },
+    {
+        "id": "papers/elsarticle",
+        "category": "papers", "slug": "elsarticle",
+        "name_zh": "Elsevier 爱思唯尔期刊投稿官方文档类（elsarticle）",
+        "name_en": "Elsevier Official Journal Submission Class (elsarticle, LPPL-1.3c)",
+        "tagline_zh": "爱思唯尔官方维护的期刊投稿类，支持 preprint/1p/3p/5p 双栏布局与 3 套官方 .bst",
+        "tagline_en": "Official STM-Document-Engineering elsarticle.cls with 1p/3p/5p modes & 3 .bst styles",
+        "description_zh": "由 STM Document Engineering 为爱思唯尔（Elsevier）官方维护的期刊投稿文档类（STM-Document-Engineering/elsarticle，LPPL-1.3c 协议）。完整保留官方 elsarticle.cls、elsarticle.dtx/ins 及 num/harv/num-names 三套参考文献样式与全部官方模板文件未作修改；另增独立示例 elsarticle-demo.tex 直观展示 5p 双栏期刊排版（摘要、关键词、公式、booktabs 三线表、mwe 占位图、附录与脚注）。与 Springer Nature 模板共同补齐国际两大出版集团官方投稿矩阵。",
+        "description_en": "Official Elsevier journal submission class maintained by STM Document Engineering (LPPL-1.3c). Keeps elsarticle.cls, .dtx/.ins, three official .bst styles, and upstream template files untouched; adds a standalone elsarticle-demo.tex showcasing the 5p two-column journal proof layout.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Elsevier / STM Document Engineering", "upstream_url": "https://github.com/STM-Document-Engineering/elsarticle", "stars": 0,
+        "entry": "elsarticle-demo.tex", "cls_file": "elsarticle.cls + 3 .bst styles", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf elsarticle-demo.tex", "manual_cmd": "pdflatex elsarticle-demo.tex && pdflatex elsarticle-demo.tex",
+        "compile_status": "verified",
+        "tags": ["期刊投稿", "Elsevier", "论文", "双栏", "LPPL-1.3c"],
+        "highlights_zh": [
+            "补齐爱思唯尔官方期刊文档类，与 Springer Nature 构成国际顶刊双核心",
+            "官方 elsarticle.cls、.bst 与 elsarticle-template-*.tex 100% 原始保留（符合 LPPL）",
+            "附带开箱即用的 5p 双栏示例 elsarticle-demo.tex（无空白摘要占位页）",
+            "pdfLaTeX 干净编译（rc=0，1 页满版双栏示例，145.6 KB，2.1s）"
+        ],
+        "highlights_en": [
+            "Official Elsevier class complementing Springer Nature in papers/",
+            "All official LPPL class, .bst, and template files preserved verbatim",
+            "Adds clean elsarticle-demo.tex showcasing the final,5p,times,twocolumn layout",
+            "Clean pdfLaTeX build (rc=0, 1 full two-column page, 145.6 KB, 2.1s)"
+        ],
+        "options_table": [
+            ("preprint,12pt", "审稿模式", "默认", "单栏宽行距审稿排版"),
+            ("final,3p,twocolumn", "3p 双栏", "-", "紧凑双栏期刊排版"),
+            ("final,5p,times,twocolumn", "5p 双栏", "示例", "大版心 Times 字体期刊终稿样式")
+        ],
+        "ai_tips_zh": [
+            "正式投稿时可从 elsarticle-template-num.tex 或 harv.tex 起步，并按目标期刊指南开启 graphicalabstract 与 highlights。"
+        ],
+        "troubleshooting_zh": [
+            "为遵循 LPPL-1.3c，官方模板均原样保留；展示预览使用独立的 elsarticle-demo.tex。"
+        ],
+    },
+    {
+        "id": "posters/cta-poster",
+        "category": "posters", "slug": "cta-poster",
+        "name_zh": "CTA 切伦科夫望远镜阵列 A0 学术海报（天文观测台主题）",
+        "name_en": "Cherenkov Telescope Array Observatory A0 Poster (MIT)",
+        "tagline_zh": "MIT 国际天文台 Beamerposter + tcolorbox 深海蓝海报模板，支持日/夜与横/竖版",
+        "tagline_en": "MIT astrophysics observatory A0 beamerposter/tcolorbox theme with 3 color modes",
+        "description_zh": "由切伦科夫望远镜阵列天文台（CTA Observatory）开源的 A0 学术会议海报主题（cta-observatory/cta-latex-poster，MIT 协议）。采用 beamerposter + tcolorbox 等高分组卡片与深海蓝圆角摘要栏，支持 southnight、southday、northday 三套配色及 portrait/landscape 横竖版切换。本仓库已移除大体积望远镜照片与台标，改用纯色 TikZ 横幅与 LOGO 占位框，并为缺失的 Fira 字体添加开源 TeX Gyre Heros / Latin Modern Mono 自动回退。",
+        "description_en": "Conference poster theme by the Cherenkov Telescope Array Observatory (MIT). Combines beamerposter with tcolorbox equal-height blocks, rounded abstract banner, and southnight/southday/northday palettes. Removed large photos/logos in favor of clean placeholders and added TeX Gyre Heros / LM Mono fallbacks when Fira fonts are absent.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "CTA Observatory", "upstream_url": "https://github.com/cta-observatory/cta-latex-poster", "stars": 0,
+        "entry": "example.tex", "cls_file": "beamerthemectaposter.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex example.tex", "manual_cmd": "xelatex example.tex && xelatex example.tex",
+        "compile_status": "verified",
+        "tags": ["海报", "A0", "天文", "Beamerposter", "MIT"],
+        "highlights_zh": [
+            "来自国际大科学工程 CTA 天文台的实用 tcolorbox 等高分栏 A0 海报",
+            "已剥离 11 MB 照片与台标，替换为纯矢量横幅与 mwe 占位图",
+            "自动检测并回退至开源 TeX Gyre Heros / LM Mono，并修复未定义的 ctanavy 颜色",
+            "XeLaTeX 干净编译（rc=0，1 页 A0，32.2 KB，13.8s）"
+        ],
+        "highlights_en": [
+            "Astrophysics consortium A0 poster with equal-height tcolorbox grid",
+            "Stripped 11 MB photos/logos in favor of clean TikZ header and placeholders",
+            "Added portable TeX Gyre Heros / LM Mono font fallbacks and fixed ctanavy color",
+            "Clean XeLaTeX build (rc=0, 1 A0 page, 32.2 KB, 13.8s)"
+        ],
+        "options_table": [
+            ("southnight / southday / northday", "主题模式", "southnight", "三套天文台日夜配色"),
+            ("landscape", "版式方向", "portrait", "传给主题即可切换横版海报")
+        ],
+        "ai_tips_zh": [
+            "如需生成文献区，在 XeLaTeX 后补跑一次 biber example 即可填充 References 卡片。"
+        ],
+        "troubleshooting_zh": [
+            "已将缺失的 Fira Sans/Mono 包裹 \\IfFontExistsTF 回退，并把未定义的 ctanavy 映射为 maincolor。"
+        ],
+    },
+    {
+        "id": "books/recipebook",
+        "category": "books", "slug": "recipebook",
+        "name_zh": "现代化模块食谱书籍模板（recipebook.cls）",
+        "name_en": "Modern Modular Recipe Book Class (recipebook.cls, MIT)",
+        "tagline_zh": "MIT 2025 杂志感双栏食谱书文档类，自带 SIL-OFL PublicSans 字体与多语言配置",
+        "tagline_en": "MIT 2025 editorial cookbook class with bundled SIL-OFL PublicSans & babel localization",
+        "description_zh": "由 itakurah 维护的现代化食谱书籍文档类（itakurah/latex-cookbook，MIT 协议，2025 年更新）。提供全出血顶部菜品图、柔和米色左侧配料栏、编号步骤区、自定义极简目录页与多语言配置文件 recipebook.cfg（支持切换英语/德语/法语/西班牙语等）。仓库内嵌 SIL-OFL 许可的 PublicSans 四字重字体，已将示例菜品照片替换为 mwe 占位图、脱敏示例作者名，并为未捆绑的商业标题字体 TheSeasons 添加开源 TeX Gyre Pagella 优雅回退。",
+        "description_en": "Modern modular cookbook class (MIT, 2025) featuring full-bleed top headers, tinted ingredient sidebars, numbered instruction steps, minimalist TOC, and babel localization via recipebook.cfg. Keeps 4 bundled SIL-OFL PublicSans weights, swaps food photos for mwe placeholders, sanitizes author metadata, and adds a TeX Gyre Pagella fallback for the unbundled TheSeasons display font.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "itakurah", "upstream_url": "https://github.com/itakurah/latex-cookbook", "stars": 0,
+        "entry": "main.tex", "cls_file": "recipebook.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "食谱", "杂志排版", "多语言", "MIT"],
+        "highlights_zh": [
+            "拓展 books/ 至非学术生活与杂志化双栏画册排版场景",
+            "保留 4 款 SIL-OFL PublicSans 开源字体，优雅回退缺失的 TheSeasons 标题体至 Pagella",
+            "已替换菜品照片为 mwe 占位图并修正相对路径，脱敏 recipebook.cfg 示例作者",
+            "XeLaTeX 干净编译（rc=0，9 页含封面/目录/7 篇食谱，78.9 KB，5.2s）"
+        ],
+        "highlights_en": [
+            "Expands books/ into editorial lifestyle & cookbook layouts",
+            "Bundles 4 SIL-OFL PublicSans fonts + TeX Gyre Pagella display fallback",
+            "Swapped food photos to mwe placeholders and sanitized recipebook.cfg author",
+            "Clean XeLaTeX build (rc=0, 9 pages, 78.9 KB, 5.2s)"
+        ],
+        "options_table": [
+            ("recipebook.cfg", "全局配置", "english", "一键切换语言、书名、作者与 PDF 元数据"),
+            ("recipes/*.tex", "模块食谱", "7 篇", "每道菜独立文件，通过 \\setRecipeMeta 管理")
+        ],
+        "ai_tips_zh": [
+            "如需使用商业字体 TheSeasons，只需将对应 TTF 文件放入 fonts/ 目录，类文件会自动优先加载。"
+        ],
+        "troubleshooting_zh": [
+            "已移除 recipes/*.tex 中 mwe 占位图前的 ./ 前缀，并为缺失的 TheSeasons 添加 \\IfFileExists 安全回退。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

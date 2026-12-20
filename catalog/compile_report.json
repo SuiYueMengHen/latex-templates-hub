@@ -1735,5 +1735,41 @@
     "time_s": 9.8,
     "pdf": "examples/aro.pdf",
     "tail": ""
+  },
+  "slides/shibui-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 84,
+    "size_kb": 255.6,
+    "time_s": 45.1,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "papers/elsarticle": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 145.6,
+    "time_s": 2.1,
+    "pdf": "elsarticle-demo.pdf",
+    "tail": ""
+  },
+  "posters/cta-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 32.2,
+    "time_s": 13.8,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "books/recipebook": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 9,
+    "size_kb": 78.9,
+    "time_s": 5.2,
+    "pdf": "main.pdf",
+    "tail": ""
   }
 }

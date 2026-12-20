@@ -1625,6 +1625,35 @@ SPECS = {
             ("02-aro-body", 2, "技术方案与文献章结构", "Technical Proposal & Bibliography"),
         ],
     ),
+    "slides/shibui-beamer": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "Shibui 宣纸暗红封面", "Shibui Minimalist Title Slide"),
+            ("02-twri", 11, "穿墙雷达 TikZ 场景与分栏", "TWRI TikZ Scene & Bullets"),
+            ("03-lcrpca", 59, "深度展开 LCRPCA 架构图", "Unrolled LCRPCA Architecture Diagram"),
+            ("04-contact", 84, "致谢与参考文献（已脱敏）", "Conclusion & References (Sanitized)"),
+        ],
+    ),
+    "papers/elsarticle": (
+        "elsarticle-demo.pdf",
+        [
+            ("01-demo", 1, "Elsevier 5p 双栏期刊排版示例", "Elsevier 5p Two-Column Journal Layout"),
+        ],
+    ),
+    "posters/cta-poster": (
+        "example.pdf",
+        [
+            ("01-poster", 1, "CTA 天文台 A0 学术海报", "CTA Observatory A0 Conference Poster"),
+        ],
+    ),
+    "books/recipebook": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "食谱书封面排版", "Recipe Book Title Page"),
+            ("02-toc", 2, "极简目录页", "Minimalist Table of Contents"),
+            ("03-recipe", 3, "双栏配料与步骤卡片页", "Two-Column Recipe Layout"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

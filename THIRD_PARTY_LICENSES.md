@@ -193,3 +193,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `notes/profaw-lab-report` | profAW | `MIT` | `9c82cd9d88` | [https://github.com/profAW/LaTeX-Laboratory-Report-Template](https://github.com/profAW/LaTeX-Laboratory-Report-Template) |
 | `papers/springer-nature` | Springer Nature / Rasmussen Lab | `LPPL-1.3c` | `888a652546` | [https://github.com/RasmussenLab/paper_template](https://github.com/RasmussenLab/paper_template) |
 | `homework-exams/karrlab-grant` | Jonathan Karr | `MIT` | `f87bba7b62` | [https://github.com/KarrLab/latex-grant](https://github.com/KarrLab/latex-grant) |
+| `slides/shibui-beamer` | Ammar Mian | `MIT` | `bda012a024` | [https://github.com/AmmarMian/Shibui-beamer](https://github.com/AmmarMian/Shibui-beamer) |
+| `papers/elsarticle` | Elsevier / STM Document Engineering | `LPPL-1.3c` | `04aee43a90` | [https://github.com/STM-Document-Engineering/elsarticle](https://github.com/STM-Document-Engineering/elsarticle) |
+| `posters/cta-poster` | CTA Observatory | `MIT` | `29d81b8035` | [https://github.com/cta-observatory/cta-latex-poster](https://github.com/cta-observatory/cta-latex-poster) |
+| `books/recipebook` | itakurah | `MIT` | `312afc87f4` | [https://github.com/itakurah/latex-cookbook](https://github.com/itakurah/latex-cookbook) |

@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**187 套精选开源 LaTeX 模板 · 9 大分类 · 676 张真实编译截图 · 含 31 套 Beamer 主题与国内外高校汇总**
+**191 套精选开源 LaTeX 模板 · 9 大分类 · 685 张真实编译截图 · 含 32 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-187-334155?style=flat-square)](#模板总目录)
-[![Beamer](https://img.shields.io/badge/Beamer_Themes-31-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-676-64748b?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-191-334155?style=flat-square)](#模板总目录)
+[![Beamer](https://img.shields.io/badge/Beamer_Themes-32-475569?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-685-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -32,12 +32,12 @@
 
 ```text
 latex-templates-hub/
-|-- slides/              # 演示文稿 Beamer（31 套）
+|-- slides/              # 演示文稿 Beamer（32 套）
 |-- thesis/              # 学位论文（30 套）
-|-- books/               # 书籍与教材（17 套）
-|-- papers/              # 学术论文与预印本（18 套）
+|-- books/               # 书籍与教材（18 套）
+|-- papers/              # 学术论文与预印本（19 套）
 |-- resumes/             # 简历与 CV（18 套）
-|-- posters/             # 学术海报（17 套）
+|-- posters/             # 学术海报（18 套）
 |-- notes/               # 笔记与速查表（19 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（20 套）
 |-- diagrams/            # 科研绘图与 TikZ（17 套）
@@ -53,7 +53,7 @@ latex-templates-hub/
 
 > 状态说明：`Verified` 表示本地 TeX Live 2025 编译通过；`Extra Pkg` 表示上游需要额外安装 `fontawesome6`（已保留上游编译 PDF 供预览）。
 
-### 演示文稿 (Beamer) (31)
+### 演示文稿 (Beamer) (32)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -88,6 +88,7 @@ latex-templates-hub/
 | <img src="slides/hkust-beamer/previews/01-title.png" width="104" alt="香港科技大学 HKUST 简洁 Beamer 配色模板（无校徽版）"/> | **香港科技大学 HKUST 简洁 Beamer 配色模板（无校徽版）**<br/><sub>MIT 香港高校极简 3.7 KB 单文件幻灯片，深海蓝与鎏金经典底栏</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/ArthurHowardMorris/HKUST_Beamer_Template) | [使用/AI指南](./slides/hkust-beamer/README.md)<br/>[模块截图](./slides/hkust-beamer/README_SHOWCASE.md) |
 | <img src="slides/epfl-beamer/previews/01-cover.png" width="104" alt="瑞士洛桑联邦理工 EPFL 现代极简 Beamer 主题（2026 MIT，无校徽版）"/> | **瑞士洛桑联邦理工 EPFL 现代极简 Beamer 主题（2026 MIT，无校徽版）**<br/><sub>MIT 2026 瑞士高校设计代表作，非对称红灰封面、顶部同行标题与极简页脚进度点</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/jupall/EPFLtemplate) | [使用/AI指南](./slides/epfl-beamer/README.md)<br/>[模块截图](./slides/epfl-beamer/README_SHOWCASE.md) |
 | <img src="slides/spectrum-beamer/previews/01-cover.png" width="104" alt="Spectrum 光谱渐变现代 Beamer 主题（Sam Carter）"/> | **Spectrum 光谱渐变现代 Beamer 主题（Sam Carter）**<br/><sub>LPPL-1.3c 知名维护者作品，全光谱渐变封面、深靛顶栏与 Standout 强调帧</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/samcarter/beamertheme-spectrum) | [使用/AI指南](./slides/spectrum-beamer/README.md)<br/>[模块截图](./slides/spectrum-beamer/README_SHOWCASE.md) |
+| <img src="slides/shibui-beamer/previews/01-cover.png" width="104" alt="Shibui 涩寂极简学术 Beamer 主题（12 配色 + 7 幅 TikZ 科研图）"/> | **Shibui 涩寂极简学术 Beamer 主题（12 配色 + 7 幅 TikZ 科研图）**<br/><sub>MIT 纯 TeX 零位图日语美学 Beamer 主题，内置 12 套配色方案与 7 幅独立 TikZ 示意图</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/AmmarMian/Shibui-beamer) | [使用/AI指南](./slides/shibui-beamer/README.md)<br/>[模块截图](./slides/shibui-beamer/README_SHOWCASE.md) |
 
 ### 学位论文 (30)
 
@@ -124,7 +125,7 @@ latex-templates-hub/
 | <img src="thesis/naist-thesis/previews/01-cover.png" width="104" alt="日本奈良先端科学技术大学院大学 NAIST 英文学位论文模板"/> | **日本奈良先端科学技术大学院大学 NAIST 英文学位论文模板**<br/><sub>MIT 日本高校极简 KOMA-Script 博士/硕士论文纯源码架构（15 KB）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/kmiya/naist-thesis-tmpl-en) | [使用/AI指南](./thesis/naist-thesis/README.md)<br/>[模块截图](./thesis/naist-thesis/README_SHOWCASE.md) |
 | <img src="thesis/ummto-thesis/previews/01-cover.png" width="104" alt="阿尔及利亚 UMMTO 法语硕士论文模板（Memoire de Master，无校徽版）"/> | **阿尔及利亚 UMMTO 法语硕士论文模板（Memoire de Master，无校徽版）**<br/><sub>MIT 库内首个北非/马格里布及法语学位论文模板，含双语摘要、委员会页与法语 IEEE 样式</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/samysadi/ummto-latex) | [使用/AI指南](./thesis/ummto-thesis/README.md)<br/>[模块截图](./thesis/ummto-thesis/README_SHOWCASE.md) |
 
-### 书籍与教材 (17)
+### 书籍与教材 (18)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -145,8 +146,9 @@ latex-templates-hub/
 | <img src="books/subook/previews/01-cover.png" width="104" alt="SuBook 牛津风格宽边注教材与专著文档类"/> | **SuBook 牛津风格宽边注教材与专著文档类**<br/><sub>LPPL-1.3c 教材代表作，支持分部自动变色章徽、1.5 栏旁注、通栏图表与多彩定理框</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/ChangxingSu/subook) | [使用/AI指南](./books/subook/README.md)<br/>[模块截图](./books/subook/README_SHOWCASE.md) |
 | <img src="books/easybook/previews/01-cover.png" width="104" alt="easybook 中文书籍与学位论文现代文档类（v2025ae）"/> | **easybook 中文书籍与学位论文现代文档类（v2025ae）**<br/><sub>LPPL-1.3c+ 2025 新锐中文书类，内置 easybase 核心宏包、键值模块配置与双栏手册</sub> | `XeLaTeX` | `LPPL-1.3c+` | `Verified` | [上游仓库](https://github.com/texno3/easybook) | [使用/AI指南](./books/easybook/README.md)<br/>[模块截图](./books/easybook/README_SHOWCASE.md) |
 | <img src="books/latex-textbook/previews/01-toc.png" width="104" alt="UC Berkeley 嵌入式教材风格 LaTeX 书籍模板（含教师解答开关）"/> | **UC Berkeley 嵌入式教材风格 LaTeX 书籍模板（含教师解答开关）**<br/><sub>CC-BY-4.0 经典工程教材架构，灰带大号章标题 + \SOLUTIONS 习题解答双版开关</sub> | `pdfLaTeX` | `CC-BY-4.0` | `Verified` | [上游仓库](https://github.com/elgeeko1/latex-textbook) | [使用/AI指南](./books/latex-textbook/README.md)<br/>[模块截图](./books/latex-textbook/README_SHOWCASE.md) |
+| <img src="books/recipebook/previews/01-cover.png" width="104" alt="现代化模块食谱书籍模板（recipebook.cls）"/> | **现代化模块食谱书籍模板（recipebook.cls）**<br/><sub>MIT 2025 杂志感双栏食谱书文档类，自带 SIL-OFL PublicSans 字体与多语言配置</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/itakurah/latex-cookbook) | [使用/AI指南](./books/recipebook/README.md)<br/>[模块截图](./books/recipebook/README_SHOWCASE.md) |
 
-### 学术论文与预印本 (18)
+### 学术论文与预印本 (19)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -168,6 +170,7 @@ latex-templates-hub/
 | <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）"/> | **LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）**<br/><sub>MIT 极简 6 KB 纯源码审稿回复信，自带灰色已答条与红色待办警示条</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [使用/AI指南](./papers/review-reply/README.md)<br/>[模块截图](./papers/review-reply/README_SHOWCASE.md) |
 | <img src="papers/rebuttal-starter/previews/01-summary.png" width="104" alt="克制风零蓝链接审稿逐点回复信模板（2026 MIT）"/> | **克制风零蓝链接审稿逐点回复信模板（2026 MIT）**<br/><sub>MIT 2026 单文件审稿回复信，首屏编辑汇总三线表 + 砖红修订高亮，零脆弱宏包依赖</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/alcyonecraft/latex-rebuttal-starter) | [使用/AI指南](./papers/rebuttal-starter/README.md)<br/>[模块截图](./papers/rebuttal-starter/README_SHOWCASE.md) |
 | <img src="papers/springer-nature/previews/01-title.png" width="104" alt="Springer Nature 期刊投稿官方文档类（sn-jnl + 7 套文献样式）"/> | **Springer Nature 期刊投稿官方文档类（sn-jnl + 7 套文献样式）**<br/><sub>LPPL-1.3c 国际顶刊标准投稿模板，内置 Nature/APS/MathPhys/Chicago/Vancouver 等 7 套样式</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/RasmussenLab/paper_template) | [使用/AI指南](./papers/springer-nature/README.md)<br/>[模块截图](./papers/springer-nature/README_SHOWCASE.md) |
+| <img src="papers/elsarticle/previews/01-demo.png" width="104" alt="Elsevier 爱思唯尔期刊投稿官方文档类（elsarticle）"/> | **Elsevier 爱思唯尔期刊投稿官方文档类（elsarticle）**<br/><sub>爱思唯尔官方维护的期刊投稿类，支持 preprint/1p/3p/5p 双栏布局与 3 套官方 .bst</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/STM-Document-Engineering/elsarticle) | [使用/AI指南](./papers/elsarticle/README.md)<br/>[模块截图](./papers/elsarticle/README_SHOWCASE.md) |
 
 ### 简历与 CV (18)
 
@@ -192,7 +195,7 @@ latex-templates-hub/
 | <img src="resumes/azhar-resume/previews/01-full.png" width="104" alt="现代双栏胶囊技能标签单页简历（2026 MIT，ATS 友好）"/> | **现代双栏胶囊技能标签单页简历（2026 MIT，ATS 友好）**<br/><sub>MIT 2026 清爽青灰双栏 paracol 单页工程师简历，带圆角胶囊技能徽章</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/azhar-sayyad/resume-template) | [使用/AI指南](./resumes/azhar-resume/README.md)<br/>[模块截图](./resumes/azhar-resume/README_SHOWCASE.md) |
 | <img src="resumes/europasscv2025/previews/01-page1.png" width="104" alt="欧盟 Europass 2025 规范多语言简历（无徽标版）"/> | **欧盟 Europass 2025 规范多语言简历（无徽标版）**<br/><sub>LPPL-1.3c 欧洲申请标准简历，含 CEFR 语言能力网格、7 套配色与 5 国语言包</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/Supercaly/europasscv2025) | [使用/AI指南](./resumes/europasscv2025/README.md)<br/>[模块截图](./resumes/europasscv2025/README_SHOWCASE.md) |
 
-### 学术海报 (17)
+### 学术海报 (18)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -213,6 +216,7 @@ latex-templates-hub/
 | <img src="posters/uo-poster/previews/01-full.png" width="104" alt="俄勒冈大学森绿三栏 tikzposter 学术海报（无徽标版）"/> | **俄勒冈大学森绿三栏 tikzposter 学术海报（无徽标版）**<br/><sub>MIT 北美高校优雅森绿圆角卡片 A0 海报（示例图直接调用 mwe 占位）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/ZaydH/uo_poster_template) | [使用/AI指南](./posters/uo-poster/README.md)<br/>[模块截图](./posters/uo-poster/README_SHOWCASE.md) |
 | <img src="posters/oist-poster/previews/01-full.png" width="104" alt="日本冲绳科学技术大学院大学 OIST 四栏横版 baposter 海报（无徽标版）"/> | **日本冲绳科学技术大学院大学 OIST 四栏横版 baposter 海报（无徽标版）**<br/><sub>MIT 日本高校绯红圆角渐变头 A0 横版网格海报（Palatino 字体）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/oist/LaTeX-template-OIST-posters) | [使用/AI指南](./posters/oist-poster/README.md)<br/>[模块截图](./posters/oist-poster/README_SHOWCASE.md) |
 | <img src="posters/ucla-poster/previews/01-full.png" width="104" alt="加州大学洛杉矶分校 UCLA 晴空蓝白卡片学术海报（无校徽版）"/> | **加州大学洛杉矶分校 UCLA 晴空蓝白卡片学术海报（无校徽版）**<br/><sub>MIT 北美高校独立 beamerposter 主题（非 I6pd2 分支），高对比蓝金白卡片网格</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/wusunlab/beamerposter-ucla) | [使用/AI指南](./posters/ucla-poster/README.md)<br/>[模块截图](./posters/ucla-poster/README_SHOWCASE.md) |
+| <img src="posters/cta-poster/previews/01-poster.png" width="104" alt="CTA 切伦科夫望远镜阵列 A0 学术海报（天文观测台主题）"/> | **CTA 切伦科夫望远镜阵列 A0 学术海报（天文观测台主题）**<br/><sub>MIT 国际天文台 Beamerposter + tcolorbox 深海蓝海报模板，支持日/夜与横/竖版</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/cta-observatory/cta-latex-poster) | [使用/AI指南](./posters/cta-poster/README.md)<br/>[模块截图](./posters/cta-poster/README_SHOWCASE.md) |
 
 ### 笔记与讲义 (19)
 
@@ -341,7 +345,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **187 open-source LaTeX templates** across **9 categories** (including **31 Beamer presentation themes** and **30 university thesis classes**), verified locally with **676 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **191 open-source LaTeX templates** across **9 categories** (including **32 Beamer presentation themes** and **30 university thesis classes**), verified locally with **685 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -352,7 +356,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 
 ### Template Directory
 
-### Beamer Slides (31)
+### Beamer Slides (32)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -387,6 +391,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="slides/hkust-beamer/previews/01-title.png" width="104" alt="HKUST Navy & Gold Minimalist Beamer Starter (Hong Kong, Logo-Free)"/> | **HKUST Navy & Gold Minimalist Beamer Starter (Hong Kong, Logo-Free)**<br/><sub>MIT Hong Kong single-file Beamer starter with classic navy & gold footer</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/ArthurHowardMorris/HKUST_Beamer_Template) | [Guide](./slides/hkust-beamer/README.md)<br/>[Showcase](./slides/hkust-beamer/README_SHOWCASE.md) |
 | <img src="slides/epfl-beamer/previews/01-cover.png" width="104" alt="EPFL Modern Asymmetric Beamer Theme (Switzerland, 2026 MIT, Logo-Free)"/> | **EPFL Modern Asymmetric Beamer Theme (Switzerland, 2026 MIT, Logo-Free)**<br/><sub>MIT 2026 Swiss modernist EPFL Beamer theme with asymmetric red/charcoal cover</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/jupall/EPFLtemplate) | [Guide](./slides/epfl-beamer/README.md)<br/>[Showcase](./slides/epfl-beamer/README_SHOWCASE.md) |
 | <img src="slides/spectrum-beamer/previews/01-cover.png" width="104" alt="Spectrum Rainbow-Gradient Beamer Theme (Sam Carter, LPPL-1.3c)"/> | **Spectrum Rainbow-Gradient Beamer Theme (Sam Carter, LPPL-1.3c)**<br/><sub>LPPL-1.3c Beamer & ltx-talk theme with spectrum gradient cover and standout frames</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/samcarter/beamertheme-spectrum) | [Guide](./slides/spectrum-beamer/README.md)<br/>[Showcase](./slides/spectrum-beamer/README_SHOWCASE.md) |
+| <img src="slides/shibui-beamer/previews/01-cover.png" width="104" alt="Shibui Minimalist Beamer Theme (12 Palettes + 7 TikZ Research Diagrams)"/> | **Shibui Minimalist Beamer Theme (12 Palettes + 7 TikZ Research Diagrams)**<br/><sub>MIT pure-TeX Japanese-aesthetic Beamer theme with 12 palettes and 7 TikZ diagrams</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/AmmarMian/Shibui-beamer) | [Guide](./slides/shibui-beamer/README.md)<br/>[Showcase](./slides/shibui-beamer/README_SHOWCASE.md) |
 
 ### Theses & Dissertations (30)
 
@@ -423,7 +428,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="thesis/naist-thesis/previews/01-cover.png" width="104" alt="NAIST Graduate School of Information Science Thesis Template (Japan)"/> | **NAIST Graduate School of Information Science Thesis Template (Japan)**<br/><sub>MIT Japanese university minimalist KOMA-Script thesis template (15 KB)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/kmiya/naist-thesis-tmpl-en) | [Guide](./thesis/naist-thesis/README.md)<br/>[Showcase](./thesis/naist-thesis/README_SHOWCASE.md) |
 | <img src="thesis/ummto-thesis/previews/01-cover.png" width="104" alt="UMMTO Algeria French Master's Thesis Template (Logo-Free)"/> | **UMMTO Algeria French Master's Thesis Template (Logo-Free)**<br/><sub>MIT first North African / Maghreb French memoire template with bilingual abstracts & IEEE-fr</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/samysadi/ummto-latex) | [Guide](./thesis/ummto-thesis/README.md)<br/>[Showcase](./thesis/ummto-thesis/README_SHOWCASE.md) |
 
-### Books & Textbooks (17)
+### Books & Textbooks (18)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -444,8 +449,9 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="books/subook/previews/01-cover.png" width="104" alt="SuBook Oxford-Style Margin-Note Textbook & Book Class"/> | **SuBook Oxford-Style Margin-Note Textbook & Book Class**<br/><sub>LPPL-1.3c textbook class with part-colored chapter badges, sidenotes, and theorem boxes</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/ChangxingSu/subook) | [Guide](./books/subook/README.md)<br/>[Showcase](./books/subook/README_SHOWCASE.md) |
 | <img src="books/easybook/previews/01-cover.png" width="104" alt="easybook Modern Chinese Book & Thesis Class (v2025ae, LPPL-1.3c+)"/> | **easybook Modern Chinese Book & Thesis Class (v2025ae, LPPL-1.3c+)**<br/><sub>LPPL-1.3c+ 2025 Chinese textbook & thesis class with key-value modules & cnltx manual</sub> | `XeLaTeX` | `LPPL-1.3c+` | `Verified` | [Upstream](https://github.com/texno3/easybook) | [Guide](./books/easybook/README.md)<br/>[Showcase](./books/easybook/README_SHOWCASE.md) |
 | <img src="books/latex-textbook/previews/01-toc.png" width="104" alt="UC Berkeley Style Textbook Template with Toggleable Solutions (CC-BY-4.0)"/> | **UC Berkeley Style Textbook Template with Toggleable Solutions (CC-BY-4.0)**<br/><sub>CC-BY-4.0 engineering textbook class with grey chapter band and toggleable solutions</sub> | `pdfLaTeX` | `CC-BY-4.0` | `Verified` | [Upstream](https://github.com/elgeeko1/latex-textbook) | [Guide](./books/latex-textbook/README.md)<br/>[Showcase](./books/latex-textbook/README_SHOWCASE.md) |
+| <img src="books/recipebook/previews/01-cover.png" width="104" alt="Modern Modular Recipe Book Class (recipebook.cls, MIT)"/> | **Modern Modular Recipe Book Class (recipebook.cls, MIT)**<br/><sub>MIT 2025 editorial cookbook class with bundled SIL-OFL PublicSans & babel localization</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/itakurah/latex-cookbook) | [Guide](./books/recipebook/README.md)<br/>[Showcase](./books/recipebook/README_SHOWCASE.md) |
 
-### Papers & Preprints (18)
+### Papers & Preprints (19)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -467,6 +473,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter"/> | **LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter**<br/><sub>MIT minimalist 6 KB rebuttal letter with gray reply bars and red todo alerts</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [Guide](./papers/review-reply/README.md)<br/>[Showcase](./papers/review-reply/README_SHOWCASE.md) |
 | <img src="papers/rebuttal-starter/previews/01-summary.png" width="104" alt="Restrained Zero-Blue Point-by-Point Rebuttal Starter (2026 MIT)"/> | **Restrained Zero-Blue Point-by-Point Rebuttal Starter (2026 MIT)**<br/><sub>MIT 2026 single-file rebuttal starter with editor summary table and brick-red diffs</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/alcyonecraft/latex-rebuttal-starter) | [Guide](./papers/rebuttal-starter/README.md)<br/>[Showcase](./papers/rebuttal-starter/README_SHOWCASE.md) |
 | <img src="papers/springer-nature/previews/01-title.png" width="104" alt="Springer Nature Official Journal Submission Class (sn-jnl, 7 .bst Styles)"/> | **Springer Nature Official Journal Submission Class (sn-jnl, 7 .bst Styles)**<br/><sub>LPPL-1.3c Springer Nature sn-jnl class with 7 bundled publisher bibliography styles</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/RasmussenLab/paper_template) | [Guide](./papers/springer-nature/README.md)<br/>[Showcase](./papers/springer-nature/README_SHOWCASE.md) |
+| <img src="papers/elsarticle/previews/01-demo.png" width="104" alt="Elsevier Official Journal Submission Class (elsarticle, LPPL-1.3c)"/> | **Elsevier Official Journal Submission Class (elsarticle, LPPL-1.3c)**<br/><sub>Official STM-Document-Engineering elsarticle.cls with 1p/3p/5p modes & 3 .bst styles</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/STM-Document-Engineering/elsarticle) | [Guide](./papers/elsarticle/README.md)<br/>[Showcase](./papers/elsarticle/README_SHOWCASE.md) |
 
 ### Resumes & CVs (18)
 
@@ -491,7 +498,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="resumes/azhar-resume/previews/01-full.png" width="104" alt="Modern 2-Column Pill-Badge ATS Resume (2026 MIT)"/> | **Modern 2-Column Pill-Badge ATS Resume (2026 MIT)**<br/><sub>MIT 2026 teal/slate two-column paracol resume with rounded pill skill badges</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/azhar-sayyad/resume-template) | [Guide](./resumes/azhar-resume/README.md)<br/>[Showcase](./resumes/azhar-resume/README_SHOWCASE.md) |
 | <img src="resumes/europasscv2025/previews/01-page1.png" width="104" alt="Europass 2025 Multilingual EU CV Template (Logo-Free)"/> | **Europass 2025 Multilingual EU CV Template (Logo-Free)**<br/><sub>LPPL-1.3c European CV class with CEFR language grid, 7 color themes, and 5 locales</sub> | `XeLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/Supercaly/europasscv2025) | [Guide](./resumes/europasscv2025/README.md)<br/>[Showcase](./resumes/europasscv2025/README_SHOWCASE.md) |
 
-### Academic Posters (17)
+### Academic Posters (18)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -512,6 +519,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="posters/uo-poster/previews/01-full.png" width="104" alt="University of Oregon Forest-Green tikzposter Template (Logo-Free)"/> | **University of Oregon Forest-Green tikzposter Template (Logo-Free)**<br/><sub>MIT forest-green rounded-card A0 tikzposter using built-in mwe placeholders</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/ZaydH/uo_poster_template) | [Guide](./posters/uo-poster/README.md)<br/>[Showcase](./posters/uo-poster/README_SHOWCASE.md) |
 | <img src="posters/oist-poster/previews/01-full.png" width="104" alt="OIST 4-Column Landscape baposter Template (Japan, Logo-Free)"/> | **OIST 4-Column Landscape baposter Template (Japan, Logo-Free)**<br/><sub>MIT Japanese university 4-col landscape A0 baposter with crimson rounded headers</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/oist/LaTeX-template-OIST-posters) | [Guide](./posters/oist-poster/README.md)<br/>[Showcase](./posters/oist-poster/README_SHOWCASE.md) |
 | <img src="posters/ucla-poster/previews/01-full.png" width="104" alt="UCLA Sky-Blue White-Card beamerposter Theme (Logo-Free)"/> | **UCLA Sky-Blue White-Card beamerposter Theme (Logo-Free)**<br/><sub>MIT standalone UCLA beamerposter theme with crisp sky-blue backdrop and gold rule</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/wusunlab/beamerposter-ucla) | [Guide](./posters/ucla-poster/README.md)<br/>[Showcase](./posters/ucla-poster/README_SHOWCASE.md) |
+| <img src="posters/cta-poster/previews/01-poster.png" width="104" alt="Cherenkov Telescope Array Observatory A0 Poster (MIT)"/> | **Cherenkov Telescope Array Observatory A0 Poster (MIT)**<br/><sub>MIT astrophysics observatory A0 beamerposter/tcolorbox theme with 3 color modes</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/cta-observatory/cta-latex-poster) | [Guide](./posters/cta-poster/README.md)<br/>[Showcase](./posters/cta-poster/README_SHOWCASE.md) |
 
 ### Notes & Handouts (19)
 

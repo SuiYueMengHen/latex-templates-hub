@@ -1,0 +1,393 @@
+\ProvidesPackage{ctaposter}
+
+
+\newif\if@landscape\@landscapefalse
+\DeclareOption{landscape}{\@landscapetrue}
+\newif\if@southnight\@southnighttrue
+\newif\if@southday\@southdayfalse
+\newif\if@northday\@northdayfalse
+\DeclareOption{southnight}{\@southnighttrue\@southdayfalse\@northdayfalse}
+\DeclareOption{southday}{\@southnightfalse\@southdaytrue\@northdayfalse}
+\DeclareOption{northday}{\@southnightfalse\@southdayfalse\@northdaytrue}
+\ProcessOptions\relax
+
+
+%% packages %%
+\RequirePackage{tcolorbox}
+\tcbuselibrary{skins}
+\RequirePackage{xparse}
+\RequirePackage{tikz}
+\RequirePackage{calc}
+
+%% make default text font serif and allow usage of all fonts
+\usefonttheme{serif}
+\usefonttheme{professionalfonts}
+
+\setlength{\columnsep}{1cm}
+
+\RequirePackage{fontspec}
+\IfFontExistsTF{Fira Sans}{%
+  \setsansfont{Fira Sans}%
+}{%
+  \setsansfont{texgyreheros-regular.otf}[
+    BoldFont = texgyreheros-bold.otf,
+    ItalicFont = texgyreheros-italic.otf,
+    BoldItalicFont = texgyreheros-bolditalic.otf
+  ]%
+}
+\IfFontExistsTF{Fira Mono}{%
+  \setmonofont{Fira Mono}%
+}{%
+  \setmonofont{lmmono10-regular.otf}[
+    BoldFont = lmmonolt10-bold.otf
+  ]%
+}
+\renewcommand\familydefault\sfdefault
+
+
+%% add numbers to figures and tables
+\setbeamertemplate{caption}[numbered]
+
+\RequirePackage{xcolor}
+%% color definitions %%
+\definecolor{maincolor}{RGB}{6,17, 45}
+\definecolor{lightblue}{RGB}{0, 152, 195}
+\colorlet{blockBackgroundColor}{white}
+
+\colorlet{textColor}{maincolor}
+\colorlet{titleTextColor}{maincolor}
+\colorlet{backgroundColor}{white}
+
+\RequirePackage{xparse}
+
+\DeclareDocumentCommand \theabstract {} {}
+\DeclareDocumentCommand \abstract {+m} {%
+  \RenewDocumentCommand \theabstract {} {#1}%
+}%
+
+\DeclareDocumentCommand \thesupportedby {} {}
+\DeclareDocumentCommand \supportedby {+m} {%
+  \RenewDocumentCommand \thesupportedby {} {#1}%
+}%
+
+
+
+%% bibliography settings
+\setbeamertemplate{bibliography item}[text]
+
+\setbeamercolor{bibliography entry author}{fg=maincolor}
+\setbeamercolor{bibliography entry title}{fg=maincolor}
+\setbeamercolor{bibliography entry location}{fg=maincolor}
+\setbeamercolor{bibliography entry note}{fg=maincolor}
+\setbeamercolor{bibliography item}{fg=maincolor}
+\setbeamercolor*{normal text}{fg=maincolor,bg=backgroundColor}
+
+\setbeamerfont{bibliography item}{size=\footnotesize}
+\setbeamerfont{bibliography entry author}{size=\footnotesize}
+\setbeamerfont{bibliography entry title}{size=\footnotesize}
+\setbeamerfont{bibliography entry location}{size=\footnotesize}
+\setbeamerfont{bibliography entry note}{size=\footnotesize}
+
+%% replace beamer blocks with tcolorboxes
+\newtcolorbox{myblock}[1][]{
+  enhanced,
+  leftright skip=5mm,
+  before skip=10mm,
+  after skip=10mm,
+  boxrule=5pt,
+  sharp corners,
+  fonttitle=\usebeamerfont{block title},
+  fontupper=\usebeamerfont{block body},
+  fontlower=\usebeamerfont{block body},
+  fuzzy shadow={0mm}{-4pt}{-0.5pt}{0.5pt}{black!60!white},
+  boxsep=5mm,
+  #1,
+}
+
+\newtcolorbox{abstractblock}[1][]{
+  code={%
+    \usebeamercolor{abstract title}
+    \colorlet{titlefg}{abstract title.fg}
+    \colorlet{titlebg}{abstract title.bg}
+    \usebeamercolor{abstract}
+    \colorlet{bodyfg}{abstract.fg}
+    \colorlet{bodybg}{abstract.bg}
+  },
+  before skip=0pt,
+  after skip=0pt,
+  after={},
+  before={},
+  leftright skip=0pt,
+  enhanced,
+  boxrule=2pt,
+  sharp corners,
+  fonttitle=\usebeamerfont{abstract title},
+  fontupper=\usebeamerfont{abstract},
+  fontlower=\usebeamerfont{abstract},
+  colupper=bodyfg,
+  colback=bodybg,
+  coltitle=titlefg,
+  colbacktitle=titlebg,
+  colframe=bodybg,
+  boxsep=5mm,
+  width=\linewidth,
+  rounded corners=northeast,
+  height from=5cm to 14cm,
+  arc=2cm,
+  title={Abstract},
+  #1,
+}
+
+\newtcolorbox{supportblock}[1][]{
+  before skip=0pt,
+  after skip=0pt,
+  after={},
+  before={},
+  leftright skip=0pt,
+  enhanced,
+  frame hidden,
+  fonttitle=\usebeamerfont{abstract title},
+  fontupper=\usebeamerfont{abstract},
+  fontlower=\usebeamerfont{abstract},
+  boxsep=5mm,
+  width=\linewidth,
+  height from=5cm to 15cm,
+  title={},
+  #1,
+  coltitle=lightblue,
+  colbacktitle=white,
+  colupper=maincolor,
+  colback=white,
+  height from=5cm to 11cm,
+}
+
+\RenewDocumentEnvironment{block}{O{} g}{%
+  \usebeamercolor{block body}%
+  \usebeamercolor{block title}%
+  \tcbset{%
+    colback=block body.bg,
+    colframe=block title.bg,
+    colbacktitle=block title.bg,
+    coltitle=block title.fg,
+  }%
+  \IfValueTF{#2}{%
+    \begin{myblock}[adjusted title={#2}, #1]%
+  }{%
+    \begin{myblock}[#1]%
+  }
+}{%
+  \par
+  \end{myblock}
+}
+\RenewDocumentEnvironment{alertblock}{O{} g}{%
+  \usebeamercolor{block body alerted}
+  \usebeamercolor{block title alerted}
+  \tcbset{%
+    colback=block body alerted.bg,
+    colframe=block title alerted.bg,
+    colbacktitle=block title alerted.bg,
+    coltitle=block title alerted.fg ,
+  }%
+  \IfValueTF{#2}{%
+    \begin{myblock}[adjusted title={#2}, #1]%
+  }{%
+    \begin{myblock}[#1]%
+  }
+}{%
+  \par
+  \end{myblock}
+}
+\RenewDocumentEnvironment{exampleblock}{O{} g}{%
+  \usebeamercolor{block body example}
+  \usebeamercolor{block title example}
+  \tcbset{%
+    colback=block body example.bg,
+    colframe=block title example.bg,
+    colbacktitle=block title example.bg,
+    coltitle=block title example.fg,
+  }%
+  \IfValueTF{#2}{%
+    \begin{myblock}[adjusted title={#2}, #1]%
+  }{%
+    \begin{myblock}[#1]%
+  }
+}{%
+  \end{myblock}
+}
+
+
+%% customize lists
+\RequirePackage{enumitem}
+\setlist[itemize]{
+  font=\color{maincolor}\bfseries,
+  label=\textbullet,
+}
+\setlist[enumerate]{font=\color{maincolor}\bfseries, label=\arabic*.}
+\setlist[description]{font=\color{maincolor}\bfseries}
+\setlist[0]{itemsep=0.5ex, parsep=0ex, topsep=1ex, partopsep=0pt}
+\setlist[1]{itemsep=0.5ex, parsep=0ex, topsep=1ex, partopsep=0pt}
+
+
+%% no navigation symbols
+\setbeamertemplate{navigation symbols}{}
+
+\setbeamertemplate{headline}{%
+  \begin{tikzpicture}%
+  \node[anchor=north west, text width=\paperwidth, inner sep=0pt, outer sep=0pt] (image) at (0, 0) {%
+    \if@southnight%
+      \if@landscape%
+        \tikz\fill[maincolor] (0,0) rectangle (\paperwidth,0.16\paperheight);%
+      \else%
+        \tikz\fill[maincolor] (0,0) rectangle (\paperwidth,0.16\paperheight);%
+      \fi%
+    \else%
+      \if@southday%
+        \tikz\fill[maincolor] (0,0) rectangle (\paperwidth,0.16\paperheight);%
+      \else%
+        \tikz\fill[maincolor] (0,0) rectangle (\paperwidth,0.16\paperheight);%
+      \fi%
+    \fi%
+  };
+  \if@landscape%
+    \node[anchor=south west, inner sep=0pt, outer sep=0pt] (abstract) at (image.south west) {%
+      \parbox{0.7\paperwidth}{%
+        \begin{abstractblock}
+          \theabstract\par%
+        \end{abstractblock}%
+      }%
+    };
+    \node[anchor=south east, inner sep=0pt, outer sep=0pt] (support) at (image.south east) {%
+      \parbox{0.2\paperwidth}{%
+        \begin{supportblock}
+          \thesupportedby\par%
+        \end{supportblock}%
+      }%
+    };
+  \else%
+    \node[anchor=north west, yshift=3cm, inner sep=0pt, outer sep=0pt] (abstract) at (image.south west) {%
+      \parbox{0.7\paperwidth}{%
+        \begin{abstractblock}
+          \theabstract\par%
+        \end{abstractblock}%
+      }%
+    };
+    \node[anchor=south west, inner sep=0pt, outer sep=0pt] (support) at (abstract.south east) {%
+      \parbox{0.3\paperwidth}{%
+        \begin{supportblock}
+          \thesupportedby%
+        \end{supportblock}%
+      }%
+    };
+  \fi%
+  \end{tikzpicture}%
+  \begin{tikzpicture}[remember picture, overlay, shift=(current page.north west)]
+    \usebeamercolor{title}%
+    \node[anchor=north west, color=title.fg, text width=0.7\paperwidth, minimum height=7.5cm] (title) at (2cm, -2cm) {%
+      \usebeamerfont{title}%
+      \inserttitle{}\par%
+    };
+    \usebeamercolor{author}%
+    \node[anchor=north west, color=author.fg, text width=0.9 \textwidth] (author) at (title.south west) {%
+      \usebeamerfont{author}%
+      \insertauthor{}\par%
+    };
+    \usebeamercolor{institute}%
+    \node[anchor=north west, color=institute.fg, text width=0.9 \textwidth] (institute) at (author.south west) {%
+      \usebeamerfont{institute}%
+      \insertinstitute{}\par%
+    };
+  \end{tikzpicture}%
+  \begin{tikzpicture}[remember picture, overlay, shift=(current page.north east)]
+    \node[anchor=north east] at (-2cm, -2cm) {%
+      \if@southnight%
+        \fbox{\parbox[c][5.5cm][c]{10cm}{\centering\Huge\color{white}\textbf{LOGO}}}%
+      \else%
+        \fbox{\parbox[c][5.5cm][c]{10cm}{\centering\Huge\color{white}\textbf{LOGO}}}%
+      \fi%
+    };
+  \end{tikzpicture}%
+}%
+
+\newcommand\shorturl[1]{%
+  \href{https://#1}{\url{#1}}%
+}
+\newcommand\ack{Acknowledgements:}
+\newcommand\ackcontent{%
+  \small%
+  We gratefully acknowledge financial support from the agencies and organizations listed here:\\
+  \hypersetup{urlcolor=footline.fg}\shorturl{www.cta-observatory.org/consortium_acknowledgments}%
+}
+\newcommand\homepage{%
+  \strut\shorturl{www.cta-observatory.org}%
+}%
+\setbeamertemplate{footline}{%
+  \vspace{0.5cm}%
+  \begin{beamercolorbox}[wd=\paperwidth, ht=2cm, dp=1cm]{footline}%
+    \begin{columns}[c, onlytextwidth]%
+      \hspace{1cm}%
+      \begin{column}{\widthof{\ack}}%
+        \ack\par%
+      \end{column}%
+      \begin{column}{\widthof{\ackcontent}}%
+        \ackcontent\par%
+      \end{column}%
+      \hfill%
+      \begin{column}{\widthof{\homepage}}%
+        \raggedleft%
+        \hypersetup{urlcolor=footline.fg}%
+        \homepage%
+      \end{column}
+      \hspace{1cm}%
+    \end{columns}%
+  \end{beamercolorbox}%
+}
+
+%% fonts %%
+\setbeamerfont{normal text}{size=\Large, family=\sffamily}
+\setbeamerfont{title}{
+  size=\fontsize{120}{140}\selectfont,
+  family=\sffamily,
+  series=\bfseries,
+}
+\setbeamerfont{headline}{size=\Huge, family=\sffamily}
+\setbeamerfont{author}{size=\LARGE, family=\sffamily}
+\setbeamerfont{institute}{size=\Large}
+\setbeamerfont{abstract title}{size=\Large, family=\sffamily}
+\setbeamerfont{block title}{size=\LARGE, family=\sffamily}
+\setbeamerfont{footline}{size=\Large, family=\sffamily}
+\setbeamerfont{caption name}{
+  size=\normalsize,
+  family=\sffamily,
+  series=\bfseries,
+}
+\setbeamerfont{caption}{size=\normalsize}
+\setbeamerfont{abstract}{size=\normalsize}
+
+%% colors %%
+\setbeamercolor*{headline}{fg=black, bg=backgroundColor}
+\setbeamercolor*{footline}{fg=white, bg=maincolor}
+\setbeamercolor*{abstract}{fg=white, bg=maincolor}
+\setbeamercolor*{abstract title}{fg=lightblue, bg=maincolor}
+\setbeamercolor*{normal text}{fg=maincolor, bg=backgroundColor}
+
+\if@southnight
+  \setbeamercolor*{title}{fg=white}
+  \setbeamercolor*{institute}{fg=white}
+  \setbeamercolor*{author}{fg=white}
+\else
+  \setbeamercolor*{title}{fg=maincolor}
+  \setbeamercolor*{institute}{fg=maincolor}
+  \setbeamercolor*{author}{fg=maincolor}
+\fi
+
+\setbeamercolor*{block title}{fg=lightblue, bg=blockBackgroundColor}
+\setbeamercolor*{block body}{fg=textColor, bg=blockBackgroundColor}
+
+\setbeamercolor*{block title alerted}{fg=white, bg=maincolor}
+\setbeamercolor*{block body alerted}{fg=black, bg=white}
+
+\setbeamercolor*{block title example}{fg=white, bg=lightblue}
+\setbeamercolor*{block body example}{fg=lightblue, bg=white}
+
+\setbeamercolor*{caption name}{fg=maincolor}
+\setbeamercolor*{caption}{fg=black}

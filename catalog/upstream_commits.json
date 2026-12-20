@@ -770,5 +770,21 @@
   "homework-exams/karrlab-grant": {
     "url": "https://github.com/KarrLab/latex-grant",
     "commit": "f87bba7b62aba6744313a4faf1b87057f53d539b"
+  },
+  "slides/shibui-beamer": {
+    "url": "https://github.com/AmmarMian/Shibui-beamer",
+    "commit": "bda012a0248e53e65720cd0bc13cd5f807de5c26"
+  },
+  "papers/elsarticle": {
+    "url": "https://github.com/STM-Document-Engineering/elsarticle",
+    "commit": "04aee43a9049051128c5d58b617dcd05e34df8b4"
+  },
+  "posters/cta-poster": {
+    "url": "https://github.com/cta-observatory/cta-latex-poster",
+    "commit": "29d81b8035118997ffd9e454dee30be983d078eb"
+  },
+  "books/recipebook": {
+    "url": "https://github.com/itakurah/latex-cookbook",
+    "commit": "312afc87f4d72e9ec1e37c5ef08ad768f2bd3b61"
   }
 }
