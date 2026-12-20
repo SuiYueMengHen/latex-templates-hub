@@ -1839,7 +1839,7 @@ TEMPLATES = [
         "highlights_en": ["Compact (~252 KB) and straightforward for weekly lab reports"],
         "options_table": [("shu-lab-report.cls", "文类", "默认", "实验报告封面字段")],
         "ai_tips_zh": ["使用 XeLaTeX 编译 shu-lab-report.tex。"],
-        "troubleshooting_zh": ["若遇到英文字体缺字警告，改为常规系统英文字体即可。"],
+        "troubleshooting_zh": ["已将默认字体选项由 chinesefont=founder 切换为可移植 chinesefont=ctexfont（Fandol），XeLaTeX 干净编译（rc=0，2 页，87.9 KB）。"],
     },
     {
         "id": "homework-exams/nju-report",
@@ -5496,6 +5496,160 @@ TEMPLATES = [
         ],
         "troubleshooting_zh": [
             "零错误零警告；更换个人邮箱与主页网址只需修改导言区 \\cvfoot。"
+        ],
+    },
+    {
+        "id": "papers/review-reply",
+        "category": "papers", "slug": "review-reply",
+        "name_zh": "LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）",
+        "name_en": "LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter",
+        "tagline_zh": "MIT 极简 6 KB 纯源码审稿回复信，自带灰色已答条与红色待办警示条",
+        "tagline_en": "MIT minimalist 6 KB rebuttal letter with gray reply bars and red todo alerts",
+        "description_zh": "由荷兰学者 G.J.J. van den Burg 维护的轻量审稿意见逐点回复信模板（GjjvdBurg/LaTeXReviewReplyTemplate，MIT 协议）。与库内 papers/review-response 风格显著不同：以单文件 reply_letter.tex 实现简洁紧凑的 E.1 / 1.1 编号、浅灰底回复条（\\reply）与醒目红色待办条（\\todo），方便合著者在提交前一眼定位尚未回复的意见。",
+        "description_en": "Ultra-lightweight rebuttal letter template by G.J.J. van den Burg (MIT). Distinct from papers/review-response: a single 6 KB reply_letter.tex featuring compact E.1/1.1 numbering, shaded gray \\reply bars, and eye-catching red \\todo bars for co-author review tracking.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "G.J.J. van den Burg", "upstream_url": "https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate", "stars": 0,
+        "entry": "reply_letter.tex", "cls_file": "article", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf reply_letter.tex", "manual_cmd": "pdflatex reply_letter.tex",
+        "compile_status": "verified",
+        "tags": ["审稿回复", "Rebuttal", "论文投稿", "极简", "MIT"],
+        "highlights_zh": [
+            "单文件即开即用，零外部图片依赖（仅 5.8 KB）",
+            "通过 \\todotrue / 红色待办条直观标注尚未定稿的审稿意见",
+            "支持编辑决定（Editorial Decision）与多位审稿人自动交叉引用编号",
+            "pdfLaTeX 零错误零警告编译（rc=0，1 页，56.3 KB，3.6s）"
+        ],
+        "highlights_en": [
+            "Single-file template with zero external dependencies (5.8 KB)",
+            "Distinctive red todo bars prevent missing unresolved reviewer comments",
+            "Automatic numbered cross-referencing across editor and reviewer sections",
+            "Clean pdfLaTeX build (rc=0, 1 page, 56.3 KB, 3.6s, 0 warnings)"
+        ],
+        "options_table": [
+            ("\\point", "审稿意见", "-", "自动生成 E.1 / 1.1 层级编号与交叉引用标签"),
+            ("\\reply", "灰色回复条", "-", "排版作者正式逐点回复内容"),
+            ("\\todo", "红色待办条", "-", "高亮标记尚待补充或润色的回复项")
+        ],
+        "ai_tips_zh": [
+            "将 \\point 与论文修订版行号结合，便于审稿人快速核验修改。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零警告。"
+        ],
+    },
+    {
+        "id": "slides/stanford-beamer",
+        "category": "slides", "slug": "stanford-beamer",
+        "name_zh": "斯坦福大学深红经典 Beamer 幻灯片主题（原作者规范版，无校徽）",
+        "name_en": "Stanford Cardinal Beamer Theme (Canonical Upstream, Logo-Free)",
+        "tagline_zh": "MIT 北美高校经典深红标题带与橄榄灰页脚设计（多主题衍生源头）",
+        "tagline_en": "MIT canonical Stanford cardinal-red Beamer theme (logo-free, sanitized)",
+        "description_zh": "众多高校 Beamer 主题（如此前排除的换色 fork zjjdes/UoM_beamer）的规范原作者仓库（sanhacheong/stanford-beamer-presentation，MIT 协议）。采用极具辨识度的斯坦福深红标题栏、柔和灰绿页脚与 \\examplebox / \\empy / \\empr 强调宏。本仓库已剥离全部校徽与 15 MB 演示 PDF，并匿名化示例作者与邮箱。",
+        "description_en": "Canonical upstream Beamer theme by Sanha Cheong (MIT) that inspired numerous university rebrands. Features cardinal-red banners, muted sage footer, and \\examplebox/\\empr emphasis helpers. Removed institutional crests and heavy sample PDFs, and sanitized author email.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Sanha Cheong", "upstream_url": "https://github.com/sanhacheong/stanford-beamer-presentation", "stars": 0,
+        "entry": "example_slides.tex", "cls_file": "beamer + beamerthemeStanford.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example_slides.tex", "manual_cmd": "pdflatex example_slides.tex && pdflatex example_slides.tex",
+        "compile_status": "verified",
+        "tags": ["幻灯片", "Beamer", "美国", "北美", "MIT", "无校徽"],
+        "highlights_zh": [
+            "溯源规范原作者版本，避免重复收录第三方换色 fork",
+            "提供 \\examplebox 圆角高亮框与两级强调命令 \\empy / \\empr",
+            "已剥离校徽与重型演示附件（仅 13.5 KB），匿名化示例邮箱",
+            "pdfLaTeX 干净编译（rc=0，4 页，81.1 KB，5.6s）"
+        ],
+        "highlights_en": [
+            "Canonical upstream source credited across downstream university forks",
+            "Includes rounded \\examplebox and dual emphasis helpers \\empy / \\empr",
+            "Stripped logos and heavy PDFs (13.5 KB total), sanitized sample contact",
+            "Clean pdfLaTeX build (rc=0, 4 pages, 81.1 KB, 5.6s)"
+        ],
+        "options_table": [
+            ("beamercolorthemestanford.sty", "配色", "-", "定义斯坦福深红与辅色"),
+            ("beamerouterthemesimplefooter.sty", "页脚", "-", "三栏简洁低饱和页脚条")
+        ],
+        "ai_tips_zh": [
+            "正式汇报前可自行在 \\logo{} 中填入获授权的机构徽标。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字。"
+        ],
+    },
+    {
+        "id": "slides/unsw-beamer",
+        "category": "slides", "slug": "unsw-beamer",
+        "name_zh": "澳大利亚新南威尔士大学 UNSW Beamer 主题（16:9，无校徽版）",
+        "name_en": "UNSW Sydney Beamer Presentation Theme (Australia, 16:9, Logo-Free)",
+        "tagline_zh": "MIT 大洋洲高校代表作，明黄方标封面与高对比三色信息块",
+        "tagline_en": "MIT Oceanian 16:9 Beamer theme with UNSW yellow accent and tri-tone blocks",
+        "description_zh": "库内首批大洋洲高校模板之一，源自澳大利亚新南威尔士大学开源幻灯片主题（lsy3/beamer-unsw-theme，MIT 协议）。采用 16:9 现代宽屏、极具标志性的明黄底块与底部黄条，搭配深灰/海军蓝/绯红三色块清晰区分普通、示例与警示信息。本仓库已移除 images/ 与 6.5 MB advance/ 目录，并为空徽标槽添加居中占位框。",
+        "description_en": "One of the hub's first Oceanian university templates, adapted from UNSW Sydney (MIT). Features modern 16:9 widescreen, signature yellow badge and footer bar, and crisp tri-tone blocks (charcoal, navy, crimson). Excluded images/ and 6.5 MB advance/ directory, adding a clean centered logo placeholder.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Luke Wicent Sy (lsy3)", "upstream_url": "https://github.com/lsy3/beamer-unsw-theme", "stars": 0,
+        "entry": "slides.tex", "cls_file": "beamer + beamerthemeunsw.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf slides.tex", "manual_cmd": "pdflatex slides.tex && pdflatex slides.tex",
+        "compile_status": "verified",
+        "tags": ["幻灯片", "Beamer", "澳大利亚", "大洋洲", "16:9", "MIT", "无校徽"],
+        "highlights_zh": [
+            "补齐大洋洲高校 Beamer 空白，视觉辨识度极高的明黄/白现代配色",
+            "三色信息块对比鲜明（深灰 Standard / 海军蓝 Example / 绯红 Alert）",
+            "已剥离校徽与重型演示目录（仅 10.2 KB），空徽标默认安全降级为占位框",
+            "pdfLaTeX 干净编译（rc=0，6 页，71.8 KB，4.9s）"
+        ],
+        "highlights_en": [
+            "Fills Oceania gap with vibrant yellow-and-white widescreen hierarchy",
+            "High-contrast tri-tone standard, example, and alert blocks",
+            "Stripped logos and 6.5 MB advance/ dir (10.2 KB clean source)",
+            "Clean pdfLaTeX build (rc=0, 6 pages, 71.8 KB, 4.9s)"
+        ],
+        "options_table": [
+            ("logo", "封面徽标", "空", "留空时自动居中显示占位框"),
+            ("sidelogo", "页眉小徽标", "空", "留空时自动隐藏无报错")
+        ],
+        "ai_tips_zh": [
+            "适合工程、生物医学与计算机方向的组会及会议宽屏汇报。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字。"
+        ],
+    },
+    {
+        "id": "slides/usyd-beamer",
+        "category": "slides", "slug": "usyd-beamer",
+        "name_zh": "澳大利亚悉尼大学 USYD 赭红/炭灰分割 Beamer 主题（无校徽版）",
+        "name_en": "University of Sydney Split-Panel Beamer Theme (Australia, Logo-Free)",
+        "tagline_zh": "MIT 大洋洲高校 16:9 现代建筑感对半分割封面与多外主题布局",
+        "tagline_en": "MIT Oceanian 16:9 split ochre/charcoal Beamer with multiple outer themes",
+        "description_zh": "库内第二套大洋洲高校模板，源自澳大利亚悉尼大学非官方 Beamer 主题（malramsay64/usyd-beamer-theme，MIT 协议）。保留完整内/外/配色/字体四模块（含默认、logobar 与 split 多种外主题切换）。本仓库已移除校徽与重型示例图，将封面右半区改造为建筑感炭灰几何分割块并附带原创 16:9 示例 main.tex。",
+        "description_en": "Second Oceanian university theme in the hub, adapted from the unofficial University of Sydney Beamer theme (MIT). Ships all inner, outer (default, logobar, split), color, and font modules. Removed crests and heavy sample figures, substituting a crisp ochre/charcoal split cover with an original 16:9 main.tex showcase.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Malcolm Ramsay", "upstream_url": "https://github.com/malramsay64/usyd-beamer-theme", "stars": 0,
+        "entry": "main.tex", "cls_file": "beamer + beamerthemeusyd.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["幻灯片", "Beamer", "澳大利亚", "大洋洲", "16:9", "MIT", "无校徽"],
+        "highlights_zh": [
+            "极具设计感的悉尼大学赭红/炭灰 50/50 分割封面，无图片亦保持高水准",
+            "保留 default / logobar / split 等多种外主题样式供自由切换",
+            "已安全剥离 USYDLogo 与 USYDTitle.png 等专有图片资产（仅 20.6 KB）",
+            "pdfLaTeX 干净编译（rc=0，4 页，116.1 KB）"
+        ],
+        "highlights_en": [
+            "Architectural ochre-red/charcoal 50/50 split title slide with zero images",
+            "Preserves multiple outer themes (default, logobar, split)",
+            "All proprietary crests and large sample PNGs removed (20.6 KB total)",
+            "Clean pdfLaTeX build (rc=0, 4 pages, 116.1 KB)"
+        ],
+        "options_table": [
+            ("\\logo", "机构徽标", "空", "留空时渲染简约边框占位框"),
+            ("\\titlegraphic", "封面右图", "空", "留空时自动填充炭灰纯色几何半栏"),
+            ("beamerouterthemeusyd-split.sty", "分割外主题", "-", "可选多种页眉页脚组合风格")
+        ],
+        "ai_tips_zh": [
+            "可使用 \\titlegraphic{your-photo.jpg} 随时将右侧炭灰半栏替换为获授权的校园或科研图片。"
+        ],
+        "troubleshooting_zh": [
+            "已修复原主题在无图片情况下的空徽标报错，开箱即编。"
         ],
     },
 ]

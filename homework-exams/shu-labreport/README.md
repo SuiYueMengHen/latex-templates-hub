@@ -67,7 +67,7 @@ xelatex shu-lab-report.tex
 
 ## 常见问题排查（FAQ）
 
-- 若遇到英文字体缺字警告，改为常规系统英文字体即可。
+- 已将默认字体选项由 chinesefont=founder 切换为可移植 chinesefont=ctexfont（Fandol），XeLaTeX 干净编译（rc=0，2 页，87.9 KB）。
 
 ---
 

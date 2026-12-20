@@ -626,5 +626,21 @@
   "resumes/pmichaillat-latex-cv": {
     "url": "https://github.com/pmichaillat/latex-cv",
     "commit": "cdcc71e0a4df9752f1419794db635d5de9edcf95"
+  },
+  "papers/review-reply": {
+    "url": "https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate",
+    "commit": "13a395576063c7f996b4dd5881ced8c899f2d999"
+  },
+  "slides/stanford-beamer": {
+    "url": "https://github.com/sanhacheong/stanford-beamer-presentation",
+    "commit": "bf86b2e4e001f918d51a148aeaefbf6d0d5b7ecc"
+  },
+  "slides/unsw-beamer": {
+    "url": "https://github.com/lsy3/beamer-unsw-theme",
+    "commit": "4b333f91f75284b82d11bfcbada6ae1bbb41cf1f"
+  },
+  "slides/usyd-beamer": {
+    "url": "https://github.com/malramsay64/usyd-beamer-theme",
+    "commit": "da8ab997212ade1128c458e2e98786b2327e474a"
   }
 }

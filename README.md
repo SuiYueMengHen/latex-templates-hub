@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**151 套精选开源 LaTeX 模板 · 9 大分类 · 588 张真实编译截图 · 含 24 套 Beamer 主题与国内外高校汇总**
+**155 套精选开源 LaTeX 模板 · 9 大分类 · 598 张真实编译截图 · 含 27 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-151-334155?style=flat-square)](#模板总目录)
-[![Beamer](https://img.shields.io/badge/Beamer_Themes-24-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-588-64748b?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-155-334155?style=flat-square)](#模板总目录)
+[![Beamer](https://img.shields.io/badge/Beamer_Themes-27-475569?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-598-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -32,10 +32,10 @@
 
 ```text
 latex-templates-hub/
-|-- slides/              # 演示文稿 Beamer（24 套）
+|-- slides/              # 演示文稿 Beamer（27 套）
 |-- thesis/              # 学位论文（25 套）
 |-- books/               # 书籍与教材（12 套）
-|-- papers/              # 学术论文与预印本（15 套）
+|-- papers/              # 学术论文与预印本（16 套）
 |-- resumes/             # 简历与 CV（14 套）
 |-- posters/             # 学术海报（14 套）
 |-- notes/               # 笔记与速查表（15 套）
@@ -53,7 +53,7 @@ latex-templates-hub/
 
 > 状态说明：`Verified` 表示本地 TeX Live 2025 编译通过；`Extra Pkg` 表示上游需要额外安装 `fontawesome6`（已保留上游编译 PDF 供预览）。
 
-### 演示文稿 (Beamer) (24)
+### 演示文稿 (Beamer) (27)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -81,6 +81,9 @@ latex-templates-hub/
 | <img src="slides/beamer-academic/previews/01-title.png" width="104" alt="深蓝极简学术答辩与论文汇报 Beamer（Transformer 示例）"/> | **深蓝极简学术答辩与论文汇报 Beamer（Transformer 示例）**<br/><sub>MIT 极简深蓝中文双语 28 页论文精读示范（便携 Fandol 字体 + 纯 TikZ 结构图）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Faust-Donf/beamer-academic) | [使用/AI指南](./slides/beamer-academic/README.md)<br/>[模块截图](./slides/beamer-academic/README_SHOWCASE.md) |
 | <img src="slides/beamer-lncc/previews/01-title.png" width="104" alt="巴西 LNCC 国家科学计算实验室 Beamer 主题（无徽标版）"/> | **巴西 LNCC 国家科学计算实验室 Beamer 主题（无徽标版）**<br/><sub>MIT 拉美科研机构钴蓝幻灯片，含醒目分节编号条与阴影定理框</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/volpatto/beamer-lncc) | [使用/AI指南](./slides/beamer-lncc/README.md)<br/>[模块截图](./slides/beamer-lncc/README_SHOWCASE.md) |
 | <img src="slides/kaist-beamer/previews/01-title.png" width="104" alt="韩国 KAIST 大田风格 Beamer 学术汇报主题（韩英双语，无徽标版）"/> | **韩国 KAIST 大田风格 Beamer 学术汇报主题（韩英双语，无徽标版）**<br/><sub>MIT 韩国高校经典海军蓝 Beamer，原生默认无校徽，支持韩文与数学混排</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/kaist-comet/KAIST-Beamer-Template) | [使用/AI指南](./slides/kaist-beamer/README.md)<br/>[模块截图](./slides/kaist-beamer/README_SHOWCASE.md) |
+| <img src="slides/stanford-beamer/previews/01-title.png" width="104" alt="斯坦福大学深红经典 Beamer 幻灯片主题（原作者规范版，无校徽）"/> | **斯坦福大学深红经典 Beamer 幻灯片主题（原作者规范版，无校徽）**<br/><sub>MIT 北美高校经典深红标题带与橄榄灰页脚设计（多主题衍生源头）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/sanhacheong/stanford-beamer-presentation) | [使用/AI指南](./slides/stanford-beamer/README.md)<br/>[模块截图](./slides/stanford-beamer/README_SHOWCASE.md) |
+| <img src="slides/unsw-beamer/previews/01-title.png" width="104" alt="澳大利亚新南威尔士大学 UNSW Beamer 主题（16:9，无校徽版）"/> | **澳大利亚新南威尔士大学 UNSW Beamer 主题（16:9，无校徽版）**<br/><sub>MIT 大洋洲高校代表作，明黄方标封面与高对比三色信息块</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/lsy3/beamer-unsw-theme) | [使用/AI指南](./slides/unsw-beamer/README.md)<br/>[模块截图](./slides/unsw-beamer/README_SHOWCASE.md) |
+| <img src="slides/usyd-beamer/previews/01-title.png" width="104" alt="澳大利亚悉尼大学 USYD 赭红/炭灰分割 Beamer 主题（无校徽版）"/> | **澳大利亚悉尼大学 USYD 赭红/炭灰分割 Beamer 主题（无校徽版）**<br/><sub>MIT 大洋洲高校 16:9 现代建筑感对半分割封面与多外主题布局</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/malramsay64/usyd-beamer-theme) | [使用/AI指南](./slides/usyd-beamer/README.md)<br/>[模块截图](./slides/usyd-beamer/README_SHOWCASE.md) |
 
 ### 学位论文 (25)
 
@@ -129,7 +132,7 @@ latex-templates-hub/
 | <img src="books/acm-templates/previews/01-cover.png" width="104" alt="ACM/ICPC 算法竞赛代码模板书（中文 214 页）"/> | **ACM/ICPC 算法竞赛代码模板书（中文 214 页）**<br/><sub>MIT 中文算法书籍模板（12 章、C++ 代码高亮、纯 TikZ 图论封面）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/gyshgx868/acm-templates) | [使用/AI指南](./books/acm-templates/README.md)<br/>[模块截图](./books/acm-templates/README_SHOWCASE.md) |
 | <img src="books/reledmac-critical-edition/previews/01-critical-apparatus.png" width="104" alt="reledmac / reledpar 古籍校勘与双语对勘示例"/> | **reledmac / reledpar 古籍校勘与双语对勘示例**<br/><sub>CTAN 权威四层校勘记与双栏/对页平行文本排版（LPPL-1.3+）</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/maieul/ledmac) | [使用/AI指南](./books/reledmac-critical-edition/README.md)<br/>[模块截图](./books/reledmac-critical-edition/README_SHOWCASE.md) |
 
-### 学术论文与预印本 (15)
+### 学术论文与预印本 (16)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -148,6 +151,7 @@ latex-templates-hub/
 | <img src="papers/curling-symposium-jp/previews/01-page1.png" width="104" alt="日本冰壶科学研讨会双栏予稿论文类（LuaLaTeX）"/> | **日本冰壶科学研讨会双栏予稿论文类（LuaLaTeX）**<br/><sub>CC0-1.0 精致日文双栏学会予稿模板（jlreq + LuaLaTeX + biblatex）</sub> | `LuaLaTeX` | `CC0-1.0` | `Verified` | [上游仓库](https://github.com/being24/css-latex-template) | [使用/AI指南](./papers/curling-symposium-jp/README.md)<br/>[模块截图](./papers/curling-symposium-jp/README_SHOWCASE.md) |
 | <img src="papers/algorithmlite/previews/01-intro.png" width="104" alt="algorithmlite 轻量无障碍算法浮动体宏包（CTAN）"/> | **algorithmlite 轻量无障碍算法浮动体宏包（CTAN）**<br/><sub>LPPL-1.3c+ 日本 CTAN 新锐算法浮动体包，不劫持 caption 且支持 Tagged PDF</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [上游仓库](https://github.com/munepi/algorithmlite) | [使用/AI指南](./papers/algorithmlite/README.md)<br/>[模块截图](./papers/algorithmlite/README_SHOWCASE.md) |
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo 拉美西语双栏学术论文模板"/> | **Template-Articulo 拉美西语双栏学术论文模板**<br/><sub>MIT 智利高校社区西语论文模板（含多作者 ORCID、环绕图与公式工具）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Template-Latex/Template-Articulo) | [使用/AI指南](./papers/template-articulo/README.md)<br/>[模块截图](./papers/template-articulo/README_SHOWCASE.md) |
+| <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）"/> | **LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）**<br/><sub>MIT 极简 6 KB 纯源码审稿回复信，自带灰色已答条与红色待办警示条</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [使用/AI指南](./papers/review-reply/README.md)<br/>[模块截图](./papers/review-reply/README_SHOWCASE.md) |
 
 ### 简历与 CV (14)
 
@@ -305,7 +309,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **151 open-source LaTeX templates** across **9 categories** (including **24 Beamer presentation themes** and **25 university thesis classes**), verified locally with **588 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **155 open-source LaTeX templates** across **9 categories** (including **27 Beamer presentation themes** and **25 university thesis classes**), verified locally with **598 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -316,7 +320,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 
 ### Template Directory
 
-### Beamer Slides (24)
+### Beamer Slides (27)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -344,6 +348,9 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="slides/beamer-academic/previews/01-title.png" width="104" alt="Deep-Blue Academic Paper Defense Beamer (Transformer Demo)"/> | **Deep-Blue Academic Paper Defense Beamer (Transformer Demo)**<br/><sub>MIT minimalist deep-blue 28-slide Chinese paper-reading deck w/ TikZ diagrams</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Faust-Donf/beamer-academic) | [Guide](./slides/beamer-academic/README.md)<br/>[Showcase](./slides/beamer-academic/README_SHOWCASE.md) |
 | <img src="slides/beamer-lncc/previews/01-title.png" width="104" alt="LNCC Scientific Computing Beamer Theme (Brazil, Logo-Free)"/> | **LNCC Scientific Computing Beamer Theme (Brazil, Logo-Free)**<br/><sub>MIT Brazilian research lab cobalt Beamer theme with numbered section dividers</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/volpatto/beamer-lncc) | [Guide](./slides/beamer-lncc/README.md)<br/>[Showcase](./slides/beamer-lncc/README_SHOWCASE.md) |
 | <img src="slides/kaist-beamer/previews/01-title.png" width="104" alt="KAIST Daejeon Beamer Presentation Theme (Korea, Hangul/EN, Logo-Free)"/> | **KAIST Daejeon Beamer Presentation Theme (Korea, Hangul/EN, Logo-Free)**<br/><sub>MIT Korean navy-blue Beamer theme, logo-free default, XeLaTeX Hangul + math</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/kaist-comet/KAIST-Beamer-Template) | [Guide](./slides/kaist-beamer/README.md)<br/>[Showcase](./slides/kaist-beamer/README_SHOWCASE.md) |
+| <img src="slides/stanford-beamer/previews/01-title.png" width="104" alt="Stanford Cardinal Beamer Theme (Canonical Upstream, Logo-Free)"/> | **Stanford Cardinal Beamer Theme (Canonical Upstream, Logo-Free)**<br/><sub>MIT canonical Stanford cardinal-red Beamer theme (logo-free, sanitized)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/sanhacheong/stanford-beamer-presentation) | [Guide](./slides/stanford-beamer/README.md)<br/>[Showcase](./slides/stanford-beamer/README_SHOWCASE.md) |
+| <img src="slides/unsw-beamer/previews/01-title.png" width="104" alt="UNSW Sydney Beamer Presentation Theme (Australia, 16:9, Logo-Free)"/> | **UNSW Sydney Beamer Presentation Theme (Australia, 16:9, Logo-Free)**<br/><sub>MIT Oceanian 16:9 Beamer theme with UNSW yellow accent and tri-tone blocks</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/lsy3/beamer-unsw-theme) | [Guide](./slides/unsw-beamer/README.md)<br/>[Showcase](./slides/unsw-beamer/README_SHOWCASE.md) |
+| <img src="slides/usyd-beamer/previews/01-title.png" width="104" alt="University of Sydney Split-Panel Beamer Theme (Australia, Logo-Free)"/> | **University of Sydney Split-Panel Beamer Theme (Australia, Logo-Free)**<br/><sub>MIT Oceanian 16:9 split ochre/charcoal Beamer with multiple outer themes</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/malramsay64/usyd-beamer-theme) | [Guide](./slides/usyd-beamer/README.md)<br/>[Showcase](./slides/usyd-beamer/README_SHOWCASE.md) |
 
 ### Theses & Dissertations (25)
 
@@ -392,7 +399,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="books/acm-templates/previews/01-cover.png" width="104" alt="ACM/ICPC Competitive Programming Algorithm Book (214 pp, Chinese)"/> | **ACM/ICPC Competitive Programming Algorithm Book (214 pp, Chinese)**<br/><sub>MIT Chinese algorithm book (12 chapters, listings C++, pure-TikZ graph cover)</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/gyshgx868/acm-templates) | [Guide](./books/acm-templates/README.md)<br/>[Showcase](./books/acm-templates/README_SHOWCASE.md) |
 | <img src="books/reledmac-critical-edition/previews/01-critical-apparatus.png" width="104" alt="reledmac / reledpar Critical Edition and Parallel Text Examples"/> | **reledmac / reledpar Critical Edition and Parallel Text Examples**<br/><sub>Canonical CTAN four-tier critical apparatus and parallel text (LPPL-1.3+)</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/maieul/ledmac) | [Guide](./books/reledmac-critical-edition/README.md)<br/>[Showcase](./books/reledmac-critical-edition/README_SHOWCASE.md) |
 
-### Papers & Preprints (15)
+### Papers & Preprints (16)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -411,6 +418,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="papers/curling-symposium-jp/previews/01-page1.png" width="104" alt="Curling Science Symposium Japanese 2-Column Paper Class"/> | **Curling Science Symposium Japanese 2-Column Paper Class**<br/><sub>CC0-1.0 crisp Japanese 2-column conference paper class (LuaLaTeX + biblatex)</sub> | `LuaLaTeX` | `CC0-1.0` | `Verified` | [Upstream](https://github.com/being24/css-latex-template) | [Guide](./papers/curling-symposium-jp/README.md)<br/>[Showcase](./papers/curling-symposium-jp/README_SHOWCASE.md) |
 | <img src="papers/algorithmlite/previews/01-intro.png" width="104" alt="algorithmlite Lightweight Tagged-PDF Algorithm Float (CTAN)"/> | **algorithmlite Lightweight Tagged-PDF Algorithm Float (CTAN)**<br/><sub>LPPL-1.3c+ modern CTAN algorithm float compatible with caption & Tagged PDF</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [Upstream](https://github.com/munepi/algorithmlite) | [Guide](./papers/algorithmlite/README.md)<br/>[Showcase](./papers/algorithmlite/README_SHOWCASE.md) |
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo Spanish Two-Column Article Template (LATAM)"/> | **Template-Articulo Spanish Two-Column Article Template (LATAM)**<br/><sub>MIT Chilean community Spanish article template (ORCID authors, wrapped figs)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Template-Latex/Template-Articulo) | [Guide](./papers/template-articulo/README.md)<br/>[Showcase](./papers/template-articulo/README_SHOWCASE.md) |
+| <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter"/> | **LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter**<br/><sub>MIT minimalist 6 KB rebuttal letter with gray reply bars and red todo alerts</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [Guide](./papers/review-reply/README.md)<br/>[Showcase](./papers/review-reply/README_SHOWCASE.md) |
 
 ### Resumes & CVs (14)
 

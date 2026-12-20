@@ -549,13 +549,13 @@
     "tail": ""
   },
   "homework-exams/shu-labreport": {
-    "status": "PDF_WITH_WARN",
-    "rc": 12,
+    "status": "OK",
+    "rc": 0,
     "pages": 2,
-    "size_kb": 84.6,
-    "time_s": 36.7,
+    "size_kb": 87.9,
+    "time_s": 15.6,
     "pdf": "shu-lab-report.pdf",
-    "tail": "Transcript written on mfput.log.\ngrep: OT.log: No such file or directory\nmktextfm: `mf-nowin -progname=mf \\mode:=ljfour; mag:=1; ; nonstopmode; input OT' failed to make OT.tfm.\nLatexmk: Missing bbl file 'shu-lab-report.bbl' in following:\n No file shu-lab-report.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no 摸 (U+6478) in font [texgyretermes-bold.otf]/OT:s\n  Missing character: There is no 摸 (U+6478) in font [texgyretermes-bold.otf]/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 鱼 (U+9C7C) in font [texgyretermes-bold.otf]/OT:s\n  Missing character: There is no 鱼 (U+9C7C) in font [texgyretermes-bold.otf]/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 学 (U+5B66) in font [texgyretermes-bold.otf]/OT:s\n  Missing character: There is no 学 (U+5B66) in font [texgyretermes-bold.otf]/OT:script=latn;language=dflt;mapping=tex-text;!\n  Missing character: There is no 导 (U+5BFC) in font [texgyretermes-bold.otf]/OT:s\n And 450 more --- see log file 'shu-lab-report.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
   },
   "homework-exams/nju-report": {
     "status": "OK",
@@ -1410,6 +1410,42 @@
     "size_kb": 129.8,
     "time_s": 3.8,
     "pdf": "cv.pdf",
+    "tail": ""
+  },
+  "papers/review-reply": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 56.3,
+    "time_s": 3.6,
+    "pdf": "reply_letter.pdf",
+    "tail": ""
+  },
+  "slides/stanford-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 81.1,
+    "time_s": 5.6,
+    "pdf": "example_slides.pdf",
+    "tail": ""
+  },
+  "slides/unsw-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 6,
+    "size_kb": 71.8,
+    "time_s": 4.9,
+    "pdf": "slides.pdf",
+    "tail": ""
+  },
+  "slides/usyd-beamer": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 116.1,
+    "time_s": 4.5,
+    "pdf": "main.pdf",
     "tail": ""
   }
 }

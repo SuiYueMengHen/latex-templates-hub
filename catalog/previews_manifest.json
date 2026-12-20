@@ -7372,5 +7372,139 @@
         "is_crop": false
       }
     ]
+  },
+  "papers/review-reply": {
+    "pdf": "reply_letter.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-reply",
+        "page": 1,
+        "label_zh": "逐点审稿回复与待办警示条",
+        "label_en": "Point-by-Point Reply & Todo Bar",
+        "png": "papers/review-reply/previews/01-reply.png",
+        "webp": "assets/previews/papers--review-reply/01-reply.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/stanford-beamer": {
+    "pdf": "example_slides.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "斯坦福深红标题页（无徽标版）",
+        "label_en": "Stanford Cardinal Title Slide",
+        "png": "slides/stanford-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--stanford-beamer/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-goals",
+        "page": 2,
+        "label_zh": "要点与脚注引用布局",
+        "label_en": "Bullets & Footnote Citations",
+        "png": "slides/stanford-beamer/previews/02-goals.png",
+        "webp": "assets/previews/slides--stanford-beamer/02-goals.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-box",
+        "page": 3,
+        "label_zh": "自定义高亮示例框",
+        "label_en": "Custom Example Box",
+        "png": "slides/stanford-beamer/previews/03-box.png",
+        "webp": "assets/previews/slides--stanford-beamer/03-box.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/unsw-beamer": {
+    "pdf": "slides.pdf",
+    "total_pages": 6,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "UNSW 明黄徽标块标题页（占位框）",
+        "label_en": "UNSW Yellow Block Title Slide",
+        "png": "slides/unsw-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--unsw-beamer/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-blocks",
+        "page": 3,
+        "label_zh": "深灰/海军蓝/绯红三色信息块",
+        "label_en": "Standard, Example & Alert Blocks",
+        "png": "slides/unsw-beamer/previews/02-blocks.png",
+        "webp": "assets/previews/slides--unsw-beamer/02-blocks.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-outline",
+        "page": 2,
+        "label_zh": "演示目录布局",
+        "label_en": "Outline Slide",
+        "png": "slides/unsw-beamer/previews/03-outline.png",
+        "webp": "assets/previews/slides--unsw-beamer/03-outline.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/usyd-beamer": {
+    "pdf": "main.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "USYD 赭红/炭灰对半分割封面",
+        "label_en": "USYD Split Ochre/Charcoal Title",
+        "png": "slides/usyd-beamer/previews/01-title.png",
+        "webp": "assets/previews/slides--usyd-beamer/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 3,
+        "label_zh": "公式框与简洁要点页",
+        "label_en": "Equation Block & Bullet Slide",
+        "png": "slides/usyd-beamer/previews/02-body.png",
+        "webp": "assets/previews/slides--usyd-beamer/02-body.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-cols",
+        "page": 4,
+        "label_zh": "双栏方法对比页",
+        "label_en": "Two-Column Comparison Slide",
+        "png": "slides/usyd-beamer/previews/03-cols.png",
+        "webp": "assets/previews/slides--usyd-beamer/03-cols.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
   }
 }

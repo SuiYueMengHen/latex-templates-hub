@@ -157,3 +157,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `slides/kaist-beamer` | Changhyun Kwon | `MIT` | `05d33c0c85` | [https://github.com/kaist-comet/KAIST-Beamer-Template](https://github.com/kaist-comet/KAIST-Beamer-Template) |
 | `thesis/stellenbosch-ee-report` | Herman Kamper | `MIT` | `e9e516a154` | [https://github.com/kamperh/stellenbosch_ee_report_template](https://github.com/kamperh/stellenbosch_ee_report_template) |
 | `resumes/pmichaillat-latex-cv` | Pascal Michaillat | `MIT` | `cdcc71e0a4` | [https://github.com/pmichaillat/latex-cv](https://github.com/pmichaillat/latex-cv) |
+| `papers/review-reply` | G.J.J. van den Burg | `MIT` | `13a3955760` | [https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) |
+| `slides/stanford-beamer` | Sanha Cheong | `MIT` | `bf86b2e4e0` | [https://github.com/sanhacheong/stanford-beamer-presentation](https://github.com/sanhacheong/stanford-beamer-presentation) |
+| `slides/unsw-beamer` | Luke Wicent Sy (lsy3) | `MIT` | `4b333f91f7` | [https://github.com/lsy3/beamer-unsw-theme](https://github.com/lsy3/beamer-unsw-theme) |
+| `slides/usyd-beamer` | Malcolm Ramsay | `MIT` | `da8ab99721` | [https://github.com/malramsay64/usyd-beamer-theme](https://github.com/malramsay64/usyd-beamer-theme) |

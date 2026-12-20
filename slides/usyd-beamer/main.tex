@@ -1,0 +1,50 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{usyd}
+
+\title{Adaptive Signal Analysis in Complex Environments}
+\subtitle{Unofficial USYD Beamer Theme Showcase (Logo-Free)}
+\author{Sample Author}
+\institute{School of Science and Engineering}
+\date{December 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Outline}
+  \tableofcontents
+\end{frame}
+
+\section{Motivation}
+\begin{frame}{Key Objectives}
+  \begin{itemize}
+    \item Clean Australian ochre-and-charcoal academic presentation hierarchy
+    \item Logo-free default with optional \texttt{\textbackslash logo\{\}} and \texttt{\textbackslash titlegraphic\{\}}
+    \item Built-in support for standard, \texttt{logobar}, and \texttt{split} outer styles
+  \end{itemize}
+  \begin{block}{Example Equation}
+    \[
+      \hat{x} = \arg\min_{x} \; \|Ax - b\|_2^2 + \lambda \|x\|_1
+    \]
+  \end{block}
+\end{frame}
+
+\section{Results}
+\begin{frame}{Summary Comparison}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{alertblock}{Baseline Method}
+        Simple linear estimator with fixed regularization parameter.
+      \end{alertblock}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{exampleblock}{Proposed Method}
+        Adaptive weighting achieves lower error across all noise levels.
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\end{document}

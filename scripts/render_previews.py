@@ -1357,6 +1357,36 @@ SPECS = {
             ("03-onepage", 1, "极简单页学术简历版（onepage.tex）", "One-Page Academic CV Variant"),
         ],
     ),
+    "papers/review-reply": (
+        "reply_letter.pdf",
+        [
+            ("01-reply", 1, "逐点审稿回复与待办警示条", "Point-by-Point Reply & Todo Bar"),
+        ],
+    ),
+    "slides/stanford-beamer": (
+        "example_slides.pdf",
+        [
+            ("01-title", 1, "斯坦福深红标题页（无徽标版）", "Stanford Cardinal Title Slide"),
+            ("02-goals", 2, "要点与脚注引用布局", "Bullets & Footnote Citations"),
+            ("03-box", 3, "自定义高亮示例框", "Custom Example Box"),
+        ],
+    ),
+    "slides/unsw-beamer": (
+        "slides.pdf",
+        [
+            ("01-title", 1, "UNSW 明黄徽标块标题页（占位框）", "UNSW Yellow Block Title Slide"),
+            ("02-blocks", 3, "深灰/海军蓝/绯红三色信息块", "Standard, Example & Alert Blocks"),
+            ("03-outline", 2, "演示目录布局", "Outline Slide"),
+        ],
+    ),
+    "slides/usyd-beamer": (
+        "main.pdf",
+        [
+            ("01-title", 1, "USYD 赭红/炭灰对半分割封面", "USYD Split Ochre/Charcoal Title"),
+            ("02-body", 3, "公式框与简洁要点页", "Equation Block & Bullet Slide"),
+            ("03-cols", 4, "双栏方法对比页", "Two-Column Comparison Slide"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
