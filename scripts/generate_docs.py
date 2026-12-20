@@ -2992,6 +2992,247 @@ TEMPLATES = [
             "若使用 XeLaTeX/LuaLaTeX 编译，需移除 homework.cls 中 hyperref 的 pdftex 驱动选项。"
         ],
     },
+    {
+        "id": "diagrams/tikzorbital",
+        "category": "diagrams", "slug": "tikzorbital",
+        "name_zh": "tikzorbital 原子与分子轨道矢量绘图包",
+        "name_en": "tikzorbital Atomic & Molecular Orbital Diagrams",
+        "tagline_zh": "LPPL-1.3+ 化学与量子物理专用 TikZ 轨道包，支持 s/p/d 轨道与 Walsh 相关图",
+        "tagline_en": "LPPL-1.3+ TikZ package for atomic orbitals, electron spins, and MO Walsh diagrams",
+        "description_zh": "法国波城大学 Germain Vallverdu 编写的经典 TikZ 化学与量子物理绘图宏包（gVallverdu/tikzorbital，LPPL-1.3+ 协议）。内置 s、p、d、lobe 等轨道阴影绘制命令，支持电子自旋箭头数量、相位配色、旋转缩放与多层叠加，并附 18 页完整使用手册与 AH2 分子轨道 Walsh 相关图示例。",
+        "description_en": "TikZ package by Germain Vallverdu (LPPL-1.3+) for drawing shaded s, p, d, and lobe atomic orbitals with electron spins, phase colors, and scaling. Ships with an 18-page manual demonstrating a full AH2 Walsh molecular orbital correlation diagram.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3+", "origin": "github",
+        "author": "Germain Vallverdu", "upstream_url": "https://github.com/gVallverdu/tikzorbital", "stars": 0,
+        "entry": "tikzorbital.tex", "cls_file": "tikzorbital.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf tikzorbital.tex", "manual_cmd": "pdflatex tikzorbital.tex && pdflatex tikzorbital.tex",
+        "compile_status": "verified",
+        "tags": ["TikZ", "化学", "量子物理", "分子轨道", "LPPL-1.3+", "矢量绘图"],
+        "highlights_zh": [
+            "填补化学与量子物理矢量轨道绘图空白，告别手绘位图模糊",
+            "一条 \\orbital 命令绘制 s/p/d/lobe 轨道及正负相位渐变阴影",
+            "自带电子自旋箭头（nelec）与分子轨道能级连接示例（Walsh 图）",
+            "pdfLaTeX 干净编译通过（rc=0，18 页，226.9 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Fills the chemistry and quantum-physics vector diagram gap cleanly",
+            "Concise \\orbital command draws shaded s, p, d, and lobe orbitals with phase colors",
+            "Supports electron spin arrows (nelec) and full MO correlation diagrams",
+            "Clean pdfLaTeX build (rc=0, 18 pages, 226.9 KB) with zero missing glyphs or undef refs"
+        ],
+        "options_table": [
+            ("nelec", "0 / 1 / 2", "0", "在轨道内自动绘制自旋向上/向下电子箭头"),
+            ("pcolor / ncolor", "xcolor 颜色", "blue / black!30", "分别控制正负相位波瓣颜色"),
+            ("scale / opacity", "浮点数", "1 / 1", "调整轨道尺寸与透明度便于叠加"),
+            ("\\setpcolor / \\setncolor", "全局配色宏", "-", "统一切换整张分子轨道图配色方案")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL 协议，请原样保留 tikzorbital.sty 文件名与原作者版权声明。",
+            "在独立论文中复用时，将 tikzorbital.sty 置于主 .tex 同级目录并 \\usepackage{tikzorbital} 即可。"
+        ],
+        "troubleshooting_zh": [
+            "手册源码清单页有少量无害 Overfull hbox 提示，不影响生成的轨道矢量图形精度。"
+        ],
+    },
+    {
+        "id": "notes/latex-datasheet",
+        "category": "notes", "slug": "latex-datasheet",
+        "name_zh": "电子器件与工程数据手册类（Datasheet）",
+        "name_en": "Electronics & Hardware Datasheet Class",
+        "tagline_zh": "LPPL-1.3c 经典芯片与硬件产品规格书文档类，含引脚框图、曲线与电气表",
+        "tagline_en": "LPPL-1.3c classic semiconductor-style datasheet class with pinout, plot, and spec tables",
+        "description_zh": "芬兰开发者 Petteri Aimonen 编写的经典电子元器件数据手册文档类（PetteriAimonen/latex-datasheet-template，LPPL-1.3c 协议）。还原半导体行业标准规格书视觉结构，顶部为品牌与产品大标题，双栏排布特性、应用、引脚内部原理图与特征曲线，次页采用清晰 booktabs 电气参数规格表与极限额定值表，零外部图片、零徽标、零警告。",
+        "description_en": "Classic electronics datasheet document class by Petteri Aimonen (LPPL-1.3c). Models standard semiconductor specs with bold title bar, two-column features, vector pinout and curve figures, booktabs electrical specifications, and absolute maximum ratings. Zero external images or logos.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Petteri Aimonen", "upstream_url": "https://github.com/PetteriAimonen/latex-datasheet-template", "stars": 0,
+        "entry": "example.tex", "cls_file": "datasheet.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex", "manual_cmd": "pdflatex example.tex && pdflatex example.tex",
+        "compile_status": "verified",
+        "tags": ["数据手册", "电子工程", "硬件规格", "booktabs", "LPPL-1.3c", "极简"],
+        "highlights_zh": [
+            "高度还原经典工业芯片/传感器 Datasheet 排版范式",
+            "首页集成分栏要点、纯矢量引脚原理框图与 pgfplots 特征曲线",
+            "内置修订版本、日期与页码页脚，便于硬件迭代文档管理",
+            "pdfLaTeX 干净编译（rc=0，2 页，155.5 KB），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Authentic semiconductor/component datasheet visual hierarchy",
+            "Combines feature bullets, pure-vector pinout diagram, and response curve",
+            "Includes revision, date, and page X of Y running footer",
+            "Zero-warning clean pdfLaTeX build (rc=0, 2 pages, 155.5 KB)"
+        ],
+        "options_table": [
+            ("\\vendor / \\title", "厂商与器件名", "-", "自动生成顶部标题栏与页眉"),
+            ("\\revision / \\date", "修订版本与日期", "-", "显示在双面/单面页脚便于归档"),
+            ("tabular + booktabs", "电气参数表", "-", "呈现 Min/Typ/Max/Unit 标准规格")
+        ],
+        "ai_tips_zh": [
+            "保留 datasheet.cls 的 LPPL-1.3c 头部声明，仅修改业务内容文件即可快速产出新器件规格书。",
+            "如需中文规格书，建议切换为 XeLaTeX 并引入 ctex 或 xeCJK 配置中文字体。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零警告，直接适用于硬件开源项目随附 PDF 规格文档。"
+        ],
+    },
+    {
+        "id": "notes/cheatsheet-template",
+        "category": "notes", "slug": "cheatsheet-template",
+        "name_zh": "三栏横向数学与课程速查表模板",
+        "name_en": "3-Column Landscape Math & Exam Cheatsheet",
+        "tagline_zh": "MIT 清爽蓝白高密度三栏横向速查表（单页 A4 零溢出零警告）",
+        "tagline_en": "MIT crisp blue-and-white 3-column landscape A4 cheatsheet (zero warnings)",
+        "description_zh": "简洁高密度的横向三栏课程速查表模板（HuberNicolas/cheatsheet-template，MIT 协议）。使用蓝色圆角/条形节标题与紧凑行距，单页 A4 高效容纳希腊字母、集合逻辑、分式、微积分、矩阵与级数公式，适合考前 A4 抄录纸或课程参考卡。已排除上游 .latexmkrc 与 GitHub 工作流文件。",
+        "description_en": "Compact landscape A4 3-column cheatsheet template (MIT) with clean blue section banners and high-density math typography. Ideal for exam crib sheets and course quick-reference cards. Excluded upstream .latexmkrc and CI workflow files.",
+        "lang": "de/en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Nicolas Huber", "upstream_url": "https://github.com/HuberNicolas/cheatsheet-template", "stars": 0,
+        "entry": "cheatsheet.tex", "cls_file": "cheatsheet.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf cheatsheet.tex", "manual_cmd": "pdflatex cheatsheet.tex && pdflatex cheatsheet.tex",
+        "compile_status": "verified",
+        "tags": ["速查表", "数学公式", "考前卡片", "三栏", "MIT", "极简"],
+        "highlights_zh": [
+            "横向 A4 三栏高信息密度网格，清晰蓝色节标题层次分明",
+            "示例完整覆盖字母表、逻辑集合、导数积分、矩阵与级数公式",
+            "源码仅两个核心文件（cheatsheet.sty + cheatsheet.tex），易于改造",
+            "pdfLaTeX 干净编译（rc=0，1 页，278.4 KB），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "High-density landscape A4 3-column grid with crisp blue section headers",
+            "Covers notation, sets, logic, calculus, matrices, and series out of the box",
+            "Minimal 2-file layout (cheatsheet.sty + cheatsheet.tex) for rapid customization",
+            "Zero-warning clean pdfLaTeX build (rc=0, 1 page, 278.4 KB)"
+        ],
+        "options_table": [
+            ("cheatsheet.sty", "版式与配色", "-", "集中配置三栏宽度、字号与蓝白节标题"),
+            ("\\section / \\subsection", "分级条形标题", "-", "自动生成蓝色色块或下划线分隔标题"),
+            ("cheatsheet.tex", "公式内容示例", "-", "替换为目标课程知识点即可一页导出")
+        ],
+        "ai_tips_zh": [
+            "编译时不要依赖上游 .latexmkrc，直接使用 latexmk -norc -no-shell-escape -pdf cheatsheet.tex。",
+            "示例文案为德语数学术语，可直接替换为英文或（配合 XeLaTeX/ctex）中文课程笔记。"
+        ],
+        "troubleshooting_zh": [
+            "单页内容超出时可适度微调 cheatsheet.sty 中的字号或页边距参数。"
+        ],
+    },
+    {
+        "id": "papers/tmlr-style-file",
+        "category": "papers", "slug": "tmlr-style-file",
+        "name_zh": "TMLR 机器学习研究汇刊官方论文模板",
+        "name_en": "TMLR (Transactions on Machine Learning Research) Template",
+        "tagline_zh": "Apache-2.0 机器学习核心期刊官方投稿样式，含双盲/录用/预印本三态开关",
+        "tagline_en": "Apache-2.0 official TMLR journal style with review, accepted, and preprint modes",
+        "description_zh": "机器学习领域主流开放获取期刊 TMLR 官方 LaTeX 样式包（JmlrOrg/tmlr-style-file，Apache-2.0 协议）。包含 tmlr.sty、tmlr.bst 与完整机器学习数学符号表 math_commands.tex，一行宏包选项即可切换双盲审稿、arXiv 预印本与正式录用版本。本仓库已将示例 main.tex 中编辑部真实邮箱替换为占位符（editor*@university.example），并排除预编译 PDF。",
+        "description_en": "Official LaTeX style package for Transactions on Machine Learning Research (Apache-2.0). Ships tmlr.sty, tmlr.bst, and math_commands.tex with single-option switching between double-blind review, preprint, and accepted camera-ready modes. Editorial emails in the sample template replaced with neutral placeholders.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "Apache-2.0", "origin": "github",
+        "author": "TMLR / JMLR Org", "upstream_url": "https://github.com/JmlrOrg/tmlr-style-file", "stars": 0,
+        "entry": "main.tex", "cls_file": "tmlr.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["机器学习", "期刊论文", "TMLR", "双盲审稿", "Apache-2.0", "预印本"],
+        "highlights_zh": [
+            "OpenReview 生态主流机器学习期刊 TMLR 官方原版样式文件",
+            "一键切换 review（双盲）、preprint（预印本）与 accepted（终稿）三模式",
+            "附带标准深度学习数学符号定义文件 math_commands.tex，可直接复用",
+            "pdfLaTeX 干净编译（rc=0，7 页，302.8 KB），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Official TMLR style package widely used across OpenReview ML submissions",
+            "One-line switch among double-blind review, preprint, and accepted layouts",
+            "Includes reusable deep-learning math notation definitions (math_commands.tex)",
+            "Zero-warning clean pdfLaTeX build (rc=0, 7 pages, 302.8 KB)"
+        ],
+        "options_table": [
+            ("\\usepackage{tmlr}", "双盲投稿模式", "默认", "隐藏作者信息并显示 Under review 页眉"),
+            ("\\usepackage[preprint]{tmlr}", "预印本模式", "-", "公开作者用于 arXiv 发布的清爽版"),
+            ("\\usepackage[accepted]{tmlr}", "录用终稿模式", "-", "需配合 \\month 与 \\year 标注发表年月")
+        ],
+        "ai_tips_zh": [
+            "请原样保留 tmlr.sty 与 tmlr.bst，避免修改行距、字号与页边距以免触发期刊格式退稿。",
+            "示例 main.tex 中已脱敏邮箱，实际投稿前请按 OpenReview 要求填入正式作者与机构。"
+        ],
+        "troubleshooting_zh": [
+            "首次在只读 TEXMFVAR 环境编译时若触发字体缓存写入提示，请指定可写 TEXMFVAR 与 VARTEXFONTS。"
+        ],
+    },
+    {
+        "id": "books/pmichaillat-latex-book",
+        "category": "books", "slug": "pmichaillat-latex-book",
+        "name_zh": "极简现代学术专著与教材模板（Michaillat）",
+        "name_en": "Minimalist Academic Monograph & Book Template",
+        "tagline_zh": "MIT 极简克制的经济学/社科专著类，含 9 章+3 附录+定理证明完整范例（69 页）",
+        "tagline_en": "MIT minimalist academic book template with 9 chapters, 3 appendices, and theorems (69 pp)",
+        "description_zh": "伦敦政经学院 Pascal Michaillat 发布的极简学术专著与教材模板（pmichaillat/latex-book，MIT 协议）。摒弃繁琐色块与装饰框，追求高可读性纸面与屏幕阅读体验，内含 9 章示范正文、3 个附录、命题/定理/证明环境、统一矢量图册 figures.pdf 与 book.bst 参考文献样式。本仓库已将 figures.pdf 置于 figures/ 目录并添加 \\graphicspath{{figures/}} 以适配 Git 追踪。",
+        "description_en": "Minimalist academic monograph and textbook template by Pascal Michaillat (MIT). Prioritizes print and screen readability with clean typography across 9 sample chapters, 3 appendices, propositions/proofs, unified figures.pdf asset book, and book.bst. Relocated figures.pdf into figures/ with \\graphicspath for clean Git tracking.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Pascal Michaillat", "upstream_url": "https://github.com/pmichaillat/latex-book", "stars": 0,
+        "entry": "book.tex", "cls_file": "book.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf book.tex", "manual_cmd": "pdflatex book.tex && bibtex book && makeindex book && pdflatex book.tex && pdflatex book.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "专著", "教材", "极简", "MIT", "索引"],
+        "highlights_zh": [
+            "克制典雅的学术出版美学，灰度打印与电子屏阅读俱佳",
+            "结构极其完整：前言、致谢、Part 分部、9 章、3 附录、参考文献与索引",
+            "内置简洁定理/命题/引理/证明排版与 figures.pdf 单页一图统一管理",
+            "pdfLaTeX 干净编译（rc=0，69 页，538.2 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Understated monograph design optimized for both print and screen reading",
+            "Complete 69-page scaffold: preface, parts, 9 chapters, 3 appendices, bibliography, index",
+            "Crisp theorem/proposition/proof formatting and unified figures.pdf workflow",
+            "Verified clean pdfLaTeX build (rc=0, 69 pages, 538.2 KB)"
+        ],
+        "options_table": [
+            ("book.tex", "主控文件", "-", "管理书名、作者、分部与章节引入顺序"),
+            ("book.sty / book.bst", "版式与文献样式", "-", "集中维护字体、标题、边距与文献格式"),
+            ("figures/figures.pdf", "矢量图册", "-", "按页码存放插图，通过 page=N 引用")
+        ],
+        "ai_tips_zh": [
+            "替换插图时保持 figures/figures.pdf 每页一图，或在正文中改用普通 \\includegraphics{figures/fig1.pdf}。",
+            "如需中文专著版，可将引擎切换为 XeLaTeX 并结合 ctex 宏包适配中文字体。"
+        ],
+        "troubleshooting_zh": [
+            "在只读 TEXMFVAR 沙箱中若触发字体生成权限错误，请指定可写 TEXMFVAR 与 VARTEXFONTS。"
+        ],
+    },
+    {
+        "id": "slides/saint-petersburg",
+        "category": "slides", "slug": "saint-petersburg",
+        "name_zh": "圣彼得堡大学极简深红 Beamer 主题（非官方）",
+        "name_en": "Saint Petersburg Minimalist Crimson Beamer Theme",
+        "tagline_zh": "LPPL-1.3c+ 俄罗斯高校极简 16:9 学术汇报主题（XeLaTeX 原生无校徽版）",
+        "tagline_en": "LPPL-1.3c+ minimalist 16:9 SPbU-inspired Beamer theme (XeLaTeX, logo-free)",
+        "description_zh": "圣彼得堡国立大学风格极简学术 Beamer 主题（igankevich/SaintPetersburg，LPPL-1.3c+ 协议）。采用暖白底色与深红主色克制搭配，原生支持 16:9 宽屏、poster 海报模式与 nologo 无徽标选项，兼容英语与俄语（polyglossia/babel），演示三维 ARMA 海洋波模型与 8 张纯矢量 EPS QQ 验证图。本仓库已由 .dtx/.ins 安全解包生成 .sty 且未捆绑任何校徽文件。",
+        "description_en": "Minimalist 16:9 Beamer theme inspired by Saint Petersburg State University colors (LPPL-1.3c+). Pairs crisp off-white slides with deep crimson accents, native nologo and poster options, English/Russian support via polyglossia/babel, and clean vector EPS verification plots. Zero university logos bundled.",
+        "lang": "en/ru", "engine": "XeLaTeX", "license": "LPPL-1.3c+", "origin": "github",
+        "author": "Ivan Gankevich", "upstream_url": "https://github.com/igankevich/SaintPetersburg", "stars": 0,
+        "entry": "example.tex", "cls_file": "beamerthemeSaintPetersburg.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex example.tex", "manual_cmd": "xelatex example.tex && xelatex example.tex",
+        "compile_status": "verified",
+        "tags": ["Beamer", "俄罗斯", "16:9", "极简", "XeLaTeX", "LPPL-1.3c+"],
+        "highlights_zh": [
+            "填补东欧/俄语区高校极简 Beamer 空白，深红+暖白视觉干净大气",
+            "原生支持 16:9 宽屏、nologo 干净封面与 poster 海报拓展模式",
+            "零真实校徽文件，XeLaTeX 直接安全渲染矢量 EPS 图表",
+            "XeLaTeX 干净编译（rc=0，16 页，154.7 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Fills the Russian/Eastern-European university Beamer gap with refined crimson palette",
+            "Native 16:9 widescreen, nologo clean mode, and optional poster mode",
+            "Zero bundled logos; renders vector EPS plots natively in XeLaTeX",
+            "Clean XeLaTeX build (rc=0, 16 pages, 154.7 KB) with zero missing glyphs or undef refs"
+        ],
+        "options_table": [
+            ("nologo", "隐藏背景徽标", "默认无图", "无校徽文件时保持干净纯色背景"),
+            ("poster", "海报排版模式", "false", "配合 beamerposter 输出宽幅学术海报"),
+            ("aspectratio=169", "宽屏比例", "16:9", "标准会议投影与屏幕演示比例")
+        ],
+        "ai_tips_zh": [
+            "使用 XeLaTeX 可无 shell-escape 直接渲染 figures/*.eps 矢量插图。",
+            "如需切换为俄语演讲稿，在导言区将 polyglossia 语言设置为 russian 并确保已安装西里尔字体。"
+        ],
+        "troubleshooting_zh": [
+            "三个 .sty 文件由上游 .dtx/.ins 通过 pdftex -no-shell-escape 解包生成，保留全部 LPPL-1.3c+ 版权头。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

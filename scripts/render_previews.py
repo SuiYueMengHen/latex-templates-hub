@@ -833,6 +833,60 @@ SPECS = {
             ("04-cards", 4, "概率论包容排斥原理证明", "Probability Proof Layout"),
         ],
     ),
+    "diagrams/tikzorbital": (
+        "tikzorbital.pdf",
+        [
+            ("01-cover", 1, "手册标题与作者说明", "Package Manual Title"),
+            ("02-options", 4, "轨道命令与配色选项示例", "Orbital Options & Example"),
+            ("03-walsh", 8, "AH2 分子轨道 Walsh 相关图", "Walsh MO Correlation Diagram"),
+            ("04-source", 12, "宏包配色定义与源码清单", "Macro Source Listing"),
+        ],
+    ),
+    "notes/latex-datasheet": (
+        "example.pdf",
+        [
+            ("01-overview", 1, "经典器件数据手册首页（引脚图与曲线）", "Datasheet Front Page & Plots"),
+            ("02-specs", 2, "电气规格三线表与极限参数", "Electrical Specs & Max Ratings"),
+        ],
+    ),
+    "notes/cheatsheet-template": (
+        "cheatsheet.pdf",
+        [
+            ("01-full", 1, "三栏数学公式速查表（完整页）", "Full 3-Column Math Cheatsheet"),
+            ("02-left", 1, "希腊字母、符号与分式排版", "Alphabet, Notation & Fractions", (0.0, 0.0, 0.34, 0.55)),
+            ("03-mid", 1, "关系符号、集合与逻辑表", "Relations, Sets & Logic", (0.33, 0.0, 0.67, 0.72)),
+            ("04-right", 1, "微积分、矩阵与级数汇总", "Calculus, Matrices & Series", (0.66, 0.0, 1.0, 0.78)),
+        ],
+    ),
+    "papers/tmlr-style-file": (
+        "main.pdf",
+        [
+            ("01-title", 1, "双盲评审标题、摘要与提交规范", "Double-Blind Title & Abstract"),
+            ("02-headings", 2, "章节层级与排版指南", "Section Headings & Style Rules"),
+            ("03-notation", 4, "机器学习统一数学符号表", "ML Math Notation Table"),
+            ("04-refs", 7, "参考文献排版示例", "References Format"),
+        ],
+    ),
+    "books/pmichaillat-latex-book": (
+        "book.pdf",
+        [
+            ("01-cover", 1, "极简学术专著封面", "Minimalist Monograph Cover"),
+            ("02-toc", 5, "专著目录结构", "Table of Contents"),
+            ("03-part", 11, "部分过渡页（Part）", "Part Divider Page"),
+            ("04-theorems", 25, "命题、公式编号与证明排版", "Proposition, Math & Proof"),
+            ("05-body", 36, "长篇正文阅读密度与页边距", "Long-Form Body Typography"),
+        ],
+    ),
+    "slides/saint-petersburg": (
+        "example.pdf",
+        [
+            ("01-title", 1, "深红极简 16:9 标题页（无徽标）", "Crimson Minimalist Title Slide"),
+            ("02-math", 5, "解析方法与公式推导页", "Analytic Method & Equations"),
+            ("03-arma", 9, "三维 ARMA 模型说明页", "3-D ARMA Model Slide"),
+            ("04-approach", 13, "研究方案对比页", "Approach Overview Slide"),
+            ("05-qq", 16, "海洋波验证 QQ 矢量图页", "QQ Verification Plots Slide"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

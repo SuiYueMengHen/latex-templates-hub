@@ -4744,5 +4744,305 @@
         "is_crop": false
       }
     ]
+  },
+  "diagrams/tikzorbital": {
+    "pdf": "tikzorbital.pdf",
+    "total_pages": 18,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "手册标题与作者说明",
+        "label_en": "Package Manual Title",
+        "png": "diagrams/tikzorbital/previews/01-cover.png",
+        "webp": "assets/previews/diagrams--tikzorbital/01-cover.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-options",
+        "page": 4,
+        "label_zh": "轨道命令与配色选项示例",
+        "label_en": "Orbital Options & Example",
+        "png": "diagrams/tikzorbital/previews/02-options.png",
+        "webp": "assets/previews/diagrams--tikzorbital/02-options.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-walsh",
+        "page": 8,
+        "label_zh": "AH2 分子轨道 Walsh 相关图",
+        "label_en": "Walsh MO Correlation Diagram",
+        "png": "diagrams/tikzorbital/previews/03-walsh.png",
+        "webp": "assets/previews/diagrams--tikzorbital/03-walsh.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-source",
+        "page": 12,
+        "label_zh": "宏包配色定义与源码清单",
+        "label_en": "Macro Source Listing",
+        "png": "diagrams/tikzorbital/previews/04-source.png",
+        "webp": "assets/previews/diagrams--tikzorbital/04-source.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/latex-datasheet": {
+    "pdf": "example.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-overview",
+        "page": 1,
+        "label_zh": "经典器件数据手册首页（引脚图与曲线）",
+        "label_en": "Datasheet Front Page & Plots",
+        "png": "notes/latex-datasheet/previews/01-overview.png",
+        "webp": "assets/previews/notes--latex-datasheet/01-overview.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-specs",
+        "page": 2,
+        "label_zh": "电气规格三线表与极限参数",
+        "label_en": "Electrical Specs & Max Ratings",
+        "png": "notes/latex-datasheet/previews/02-specs.png",
+        "webp": "assets/previews/notes--latex-datasheet/02-specs.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/cheatsheet-template": {
+    "pdf": "cheatsheet.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "三栏数学公式速查表（完整页）",
+        "label_en": "Full 3-Column Math Cheatsheet",
+        "png": "notes/cheatsheet-template/previews/01-full.png",
+        "webp": "assets/previews/notes--cheatsheet-template/01-full.webp",
+        "width": 1100,
+        "height": 778,
+        "is_crop": false
+      },
+      {
+        "stem": "02-left",
+        "page": 1,
+        "label_zh": "希腊字母、符号与分式排版",
+        "label_en": "Alphabet, Notation & Fractions",
+        "png": "notes/cheatsheet-template/previews/02-left.png",
+        "webp": "assets/previews/notes--cheatsheet-template/02-left.webp",
+        "width": 859,
+        "height": 983,
+        "is_crop": true
+      },
+      {
+        "stem": "03-mid",
+        "page": 1,
+        "label_zh": "关系符号、集合与逻辑表",
+        "label_en": "Relations, Sets & Logic",
+        "png": "notes/cheatsheet-template/previews/03-mid.png",
+        "webp": "assets/previews/notes--cheatsheet-template/03-mid.webp",
+        "width": 860,
+        "height": 1286,
+        "is_crop": true
+      },
+      {
+        "stem": "04-right",
+        "page": 1,
+        "label_zh": "微积分、矩阵与级数汇总",
+        "label_en": "Calculus, Matrices & Series",
+        "png": "notes/cheatsheet-template/previews/04-right.png",
+        "webp": "assets/previews/notes--cheatsheet-template/04-right.webp",
+        "width": 860,
+        "height": 1393,
+        "is_crop": true
+      }
+    ]
+  },
+  "papers/tmlr-style-file": {
+    "pdf": "main.pdf",
+    "total_pages": 7,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "双盲评审标题、摘要与提交规范",
+        "label_en": "Double-Blind Title & Abstract",
+        "png": "papers/tmlr-style-file/previews/01-title.png",
+        "webp": "assets/previews/papers--tmlr-style-file/01-title.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-headings",
+        "page": 2,
+        "label_zh": "章节层级与排版指南",
+        "label_en": "Section Headings & Style Rules",
+        "png": "papers/tmlr-style-file/previews/02-headings.png",
+        "webp": "assets/previews/papers--tmlr-style-file/02-headings.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-notation",
+        "page": 4,
+        "label_zh": "机器学习统一数学符号表",
+        "label_en": "ML Math Notation Table",
+        "png": "papers/tmlr-style-file/previews/03-notation.png",
+        "webp": "assets/previews/papers--tmlr-style-file/03-notation.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-refs",
+        "page": 7,
+        "label_zh": "参考文献排版示例",
+        "label_en": "References Format",
+        "png": "papers/tmlr-style-file/previews/04-refs.png",
+        "webp": "assets/previews/papers--tmlr-style-file/04-refs.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "books/pmichaillat-latex-book": {
+    "pdf": "book.pdf",
+    "total_pages": 69,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "极简学术专著封面",
+        "label_en": "Minimalist Monograph Cover",
+        "png": "books/pmichaillat-latex-book/previews/01-cover.png",
+        "webp": "assets/previews/books--pmichaillat-latex-book/01-cover.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 5,
+        "label_zh": "专著目录结构",
+        "label_en": "Table of Contents",
+        "png": "books/pmichaillat-latex-book/previews/02-toc.png",
+        "webp": "assets/previews/books--pmichaillat-latex-book/02-toc.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-part",
+        "page": 11,
+        "label_zh": "部分过渡页（Part）",
+        "label_en": "Part Divider Page",
+        "png": "books/pmichaillat-latex-book/previews/03-part.png",
+        "webp": "assets/previews/books--pmichaillat-latex-book/03-part.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "04-theorems",
+        "page": 25,
+        "label_zh": "命题、公式编号与证明排版",
+        "label_en": "Proposition, Math & Proof",
+        "png": "books/pmichaillat-latex-book/previews/04-theorems.png",
+        "webp": "assets/previews/books--pmichaillat-latex-book/04-theorems.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "05-body",
+        "page": 36,
+        "label_zh": "长篇正文阅读密度与页边距",
+        "label_en": "Long-Form Body Typography",
+        "png": "books/pmichaillat-latex-book/previews/05-body.png",
+        "webp": "assets/previews/books--pmichaillat-latex-book/05-body.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/saint-petersburg": {
+    "pdf": "example.pdf",
+    "total_pages": 16,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "深红极简 16:9 标题页（无徽标）",
+        "label_en": "Crimson Minimalist Title Slide",
+        "png": "slides/saint-petersburg/previews/01-title.png",
+        "webp": "assets/previews/slides--saint-petersburg/01-title.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "02-math",
+        "page": 5,
+        "label_zh": "解析方法与公式推导页",
+        "label_en": "Analytic Method & Equations",
+        "png": "slides/saint-petersburg/previews/02-math.png",
+        "webp": "assets/previews/slides--saint-petersburg/02-math.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "03-arma",
+        "page": 9,
+        "label_zh": "三维 ARMA 模型说明页",
+        "label_en": "3-D ARMA Model Slide",
+        "png": "slides/saint-petersburg/previews/03-arma.png",
+        "webp": "assets/previews/slides--saint-petersburg/03-arma.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "04-approach",
+        "page": 13,
+        "label_zh": "研究方案对比页",
+        "label_en": "Approach Overview Slide",
+        "png": "slides/saint-petersburg/previews/04-approach.png",
+        "webp": "assets/previews/slides--saint-petersburg/04-approach.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      },
+      {
+        "stem": "05-qq",
+        "page": 16,
+        "label_zh": "海洋波验证 QQ 矢量图页",
+        "label_en": "QQ Verification Plots Slide",
+        "png": "slides/saint-petersburg/previews/05-qq.png",
+        "webp": "assets/previews/slides--saint-petersburg/05-qq.webp",
+        "width": 1100,
+        "height": 619,
+        "is_crop": false
+      }
+    ]
   }
 }

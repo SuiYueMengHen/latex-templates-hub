@@ -93,3 +93,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `thesis/tpu-master-thesis` | tpu-kanglabs | `MIT` | `f1858df9b7` | [https://github.com/tpu-kanglabs/template-master-thesis](https://github.com/tpu-kanglabs/template-master-thesis) |
 | `homework-exams/nih-r01-grant` | William Stafford Noble Lab | `MIT` | `590bf5f10b` | [https://github.com/Noble-Lab/nih-latex](https://github.com/Noble-Lab/nih-latex) |
 | `homework-exams/palatino-homework` | Jacob Strieb | `MIT` | `1661bbaa2a` | [https://github.com/jstrieb/homework-template](https://github.com/jstrieb/homework-template) |
+| `diagrams/tikzorbital` | Germain Vallverdu | `LPPL-1.3+` | `4a9c7858e6` | [https://github.com/gVallverdu/tikzorbital](https://github.com/gVallverdu/tikzorbital) |
+| `notes/latex-datasheet` | Petteri Aimonen | `LPPL-1.3c` | `4cefb6b36a` | [https://github.com/PetteriAimonen/latex-datasheet-template](https://github.com/PetteriAimonen/latex-datasheet-template) |
+| `notes/cheatsheet-template` | Nicolas Huber | `MIT` | `0b2dcd4203` | [https://github.com/HuberNicolas/cheatsheet-template](https://github.com/HuberNicolas/cheatsheet-template) |
+| `papers/tmlr-style-file` | TMLR / JMLR Org | `Apache-2.0` | `7bf90efe3a` | [https://github.com/JmlrOrg/tmlr-style-file](https://github.com/JmlrOrg/tmlr-style-file) |
+| `books/pmichaillat-latex-book` | Pascal Michaillat | `MIT` | `31838bf486` | [https://github.com/pmichaillat/latex-book](https://github.com/pmichaillat/latex-book) |
+| `slides/saint-petersburg` | Ivan Gankevich | `LPPL-1.3c+` | `262780e983` | [https://github.com/igankevich/SaintPetersburg](https://github.com/igankevich/SaintPetersburg) |

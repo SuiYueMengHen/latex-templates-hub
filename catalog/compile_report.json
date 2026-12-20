@@ -844,5 +844,59 @@
     "time_s": 3.1,
     "pdf": "example.pdf",
     "tail": ""
+  },
+  "diagrams/tikzorbital": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 18,
+    "size_kb": 226.9,
+    "time_s": 14.6,
+    "pdf": "tikzorbital.pdf",
+    "tail": ""
+  },
+  "notes/latex-datasheet": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 155.5,
+    "time_s": 5.6,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "notes/cheatsheet-template": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 278.4,
+    "time_s": 6.5,
+    "pdf": "cheatsheet.pdf",
+    "tail": ""
+  },
+  "papers/tmlr-style-file": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 7,
+    "size_kb": 302.8,
+    "time_s": 5.8,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "books/pmichaillat-latex-book": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 69,
+    "size_kb": 538.2,
+    "time_s": 15.4,
+    "pdf": "book.pdf",
+    "tail": ""
+  },
+  "slides/saint-petersburg": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 16,
+    "size_kb": 154.7,
+    "time_s": 10.0,
+    "pdf": "example.pdf",
+    "tail": ""
   }
 }

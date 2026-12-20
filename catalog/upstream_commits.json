@@ -374,5 +374,29 @@
   "homework-exams/palatino-homework": {
     "url": "https://github.com/jstrieb/homework-template",
     "commit": "1661bbaa2a7db2d43745cb5b31a168ff5f952a3b"
+  },
+  "diagrams/tikzorbital": {
+    "url": "https://github.com/gVallverdu/tikzorbital",
+    "commit": "4a9c7858e6335f2df126f6b8e6f51f7c7924d6a6"
+  },
+  "notes/latex-datasheet": {
+    "url": "https://github.com/PetteriAimonen/latex-datasheet-template",
+    "commit": "4cefb6b36aaa6dae1d2764e688a491080fcd7ba5"
+  },
+  "notes/cheatsheet-template": {
+    "url": "https://github.com/HuberNicolas/cheatsheet-template",
+    "commit": "0b2dcd4203fc72af152ab7dd47a951e008473c4b"
+  },
+  "papers/tmlr-style-file": {
+    "url": "https://github.com/JmlrOrg/tmlr-style-file",
+    "commit": "7bf90efe3a0debbba703c05c43f3ff7e4d4a2992"
+  },
+  "books/pmichaillat-latex-book": {
+    "url": "https://github.com/pmichaillat/latex-book",
+    "commit": "31838bf4866c787b706cba7c1b5fe4b23e7a0032"
+  },
+  "slides/saint-petersburg": {
+    "url": "https://github.com/igankevich/SaintPetersburg",
+    "commit": "262780e983188cd6aaf7db66baea05eeaa58f2d2"
   }
 }
