@@ -1387,6 +1387,36 @@ SPECS = {
             ("03-cols", 4, "双栏方法对比页", "Two-Column Comparison Slide"),
         ],
     ),
+    "books/dnd-5e-book": (
+        "example.pdf",
+        [
+            ("01-cover", 1, "复古羊皮纸风格封面", "Parchment Rulebook Cover"),
+            ("02-toc", 2, "双栏古典目录与页脚卷轴", "Two-Column TOC & Footer Scroll"),
+            ("03-chapter1", 4, "首字下沉与双栏章节排版", "Drop-Cap & Two-Column Chapter"),
+        ],
+    ),
+    "books/mattynaz-notes": (
+        "examples/example.pdf",
+        [
+            ("01-page1", 1, "课程讲义扉页、目录与边栏信息", "Lecture Notes Cover, TOC & Margin Meta"),
+            ("02-page2", 2, "边注图示、定理框与侧栏注释", "Margin Figure, Theorem Box & Sidenotes"),
+            ("03-page3", 3, "正文章节持续排版", "Continued Chapter Layout"),
+        ],
+    ),
+    "resumes/moderncv": (
+        "template.pdf",
+        [
+            ("01-cv-p1", 1, "经典蓝色横条简历首页", "Classic Blue Bar CV Page 1"),
+            ("02-cv-p2", 2, "项目/论文与技能续页", "Publications & Skills Page 2"),
+        ],
+    ),
+    "resumes/limecv": (
+        "examples/mwe-latex.pdf",
+        [
+            ("01-cv-p1", 1, "清新青绿侧边栏简历首页", "Sage-Green Sidebar CV Page 1"),
+            ("02-cv-p2", 2, "技能与扩展履历页", "Extended Experience Page 2"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

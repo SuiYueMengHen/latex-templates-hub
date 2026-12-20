@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**155 套精选开源 LaTeX 模板 · 9 大分类 · 598 张真实编译截图 · 含 27 套 Beamer 主题与国内外高校汇总**
+**159 套精选开源 LaTeX 模板 · 9 大分类 · 608 张真实编译截图 · 含 27 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-155-334155?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-159-334155?style=flat-square)](#模板总目录)
 [![Beamer](https://img.shields.io/badge/Beamer_Themes-27-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-598-64748b?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-608-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -34,9 +34,9 @@
 latex-templates-hub/
 |-- slides/              # 演示文稿 Beamer（27 套）
 |-- thesis/              # 学位论文（25 套）
-|-- books/               # 书籍与教材（12 套）
+|-- books/               # 书籍与教材（14 套）
 |-- papers/              # 学术论文与预印本（16 套）
-|-- resumes/             # 简历与 CV（14 套）
+|-- resumes/             # 简历与 CV（16 套）
 |-- posters/             # 学术海报（14 套）
 |-- notes/               # 笔记与速查表（15 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（17 套）
@@ -115,7 +115,7 @@ latex-templates-hub/
 | <img src="thesis/unitn-thesis/previews/01-cover.png" width="104" alt="意大利特伦托大学信息工程学位论文模板（无校徽版）"/> | **意大利特伦托大学信息工程学位论文模板（无校徽版）**<br/><sub>MIT 意大利高校简洁学位论文骨架（9 页，校徽已替换为占位框）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/unitn-drive/thesis) | [使用/AI指南](./thesis/unitn-thesis/README.md)<br/>[模块截图](./thesis/unitn-thesis/README_SHOWCASE.md) |
 | <img src="thesis/stellenbosch-ee-report/previews/01-cover.png" width="104" alt="南非斯泰伦博斯大学电子工程学位论文模板（无校徽版）"/> | **南非斯泰伦博斯大学电子工程学位论文模板（无校徽版）**<br/><sub>MIT 非洲高校代表作，含南非语/英语双语学术诚信声明与矢量架构图</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/kamperh/stellenbosch_ee_report_template) | [使用/AI指南](./thesis/stellenbosch-ee-report/README.md)<br/>[模块截图](./thesis/stellenbosch-ee-report/README_SHOWCASE.md) |
 
-### 书籍与教材 (12)
+### 书籍与教材 (14)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -131,6 +131,8 @@ latex-templates-hub/
 | <img src="books/sleek-template/previews/01-cover.png" width="104" alt="Sleek 现代模块化教材与报告套件（Libertine 风）"/> | **Sleek 现代模块化教材与报告套件（Libertine 风）**<br/><sub>MIT 比利时列日风格四件套宏包（title/theorems/listings/sleek，15 页）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/francois-rozet/sleek-template) | [使用/AI指南](./books/sleek-template/README.md)<br/>[模块截图](./books/sleek-template/README_SHOWCASE.md) |
 | <img src="books/acm-templates/previews/01-cover.png" width="104" alt="ACM/ICPC 算法竞赛代码模板书（中文 214 页）"/> | **ACM/ICPC 算法竞赛代码模板书（中文 214 页）**<br/><sub>MIT 中文算法书籍模板（12 章、C++ 代码高亮、纯 TikZ 图论封面）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/gyshgx868/acm-templates) | [使用/AI指南](./books/acm-templates/README.md)<br/>[模块截图](./books/acm-templates/README_SHOWCASE.md) |
 | <img src="books/reledmac-critical-edition/previews/01-critical-apparatus.png" width="104" alt="reledmac / reledpar 古籍校勘与双语对勘示例"/> | **reledmac / reledpar 古籍校勘与双语对勘示例**<br/><sub>CTAN 权威四层校勘记与双栏/对页平行文本排版（LPPL-1.3+）</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/maieul/ledmac) | [使用/AI指南](./books/reledmac-critical-edition/README.md)<br/>[模块截图](./books/reledmac-critical-edition/README_SHOWCASE.md) |
+| <img src="books/dnd-5e-book/previews/01-cover.png" width="104" alt="DND-5e-LaTeX-Template 羊皮纸双栏手册与书类模板"/> | **DND-5e-LaTeX-Template 羊皮纸双栏手册与书类模板**<br/><sub>MIT 极高人气复古手册书类，含羊皮纸纹理、花体首字下沉、卷轴页脚与双栏卡片</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/rpgtex/DND-5e-LaTeX-Template) | [使用/AI指南](./books/dnd-5e-book/README.md)<br/>[模块截图](./books/dnd-5e-book/README_SHOWCASE.md) |
+| <img src="books/mattynaz-notes/previews/01-page1.png" width="104" alt="mattynaz/latex-notes 哈佛风格边注教材与讲义书类"/> | **mattynaz/latex-notes 哈佛风格边注教材与讲义书类**<br/><sub>MIT 精致 Palatino 边注书类，含边栏课程信息、边注小图与浅灰定理框</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/mattynaz/latex-notes) | [使用/AI指南](./books/mattynaz-notes/README.md)<br/>[模块截图](./books/mattynaz-notes/README_SHOWCASE.md) |
 
 ### 学术论文与预印本 (16)
 
@@ -153,7 +155,7 @@ latex-templates-hub/
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo 拉美西语双栏学术论文模板"/> | **Template-Articulo 拉美西语双栏学术论文模板**<br/><sub>MIT 智利高校社区西语论文模板（含多作者 ORCID、环绕图与公式工具）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Template-Latex/Template-Articulo) | [使用/AI指南](./papers/template-articulo/README.md)<br/>[模块截图](./papers/template-articulo/README_SHOWCASE.md) |
 | <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）"/> | **LaTeXReviewReplyTemplate 审稿逐点回复信模板（极简）**<br/><sub>MIT 极简 6 KB 纯源码审稿回复信，自带灰色已答条与红色待办警示条</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [使用/AI指南](./papers/review-reply/README.md)<br/>[模块截图](./papers/review-reply/README_SHOWCASE.md) |
 
-### 简历与 CV (14)
+### 简历与 CV (16)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -171,6 +173,8 @@ latex-templates-hub/
 | <img src="resumes/altacv/previews/01-page1.png" width="104" alt="AltaCV 双栏现代学术与求职简历类"/> | **AltaCV 双栏现代学术与求职简历类**<br/><sub>LPPL-1.3+ 社区高星经典双栏简历类，含技能标签、语言点阵与时间饼图</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/liantze/AltaCV) | [使用/AI指南](./resumes/altacv/README.md)<br/>[模块截图](./resumes/altacv/README_SHOWCASE.md) |
 | <img src="resumes/bilingual-ats-resume/previews/01-cn.png" width="104" alt="中英双语 ATS 友好极简简历模板（含 AI 协作指引）"/> | **中英双语 ATS 友好极简简历模板（含 AI 协作指引）**<br/><sub>MIT 模块化中英双语单页求职简历，内置 AI 岗位定制说明卡（XeLaTeX）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Errno722/latex-resume-template-cn-en) | [使用/AI指南](./resumes/bilingual-ats-resume/README.md)<br/>[模块截图](./resumes/bilingual-ats-resume/README_SHOWCASE.md) |
 | <img src="resumes/pmichaillat-latex-cv/previews/01-cv-p1.png" width="104" alt="Pascal Michaillat 极简学术简历模板（多页 + 单页双版）"/> | **Pascal Michaillat 极简学术简历模板（多页 + 单页双版）**<br/><sub>MIT 经典克制学术排版，同时提供完整多页 CV 与单页精简版（零警告）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/pmichaillat/latex-cv) | [使用/AI指南](./resumes/pmichaillat-latex-cv/README.md)<br/>[模块截图](./resumes/pmichaillat-latex-cv/README_SHOWCASE.md) |
+| <img src="resumes/moderncv/previews/01-cv-p1.png" width="104" alt="moderncv 经典权威个人简历与求职信文档类"/> | **moderncv 经典权威个人简历与求职信文档类**<br/><sub>LPPL-1.3c 全球最具影响力的 LaTeX 简历类，内置多套经典版式与配色</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/moderncv/moderncv) | [使用/AI指南](./resumes/moderncv/README.md)<br/>[模块截图](./resumes/moderncv/README_SHOWCASE.md) |
+| <img src="resumes/limecv/previews/01-cv-p1.png" width="104" alt="limecv 清新青绿侧边栏现代简历类（CTAN）"/> | **limecv 清新青绿侧边栏现代简历类（CTAN）**<br/><sub>LPPL-1.3c 现代双栏侧边栏简历，自带语言进度条、技能点阵与项目卡片</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/opieters/limecv) | [使用/AI指南](./resumes/limecv/README.md)<br/>[模块截图](./resumes/limecv/README_SHOWCASE.md) |
 
 ### 学术海报 (14)
 
@@ -309,7 +313,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **155 open-source LaTeX templates** across **9 categories** (including **27 Beamer presentation themes** and **25 university thesis classes**), verified locally with **598 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **159 open-source LaTeX templates** across **9 categories** (including **27 Beamer presentation themes** and **25 university thesis classes**), verified locally with **608 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -382,7 +386,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="thesis/unitn-thesis/previews/01-cover.png" width="104" alt="University of Trento DISI Thesis Template (Italy, Logo-Free)"/> | **University of Trento DISI Thesis Template (Italy, Logo-Free)**<br/><sub>MIT clean Italian University of Trento thesis scaffold (9 pp, logo placeholder)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/unitn-drive/thesis) | [Guide](./thesis/unitn-thesis/README.md)<br/>[Showcase](./thesis/unitn-thesis/README_SHOWCASE.md) |
 | <img src="thesis/stellenbosch-ee-report/previews/01-cover.png" width="104" alt="Stellenbosch University EE Thesis Template (South Africa, Logo-Free)"/> | **Stellenbosch University EE Thesis Template (South Africa, Logo-Free)**<br/><sub>MIT South African thesis template with Afrikaans/EN plagiarism declaration</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/kamperh/stellenbosch_ee_report_template) | [Guide](./thesis/stellenbosch-ee-report/README.md)<br/>[Showcase](./thesis/stellenbosch-ee-report/README_SHOWCASE.md) |
 
-### Books & Textbooks (12)
+### Books & Textbooks (14)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -398,6 +402,8 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="books/sleek-template/previews/01-cover.png" width="104" alt="Sleek Modular Academic Book & Report Template"/> | **Sleek Modular Academic Book & Report Template**<br/><sub>MIT clean 4-package academic template with Libertine, theorems, and listings</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/francois-rozet/sleek-template) | [Guide](./books/sleek-template/README.md)<br/>[Showcase](./books/sleek-template/README_SHOWCASE.md) |
 | <img src="books/acm-templates/previews/01-cover.png" width="104" alt="ACM/ICPC Competitive Programming Algorithm Book (214 pp, Chinese)"/> | **ACM/ICPC Competitive Programming Algorithm Book (214 pp, Chinese)**<br/><sub>MIT Chinese algorithm book (12 chapters, listings C++, pure-TikZ graph cover)</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/gyshgx868/acm-templates) | [Guide](./books/acm-templates/README.md)<br/>[Showcase](./books/acm-templates/README_SHOWCASE.md) |
 | <img src="books/reledmac-critical-edition/previews/01-critical-apparatus.png" width="104" alt="reledmac / reledpar Critical Edition and Parallel Text Examples"/> | **reledmac / reledpar Critical Edition and Parallel Text Examples**<br/><sub>Canonical CTAN four-tier critical apparatus and parallel text (LPPL-1.3+)</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/maieul/ledmac) | [Guide](./books/reledmac-critical-edition/README.md)<br/>[Showcase](./books/reledmac-critical-edition/README_SHOWCASE.md) |
+| <img src="books/dnd-5e-book/previews/01-cover.png" width="104" alt="DND-5e-LaTeX-Template Parchment Two-Column Book & Manual Class"/> | **DND-5e-LaTeX-Template Parchment Two-Column Book & Manual Class**<br/><sub>MIT iconic parchment two-column rulebook class with drop caps and scrolls</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/rpgtex/DND-5e-LaTeX-Template) | [Guide](./books/dnd-5e-book/README.md)<br/>[Showcase](./books/dnd-5e-book/README_SHOWCASE.md) |
+| <img src="books/mattynaz-notes/previews/01-page1.png" width="104" alt="mattynaz/latex-notes Margin-Note Textbook & Lecture Notes Class"/> | **mattynaz/latex-notes Margin-Note Textbook & Lecture Notes Class**<br/><sub>MIT refined Palatino lecture-notes class with margin metadata, figures, and theorems</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/mattynaz/latex-notes) | [Guide](./books/mattynaz-notes/README.md)<br/>[Showcase](./books/mattynaz-notes/README_SHOWCASE.md) |
 
 ### Papers & Preprints (16)
 
@@ -420,7 +426,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo Spanish Two-Column Article Template (LATAM)"/> | **Template-Articulo Spanish Two-Column Article Template (LATAM)**<br/><sub>MIT Chilean community Spanish article template (ORCID authors, wrapped figs)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Template-Latex/Template-Articulo) | [Guide](./papers/template-articulo/README.md)<br/>[Showcase](./papers/template-articulo/README_SHOWCASE.md) |
 | <img src="papers/review-reply/previews/01-reply.png" width="104" alt="LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter"/> | **LaTeXReviewReplyTemplate Point-by-Point Reviewer Response Letter**<br/><sub>MIT minimalist 6 KB rebuttal letter with gray reply bars and red todo alerts</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/GjjvdBurg/LaTeXReviewReplyTemplate) | [Guide](./papers/review-reply/README.md)<br/>[Showcase](./papers/review-reply/README_SHOWCASE.md) |
 
-### Resumes & CVs (14)
+### Resumes & CVs (16)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -438,6 +444,8 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="resumes/altacv/previews/01-page1.png" width="104" alt="AltaCV Modern Two-Column CV/Resume Class"/> | **AltaCV Modern Two-Column CV/Resume Class**<br/><sub>LPPL-1.3+ flagship 2-column CV class with skill chips, rating dots, and chart</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/liantze/AltaCV) | [Guide](./resumes/altacv/README.md)<br/>[Showcase](./resumes/altacv/README_SHOWCASE.md) |
 | <img src="resumes/bilingual-ats-resume/previews/01-cn.png" width="104" alt="Bilingual CN/EN ATS-Friendly Resume Template"/> | **Bilingual CN/EN ATS-Friendly Resume Template**<br/><sub>MIT modular bilingual CN/EN ATS-friendly resume with AI customization notes</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Errno722/latex-resume-template-cn-en) | [Guide](./resumes/bilingual-ats-resume/README.md)<br/>[Showcase](./resumes/bilingual-ats-resume/README_SHOWCASE.md) |
 | <img src="resumes/pmichaillat-latex-cv/previews/01-cv-p1.png" width="104" alt="Minimalist Academic CV Template by Pascal Michaillat (Full + One-Page)"/> | **Minimalist Academic CV Template by Pascal Michaillat (Full + One-Page)**<br/><sub>MIT classic minimalist academic CV with multi-page and one-page editions</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/pmichaillat/latex-cv) | [Guide](./resumes/pmichaillat-latex-cv/README.md)<br/>[Showcase](./resumes/pmichaillat-latex-cv/README_SHOWCASE.md) |
+| <img src="resumes/moderncv/previews/01-cv-p1.png" width="104" alt="moderncv Classic Curriculum Vitae & Cover Letter Class"/> | **moderncv Classic Curriculum Vitae & Cover Letter Class**<br/><sub>LPPL-1.3c canonical LaTeX CV class with classic, casual, banking, and fancy styles</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/moderncv/moderncv) | [Guide](./resumes/moderncv/README.md)<br/>[Showcase](./resumes/moderncv/README_SHOWCASE.md) |
+| <img src="resumes/limecv/previews/01-cv-p1.png" width="104" alt="limecv Sage-Green Modern Sidebar CV Class (CTAN)"/> | **limecv Sage-Green Modern Sidebar CV Class (CTAN)**<br/><sub>LPPL-1.3c modern sidebar CV with language bars, skill dots, and project cards</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/opieters/limecv) | [Guide](./resumes/limecv/README.md)<br/>[Showcase](./resumes/limecv/README_SHOWCASE.md) |
 
 ### Academic Posters (14)
 

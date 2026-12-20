@@ -161,3 +161,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `slides/stanford-beamer` | Sanha Cheong | `MIT` | `bf86b2e4e0` | [https://github.com/sanhacheong/stanford-beamer-presentation](https://github.com/sanhacheong/stanford-beamer-presentation) |
 | `slides/unsw-beamer` | Luke Wicent Sy (lsy3) | `MIT` | `4b333f91f7` | [https://github.com/lsy3/beamer-unsw-theme](https://github.com/lsy3/beamer-unsw-theme) |
 | `slides/usyd-beamer` | Malcolm Ramsay | `MIT` | `da8ab99721` | [https://github.com/malramsay64/usyd-beamer-theme](https://github.com/malramsay64/usyd-beamer-theme) |
+| `books/dnd-5e-book` | Evan Bergeron & rpgTeX Team | `MIT` | `2dc5f9db70` | [https://github.com/rpgtex/DND-5e-LaTeX-Template](https://github.com/rpgtex/DND-5e-LaTeX-Template) |
+| `books/mattynaz-notes` | Matthew Nazari | `MIT` | `33d13907c3` | [https://github.com/mattynaz/latex-notes](https://github.com/mattynaz/latex-notes) |
+| `resumes/moderncv` | Xavier Danaux & moderncv maintainers | `LPPL-1.3c` | `10c5a41671` | [https://github.com/moderncv/moderncv](https://github.com/moderncv/moderncv) |
+| `resumes/limecv` | Olivier Pieters | `LPPL-1.3c` | `4aefad7dcb` | [https://github.com/opieters/limecv](https://github.com/opieters/limecv) |

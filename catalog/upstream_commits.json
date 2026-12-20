@@ -642,5 +642,21 @@
   "slides/usyd-beamer": {
     "url": "https://github.com/malramsay64/usyd-beamer-theme",
     "commit": "da8ab997212ade1128c458e2e98786b2327e474a"
+  },
+  "books/dnd-5e-book": {
+    "url": "https://github.com/rpgtex/DND-5e-LaTeX-Template",
+    "commit": "2dc5f9db702f21b2e904dcb9c6f0dbd15b8108f3"
+  },
+  "books/mattynaz-notes": {
+    "url": "https://github.com/mattynaz/latex-notes",
+    "commit": "33d13907c30d433379c0d90b2f1509d047505f1d"
+  },
+  "resumes/moderncv": {
+    "url": "https://github.com/moderncv/moderncv",
+    "commit": "10c5a416718489d486fe6276b332d48755a98d29"
+  },
+  "resumes/limecv": {
+    "url": "https://github.com/opieters/limecv",
+    "commit": "4aefad7dcb8a79fdc84406f3b2f9f31f9096e991"
   }
 }

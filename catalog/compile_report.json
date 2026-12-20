@@ -1447,5 +1447,41 @@
     "time_s": 4.5,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "books/dnd-5e-book": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 8,
+    "size_kb": 229.5,
+    "time_s": 7.6,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "books/mattynaz-notes": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 195.1,
+    "time_s": 9.8,
+    "pdf": "examples/example.pdf",
+    "tail": ""
+  },
+  "resumes/moderncv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 312.4,
+    "time_s": 4.2,
+    "pdf": "template.pdf",
+    "tail": ""
+  },
+  "resumes/limecv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 155.9,
+    "time_s": 4.8,
+    "pdf": "examples/mwe-latex.pdf",
+    "tail": ""
   }
 }

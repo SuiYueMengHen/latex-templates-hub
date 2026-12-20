@@ -5652,6 +5652,160 @@ TEMPLATES = [
             "已修复原主题在无图片情况下的空徽标报错，开箱即编。"
         ],
     },
+    {
+        "id": "books/dnd-5e-book",
+        "category": "books", "slug": "dnd-5e-book",
+        "name_zh": "DND-5e-LaTeX-Template 羊皮纸双栏手册与书类模板",
+        "name_en": "DND-5e-LaTeX-Template Parchment Two-Column Book & Manual Class",
+        "tagline_zh": "MIT 极高人气复古手册书类，含羊皮纸纹理、花体首字下沉、卷轴页脚与双栏卡片",
+        "tagline_en": "MIT iconic parchment two-column rulebook class with drop caps and scrolls",
+        "description_zh": "GitHub 上极富创意的书籍/手册类 LaTeX 模板（rpgtex/DND-5e-LaTeX-Template，MIT 协议）。与学术教材完全不同，完整实现了复古羊皮纸底纹、古典首字下沉、金色卷轴页脚、双栏分节及特色信息框。本仓库已移除 1.5 MB 高清纸纹与构建脚本，改用轻量 56.9 KB 纸纹并规范迁移至 images/ 目录。",
+        "description_en": "Widely acclaimed parchment two-column manual/book class (MIT). Features subtle aged-paper backdrop, illuminated drop caps, scroll-styled footer, styled sidebars, and crisp serif hierarchy. Replaced heavy 1.5 MB background texture with the bundled 56.9 KB low-res paper texture relocated into images/.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Evan Bergeron & rpgTeX Team", "upstream_url": "https://github.com/rpgtex/DND-5e-LaTeX-Template", "stars": 0,
+        "entry": "example.tex", "cls_file": "dndbook.cls / dnd.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex", "manual_cmd": "pdflatex example.tex && pdflatex example.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "手册", "复古", "双栏", "首字下沉", "MIT"],
+        "highlights_zh": [
+            "库内唯一复古奇幻手册/设定集排版风格，显著拓展 books 视觉多样性",
+            "内置首字下沉、双栏目录、金色细线页脚卷轴与多色信息卡片",
+            "将背景纸纹优化为轻量 56.9 KB 并迁至 images/ 避免 .gitignore 排斥",
+            "pdfLaTeX 干净编译（rc=0，8 页，229.5 KB，7.6s）"
+        ],
+        "highlights_en": [
+            "Unique parchment handbook/rulebook aesthetic expanding book layout variety",
+            "Built-in illuminated drop caps, scroll footer, 2-col TOC, and callout boxes",
+            "Optimized 56.9 KB paper texture placed under images/ for clean tracking",
+            "Clean pdfLaTeX build (rc=0, 8 pages, 229.5 KB, 7.6s)"
+        ],
+        "options_table": [
+            ("bg-full", "纸纹开关", "开", "可选关闭背景纹理以适配黑白打印"),
+            ("dndbook.cls", "书类文件", "-", "完整双栏手册文档类与章节样式")
+        ],
+        "ai_tips_zh": [
+            "编写桌上游戏规则书、社团设定集或趣味纪念手册时极具质感。"
+        ],
+        "troubleshooting_zh": [
+            "若需纯白底省墨打印，可在文档类选项中加入 bg-none。"
+        ],
+    },
+    {
+        "id": "books/mattynaz-notes",
+        "category": "books", "slug": "mattynaz-notes",
+        "name_zh": "mattynaz/latex-notes 哈佛风格边注教材与讲义书类",
+        "name_en": "mattynaz/latex-notes Margin-Note Textbook & Lecture Notes Class",
+        "tagline_zh": "MIT 精致 Palatino 边注书类，含边栏课程信息、边注小图与浅灰定理框",
+        "tagline_en": "MIT refined Palatino lecture-notes class with margin metadata, figures, and theorems",
+        "description_zh": "简洁典雅的教材与课程讲义书类（mattynaz/latex-notes，MIT 协议）。使用 newpx (Palatino) 衬线字体，在宽阔右侧边注栏中优雅呈现教授/助教/地点元数据、小型 TikZ 图示、定义名称索引与行内旁注，正文则配有柔和浅灰底色定理/定义框。本仓库已修复 TeX Live 2025 下 newpxmath 与 amssymb 的 \\Bbbk 冲突。",
+        "description_en": "Refined textbook and lecture-notes class (MIT) built around newpx (Palatino) typography. Features a generous right margin column for professor/scribe metadata, floating TikZ diagrams, definition labels, and sidenotes alongside shaded theorem boxes. Patched the TeX Live 2025 \\Bbbk conflict between newpxmath and amssymb.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Matthew Nazari", "upstream_url": "https://github.com/mattynaz/latex-notes", "stars": 0,
+        "entry": "examples/example.tex", "cls_file": "notes.cls", "work_dir": "examples",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex", "manual_cmd": "pdflatex example.tex && pdflatex example.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "教材", "边注", "Palatino", "定理框", "MIT"],
+        "highlights_zh": [
+            "仅 5 个文件（38.8 KB），极致轻量但具备出版级学术专著气质",
+            "右侧边栏天然承载小图、术语标注、元数据与补充注释",
+            "已修复 TeX Live 2025 下 \\Bbbk 重复定义报错",
+            "pdfLaTeX 干净编译（rc=0，5 页，195.1 KB，9.8s）"
+        ],
+        "highlights_en": [
+            "Ultra-compact 5-file class (38.8 KB) with publication-grade proportions",
+            "Wide right margin column hosts metadata, mini-figures, and sidenotes",
+            "Fixed TeX Live 2025 \\Bbbk conflict in notes.cls",
+            "Clean pdfLaTeX build (rc=0, 5 pages, 195.1 KB, 9.8s)"
+        ],
+        "options_table": [
+            ("notes.cls", "文档类", "-", "统一管理边距几何、边注与定理环境"),
+            ("examples/theorems.tex", "定理速查", "-", "独立演示多种定理与证明框样式")
+        ],
+        "ai_tips_zh": [
+            "编译 examples/example.tex 时请确保 TEXINPUTS 包含仓库根目录以便找到 notes.cls。"
+        ],
+        "troubleshooting_zh": [
+            "已在 notes.cls 中加载 amssymb 前添加 \\let\\Bbbk\\relax 解决新版 TeX Live 兼容问题。"
+        ],
+    },
+    {
+        "id": "resumes/moderncv",
+        "category": "resumes", "slug": "moderncv",
+        "name_zh": "moderncv 经典权威个人简历与求职信文档类",
+        "name_en": "moderncv Classic Curriculum Vitae & Cover Letter Class",
+        "tagline_zh": "LPPL-1.3c 全球最具影响力的 LaTeX 简历类，内置多套经典版式与配色",
+        "tagline_en": "LPPL-1.3c canonical LaTeX CV class with classic, casual, banking, and fancy styles",
+        "description_zh": "LaTeX 生态最经典的简历与求职信文档类（moderncv/moderncv，LPPL-1.3c 协议），内置 classic / casual / banking / oldstyle / fancy 等多套成熟版式与丰富主题色。本仓库已剔除发布脚本、个人照片与签名图，精简了模板中冗余的 30 余条社交示例行，并将 FontAwesome 图标适配至 TeX Live 2025 内置 fontawesome5。",
+        "description_en": "The canonical LaTeX curriculum vitae and cover letter class (LPPL-1.3c) supporting classic, casual, banking, oldstyle, and fancy styles. Excluded release scripts, personal photo, and signature PNG; trimmed excessive demo social links and adapted icons for TeX Live 2025 fontawesome5 compatibility.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Xavier Danaux & moderncv maintainers", "upstream_url": "https://github.com/moderncv/moderncv", "stars": 0,
+        "entry": "template.tex", "cls_file": "moderncv.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf template.tex", "manual_cmd": "pdflatex template.tex && pdflatex template.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "求职信", "CTAN", "经典", "LPPL"],
+        "highlights_zh": [
+            "补齐库内此前缺失的 moderncv 权威文档类",
+            "一键切换 classic / casual / banking / oldstyle / fancy 与 8 种配色",
+            "已剥离照片/签名并精简多余社交行，首页版面均衡干净",
+            "pdfLaTeX 干净编译（rc=0，3 页，312.4 KB）"
+        ],
+        "highlights_en": [
+            "Adds the iconic canonical moderncv class to the hub",
+            "Switchable classic, casual, banking, oldstyle, and fancy styles",
+            "Stripped photo/signature and trimmed demo socials for a crisp page 1",
+            "Clean pdfLaTeX build (rc=0, 3 pages, 312.4 KB)"
+        ],
+        "options_table": [
+            ("\\moderncvstyle", "版式风格", "classic", "支持 classic / casual / banking / oldstyle / fancy"),
+            ("\\moderncvcolor", "主题颜色", "blue", "支持 blue / black / burgundy / green / grey / orange / purple / red"),
+            ("\\social", "社交图标", "4 项示例", "已保留 GitHub / LinkedIn / ORCID / Google Scholar")
+        ],
+        "ai_tips_zh": [
+            "若本机尚未安装 fontawesome7，建议保持 classic 样式及当前 fontawesome5 兼容映射。"
+        ],
+        "troubleshooting_zh": [
+            "已将 moderncviconsawesome.sty 中的新版本图标名回退映射至 fontawesome5 兼容名称。"
+        ],
+    },
+    {
+        "id": "resumes/limecv",
+        "category": "resumes", "slug": "limecv",
+        "name_zh": "limecv 清新青绿侧边栏现代简历类（CTAN）",
+        "name_en": "limecv Sage-Green Modern Sidebar CV Class (CTAN)",
+        "tagline_zh": "LPPL-1.3c 现代双栏侧边栏简历，自带语言进度条、技能点阵与项目卡片",
+        "tagline_en": "LPPL-1.3c modern sidebar CV with language bars, skill dots, and project cards",
+        "description_zh": "由比利时作者 Olivier Pieters 维护的现代 CTAN 简历文档类（opieters/limecv，LPPL-1.3c 协议）。由官方 src/limecv.dtx 安全解包生成 limecv.cls，拥有清新柔和的青绿侧边栏、个人简介、联系方式图标、语言熟练度进度条、圆点技能矩阵与项目徽标卡片。本仓库已将个人头像替换为 mwe 标准占位图并排除构建脚本。",
+        "description_en": "Modern CTAN CV document class by Olivier Pieters (LPPL-1.3c), unpacked safely from src/limecv.dtx. Features a sage-green sidebar, bio summary, contact icons, language proficiency bars, dot-rated skills, and project cards. Replaced example portrait with an mwe placeholder and excluded build scripts.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Olivier Pieters", "upstream_url": "https://github.com/opieters/limecv", "stars": 0,
+        "entry": "examples/mwe-latex.tex", "cls_file": "limecv.cls", "work_dir": "examples",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf mwe-latex.tex", "manual_cmd": "pdflatex mwe-latex.tex && pdflatex mwe-latex.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "侧边栏", "现代", "CTAN", "LPPL"],
+        "highlights_zh": [
+            "高辨识度清新青绿侧边栏与圆形头像框，可视化展示语言与技能",
+            "同时支持 pdfLaTeX / XeLaTeX / LuaLaTeX 三套示例入口",
+            "安全解包 .dtx 生成 limecv.cls，头像已替换为标准占位图",
+            "pdfLaTeX 干净编译（rc=0，2 页，155.9 KB，4.8s）"
+        ],
+        "highlights_en": [
+            "Fresh sage-green sidebar with circular avatar, language bars, and skill dots",
+            "Includes examples for pdfLaTeX, XeLaTeX, and LuaLaTeX",
+            "Safely unpacked limecv.cls from .dtx; portrait replaced with mwe placeholder",
+            "Clean pdfLaTeX build (rc=0, 2 pages, 155.9 KB, 4.8s)"
+        ],
+        "options_table": [
+            ("examples/mwe-latex.tex", "pdfLaTeX 入口", "-", "直接编译的完整双页简历示例"),
+            ("examples/mwe-xelatex.tex", "XeLaTeX 入口", "-", "支持自定义系统字体的现代引擎示例"),
+            ("images/limecv-icon.pdf", "项目图标", "-", "演示项目卡片缩略图标（已归入 images/）")
+        ],
+        "ai_tips_zh": [
+            "编译 examples/mwe-latex.tex 时确保 TEXINPUTS 包含仓库根目录以便读取 limecv.cls。"
+        ],
+        "troubleshooting_zh": [
+            "已将示例项目图标迁移至 images/limecv-icon.pdf 并更新路径，避免被 .gitignore 排斥。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):
