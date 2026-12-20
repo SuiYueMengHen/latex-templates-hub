@@ -622,5 +622,9 @@
   "thesis/stellenbosch-ee-report": {
     "url": "https://github.com/kamperh/stellenbosch_ee_report_template",
     "commit": "e9e516a1541b04cbd57e2d3db991eb982cd80714"
+  },
+  "resumes/pmichaillat-latex-cv": {
+    "url": "https://github.com/pmichaillat/latex-cv",
+    "commit": "cdcc71e0a4df9752f1419794db635d5de9edcf95"
   }
 }

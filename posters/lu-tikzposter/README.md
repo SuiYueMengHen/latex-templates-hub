@@ -67,7 +67,7 @@ pdflatex luposter.tex
 
 ## 常见问题排查（FAQ）
 
-- 缺失示例图时注释对应 \includegraphics 即可编译。
+- 已将 lutheme.sty 中未附带的商业字体 AGaramondPro/FrutigerLTStd 切换为可移植字体回退，使用 XeLaTeX 干净编译（rc=0，1 页，856.3 KB）。
 
 ---
 

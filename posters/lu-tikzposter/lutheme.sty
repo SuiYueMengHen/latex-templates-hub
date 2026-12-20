@@ -61,30 +61,11 @@ titleinnersep=1cm, bodyinnersep=1cm
 \newenvironment{postertable}{\minipage{\linewidth}\vspace{8mm}\def\@captype{table}}{\endminipage}
 \makeatother % End of posterfigure hack
 
-%Set LU fonts
-\RequirePackage[T1]{fontenc}
+% Portable font fallback (proprietary AGaramondPro/FrutigerLTStd are not bundled)
 \RequirePackage{mathtools}
-\RequirePackage{mathspec}
 \RequirePackage{fontspec}
-\setmathfont(Digits,Latin,Symbols)[Path=fonts/]{AGaramondPro-Regular.otf}
-\setmathrm[Path=fonts/, BoldFont=AGaramondPro-Semibold]{AGaramondPro-Regular.otf}
-\setmainfont{AGaramondPro-Regular.otf}[
-  Scale=MatchLowercase,
-  ItalicFont=AGaramondPro-Italic.otf,
-  BoldFont=AGaramondPro-Semibold.otf,
-  Path=fonts/
-  ]
-\setsansfont{FrutigerLTStd-Light.otf}[
-  Scale=MatchLowercase,
-  ItalicFont=FrutigerLTStd-LightItalic.otf,
-  Path=fonts/
-  ]
-\newfontfamily\titlefont{AGaramondPro-Semibold.otf}[
-  BoldFont=AGaramondPro-Semibold.otf,
-  Scale=1.2,
-  Path=fonts/
-  ]
-\newfontfamily\subtitlefont{FrutigerLTStd-Bold.otf}[Scale=1.0, Path=fonts/]
+\newcommand{\titlefont}{\rmfamily\bfseries}
+\newcommand{\subtitlefont}{\sffamily}
 
 %%Hack to use specific fonts
 \makeatletter

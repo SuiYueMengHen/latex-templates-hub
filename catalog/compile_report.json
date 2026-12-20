@@ -405,13 +405,13 @@
     "tail": ""
   },
   "posters/lu-tikzposter": {
-    "status": "FAIL",
-    "rc": 12,
-    "pages": null,
-    "size_kb": null,
-    "time_s": 0.3,
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 856.3,
+    "time_s": 25.0,
     "pdf": "luposter.pdf",
-    "tail": " ********************************************\n * XeTeX is required to compile this document.\n * Sorry!\n ********************************************\n\nLatexmk: Getting log file 'luposter.log'\nLatexmk: Examining 'luposter.fls'\nLatexmk: Examining 'luposter.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  pdflatex: Command for 'pdflatex' gave return code 1\n      Refer to 'luposter.log' and/or above output for details\n\n\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
   },
   "posters/inria-poster": {
     "status": "OK",
@@ -432,13 +432,13 @@
     "tail": ""
   },
   "slides/sunyancn-beamer": {
-    "status": "PDF_WITH_WARN",
-    "rc": 12,
+    "status": "OK",
+    "rc": 0,
     "pages": 25,
-    "size_kb": 801.3,
-    "time_s": 18.8,
+    "size_kb": 844.0,
+    "time_s": 15.0,
     "pdf": "slides.pdf",
-    "tail": "  No file slides.toc.\nLatexmk: Missing input file 'slides.toc' (or dependence on it) from following:\n  No file slides.toc.\nLatexmk: Missing input file 'slides.toc' (or dependence on it) from following:\n  No file slides.toc.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Missing character: There is no 答 (\"7B54) in font nullfont!\n  Missing character: There is no 辩 (\"8FA9) in font nullfont!\n  Missing character: There is no 人 (\"4EBA) in font nullfont!\n  Missing character: There is no : (\"3A) in font nullfont!\n  Missing character: There is no 李 (\"674E) in font nullfont!\n  Missing character: There is no 易 (\"6613) in font nullfont!\n  Missing character: There is no 峰 (\"5CF0) in font nullfont!\n And 2466 more --- see log file 'slides.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
   },
   "slides/pku-beamer-2026": {
     "status": "OK",
@@ -1401,6 +1401,15 @@
     "size_kb": 277.1,
     "time_s": 12.0,
     "pdf": "stellenbosch_ee_report.pdf",
+    "tail": ""
+  },
+  "resumes/pmichaillat-latex-cv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 3,
+    "size_kb": 129.8,
+    "time_s": 3.8,
+    "pdf": "cv.pdf",
     "tail": ""
   }
 }

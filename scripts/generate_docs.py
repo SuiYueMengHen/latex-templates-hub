@@ -1587,7 +1587,7 @@ TEMPLATES = [
         "highlights_en": ["MIT licensed with bundled landscape and portrait A0 examples", "Pure vector blocks powered by tikzposter"],
         "options_table": [("landscape / portrait", "方向", "landscape", "切换横竖版 A0")],
         "ai_tips_zh": ["编译前请检查 luposter.tex 中示例图片路径并替换为个人图表；仓库内含 example_landscape.pdf 供预览。"],
-        "troubleshooting_zh": ["缺失示例图时注释对应 \\includegraphics 即可编译。"],
+        "troubleshooting_zh": ["已将 lutheme.sty 中未附带的商业字体 AGaramondPro/FrutigerLTStd 切换为可移植字体回退，使用 XeLaTeX 干净编译（rc=0，1 页，856.3 KB）。"],
     },
     {
         "id": "posters/tudoposter",
@@ -1629,7 +1629,7 @@ TEMPLATES = [
         "highlights_en": ["MIT licensed, 287 stars, structured for ML/CS research talks", "25-slide sample covering algorithms and code"],
         "options_table": [("aspectratio", "43 / 169", "43", "按需切换宽屏比例")],
         "ai_tips_zh": ["使用 XeLaTeX 编译 slides.tex；部分字体警告不影响 PDF 输出。"],
-        "troubleshooting_zh": ["更换为系统已安装中文字体即可消除 nullfont 警告。"],
+        "troubleshooting_zh": ["已将 Windows 专有字体 SimHei/Microsoft YaHei 替换为跨平台 ctex Fandol 字体，XeLaTeX 干净编译（rc=0，25 页，844 KB）。"],
     },
     {
         "id": "slides/pku-beamer-2026",
@@ -5457,6 +5457,45 @@ TEMPLATES = [
         ],
         "troubleshooting_zh": [
             "默认编译零错误零未解引用；BibTeX 参考文献开箱即用。"
+        ],
+    },
+    {
+        "id": "resumes/pmichaillat-latex-cv",
+        "category": "resumes", "slug": "pmichaillat-latex-cv",
+        "name_zh": "Pascal Michaillat 极简学术简历模板（多页 + 单页双版）",
+        "name_en": "Minimalist Academic CV Template by Pascal Michaillat (Full + One-Page)",
+        "tagline_zh": "MIT 经典克制学术排版，同时提供完整多页 CV 与单页精简版（零警告）",
+        "tagline_en": "MIT classic minimalist academic CV with multi-page and one-page editions",
+        "description_zh": "与库内 books/pmichaillat-latex-book 同源的高水准极简学术简历模板（pmichaillat/latex-cv，MIT 协议）。遵循严苛的传统西文排版美学，不靠花哨色块取胜，以匀称留白、细横线分节与 \\sep 圆点分隔呈现履历、访问、教育、编号论文、专著、基金与荣誉。同时附带 cv.tex（3 页完整版）与 onepage.tex（1 页精简版），示例使用虚构学者 Moritz-Maria von Igelfeld，零真实隐私。",
+        "description_en": "Minimalist academic CV by Pascal Michaillat (MIT), companion to books/pmichaillat-latex-book. Emphasizes classic typography, crisp horizontal rules, generous whitespace, and bullet-separated entries across employment, visits, education, numbered publications, books, grants, and awards. Includes both 3-page cv.tex and 1-page onepage.tex using the fictional character Moritz-Maria von Igelfeld.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Pascal Michaillat", "upstream_url": "https://github.com/pmichaillat/latex-cv", "stars": 0,
+        "entry": "cv.tex", "cls_file": "article + cv.sty / onepage.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf cv.tex", "manual_cmd": "pdflatex cv.tex && pdflatex cv.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "学术CV", "极简", "单页", "多页", "MIT"],
+        "highlights_zh": [
+            "同时内置多页学术完整版（cv.tex，3 页）与单页精简版（onepage.tex，1 页）",
+            "经典细线分节与居中小型大写姓名，极度适合教职、博后与博士申请",
+            "示例人物为虚构文学角色 Moritz-Maria von Igelfeld，无真实个人隐私信息",
+            "两套入口均由 pdfLaTeX 零错误零警告零溢出编译（rc=0，129.8 KB / 117.5 KB）"
+        ],
+        "highlights_en": [
+            "Includes both full multi-page (cv.tex, 3 pp) and compact (onepage.tex, 1 p) versions",
+            "Classic small-caps heading, clean rules, and balanced academic spacing",
+            "Uses fictional Moritz-Maria von Igelfeld data with zero real PII",
+            "Both editions compile cleanly with pdfLaTeX (rc=0, 0 warnings, 0 overfulls)"
+        ],
+        "options_table": [
+            ("cv.tex / cv.sty", "多页版", "3 页", "含逆序编号论文列表、专著、基金与服务"),
+            ("onepage.tex / onepage.sty", "单页版", "1 页", "浓缩核心履历与代表性成果"),
+            ("\\cvfoot", "页脚信息", "L/C/R", "设置左下网址、居中邮箱与右下日期")
+        ],
+        "ai_tips_zh": [
+            "使用 \\sep 分隔机构、职位与年份，使每条履历自动保持整齐节奏。"
+        ],
+        "troubleshooting_zh": [
+            "零错误零警告；更换个人邮箱与主页网址只需修改导言区 \\cvfoot。"
         ],
     },
 ]

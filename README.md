@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**150 套精选开源 LaTeX 模板 · 9 大分类 · 585 张真实编译截图 · 含 24 套 Beamer 主题与国内外高校汇总**
+**151 套精选开源 LaTeX 模板 · 9 大分类 · 588 张真实编译截图 · 含 24 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-150-334155?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-151-334155?style=flat-square)](#模板总目录)
 [![Beamer](https://img.shields.io/badge/Beamer_Themes-24-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-585-64748b?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-588-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -36,7 +36,7 @@ latex-templates-hub/
 |-- thesis/              # 学位论文（25 套）
 |-- books/               # 书籍与教材（12 套）
 |-- papers/              # 学术论文与预印本（15 套）
-|-- resumes/             # 简历与 CV（13 套）
+|-- resumes/             # 简历与 CV（14 套）
 |-- posters/             # 学术海报（14 套）
 |-- notes/               # 笔记与速查表（15 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（17 套）
@@ -149,7 +149,7 @@ latex-templates-hub/
 | <img src="papers/algorithmlite/previews/01-intro.png" width="104" alt="algorithmlite 轻量无障碍算法浮动体宏包（CTAN）"/> | **algorithmlite 轻量无障碍算法浮动体宏包（CTAN）**<br/><sub>LPPL-1.3c+ 日本 CTAN 新锐算法浮动体包，不劫持 caption 且支持 Tagged PDF</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [上游仓库](https://github.com/munepi/algorithmlite) | [使用/AI指南](./papers/algorithmlite/README.md)<br/>[模块截图](./papers/algorithmlite/README_SHOWCASE.md) |
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo 拉美西语双栏学术论文模板"/> | **Template-Articulo 拉美西语双栏学术论文模板**<br/><sub>MIT 智利高校社区西语论文模板（含多作者 ORCID、环绕图与公式工具）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Template-Latex/Template-Articulo) | [使用/AI指南](./papers/template-articulo/README.md)<br/>[模块截图](./papers/template-articulo/README_SHOWCASE.md) |
 
-### 简历与 CV (13)
+### 简历与 CV (14)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -166,6 +166,7 @@ latex-templates-hub/
 | <img src="resumes/latexcv/previews/01-modern.png" width="104" alt="latexcv 五合一高星简历集合"/> | **latexcv 五合一高星简历集合**<br/><sub>3300+ 星、内含 Modern / Classic / Minimalistic / Infographics 等 5 套风格</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/jankapunkt/latexcv) | [使用/AI指南](./resumes/latexcv/README.md)<br/>[模块截图](./resumes/latexcv/README_SHOWCASE.md) |
 | <img src="resumes/altacv/previews/01-page1.png" width="104" alt="AltaCV 双栏现代学术与求职简历类"/> | **AltaCV 双栏现代学术与求职简历类**<br/><sub>LPPL-1.3+ 社区高星经典双栏简历类，含技能标签、语言点阵与时间饼图</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/liantze/AltaCV) | [使用/AI指南](./resumes/altacv/README.md)<br/>[模块截图](./resumes/altacv/README_SHOWCASE.md) |
 | <img src="resumes/bilingual-ats-resume/previews/01-cn.png" width="104" alt="中英双语 ATS 友好极简简历模板（含 AI 协作指引）"/> | **中英双语 ATS 友好极简简历模板（含 AI 协作指引）**<br/><sub>MIT 模块化中英双语单页求职简历，内置 AI 岗位定制说明卡（XeLaTeX）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Errno722/latex-resume-template-cn-en) | [使用/AI指南](./resumes/bilingual-ats-resume/README.md)<br/>[模块截图](./resumes/bilingual-ats-resume/README_SHOWCASE.md) |
+| <img src="resumes/pmichaillat-latex-cv/previews/01-cv-p1.png" width="104" alt="Pascal Michaillat 极简学术简历模板（多页 + 单页双版）"/> | **Pascal Michaillat 极简学术简历模板（多页 + 单页双版）**<br/><sub>MIT 经典克制学术排版，同时提供完整多页 CV 与单页精简版（零警告）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/pmichaillat/latex-cv) | [使用/AI指南](./resumes/pmichaillat-latex-cv/README.md)<br/>[模块截图](./resumes/pmichaillat-latex-cv/README_SHOWCASE.md) |
 
 ### 学术海报 (14)
 
@@ -304,7 +305,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **150 open-source LaTeX templates** across **9 categories** (including **24 Beamer presentation themes** and **25 university thesis classes**), verified locally with **585 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **151 open-source LaTeX templates** across **9 categories** (including **24 Beamer presentation themes** and **25 university thesis classes**), verified locally with **588 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -411,7 +412,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="papers/algorithmlite/previews/01-intro.png" width="104" alt="algorithmlite Lightweight Tagged-PDF Algorithm Float (CTAN)"/> | **algorithmlite Lightweight Tagged-PDF Algorithm Float (CTAN)**<br/><sub>LPPL-1.3c+ modern CTAN algorithm float compatible with caption & Tagged PDF</sub> | `pdfLaTeX` | `LPPL-1.3c+` | `Verified` | [Upstream](https://github.com/munepi/algorithmlite) | [Guide](./papers/algorithmlite/README.md)<br/>[Showcase](./papers/algorithmlite/README_SHOWCASE.md) |
 | <img src="papers/template-articulo/previews/01-page1.png" width="104" alt="Template-Articulo Spanish Two-Column Article Template (LATAM)"/> | **Template-Articulo Spanish Two-Column Article Template (LATAM)**<br/><sub>MIT Chilean community Spanish article template (ORCID authors, wrapped figs)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Template-Latex/Template-Articulo) | [Guide](./papers/template-articulo/README.md)<br/>[Showcase](./papers/template-articulo/README_SHOWCASE.md) |
 
-### Resumes & CVs (13)
+### Resumes & CVs (14)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -428,6 +429,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="resumes/latexcv/previews/01-modern.png" width="104" alt="latexcv Multi-Style Collection"/> | **latexcv Multi-Style Collection**<br/><sub>3.3k+ star MIT collection bundling 5 distinct LaTeX CV styles</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/jankapunkt/latexcv) | [Guide](./resumes/latexcv/README.md)<br/>[Showcase](./resumes/latexcv/README_SHOWCASE.md) |
 | <img src="resumes/altacv/previews/01-page1.png" width="104" alt="AltaCV Modern Two-Column CV/Resume Class"/> | **AltaCV Modern Two-Column CV/Resume Class**<br/><sub>LPPL-1.3+ flagship 2-column CV class with skill chips, rating dots, and chart</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/liantze/AltaCV) | [Guide](./resumes/altacv/README.md)<br/>[Showcase](./resumes/altacv/README_SHOWCASE.md) |
 | <img src="resumes/bilingual-ats-resume/previews/01-cn.png" width="104" alt="Bilingual CN/EN ATS-Friendly Resume Template"/> | **Bilingual CN/EN ATS-Friendly Resume Template**<br/><sub>MIT modular bilingual CN/EN ATS-friendly resume with AI customization notes</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Errno722/latex-resume-template-cn-en) | [Guide](./resumes/bilingual-ats-resume/README.md)<br/>[Showcase](./resumes/bilingual-ats-resume/README_SHOWCASE.md) |
+| <img src="resumes/pmichaillat-latex-cv/previews/01-cv-p1.png" width="104" alt="Minimalist Academic CV Template by Pascal Michaillat (Full + One-Page)"/> | **Minimalist Academic CV Template by Pascal Michaillat (Full + One-Page)**<br/><sub>MIT classic minimalist academic CV with multi-page and one-page editions</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/pmichaillat/latex-cv) | [Guide](./resumes/pmichaillat-latex-cv/README.md)<br/>[Showcase](./resumes/pmichaillat-latex-cv/README_SHOWCASE.md) |
 
 ### Academic Posters (14)
 

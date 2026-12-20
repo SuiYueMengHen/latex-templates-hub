@@ -1349,6 +1349,14 @@ SPECS = {
             ("03-body", 10, "矢量神经网络图与贡献摘要框", "Vector Diagram & Contributions Box"),
         ],
     ),
+    "resumes/pmichaillat-latex-cv": (
+        "cv.pdf",
+        [
+            ("01-cv-p1", 1, "多页学术简历首页（经典排版）", "Multi-Page Academic CV Page 1"),
+            ("02-cv-p2", 2, "出版物与学术服务列表页", "Publications & Service Page"),
+            ("03-onepage", 1, "极简单页学术简历版（onepage.tex）", "One-Page Academic CV Variant"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
@@ -1407,6 +1415,11 @@ MODULE_PDFS = {
     "diagrams/tikz-physics": {
         "01-2prong": "Xbb_2prong_ISR_recoil/Xbb_2prong_ISR_recoil.pdf",
         "02-isr": "Xbb_ISR/Xbb_ISR.pdf",
+    },
+    "resumes/pmichaillat-latex-cv": {
+        "01-cv-p1": "cv.pdf",
+        "02-cv-p2": "cv.pdf",
+        "03-onepage": "onepage.pdf",
     },
 }
 

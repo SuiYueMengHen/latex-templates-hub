@@ -156,3 +156,4 @@ All non-original templates remain licensed under their respective upstream open-
 | `notes/modernclassnotes` | Modern Class Notes Project | `LPPL-1.3c / MIT` | `466695cab7` | [https://github.com/aurghya-0/Modern-Class-Notes-Latex](https://github.com/aurghya-0/Modern-Class-Notes-Latex) |
 | `slides/kaist-beamer` | Changhyun Kwon | `MIT` | `05d33c0c85` | [https://github.com/kaist-comet/KAIST-Beamer-Template](https://github.com/kaist-comet/KAIST-Beamer-Template) |
 | `thesis/stellenbosch-ee-report` | Herman Kamper | `MIT` | `e9e516a154` | [https://github.com/kamperh/stellenbosch_ee_report_template](https://github.com/kamperh/stellenbosch_ee_report_template) |
+| `resumes/pmichaillat-latex-cv` | Pascal Michaillat | `MIT` | `cdcc71e0a4` | [https://github.com/pmichaillat/latex-cv](https://github.com/pmichaillat/latex-cv) |

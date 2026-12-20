@@ -67,7 +67,7 @@ xelatex slides.tex && xelatex slides.tex
 
 ## 常见问题排查（FAQ）
 
-- 更换为系统已安装中文字体即可消除 nullfont 警告。
+- 已将 Windows 专有字体 SimHei/Microsoft YaHei 替换为跨平台 ctex Fandol 字体，XeLaTeX 干净编译（rc=0，25 页，844 KB）。
 
 ---
 
