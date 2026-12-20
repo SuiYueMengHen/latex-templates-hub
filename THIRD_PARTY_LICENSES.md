@@ -113,3 +113,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `diagrams/chemplants-tub` | TU Berlin / Hofmann Lab (chemplants derivative) | `LPPL-1.3c+` | `745329d664` | [https://github.com/berlin-hofmann/chemplants-tub](https://github.com/berlin-hofmann/chemplants-tub) |
 | `papers/adonis` | Nicholas Mamo | `MIT` | `133d2fd9ec` | [https://github.com/NicholasMamo/adonis-template](https://github.com/NicholasMamo/adonis-template) |
 | `homework-exams/epsrc-grant` | DilhanM | `MIT` | `1031cae392` | [https://github.com/DilhanM/epsrc_latex](https://github.com/DilhanM/epsrc_latex) |
+| `resumes/altacv` | LianTze Lim | `LPPL-1.3+` | `91373530c5` | [https://github.com/liantze/AltaCV](https://github.com/liantze/AltaCV) |
+| `thesis/jaist-thesis` | xuing | `MIT` | `220b8aef4e` | [https://github.com/xuing/jaist-thesis-latex](https://github.com/xuing/jaist-thesis-latex) |
+| `thesis/hosei-thesis` | Zi-Ang Liu | `MIT` | `129396ed41` | [https://github.com/zi-ang-liu/hosei-thesis-template](https://github.com/zi-ang-liu/hosei-thesis-template) |
+| `homework-exams/msca-grant` | dglez91 | `CC0-1.0` | `5bde6bcd70` | [https://github.com/dglez91/MSCA-LaTex-template](https://github.com/dglez91/MSCA-LaTex-template) |
+| `homework-exams/nstc-proposal` | L-TChen | `LPPL-1.3c+` | `50e9dd665d` | [https://github.com/L-TChen/nstc-proposal](https://github.com/L-TChen/nstc-proposal) |
+| `papers/cs-techrep` | Christoph P. Neumann | `LPPL-1.3c` | `33ef5cd961` | [https://github.com/cyberlytics/cs-techrep](https://github.com/cyberlytics/cs-techrep) |

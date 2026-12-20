@@ -5733,5 +5733,228 @@
         "is_crop": false
       }
     ]
+  },
+  "resumes/altacv": {
+    "pdf": "sample.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "AltaCV 双栏现代简历首页（含技能标签与饼图）",
+        "label_en": "AltaCV 2-Column CV Page 1",
+        "png": "resumes/altacv/previews/01-page1.png",
+        "webp": "assets/previews/resumes--altacv/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "发表论文分类列表与推荐人栏",
+        "label_en": "Publications & Referees Page 2",
+        "png": "resumes/altacv/previews/02-page2.png",
+        "webp": "assets/previews/resumes--altacv/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/jaist-thesis": {
+    "pdf": "main.pdf",
+    "total_pages": 19,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "JAIST 英文硕士论文封面（无校徽）",
+        "label_en": "JAIST Master's Thesis Cover",
+        "png": "thesis/jaist-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--jaist-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 3,
+        "label_zh": "目录与图表清单",
+        "label_en": "Table of Contents & Lists",
+        "png": "thesis/jaist-thesis/previews/02-toc.png",
+        "webp": "assets/previews/thesis--jaist-thesis/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-abbrev",
+        "page": 7,
+        "label_zh": "缩略语表排版",
+        "label_en": "List of Abbreviations",
+        "png": "thesis/jaist-thesis/previews/03-abbrev.png",
+        "webp": "assets/previews/thesis--jaist-thesis/03-abbrev.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-ch2",
+        "page": 11,
+        "label_zh": "第二章相关工作正文",
+        "label_en": "Chapter 2 Background",
+        "png": "thesis/jaist-thesis/previews/04-ch2.png",
+        "webp": "assets/previews/thesis--jaist-thesis/04-ch2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "05-ack",
+        "page": 16,
+        "label_zh": "致谢页结构",
+        "label_en": "Acknowledgments Page",
+        "png": "thesis/jaist-thesis/previews/05-ack.png",
+        "webp": "assets/previews/thesis--jaist-thesis/05-ack.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/hosei-thesis": {
+    "pdf": "main.pdf",
+    "total_pages": 23,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "法政大学双语封面（含振假名）",
+        "label_en": "Hosei Bilingual Cover w/ Furigana",
+        "png": "thesis/hosei-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--hosei-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 3,
+        "label_zh": "目录结构",
+        "label_en": "Table of Contents",
+        "png": "thesis/hosei-thesis/previews/02-toc.png",
+        "webp": "assets/previews/thesis--hosei-thesis/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-ch3",
+        "page": 12,
+        "label_zh": "章节正文与蓝色写作指引框",
+        "label_en": "Chapter & Writing Guidance Box",
+        "png": "thesis/hosei-thesis/previews/03-ch3.png",
+        "webp": "assets/previews/thesis--hosei-thesis/03-ch3.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-conclusion",
+        "page": 18,
+        "label_zh": "结论与未来工作页",
+        "label_en": "Conclusion & Future Work",
+        "png": "thesis/hosei-thesis/previews/04-conclusion.png",
+        "webp": "assets/previews/thesis--hosei-thesis/04-conclusion.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/msca-grant": {
+    "pdf": "example.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-partb1",
+        "page": 1,
+        "label_zh": "欧盟 MSCA 博士后基金 Part B-1 首页",
+        "label_en": "MSCA Part B-1 Front Page",
+        "png": "homework-exams/msca-grant/previews/01-partb1.png",
+        "webp": "assets/previews/homework-exams--msca-grant/01-partb1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-impact",
+        "page": 2,
+        "label_zh": "Impact 与传播计划章节",
+        "label_en": "Impact & Dissemination Sections",
+        "png": "homework-exams/msca-grant/previews/02-impact.png",
+        "webp": "assets/previews/homework-exams--msca-grant/02-impact.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-impl",
+        "page": 4,
+        "label_zh": "实施工作包与风险管理页",
+        "label_en": "Implementation & Risk Management",
+        "png": "homework-exams/msca-grant/previews/03-impl.png",
+        "webp": "assets/previews/homework-exams--msca-grant/03-impl.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/nstc-proposal": {
+    "pdf": "example/proposal.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-cm03",
+        "page": 1,
+        "label_zh": "台湾国科会 CM03 研究计画表格",
+        "label_en": "Taiwan NSTC CM03 Form",
+        "png": "homework-exams/nstc-proposal/previews/01-cm03.png",
+        "webp": "assets/previews/homework-exams--nstc-proposal/01-cm03.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/cs-techrep": {
+    "pdf": "cs-techrep-example-imrad-pdftex-bibtex.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "IMRaD 计算机技术报告首页与 CC-BY-4.0 页脚",
+        "label_en": "CS TechRep IMRaD Page 1",
+        "png": "papers/cs-techrep/previews/01-page1.png",
+        "webp": "assets/previews/papers--cs-techrep/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "结论段落与参考文献排版",
+        "label_en": "Conclusion & References",
+        "png": "papers/cs-techrep/previews/02-page2.png",
+        "webp": "assets/previews/papers--cs-techrep/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

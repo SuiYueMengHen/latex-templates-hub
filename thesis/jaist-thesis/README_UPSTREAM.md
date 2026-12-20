@@ -1,0 +1,47 @@
+# JAIST Thesis LaTeX Template
+
+English | [中文](README.zh-CN.md) | [日本語](README.ja.md)
+
+Unofficial LaTeX thesis templates for JAIST.
+
+## Download
+
+| | Master's / Research Project | PhD |
+| --- | --- | --- |
+| English | [`jaist-thesis-en-master.zip`](https://github.com/xuing/jaist-thesis-latex/releases/latest/download/jaist-thesis-en-master.zip) | [`jaist-thesis-en-phd.zip`](https://github.com/xuing/jaist-thesis-latex/releases/latest/download/jaist-thesis-en-phd.zip) |
+| 日本語 | [`jaist-thesis-ja-master.zip`](https://github.com/xuing/jaist-thesis-latex/releases/latest/download/jaist-thesis-ja-master.zip) | [`jaist-thesis-ja-phd.zip`](https://github.com/xuing/jaist-thesis-latex/releases/latest/download/jaist-thesis-ja-phd.zip) |
+
+## How to use
+
+- **Overleaf.** Upload the zip directly. Connect Git under Integrations and your agent can assist you too :)
+- **Local.** Unzip and run `latexmk` (or `make` in a cloned repo).
+
+For a Research Project, just change `degree=msc` to `degree=rp` in `main.tex`.
+
+Key files:
+
+- `main.tex` (main entry point: options, macros, abbreviations/symbols, and chapter order)
+- `metadata.tex` (title, author, supervisor, and other metadata)
+- `chapters/` (abstract and chapters)
+- `figures/` (images and TikZ figures)
+- `references.bib` (bibliography)
+- `publications.bib` (your publications)
+
+PhD zips also include:
+
+- `phd-abstract.tex` (1-page English abstract)
+- `phd-hearing.tex` (formal hearing abstract)
+
+## Why use this instead of the official template
+
+The [official JAIST LaTeX template](https://www.jaist.ac.jp/education/degree-private/documents.html) is a single ~60-line `.tex` file with no bibliography setup, no PDF bookmarks, and no chapter split.
+
+This template follows the official cover, page order, and Degree Application Guides (Master's: [EN](https://www.jaist.ac.jp/education/degree-private/data/m.as-guide-e.pdf) / [JA](https://www.jaist.ac.jp/education/degree-private/data/m.as-guide.pdf); PhD: [EN](https://www.jaist.ac.jp/education/degree-private/data/d.as-guide-e.pdf) / [JA](https://www.jaist.ac.jp/education/degree-private/data/d.as-guide.pdf)), and adds:
+
+- Compiles on Overleaf and local TeX Live with 0 warnings, outputting archival PDFs with all fonts embedded.
+- Splits your thesis by chapter, with Overleaf outline navigation from `main.tex` and editor jump-to-PDF from any chapter file.
+- Generates IEEE references and a categorized publication list automatically.
+- Includes PDF bookmarks, automatic cross-references, auto-hiding abbreviation/symbol lists, and working examples for figures, tables, math, theorems, algorithms, and code.
+- Supports draft mode (top date banner and `\TODO` markers) and two-sided print layout.
+
+Inspired by [linwest/JAISTthesisLaTeX](https://github.com/linwest/JAISTthesisLaTeX), updated for current TeX Live, Overleaf, and JAIST guidelines.

@@ -1,0 +1,75 @@
+% !TEX program = pdflatex
+% !BIB program = biber
+% !TEX encoding = UTF-8
+%% Options:
+%%   degree=msc | rp | phd         (Master's Thesis / Research Project / PhD)
+%%   layout=oneside | twoside      (twoside: mirrored margins & odd-page chapters for bound print)
+%%   status=final | draft          (draft: top date banner and visible \TODO notes)
+%%   colorlinks=false | true       (true: colored clickable links; default: black)
+%%   glsreset=none | chapter       (chapter: re-expand abbreviations in each chapter)
+
+\documentclass[
+  degree=msc,
+  layout=oneside,
+  status=final,
+]{jaist-thesis}
+
+\input{metadata}
+\addbibresource{references.bib}
+\addbibresource{publications.bib}
+
+% --- Sample Macros (replace with your own notation) ---
+\newcommand{\MethodName}{\textsc{MethodX}}
+\newcommand{\InputSet}{\mathcal{X}}
+\newcommand{\OutputSet}{\mathcal{Y}}
+\newcommand{\ParamSet}{\Theta}
+\newcommand{\ConfigSet}{\mathcal{C}}
+
+% --- Sample Abbreviations & Symbols (auto-printed if cited via \gls{...}) ---
+\newabbreviation{api}{API}{Application Programming Interface}
+\newabbreviation{cpu}{CPU}{Central Processing Unit}
+\newabbreviation{jaist}{JAIST}{Japan Advanced Institute of Science and Technology}
+\newabbreviation{pdf}{PDF}{Portable Document Format}
+
+\newglossaryentry{sym:input}{type=symbols,name={$\mathcal{X}$},sort={X},description={Set of input instances}}
+\newglossaryentry{sym:output}{type=symbols,name={$\mathcal{Y}$},sort={Y},description={Set of output predictions or results}}
+\newglossaryentry{sym:param}{type=symbols,name={$\Theta$},sort={Theta},description={Set of model or algorithm parameters}}
+\newglossaryentry{sym:config}{type=symbols,name={$\mathcal{C}$},sort={C},description={Set of runtime configuration constraints}}
+
+\begin{document}
+
+% --- Front Matter ---
+\makejaistcover
+\input{chapters/00_abstract}
+\makejaistlists % optional: [listings,algorithms,allglossary,noglossary]
+
+% --- Main Body ---
+\jaistmainmatter
+\chapter{Introduction}\label{ch:intro}
+\input{chapters/01_introduction}
+
+\chapter{Background and Related Work}\label{ch:related}
+\input{chapters/02_related_work}
+
+\chapter{Proposed Method}\label{ch:method}
+\input{chapters/03_method}
+
+\chapter{Experimental Evaluation}\label{ch:eval}
+\input{chapters/04_evaluation}
+
+\chapter{Conclusion}\label{ch:conclusion}
+\input{chapters/05_conclusion}
+
+% --- Back Matter ---
+\chapter*{Acknowledgments}
+\jaistaddstar{Acknowledgments}
+\input{chapters/90_acknowledgments}
+
+\makejaistreferences
+\makejaistpublications
+
+\appendix
+\chapter{Supplementary Material}\label{app:supplementary}
+\input{chapters/99_appendix}
+
+\end{document}

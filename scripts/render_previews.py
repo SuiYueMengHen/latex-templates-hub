@@ -1012,6 +1012,53 @@ SPECS = {
             ("04-end", 6, "末尾页与参考文献区", "Closing & References"),
         ],
     ),
+    "resumes/altacv": (
+        "sample.pdf",
+        [
+            ("01-page1", 1, "AltaCV 双栏现代简历首页（含技能标签与饼图）", "AltaCV 2-Column CV Page 1"),
+            ("02-page2", 2, "发表论文分类列表与推荐人栏", "Publications & Referees Page 2"),
+        ],
+    ),
+    "thesis/jaist-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "JAIST 英文硕士论文封面（无校徽）", "JAIST Master's Thesis Cover"),
+            ("02-toc", 3, "目录与图表清单", "Table of Contents & Lists"),
+            ("03-abbrev", 7, "缩略语表排版", "List of Abbreviations"),
+            ("04-ch2", 11, "第二章相关工作正文", "Chapter 2 Background"),
+            ("05-ack", 16, "致谢页结构", "Acknowledgments Page"),
+        ],
+    ),
+    "thesis/hosei-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "法政大学双语封面（含振假名）", "Hosei Bilingual Cover w/ Furigana"),
+            ("02-toc", 3, "目录结构", "Table of Contents"),
+            ("03-ch3", 12, "章节正文与蓝色写作指引框", "Chapter & Writing Guidance Box"),
+            ("04-conclusion", 18, "结论与未来工作页", "Conclusion & Future Work"),
+        ],
+    ),
+    "homework-exams/msca-grant": (
+        "example.pdf",
+        [
+            ("01-partb1", 1, "欧盟 MSCA 博士后基金 Part B-1 首页", "MSCA Part B-1 Front Page"),
+            ("02-impact", 2, "Impact 与传播计划章节", "Impact & Dissemination Sections"),
+            ("03-impl", 4, "实施工作包与风险管理页", "Implementation & Risk Management"),
+        ],
+    ),
+    "homework-exams/nstc-proposal": (
+        "example/proposal.pdf",
+        [
+            ("01-cm03", 1, "台湾国科会 CM03 研究计画表格", "Taiwan NSTC CM03 Form"),
+        ],
+    ),
+    "papers/cs-techrep": (
+        "cs-techrep-example-imrad-pdftex-bibtex.pdf",
+        [
+            ("01-page1", 1, "IMRaD 计算机技术报告首页与 CC-BY-4.0 页脚", "CS TechRep IMRaD Page 1"),
+            ("02-page2", 2, "结论段落与参考文献排版", "Conclusion & References"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

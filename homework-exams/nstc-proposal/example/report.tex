@@ -1,0 +1,61 @@
+%%
+%% This is file `example/report.tex',
+%% generated with the docstrip utility.
+%%
+%% The original source files were:
+%%
+%% nstc-proposal.dtx  (with options: `report.tex')
+%% 
+%% Copyright 2024–2026 Liang-Ting Chen
+%% 
+%% This work may be distributed and/or modified under the
+%% conditions of the LaTeX Project Public License, either version 1.3c
+%% of this license or (at your option) any later version.
+%% The latest version of this license is in
+%%   https://www.latex-project.org/lppl.txt
+%% and version 1.3c or later is part of all distributions of LaTeX
+%% version 2008 or later.
+%% 
+%% This work has the LPPL maintenance status `maintained'.
+%% 
+%% The Current Maintainer of this work is Liang-Ting Chen (陳亮廷).
+%% 
+%% This work consists of the files nstc-proposal.dtx and nstc-proposal.ins
+%% and the derived files nstc-cm03.cls, nstc-cm302.cls, nstc-report.cls,
+%% example/proposal.tex, example/bibliography.tex, and example/report.tex.
+%% 
+\documentclass{nstc-report}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\frontmatter
+\section{前言}
+說明研究背景。
+\section{研究目的}
+說明研究問題與目標。
+\section{文獻探討}
+評述相關研究，並引用參考文獻。
+\section{研究方法}
+說明研究設計與執行方式。
+\section{結果與討論}
+\subsection{研究成果}
+說明主要發現、參與人員之貢獻、工作完成情形及成果發表狀況。
+\subsection{結論與建議}
+說明結論、建議及後續研究方向。
+\subsection{執行困難與阻礙}
+說明執行計畫過程遇到之困難或阻礙。
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{\refname}
+\nocite{*}
+\bibliographystyle{plain}
+\bibliography{sample}
+\clearpage
+\appendix
+\section{補充資料}
+附上與本計畫相關之補充資料，頁碼接續正文。
+\end{document}
+
+
+\endinput
+%%
+%% End of file `example/report.tex'.

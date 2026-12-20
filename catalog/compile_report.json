@@ -1024,5 +1024,59 @@
     "time_s": 14.2,
     "pdf": "epsrc.pdf",
     "tail": ""
+  },
+  "resumes/altacv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 199.3,
+    "time_s": 18.7,
+    "pdf": "sample.pdf",
+    "tail": ""
+  },
+  "thesis/jaist-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 19,
+    "size_kb": 84.4,
+    "time_s": 33.3,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/hosei-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 23,
+    "size_kb": 269.0,
+    "time_s": 25.4,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "homework-exams/msca-grant": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 80.2,
+    "time_s": 4.0,
+    "pdf": "example.pdf",
+    "tail": ""
+  },
+  "homework-exams/nstc-proposal": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 86.9,
+    "time_s": 18.6,
+    "pdf": "example/proposal.pdf",
+    "tail": ""
+  },
+  "papers/cs-techrep": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 147.3,
+    "time_s": 13.2,
+    "pdf": "cs-techrep-example-imrad-pdftex-bibtex.pdf",
+    "tail": ""
   }
 }

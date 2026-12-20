@@ -3790,6 +3790,241 @@ TEMPLATES = [
             "默认编译零错误零警告，多遍运行 pdfLaTeX 与 bibtex 后双文献表自动就位。"
         ],
     },
+    {
+        "id": "resumes/altacv",
+        "category": "resumes", "slug": "altacv",
+        "name_zh": "AltaCV 双栏现代学术与求职简历类",
+        "name_en": "AltaCV Modern Two-Column CV/Resume Class",
+        "tagline_zh": "LPPL-1.3+ 社区高星经典双栏简历类，含技能标签、语言点阵与时间饼图",
+        "tagline_en": "LPPL-1.3+ flagship 2-column CV class with skill chips, rating dots, and chart",
+        "description_zh": "由马来西亚学者 LianTze Lim 长期维护的 LaTeX 生态旗舰双栏简历文档类（liantze/AltaCV，LPPL-1.3+ 协议）。支持自定义主题强调色、FontAwesome 图标联系栏、经验与项目卡片、技能标签云、语言熟练度圆点、TikZ 时间分配饼图及分类型论文清单。本仓库已移除上游名人头像与 Nice Things 第三方图标 PNG，并将示例邮箱脱敏为占位符。",
+        "description_en": "Popular two-column modern CV class maintained by LianTze Lim (LPPL-1.3+). Features customizable accent colors, FontAwesome contact bar, skill chips, language rating dots, TikZ pie chart, and categorized publication lists. Removed upstream celebrity photos and third-party PNG icons; sanitized example emails.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3+", "origin": "github",
+        "author": "LianTze Lim", "upstream_url": "https://github.com/liantze/AltaCV", "stars": 0,
+        "entry": "sample.tex", "cls_file": "altacv.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf sample.tex", "manual_cmd": "pdflatex sample.tex && biber sample && pdflatex sample.tex && pdflatex sample.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "双栏", "FontAwesome", "现代", "LPPL-1.3+", "经典"],
+        "highlights_zh": [
+            "GitHub 万星级现代双栏 CV 标杆，视觉层次鲜明且信息密度极高",
+            "内置 \\cvskill 评分圆点、\\cvtag 技能标签、\\wheelchart 环形图与双栏排版",
+            "完全移除名人照片与外部位图依赖，纯 FontAwesome 矢量图标渲染",
+            "pdfLaTeX 干净编译（rc=0，2 页，199.3 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Widely adopted modern 2-column CV benchmark with crisp hierarchy",
+            "Built-in \\cvskill dots, \\cvtag chips, \\wheelchart diagram, and pub lists",
+            "Clean vector FontAwesome icons; celebrity photos and PNGs removed",
+            "Clean pdfLaTeX build (rc=0, 2 pages, 199.3 KB) with zero missing glyphs"
+        ],
+        "options_table": [
+            ("altacv.cls", "核心文档类", "-", "集中管理双栏间距、图标、配色与字体"),
+            ("normalphoto / ragged2e", "类选项", "-", "控制圆形/方形头像与文字对齐"),
+            ("pubs-num.cfg / authoryear", "文献配置", "-", "配合 biber 自动分类输出期刊/会议论文")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL-1.3+ 协议，请原样保留 altacv.cls 文件名与版权说明。",
+            "如需添加个人证件照，自行准备授权照片后取消 \\photoR 注释即可。"
+        ],
+        "troubleshooting_zh": [
+            "在只读 TEXMFVAR 沙箱中若触发字体缓存提示，请指定可写 TEXMFVAR 与 VARTEXFONTS。"
+        ],
+    },
+    {
+        "id": "thesis/jaist-thesis",
+        "category": "thesis", "slug": "jaist-thesis",
+        "name_zh": "日本北陆先端科学技术大学院大学学位论文模板",
+        "name_en": "JAIST Master's/Doctoral Thesis Template (Japan)",
+        "tagline_zh": "MIT 日本国立先端研英文版学位论文类，模块化结构且零校徽（XeLaTeX）",
+        "tagline_en": "MIT clean English thesis class for JAIST (XeLaTeX, modular, logo-free)",
+        "description_zh": "面向日本北陆先端科学技术大学院大学（JAIST）的开源学位论文模板英文版（xuing/jaist-thesis-latex，MIT 协议）。清晰分离封面、摘要、目录、图表清单、缩略语表、章节、致谢与附录，并附纯 TikZ architecture.tex 示例图，零真实校徽、零警告零溢出。",
+        "description_en": "Open-source English thesis template for Japan Advanced Institute of Science and Technology (MIT). Modular structure covering cover, abstract, TOC, lists of figures/tables/abbreviations, chapters, acknowledgments, appendix, and pure-TikZ architecture.tex. Zero logos or warnings.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "xuing", "upstream_url": "https://github.com/xuing/jaist-thesis-latex", "stars": 0,
+        "entry": "main.tex", "cls_file": "jaist-thesis.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && bibtex main && xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "日本", "JAIST", "XeLaTeX", "MIT", "模块化"],
+        "highlights_zh": [
+            "补强日本国立研究型大学院全英文学位论文模板空白",
+            "结构完整：封面、摘要、目录、图表/缩略语清单、5 章正文与附录",
+            "零真实校徽文件，含纯 TikZ 架构图源码便于按课题改造",
+            "XeLaTeX 干净编译（rc=0，19 页，84.4 KB），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Covers Japanese national research institute English thesis formatting",
+            "Full scaffold: cover, abstract, TOC, abbreviations, 5 chapters, appendix",
+            "Logo-free with pure-TikZ architecture.tex ready for customization",
+            "Zero-warning clean XeLaTeX build (rc=0, 19 pages, 84.4 KB)"
+        ],
+        "options_table": [
+            ("jaist-thesis.cls", "核心论文类", "-", "管理封面、页边距、标题层级与页眉页脚"),
+            ("chapters/*.tex", "分章正文", "-", "按章解耦内容便于团队与 AI 协作")
+        ],
+        "ai_tips_zh": [
+            "已排除上游 Makefile 与 latexmkrc，直接使用 latexmk -norc -no-shell-escape -xelatex main.tex 即可。",
+            "如需日文版论文，可参考上游仓库 japanese/ 子目录。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零警告，直接输出标准学术排版 PDF。"
+        ],
+    },
+    {
+        "id": "thesis/hosei-thesis",
+        "category": "thesis", "slug": "hosei-thesis",
+        "name_zh": "日本法政大学理工学研究科双语修士论文模板",
+        "name_en": "Hosei University Bilingual Thesis Template (LuaLaTeX)",
+        "tagline_zh": "MIT 日英双语封面（含振假名）与写作指引框修士论文模板（LuaLaTeX + upBibTeX）",
+        "tagline_en": "MIT bilingual thesis class with furigana cover and chapter guidance boxes",
+        "description_zh": "日本法政大学理工学研究科硕士论文开源模板（zi-ang-liu/hosei-thesis-template 英文版，MIT 协议）。使用 LuaLaTeX + upBibTeX 规范处理日英混排与文献，封面支持姓名振假名（Furigana）与日英双标题，每章内置淡蓝色 Writing guidance 写作提示框与矢量实验结果曲线，零真实校徽、零警告零溢出。",
+        "description_en": "Open-source bilingual master's thesis template for Hosei University (MIT, en/ edition). Built for LuaLaTeX + upBibTeX with Japanese furigana cover typography, bilingual title, blue writing-guidance boxes inside chapters, and vector result plots. Zero logos or warnings.",
+        "lang": "en/ja", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "Zi-Ang Liu", "upstream_url": "https://github.com/zi-ang-liu/hosei-thesis-template", "stars": 0,
+        "entry": "main.tex", "cls_file": "hosei-thesis.cls", "work_dir": ".",
+        "compile_cmd": "lualatex -no-shell-escape main.tex && upbibtex main && lualatex -no-shell-escape main.tex && lualatex -no-shell-escape main.tex", "manual_cmd": "lualatex main.tex && upbibtex main && lualatex main.tex && lualatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "日本", "LuaLaTeX", "upbibtex", "双语", "MIT"],
+        "highlights_zh": [
+            "精致日英双语封面，原生支持作者姓名片假名振假名排印",
+            "每章内置蓝色 Writing guidance 学术写作指导框（提交前一键移除）",
+            "含矢量实验曲线（figures/results-*.pdf）与完整 6 章+附录结构",
+            "LuaLaTeX + upBibTeX 干净编译（rc=0，23 页，269.0 KB），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Refined bilingual cover supporting Japanese furigana ruby text",
+            "Built-in blue Writing guidance callouts across every chapter",
+            "Complete 6-chapter scaffold with vector result figures",
+            "Zero-warning clean LuaLaTeX + upBibTeX build (rc=0, 23 pages, 269.0 KB)"
+        ],
+        "options_table": [
+            ("hosei-thesis.cls", "核心论文类", "-", "管理双语封面、振假名与写作提示框"),
+            ("upbibtex", "文献引擎", "必选", "确保日英混排参考文献 junsrt 正确排序")
+        ],
+        "ai_tips_zh": [
+            "不要用默认 bibtex 替代 upbibtex，否则会出现文献未解析问题。",
+            "提交终稿前按指引关闭各章节中的 Writing guidance 蓝色提示框。"
+        ],
+        "troubleshooting_zh": [
+            "只读缓存沙箱运行 LuaLaTeX 时，请将 TEXMFVAR、TEXMFCACHE 与 XDG_CACHE_HOME 指向可写目录。"
+        ],
+    },
+    {
+        "id": "homework-exams/msca-grant",
+        "category": "homework-exams", "slug": "msca-grant",
+        "name_zh": "欧盟 Horizon MSCA 博士后基金申请书模板",
+        "name_en": "EU Horizon MSCA Postdoctoral Fellowship Template",
+        "tagline_zh": "CC0-1.0 欧盟玛丽居里博士后基金 Part B-1 标准章节骨架（零警告）",
+        "tagline_en": "CC0-1.0 EU Horizon MSCA-PF Part B-1 proposal scaffold (zero warnings)",
+        "description_zh": "面向申请欧盟地平线计划玛丽居里博士后基金（HORIZON-MSCA-2025/2026-PF-01）的极简 LaTeX 申请书模板（dglez91/MSCA-LaTex-template，CC0-1.0 协议）。严格对齐官方 Part B-1 结构（1. Excellence、2. Impact、3. Implementation）及页眉/页码规范，与美式 NIH R01 及英国 EPSRC 共同补齐欧美主流科研基金版图。",
+        "description_en": "Clean EU Horizon MSCA Postdoctoral Fellowship Part B-1 proposal scaffold (CC0-1.0). Follows official V5.0 section structure (Excellence, Impact, Implementation) with compliant headers and page numbering, complementing NIH R01 and UK EPSRC templates.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "CC0-1.0", "origin": "github",
+        "author": "dglez91", "upstream_url": "https://github.com/dglez91/MSCA-LaTex-template", "stars": 0,
+        "entry": "example.tex", "cls_file": "msca-pf.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf example.tex", "manual_cmd": "pdflatex example.tex && pdflatex example.tex",
+        "compile_status": "verified",
+        "tags": ["基金申请", "欧盟", "MSCA", "博士后", "CC0-1.0", "零警告"],
+        "highlights_zh": [
+            "补齐欧盟 Horizon 科研基金申报模板（与美英基金互补）",
+            "精准映射官方 Part B-1 全套三级评估小节与页眉页脚格式",
+            "仅 msca-pf.cls 与 example.tex 两文件，CC0-1.0 零限制自由改编",
+            "pdfLaTeX 干净编译（rc=0，4 页，80.2 KB，4.0s），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "Completes US/UK/EU grant coverage with Horizon MSCA-PF Part B-1",
+            "Matches official evaluation criteria headings and Part B pagination",
+            "Tiny 2-file CC0-1.0 codebase with zero licensing friction",
+            "Zero-warning clean pdfLaTeX build (rc=0, 4 pages, 80.2 KB, 4.0s)"
+        ],
+        "options_table": [
+            ("msca-pf.cls", "基金文档类", "-", "配置 EU 申报页眉、页码与紧凑标题"),
+            ("example.tex", "正文骨架", "-", "含 Excellence / Impact / Implementation 全节")
+        ],
+        "ai_tips_zh": [
+            "申报前请对照当年最新 EU Funding & Tenders 官方指南核对 Part B-1 页数上限（通常 10 页）。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零警告，直接输出标准欧盟基金排版 PDF。"
+        ],
+    },
+    {
+        "id": "homework-exams/nstc-proposal",
+        "category": "homework-exams", "slug": "nstc-proposal",
+        "name_zh": "台湾国科会（NSTC）研究计画与报告模板",
+        "name_en": "Taiwan NSTC Grant Proposal & Report Classes",
+        "tagline_zh": "LPPL-1.3c+ 繁体中文表 CM03 / CM302 / 结案报告三合一文档类（XeLaTeX）",
+        "tagline_en": "LPPL-1.3c+ Traditional Chinese Taiwan NSTC CM03/CM302/report classes (XeLaTeX)",
+        "description_zh": "专为台湾地区国家科学及技术委员会（国科会 NSTC）专题研究计画设计的繁体中文文档类套件（L-TChen/nstc-proposal，LPPL-1.3c+ 协议）。通过 pdftex -no-shell-escape 从官方 .dtx/.ins 安全解包生成 nstc-cm03.cls（计画书）、nstc-cm302.cls 与 nstc-report.cls（成果报告），原生支持中英文撰写并准确呈现表 CM03 页脚与页数。",
+        "description_en": "Traditional Chinese LaTeX document classes for Taiwan NSTC grant proposals and final reports (LPPL-1.3c+). Safely unpacked via pdftex -no-shell-escape into nstc-cm03.cls, nstc-cm302.cls, and nstc-report.cls with official CM03 footer formatting.",
+        "lang": "zh-TW/en", "engine": "XeLaTeX", "license": "LPPL-1.3c+", "origin": "github",
+        "author": "L-TChen", "upstream_url": "https://github.com/L-TChen/nstc-proposal", "stars": 0,
+        "entry": "example/proposal.tex", "cls_file": "nstc-cm03.cls", "work_dir": "example",
+        "compile_cmd": "TEXINPUTS=.:..//: latexmk -norc -no-shell-escape -xelatex proposal.tex", "manual_cmd": "TEXINPUTS=.:..//: xelatex proposal.tex && TEXINPUTS=.:..//: xelatex proposal.tex",
+        "compile_status": "verified",
+        "tags": ["基金申请", "台湾", "繁体中文", "NSTC", "XeLaTeX", "LPPL-1.3c+"],
+        "highlights_zh": [
+            "填补台湾地区繁体中文科研基金申报表（表 CM03）模板空白",
+            "一次性提供 CM03 计画书、CM302 与结案报告三个独立 .cls 文档类",
+            "自动生成“表 CM03”与“共 X 页 第 Y 页”标准申报页脚",
+            "XeLaTeX 干净编译（rc=0，1 页，86.9 KB），0 缺字 0 未解引用"
+        ],
+        "highlights_en": [
+            "Fills the Traditional Chinese Taiwan NSTC CM03 proposal gap",
+            "Provides 3 classes: nstc-cm03.cls, nstc-cm302.cls, and nstc-report.cls",
+            "Automatically formats official CM03 running footer and page counters",
+            "Clean XeLaTeX build (rc=0, 1 page, 86.9 KB)"
+        ],
+        "options_table": [
+            ("nstc-cm03.cls", "表 CM03 计画书", "示例入口", "研究背景、方法与预期成果结构"),
+            ("nstc-cm302.cls", "表 CM302 类", "-", "配套申报附件表格格式"),
+            ("nstc-report.cls", "成果报告类", "-", "配合 example/report.tex 使用")
+        ],
+        "ai_tips_zh": [
+            "请先进入 example/ 子目录并设置 TEXINPUTS=.:..//: 让 XeLaTeX 找到上层 .cls 文件。",
+            "如缺少特定繁体中文字体，请在导言区切换为 Noto Serif CJK TC 或系统可用开源明体。"
+        ],
+        "troubleshooting_zh": [
+            "遵守 LPPL-1.3c+ 协议，请原样保留各 .cls 文件名与版权说明。"
+        ],
+    },
+    {
+        "id": "papers/cs-techrep",
+        "category": "papers", "slug": "cs-techrep",
+        "name_zh": "cs-techrep 计算机科学 IMRaD 技术报告类",
+        "name_en": "cs-techrep Computer Science Technical Report Class (CTAN)",
+        "tagline_zh": "LPPL-1.3c 德国 CTAN 收录计算机学院技术报告与实验规范文档类（IEEE 风格）",
+        "tagline_en": "LPPL-1.3c CTAN CS technical report class in clean IEEE-style IMRaD layout",
+        "description_zh": "收录于 CTAN 的德国安贝格-魏登应用技术大学计算机学院技术报告文档类（cyberlytics/cs-techrep，LPPL-1.3c 协议）。沿袭清爽 IEEE 双栏技术排版，内置摘要/关键词/结论写作指引图标与底部 CC-BY-4.0 版权署名栏，支持 IMRaD、双盲审稿与实验室设计文档等多种场景。本仓库精选收录 pdftex-bibtex IMRaD 干净示例。",
+        "description_en": "CTAN-listed Computer Science technical report class (LPPL-1.3c) styled after IEEE two-column IMRaD reports with built-in writing guidance markers and CC-BY-4.0 attribution footer. Ships the clean pdftex-bibtex IMRaD example.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Christoph P. Neumann", "upstream_url": "https://github.com/cyberlytics/cs-techrep", "stars": 0,
+        "entry": "cs-techrep-example-imrad-pdftex-bibtex.tex", "cls_file": "cs-techrep.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf cs-techrep-example-imrad-pdftex-bibtex.tex", "manual_cmd": "pdflatex cs-techrep-example-imrad-pdftex-bibtex.tex && bibtex cs-techrep-example-imrad-pdftex-bibtex && pdflatex cs-techrep-example-imrad-pdftex-bibtex",
+        "compile_status": "verified",
+        "tags": ["技术报告", "计算机", "IMRaD", "CTAN", "IEEE风", "LPPL-1.3c"],
+        "highlights_zh": [
+            "CTAN 正式收录，专为院系技术报告、白皮书与实验规范设计",
+            "内置醒目的摘要/引言/结论写作建议标注符号，新手友好",
+            "原生附带规范的底部 CC-BY-4.0 许可声明与推荐引用文本栏",
+            "pdfLaTeX 干净编译（rc=0，2 页，147.3 KB），0 缺字 0 溢出 0 未解引用"
+        ],
+        "highlights_en": [
+            "CTAN-listed class tailored for CS technical reports and lab whitepapers",
+            "Built-in inline IMRaD writing guidance markers for students",
+            "Formatted CC-BY-4.0 license and suggested citation footer",
+            "Zero-warning clean pdfLaTeX build (rc=0, 2 pages, 147.3 KB)"
+        ],
+        "options_table": [
+            ("cs-techrep.cls", "核心报告类", "-", "基于 IEEEtran 定制技术报告编号与页脚"),
+            ("cpn_*.bib / embedded.bib", "示例文献库", "-", "配合 bibtex 完整演示引用格式")
+        ],
+        "ai_tips_zh": [
+            "遵守 LPPL-1.3c 协议，请原样保留 cs-techrep.cls 文件名与版权说明。",
+            "示例内联系邮箱已为中性占位符 anonymous@example.com。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零警告，适合院系或课题组快速发布带编号的技术报告。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

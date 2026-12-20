@@ -454,5 +454,29 @@
   "homework-exams/epsrc-grant": {
     "url": "https://github.com/DilhanM/epsrc_latex",
     "commit": "1031cae392885f89ce76ac50fe0765bad3bfd03d"
+  },
+  "resumes/altacv": {
+    "url": "https://github.com/liantze/AltaCV",
+    "commit": "91373530c55843533a4de12a29d28896f9b14c0d"
+  },
+  "thesis/jaist-thesis": {
+    "url": "https://github.com/xuing/jaist-thesis-latex",
+    "commit": "220b8aef4ea94f813f2111d619c8028bd9ff33f3"
+  },
+  "thesis/hosei-thesis": {
+    "url": "https://github.com/zi-ang-liu/hosei-thesis-template",
+    "commit": "129396ed416f8ad449aff00876d4efb1c82c33b6"
+  },
+  "homework-exams/msca-grant": {
+    "url": "https://github.com/dglez91/MSCA-LaTex-template",
+    "commit": "5bde6bcd7023b8aa964cdc952229e627195b25aa"
+  },
+  "homework-exams/nstc-proposal": {
+    "url": "https://github.com/L-TChen/nstc-proposal",
+    "commit": "50e9dd665da988853ae030dd6cc7cfb7954be20b"
+  },
+  "papers/cs-techrep": {
+    "url": "https://github.com/cyberlytics/cs-techrep",
+    "commit": "33ef5cd961b73081511fc97a89a6bbd065062af9"
   }
 }
