@@ -1,0 +1,562 @@
+%% ============================================================================
+%%  beamerthememarrakech.sty  --  Marrakech: a palette-driven poster theme
+%% ----------------------------------------------------------------------------
+%%  Author  : Amine Sadikine (https://orcid.org/0009-0001-4313-0476)
+%%  Source  : https://github.com/asadikine/marrakech-poster
+%%  Version : 1.0 (2026/10/09)
+%%  License : MIT (see LICENSE)
+%%
+%%  One palette drives every colour of the poster (block bars, frames,
+%%  bullets, header, footer, links), so the same poster can be restyled for
+%%  any conference by changing one word. The look descends from the
+%%  "confposter" beamer theme by Nathaniel Johnston (2009) and the
+%%  Computational Physics & Biophysics Group, Jacobs University; the code is
+%%  a rewrite built on tcolorbox.
+%%
+%%  Quick use:
+%%      \usepackage[orientation=portrait,size=a0,scale=1.4]{beamerposter}
+%%      \usetheme[palette=marrakech]{marrakech}
+%%
+%%  Theme options (all optional):
+%%      palette   = marrakech | athens | chefchaouen | essaouira | fes | agadir
+%%                  | kyoto | nordic | forest | classic | mono
+%%                  | <your own, see \definepalette>
+%%      columns   = number of base columns            (default 3)
+%%      colsep    = gap between columns, fraction of the paper width (0.024)
+%%      header    = plain | filled                    (default plain)
+%%      font      = serif | sans                      (default serif)
+%%      smallcaps = true | false  small caps in titles (default true)
+%%      corners   = rounded | square                  (default rounded)
+%%
+%%  Palette from colorhunt.co (4 colours, any order, URL or hex codes):
+%%      \usecolorhunt{264653-2a9d8f-e9c46a-f4a261}
+%% ============================================================================
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthememarrakech}[2026/10/09 v1.0 Marrakech poster theme]
+
+%% ---------------------------------------------------------------- options --
+\def\mk@palette{marrakech}
+\def\mk@columns{3}
+\def\mk@colsep{0.024}
+\def\mk@header{plain}
+\def\mk@font{serif}
+\newif\ifmk@smallcaps \mk@smallcapstrue
+\newif\ifmk@rounded   \mk@roundedtrue
+
+\DeclareOptionBeamer{palette}{\def\mk@palette{#1}}
+\DeclareOptionBeamer{columns}{\def\mk@columns{#1}}
+\DeclareOptionBeamer{colsep}{\def\mk@colsep{#1}}
+\DeclareOptionBeamer{header}{\def\mk@header{#1}}
+\DeclareOptionBeamer{font}{\def\mk@font{#1}}
+\DeclareOptionBeamer{smallcaps}[true]{\csname mk@smallcaps#1\endcsname}
+\DeclareOptionBeamer{corners}{%
+  \def\mk@tmp{square}\def\mk@arg{#1}%
+  \ifx\mk@tmp\mk@arg\mk@roundedfalse\else\mk@roundedtrue\fi}
+\ProcessOptionsBeamer
+
+%% --------------------------------------------------------------- packages --
+\RequirePackage{iftex}
+\RequirePackage{tikz}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{ragged2e}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{booktabs}
+\RequirePackage{qrcode}
+
+% Fonts: Latin Modern everywhere (pdfLaTeX, XeLaTeX and LuaLaTeX).
+\ifPDFTeX
+  \RequirePackage[T1]{fontenc}
+  \RequirePackage{lmodern}
+  \RequirePackage{textcomp}
+\else
+  \RequirePackage{fontspec}   % defaults to Latin Modern
+\fi
+\usefonttheme{professionalfonts}
+\def\mk@tmp{serif}
+\ifx\mk@font\mk@tmp \usefonttheme{serif}\fi
+
+% Icons: Font Awesome 5 when available, a simple fallback otherwise.
+\IfFileExists{fontawesome5.sty}{%
+  \RequirePackage{fontawesome5}%
+  \def\mk@icon@mail{\faEnvelope}%
+  \def\mk@icon@web{\faGlobe}%
+  \def\mk@icon@github{\faGithub}%
+}{%
+  \RequirePackage{marvosym}%
+  \def\mk@icon@mail{\Letter}%
+  \def\mk@icon@web{\Mundus}%
+  \def\mk@icon@github{\textbullet}%
+}
+
+%% ================================================================ PALETTES ==
+%%  A palette is a list of colour roles. Values are either a 6-digit HTML hex
+%%  code (B39963) or any xcolor expression (blue!60!black, posterPrimary!20).
+%%
+%%   primary, primary text      key block title bar  (exampleblock)
+%%   secondary, secondary text  normal block title bar (block)
+%%   frame, frame text          framed block          (alertblock)
+%%   accent                     bullets, arrows, sub-heading rules
+%%   light                      \keybox background
+%%   title                      poster title
+%%   rule                       line under the header
+%%   link                       hyperlinks and citations
+%%   text, background           body text and paper
+%%   header, header text        header band (only with header=filled)
+%%   footer, footer text        footer band
+%%  Roles you leave out are derived from the others.
+%% ============================================================================
+
+\ExplSyntaxOn
+\cs_new_protected:Npn \mk_set_color:nn #1#2
+  {
+    \regex_match:nnTF { \A [0-9A-Fa-f]{6} \Z } {#2}
+      { \definecolor{#1}{HTML}{#2} }
+      { \colorlet{#1}{#2} }
+  }
+\cs_set_eq:NN \mk@setcolor \mk_set_color:nn
+\ExplSyntaxOff
+
+\def\mk@derived{frame,frametext,accent,light,title,rule,link,header,headertext,footer,footertext}
+
+\pgfkeys{/mkposter/.is family, /mkposter,
+  primary/.code         = {\mk@setcolor{posterPrimary}{#1}},
+  primary text/.code    = {\mk@setcolor{posterPrimaryText}{#1}},
+  secondary/.code       = {\mk@setcolor{posterSecondary}{#1}},
+  secondary text/.code  = {\mk@setcolor{posterSecondaryText}{#1}},
+  text/.code            = {\mk@setcolor{posterText}{#1}},
+  background/.code      = {\mk@setcolor{posterBackground}{#1}},
+  frame/.code           = {\mk@setcolor{posterFrame}{#1}\def\mk@has@frame{}},
+  frame text/.code      = {\mk@setcolor{posterFrameText}{#1}\def\mk@has@frametext{}},
+  accent/.code          = {\mk@setcolor{posterAccent}{#1}\def\mk@has@accent{}},
+  light/.code           = {\mk@setcolor{posterLight}{#1}\def\mk@has@light{}},
+  title/.code           = {\mk@setcolor{posterTitle}{#1}\def\mk@has@title{}},
+  rule/.code            = {\mk@setcolor{posterRule}{#1}\def\mk@has@rule{}},
+  link/.code            = {\mk@setcolor{posterLink}{#1}\def\mk@has@link{}},
+  header/.code          = {\mk@setcolor{posterHeader}{#1}\def\mk@has@header{}},
+  header text/.code     = {\mk@setcolor{posterHeaderText}{#1}\def\mk@has@headertext{}},
+  footer/.code          = {\mk@setcolor{posterFooter}{#1}\def\mk@has@footer{}},
+  footer text/.code     = {\mk@setcolor{posterFooterText}{#1}\def\mk@has@footertext{}},
+  % layout knobs
+  block skip/.code      = {\setlength\mk@blockskip{#1}},
+  corner radius/.code   = {\setlength\mk@arc{#1}},
+  frame width/.code     = {\setlength\mk@framewidth{#1}},
+  header style/.code    = {\edef\mk@header{#1}\mk@applybeamercolors},
+}
+
+% Fill the derived roles that the palette did not set.
+\def\mk@derive#1#2{\@ifundefined{mk@has@#1}{\colorlet{#2}}{\@gobble}}
+\newcommand\mk@fillderived{%
+  \mk@derive{frame}{posterFrame}{posterSecondary}%
+  \mk@derive{frametext}{posterFrameText}{posterSecondaryText}%
+  \mk@derive{accent}{posterAccent}{posterPrimary}%
+  \mk@derive{light}{posterLight}{posterSecondary!35!posterBackground}%
+  \mk@derive{title}{posterTitle}{posterText}%
+  \mk@derive{rule}{posterRule}{posterTitle}%
+  \mk@derive{link}{posterLink}{posterAccent!80!black}%
+  \mk@derive{header}{posterHeader}{posterPrimary}%
+  \mk@derive{headertext}{posterHeaderText}{posterPrimaryText}%
+  \mk@derive{footer}{posterFooter}{posterSecondary}%
+  \mk@derive{footertext}{posterFooterText}{posterSecondaryText}%
+}
+\newcommand\mk@resetpalette{%
+  \@for\mk@r:=\mk@derived\do{%
+    \expandafter\let\csname mk@has@\mk@r\endcsname\@undefined}%
+  \pgfkeys{/mkposter,
+    primary=444444, primary text=FFFFFF,
+    secondary=DDDDDD, secondary text=000000,
+    text=000000, background=FFFFFF}%
+}
+
+%% \definepalette{name}{key=value list}
+\newcommand\definepalette[2]{\expandafter\def\csname mk@pal@#1\endcsname{#2}}
+
+%% \usepalette{name}  -- switch to a predefined palette
+\newcommand\usepalette[1]{%
+  \@ifundefined{mk@pal@#1}{%
+    \PackageError{beamerthememarrakech}{Unknown palette `#1'}%
+      {Define it first with \string\definepalette{#1}{...}.}}{%
+    \mk@resetpalette
+    \edef\mk@tmp{\noexpand\pgfkeys{/mkposter,\csname mk@pal@#1\endcsname}}%
+    \mk@tmp
+    \mk@fillderived
+    \mk@applybeamercolors}%
+}
+
+%% \posterset{key=value,...}  -- tweak single colours or layout knobs
+\newcommand\posterset[1]{\pgfkeys{/mkposter,#1}\mk@applybeamercolors}
+
+%% ------------------------------------------------- \usecolorhunt{...} ------
+%%  Takes the 4 colours of a palette from colorhunt.co (or anywhere else):
+%%  a palette URL, "264653-2a9d8f-e9c46a-f4a261", "#264653 #2a9d8f ...".
+%%    \usecolorhunt{...}   colours are sorted from dark to light:
+%%                         darkest -> primary, 2nd -> accent,
+%%                         3rd -> secondary, lightest -> light (softened)
+%%    \usecolorhunt*{...}  keeps your order: primary, secondary, accent, light
+%%  Text on coloured bars is set to black or white for contrast.
+\ExplSyntaxOn
+\tl_new:N  \l__mk_hunt_tl
+\seq_new:N \l__mk_hunt_seq
+\cs_new:Npn \__mk_lum:n #1
+  {
+    ( 0.2126 * \int_eval:n { "\str_range:nnn {#1} {1} {2} }
+    + 0.7152 * \int_eval:n { "\str_range:nnn {#1} {3} {4} }
+    + 0.0722 * \int_eval:n { "\str_range:nnn {#1} {5} {6} } ) / 255
+  }
+\cs_new:Npn \__mk_on:n #1
+  { \fp_compare:nNnTF { \__mk_lum:n {#1} } > { 0.55 } { 000000 } { FFFFFF } }
+\cs_generate_variant:Nn \__mk_on:n { e }
+\cs_new:Npn \__mk_item:n #1 { \seq_item:Nn \l__mk_hunt_seq {#1} }
+\NewDocumentCommand \usecolorhunt { s m }
+  {
+    \tl_set:Nn \l__mk_hunt_tl {#2}
+    \regex_replace_all:nnN { .*/ } { } \l__mk_hunt_tl
+    \regex_replace_all:nnN { [^0-9A-Fa-f] } { } \l__mk_hunt_tl
+    \tl_set:Nx \l__mk_hunt_tl { \str_uppercase:f { \l__mk_hunt_tl } }
+    \int_compare:nNnTF { \tl_count:N \l__mk_hunt_tl } = { 24 }
+      {
+        \seq_clear:N \l__mk_hunt_seq
+        \int_step_inline:nn { 4 }
+          {
+            \seq_put_right:Nx \l__mk_hunt_seq
+              { \tl_range:Nnn \l__mk_hunt_tl { 6*##1-5 } { 6*##1 } }
+          }
+        \cs_set:Npn \__mk_define:n ##1
+          { \use:e { \exp_not:N \definecolor {posterHunt##1} {HTML} { \__mk_item:n {##1} } } }
+        \IfBooleanTF {#1}
+          {
+            \int_step_function:nN { 4 } \__mk_define:n
+            \mk@resetpalette
+            \use:e
+              {
+                \exp_not:N \pgfkeys { /mkposter,
+                  primary = \__mk_item:n {1}, primary~text = \__mk_on:e { \__mk_item:n {1} },
+                  secondary = \__mk_item:n {2}, secondary~text = \__mk_on:e { \__mk_item:n {2} },
+                  accent = \__mk_item:n {3}, light = \__mk_item:n {4},
+                  rule = \__mk_item:n {1} }
+              }
+          }
+          {
+            \seq_sort:Nn \l__mk_hunt_seq
+              {
+                \fp_compare:nNnTF { \__mk_lum:n {##1} } > { \__mk_lum:n {##2} }
+                  { \sort_return_swapped: } { \sort_return_same: }
+              }
+            \int_step_function:nN { 4 } \__mk_define:n
+            \mk@resetpalette
+            \use:e
+              {
+                \exp_not:N \pgfkeys { /mkposter,
+                  primary = \__mk_item:n {1}, primary~text = \__mk_on:e { \__mk_item:n {1} },
+                  secondary = \__mk_item:n {3}, secondary~text = \__mk_on:e { \__mk_item:n {3} },
+                  accent = \__mk_item:n {2},
+                  light = posterHunt4!45!white,
+                  rule = \__mk_item:n {1} }
+              }
+          }
+        \mk@fillderived
+        \mk@applybeamercolors
+      }
+      {
+        \PackageError{beamerthememarrakech}
+          {\string\usecolorhunt\space expects 4 hex colours, got `#2'}
+          {Example:~\string\usecolorhunt{264653-2a9d8f-e9c46a-f4a261}}
+      }
+  }
+\ExplSyntaxOff
+
+%% ----------------------------------------------------- built-in palettes --
+%% Colours are inspired by cities; none is an official conference brand.
+
+% Marrakech -- ochre-red walls, saffron and desert sand (default)
+\definepalette{marrakech}{
+  primary=B5482A, primary text=FFFFFF,
+  secondary=EBCDAE, secondary text=4A1D0F,
+  accent=D07A2D, light=F7EADB, title=4A1D0F, rule=B5482A, link=9C3B20}
+
+% Athens -- warm stone and Attic gold
+\definepalette{athens}{
+  primary=B39963, primary text=000000,
+  secondary=C2BAA5, secondary text=000000,
+  accent=D2B48C, light=EBE6E0, rule=000000, link=0077B6}
+
+% Chefchaouen -- the blue city
+\definepalette{chefchaouen}{
+  primary=2F5D9E, primary text=FFFFFF,
+  secondary=C9DCF0, secondary text=13294B,
+  accent=4A86C8, light=EAF2FA, title=13294B, rule=2F5D9E}
+
+% Essaouira -- Atlantic teal and whitewashed walls
+\definepalette{essaouira}{
+  primary=17707F, primary text=FFFFFF,
+  secondary=D2E8E6, secondary text=0E3A40,
+  accent=2A9BA5, light=EAF4F3, title=0E3A40, rule=17707F}
+
+% Fes -- zellige green and brass
+\definepalette{fes}{
+  primary=0E5E4E, primary text=FFFFFF,
+  secondary=D6E5DC, secondary text=0B3B31,
+  accent=B8862B, light=F2EEDF, title=0B3B31, rule=0E5E4E, link=0E5E4E}
+
+% Agadir -- ocean blue and sunshine
+\definepalette{agadir}{
+  primary=0F4C75, primary text=FFFFFF,
+  secondary=FBE3A6, secondary text=3B2F0B,
+  accent=E8962E, light=FFF5D9, title=0F4C75, rule=0F4C75, link=0F4C75}
+
+% Kyoto -- vermilion torii on washi paper
+\definepalette{kyoto}{
+  primary=B0282F, primary text=FFFFFF,
+  secondary=E6DDD0, secondary text=2B2B2B,
+  accent=B0282F, light=F3EEE6, title=2B2B2B, rule=2B2B2B, link=8E1F25}
+
+% Nordic -- fjord teal and fog grey
+\definepalette{nordic}{
+  primary=2F6B73, primary text=FFFFFF,
+  secondary=CBDFE0, secondary text=1F3B40,
+  accent=3F8F96, light=E7F0F0, title=1F3B40, rule=2F6B73}
+
+% Forest -- pine and moss
+\definepalette{forest}{
+  primary=2E5E3E, primary text=FFFFFF,
+  secondary=D2E3C6, secondary text=1E3A26,
+  accent=5A8F3E, light=EEF5E8, title=1E3A26, rule=2E5E3E}
+
+% Classic -- navy, the safe choice for any venue
+\definepalette{classic}{
+  primary=0B3C6F, primary text=FFFFFF,
+  secondary=D5E1EF, secondary text=0B3C6F,
+  accent=1B6AB1, light=EAF0F7, title=0B3C6F, rule=0B3C6F}
+
+% Mono -- greyscale, prints well on any printer
+\definepalette{mono}{
+  primary=2E2E2E, primary text=FFFFFF,
+  secondary=D9D9D9, secondary text=000000,
+  accent=4D4D4D, light=EEEEEE, rule=000000, link=000000}
+
+%% ================================================================ LAYOUT ====
+\newlength{\sepwid}
+\newlength{\onecolwid}
+\newlength{\twocolwid}
+\newlength{\threecolwid}
+\newlength{\fourcolwid}
+\newlength\mk@blockskip     \setlength\mk@blockskip{1.1cm}
+\newlength\mk@arc           \setlength\mk@arc{0.35cm}
+\newlength\mk@framewidth    \setlength\mk@framewidth{0.45cm}
+\newlength\mk@inner
+\newlength\mk@logowd
+\ifmk@rounded\else\setlength\mk@arc{0pt}\fi
+
+%% \postercolumns[sep]{n}: n base columns, sep = gap as a fraction of \paperwidth
+%%   \onecolwid = (1 - (n+1) sep) / n,  \twocolwid = 2 \onecolwid + \sepwid, ...
+\newcommand\postercolumns[2][\mk@colsep]{%
+  \edef\mk@colsep{#1}\edef\mk@columns{#2}%
+  \setlength\sepwid{\mk@colsep\paperwidth}%
+  \setlength\onecolwid{\paperwidth}%
+  \addtolength\onecolwid{-\numexpr\mk@columns+1\relax\sepwid}%
+  \divide\onecolwid by \mk@columns\relax
+  \setlength\twocolwid{2\onecolwid}\addtolength\twocolwid{\sepwid}%
+  \setlength\threecolwid{3\onecolwid}\addtolength\threecolwid{2\sepwid}%
+  \setlength\fourcolwid{4\onecolwid}\addtolength\fourcolwid{3\sepwid}%
+  \setbeamersize{text margin left=\sepwid, text margin right=\sepwid}%
+}
+\postercolumns{\mk@columns}
+\AtBeginDocument{\postercolumns{\mk@columns}}
+
+%% Lists: a little air between items
+\def\@listi{\leftmargin\leftmarginii \topsep 1ex \parsep 0\p@ \@plus\p@ \itemsep 0.45em}
+\let\@listI\@listi
+
+%% ================================================================= FONTS ====
+\setbeamerfont{title in headline}{size=\veryHuge, series=\bfseries}
+\setbeamerfont{author in headline}{size=\LARGE}
+\setbeamerfont{institute in headline}{size=\Large}
+\setbeamerfont{block title}{size=\Large}
+\setbeamerfont{block body}{size=\large}
+\setbeamerfont{caption}{size=\normalsize}
+\setbeamerfont{footline}{size=\large}
+\setbeamerfont{subheading}{size=\large}
+\ifmk@smallcaps
+  \setbeamerfont{title in headline}{shape=\scshape, series=\mdseries}
+  \setbeamerfont{block title}{shape=\scshape}
+  \setbeamerfont{subheading}{shape=\scshape}
+\fi
+
+%% ============================================================ BEAMER GLUE ===
+\beamertemplatenavigationsymbolsempty
+\setbeamertemplate{caption}{\centering\usebeamerfont{caption}\insertcaption\par}
+\setbeamertemplate{bibliography item}{\insertbiblabel}
+\setbeamertemplate{itemize item}{\usebeamercolor[fg]{item}\Large\raise.05ex\hbox{$\bullet$}}
+\setbeamertemplate{itemize subitem}{\usebeamercolor[fg]{item}\large$\circ$}
+\setbeamertemplate{enumerate item}{\usebeamercolor[fg]{item}\insertenumlabel.}
+
+\newcommand\mk@applybeamercolors{%
+  \setbeamercolor{normal text}{fg=posterText,bg=posterBackground}%
+  \setbeamercolor{background canvas}{bg=posterBackground}%
+  \setbeamercolor{structure}{fg=posterAccent}%
+  \setbeamercolor{item}{fg=posterAccent}%
+  \setbeamercolor{subitem}{fg=posterAccent}%
+  \setbeamercolor{caption}{fg=posterText}%
+  \setbeamercolor{bibliography item}{fg=posterText}%
+  \setbeamercolor{bibliography entry author}{fg=posterText}%
+  \setbeamercolor{bibliography entry title}{fg=posterText}%
+  \setbeamercolor{bibliography entry location}{fg=posterText}%
+  \setbeamercolor{bibliography entry note}{fg=posterText}%
+  \setbeamercolor{poster footer}{fg=posterFooterText,bg=posterFooter}%
+  \def\mk@tmp{filled}%
+  \ifx\mk@header\mk@tmp
+    \setbeamercolor{poster header}{fg=posterHeaderText,bg=posterHeader}%
+    \setbeamercolor{title in headline}{fg=posterHeaderText}%
+    \setbeamercolor{author in headline}{fg=posterHeaderText}%
+    \setbeamercolor{institute in headline}{fg=posterHeaderText}%
+  \else
+    \setbeamercolor{poster header}{fg=posterText,bg=posterBackground}%
+    \setbeamercolor{title in headline}{fg=posterTitle}%
+    \setbeamercolor{author in headline}{fg=posterText}%
+    \setbeamercolor{institute in headline}{fg=posterText}%
+  \fi
+  \hypersetup{colorlinks=true, linkcolor=posterLink, citecolor=posterLink,
+              urlcolor=posterLink, filecolor=posterLink}%
+}
+
+%% ================================================================ HEADER ====
+\let\mk@leftlogo\@empty
+\let\mk@rightlogo\@empty
+\let\mk@conference\@empty
+\let\mk@contact\@empty
+\let\mk@footerlogos\@empty
+\newcommand\leftlogo[1]{\def\mk@leftlogo{#1}}
+\newcommand\rightlogo[1]{\def\mk@rightlogo{#1}}
+\newcommand\conference[1]{\def\mk@conference{#1}}
+\newcommand\postercontact[1]{\def\mk@contact{#1}}
+\newcommand\footerlogos[1]{\def\mk@footerlogos{#1}}
+\newcommand\logowidth[1]{\setlength\mk@logowd{#1}}
+\setlength\mk@logowd{0.14\paperwidth}
+
+\setbeamertemplate{headline}{\vbox{\hsize\paperwidth\parindent\z@\parskip\z@
+  \setlength\mk@inner{\paperwidth}\addtolength\mk@inner{-2\sepwid}%
+  \begingroup
+  \ifx\mk@leftlogo\@empty\ifx\mk@rightlogo\@empty\setlength\mk@logowd{0pt}\fi\fi
+  \begin{beamercolorbox}[wd=\paperwidth]{poster header}%
+    \vskip2.6cm
+    \hbox to\paperwidth{\hskip\sepwid
+      \hbox to\mk@inner{%
+        \hbox to\mk@logowd{$\vcenter{\hbox{\mk@leftlogo}}$\hss}\hfill
+        $\vcenter{\hsize\dimexpr\mk@inner-2\mk@logowd-2cm\relax
+          \centering
+          {\usebeamercolor[fg]{title in headline}\usebeamerfont{title in headline}\inserttitle\par}%
+          \vskip1.6ex
+          {\usebeamercolor[fg]{author in headline}\usebeamerfont{author in headline}\insertauthor\par}%
+          \vskip1.2ex
+          {\usebeamercolor[fg]{institute in headline}\usebeamerfont{institute in headline}\insertinstitute\par}}$%
+        \hfill\hbox to\mk@logowd{\hss$\vcenter{\hbox{\mk@rightlogo}}$}}%
+      \hss}%
+    \vskip1.8cm
+  \end{beamercolorbox}%
+  \endgroup
+  \def\mk@tmp{filled}%
+  \ifx\mk@header\mk@tmp
+    {\color{posterAccent}\rule{\paperwidth}{0.35cm}}%
+  \else
+    \hbox to\paperwidth{\hskip\sepwid{\color{posterRule}\rule{\mk@inner}{0.12cm}}\hss}%
+  \fi
+  \vskip1.3cm}}
+
+%% ================================================================ FOOTER ====
+\setbeamertemplate{footline}{\vbox{\hsize\paperwidth\parindent\z@\parskip\z@
+  \ifx\mk@footerlogos\@empty\else
+    \hbox to\paperwidth{\hss\mk@footerlogos\hss}\vskip1.2cm
+  \fi
+  \ifx\mk@conference\@empty\ifx\mk@contact\@empty\else\mk@footerbar\fi
+  \else\mk@footerbar\fi}}
+\newcommand\mk@footerbar{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=1.5cm,dp=0.8cm]{poster footer}%
+    \usebeamerfont{footline}\def\mk@iconcolor{posterFooterText}%
+    \hypersetup{urlcolor=posterFooterText, linkcolor=posterFooterText}%
+    \hbox to\paperwidth{\hskip\sepwid\mk@conference\hfill\mk@contact\hskip\sepwid}%
+  \end{beamercolorbox}}
+
+%% ================================================================ BLOCKS ====
+%%  block       -> title bar in `secondary`, open body
+%%  exampleblock-> title bar in `primary`   (use it for the key message)
+%%  alertblock  -> body framed in `frame`   (use it to group content)
+%%  A block with an empty title {} is printed as plain text.
+\tcbset{
+  mk/base/.style={
+    enhanced, width=\linewidth, boxsep=0pt,
+    arc=\mk@arc, outer arc=\mk@arc,
+    boxrule=0pt, titlerule=0pt,
+    left=0pt, right=0pt, top=0.7cm, bottom=0.2cm,
+    colback=posterBackground, colframe=posterBackground, coltext=posterText,
+    fonttitle=\usebeamerfont{block title}, halign title=center,
+    toptitle=0.4cm, bottomtitle=0.4cm,
+    before upper={\usebeamerfont{block body}\justifying},
+    before skip=0pt, after skip=\mk@blockskip},
+  mk/block/.style={mk/base,
+    colbacktitle=posterSecondary, coltitle=posterSecondaryText},
+  mk/key/.style={mk/base,
+    colbacktitle=posterPrimary, coltitle=posterPrimaryText},
+  mk/framed/.style={mk/base,
+    colframe=posterFrame, colbacktitle=posterFrame, coltitle=posterFrameText,
+    boxrule=\mk@framewidth, top=0.7cm, bottom=0.6cm, left=0.7cm, right=0.7cm},
+  mk/plain/.style={mk/base, top=0pt, bottom=0pt},
+  mk/plainframed/.style={mk/framed, top=0.6cm},
+}
+\newcommand\mk@iftitle{%
+  \sbox\z@{\insertblocktitle}%
+  \ifdim\wd\z@=\z@\expandafter\@secondoftwo\else\expandafter\@firstoftwo\fi}
+
+\setbeamertemplate{block begin}{\par\mk@iftitle
+  {\begin{tcolorbox}[mk/block, title={\insertblocktitle}]}%
+  {\begin{tcolorbox}[mk/plain]}}
+\setbeamertemplate{block end}{\end{tcolorbox}}
+
+\setbeamertemplate{block example begin}{\par\mk@iftitle
+  {\begin{tcolorbox}[mk/key, title={\insertblocktitle}]}%
+  {\begin{tcolorbox}[mk/plain]}}
+\setbeamertemplate{block example end}{\end{tcolorbox}}
+
+\setbeamertemplate{block alerted begin}{\par\mk@iftitle
+  {\begin{tcolorbox}[mk/framed, title={\insertblocktitle}]}%
+  {\begin{tcolorbox}[mk/plainframed]}}
+\setbeamertemplate{block alerted end}{\end{tcolorbox}}
+
+%% =============================================================== HELPERS ====
+%% \keybox{text}      text on a soft `light' background
+%% \takeaway{text}    "-> text" line for the message of a block
+%% \subheading{text}  centred sub-title with an accent underline
+%% \posterqr[h]{url}  QR code, height h (default 4cm)
+%% \posteremail{a@b.c}  \posterweb{url}  \postergithub{user/repo}
+\newcommand\keybox[2][posterLight]{%
+  \tcbox[on line, colback=#1, colframe=#1, boxsep=0pt, boxrule=0pt,
+         size=small, arc=2mm, left=2mm, right=2mm]{#2}}
+\newcommand\takeaway[1]{\par\medskip
+  \noindent{\usebeamercolor[fg]{item}$\boldsymbol{\rightarrow}$}~#1\par}
+\newcommand\subheading[1]{\par\vspace{0.2cm}%
+  {\centering\usebeamerfont{subheading}%
+   \tikz[baseline=(t.base)]{\node[inner sep=0pt](t){#1};
+     \draw[posterAccent, line width=0.12cm]
+       ([yshift=-0.35cm]t.south west) -- ([yshift=-0.35cm]t.south east);}\par}%
+  \vspace{0.7cm}}
+\newcommand\posterqr[2][4cm]{\href{#2}{\qrcode[height=#1,nolink]{#2}}}
+\def\mk@iconcolor{posterAccent}
+\newcommand\posteremail[1]{{\color{\mk@iconcolor}\mk@icon@mail}~\href{mailto:#1}{#1}}
+\newcommand\posterweb[2][]{{\color{\mk@iconcolor}\mk@icon@web}~%
+  \href{#2}{\ifx\relax#1\relax\nolinkurl{#2}\else#1\fi}}
+\newcommand\postergithub[1]{{\color{\mk@iconcolor}\mk@icon@github}~%
+  \href{https://github.com/#1}{\nolinkurl{#1}}}
+
+% Aliases kept so that posters written with the old template still compile.
+\newcommand\myitem{\item}
+\let\mybox\keybox
+
+%% ============================================================ ACTIVATION ====
+\usepalette{\mk@palette}
+% Command-line override, handy for previews or CI:
+%   lualatex "\def\PosterPalette{kyoto}\input{main}"
+%   lualatex "\def\PosterHunt{264653-2a9d8f-e9c46a-f4a261}\input{main}"
+\AtBeginDocument{\@ifundefined{PosterPalette}{}{\usepalette{\PosterPalette}}%
+  \@ifundefined{PosterHunt}{}{\expandafter\usecolorhunt\expandafter{\PosterHunt}}%
+  \@ifundefined{PosterHeader}{}{\posterset{header style=\PosterHeader}}}
+
+\endinput

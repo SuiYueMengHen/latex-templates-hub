@@ -1,0 +1,29 @@
+% Synthetic numbers, for illustration only.
+\begin{table}
+  \caption{Ablation on the distance $d(\cdot)$ used in the latent space and on
+    the latent size $k$ (synthetic numbers). Best in bold, second underlined.}
+  \resizebox{0.97\linewidth}{!}{%
+  \begin{tabular}{@{}llccccc@{}}
+    \toprule
+    $d(\cdot)$ & $k$ & Acc. $\uparrow$ & F1 $\uparrow$ & AUC $\uparrow$ & Err. $\downarrow$ & Mem. $\downarrow$ \\
+    \midrule
+    \multirow{4}{*}{Cosine}
+      & 16  & $83.0\pm1.2$ & $76.9\pm1.4$ & $89.8\pm0.9$ & $17.0\pm1.2$ & $3.2$ \\
+      & 32  & $\mathbf{84.1}\pm1.0$ & $\mathbf{78.2}\pm1.3$ & $\mathbf{90.6}\pm0.7$ & $\mathbf{15.9}\pm1.0$ & $3.3$ \\
+      & 64  & $\underline{83.6}\pm1.1$ & $\underline{77.5}\pm1.2$ & $\underline{90.1}\pm0.8$ & $\underline{16.4}\pm1.1$ & $3.6$ \\
+      & 128 & $82.7\pm1.4$ & $76.4\pm1.6$ & $89.5\pm1.0$ & $17.3\pm1.4$ & $4.2$ \\
+    \cmidrule{2-7}
+    \multirow{4}{*}{$L_1$}
+      & 16  & $82.4\pm1.3$ & $75.8\pm1.5$ & $89.0\pm1.0$ & $17.6\pm1.3$ & $\mathbf{3.1}$ \\
+      & 32  & $82.9\pm1.2$ & $76.6\pm1.4$ & $89.4\pm0.9$ & $17.1\pm1.2$ & $\underline{3.2}$ \\
+      & 64  & $82.6\pm1.3$ & $76.2\pm1.5$ & $89.3\pm1.0$ & $17.4\pm1.3$ & $3.5$ \\
+      & 128 & $82.1\pm1.5$ & $75.4\pm1.7$ & $88.8\pm1.1$ & $17.9\pm1.5$ & $4.1$ \\
+    \cmidrule{2-7}
+    \multirow{4}{*}{$L_2$}
+      & 16  & $82.2\pm1.4$ & $75.6\pm1.6$ & $88.9\pm1.1$ & $17.8\pm1.4$ & $\mathbf{3.1}$ \\
+      & 32  & $83.1\pm1.1$ & $76.8\pm1.3$ & $89.6\pm0.9$ & $16.9\pm1.1$ & $\underline{3.2}$ \\
+      & 64  & $82.8\pm1.2$ & $76.3\pm1.4$ & $89.4\pm0.9$ & $17.2\pm1.2$ & $3.5$ \\
+      & 128 & $81.9\pm1.6$ & $75.1\pm1.8$ & $88.6\pm1.2$ & $18.1\pm1.6$ & $4.2$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}

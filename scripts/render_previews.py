@@ -722,6 +722,61 @@ SPECS = {
             ("05-chapter", 8, "正文章节排版", "Chapter Typography"),
         ],
     ),
+    "diagrams/optikz": (
+        "optikz_doc.pdf",
+        [
+            ("01-cover", 1, "optikz 光路绘图手册封面", "optikz Manual Title Page"),
+            ("02-elements", 10, "光学元件绘制示例", "Optical Elements Showcase"),
+            ("03-butterfly", 18, "蝶形多程激光放大器光路与源码", "Butterfly Multi-Pass Amplifier & Code"),
+            ("04-setup", 22, "复合光学实验系统图", "Composite Optical Setup Diagram"),
+        ],
+    ),
+    "diagrams/circuitikz-examples": (
+        "phaseshiftosc.pdf",
+        [
+            ("01-phaseshiftosc", 1, "RC 相移振荡器电路", "RC Phase-Shift Oscillator"),
+            ("02-amplifier", 1, "运算放大器电路", "Op-Amp Amplifier Circuit"),
+            ("03-bandpass", 1, "带通滤波器电路", "Bandpass Filter Schematic"),
+            ("04-comparator", 1, "比较器电路", "Comparator Circuit"),
+            ("05-lpf", 1, "低通滤波器电路", "Low-Pass Filter Schematic"),
+        ],
+    ),
+    "notes/loom-notes": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "织纹矢量封面（Overleaf Libertinus 版）", "Woven Cover (Libertinus Edition)"),
+            ("02-toc", 2, "目录与左侧织纹边线", "Table of Contents & Margin Rule"),
+            ("03-active-recall", 3, "主动回忆笔记与挖空练习", "Active-Recall Notes & Cloze Blocks"),
+            ("04-margins", 4, "边注、问题与掌握度进度条", "Margins, Open Threads & Warmth Gauge"),
+        ],
+    ),
+    "notes/lecture-notes-class": (
+        "lecturenotes-sample.pdf",
+        [
+            ("01-cover", 1, "课程讲义首页、目录与边注", "Course Header, TOC & Margin Note"),
+            ("02-body", 2, "正文与边注排版", "Body & Margin Typography"),
+            ("03-tables", 3, "章节结构与三线表", "Sections & Booktabs Table"),
+            ("04-refs", 5, "结尾与排版细节", "Closing Page & Typography"),
+        ],
+    ),
+    "posters/marrakech-poster": (
+        "main.pdf",
+        [
+            ("01-full", 1, "Marrakech A0 完整海报（暖陶土配色）", "Marrakech Full A0 Poster"),
+            ("02-method", 1, "图文摘要与方法论结构图", "Graphical Abstract & Methodology", (0.0, 0.12, 1.0, 0.44)),
+            ("03-results", 1, "消融实验表与定性对比图", "Ablation Tables & Qualitative Results", (0.31, 0.42, 1.0, 0.66)),
+            ("04-footer", 1, "致谢、二维码与机构占位栏", "Acknowledgements, QR & Logo Strip", (0.0, 0.72, 1.0, 1.0)),
+        ],
+    ),
+    "posters/modernposter": (
+        "demo.pdf",
+        [
+            ("01-full", 1, "Modernposter 双栏 A0 完整海报", "Modernposter Full 2-Column A0"),
+            ("02-header", 1, "顶部 Metropolis 风格标题横幅", "Metropolis-Inspired Header Banner", (0.0, 0.0, 1.0, 0.14)),
+            ("03-cards", 1, "双栏卡片与强调列表", "Two-Column Cards & Lists", (0.0, 0.14, 1.0, 0.68)),
+            ("04-conclusion", 1, "结论与参考文献卡片", "Conclusions & References Cards", (0.0, 0.68, 1.0, 0.99)),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
@@ -741,6 +796,13 @@ MODULE_PDFS = {
         "04-conv2d": "2D Convolution/2d_convolution.pdf",
         "05-cae": "Convolutional autoencoder/convolutional_autoencoder.pdf",
         "06-a3c": "A3C neural network/a3c_neural_network.pdf",
+    },
+    "diagrams/circuitikz-examples": {
+        "01-phaseshiftosc": "phaseshiftosc.pdf",
+        "02-amplifier": "amplifier.pdf",
+        "03-bandpass": "bandpass.pdf",
+        "04-comparator": "comparator.pdf",
+        "05-lpf": "lpf.pdf",
     },
 }
 

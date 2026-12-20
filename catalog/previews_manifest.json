@@ -4111,5 +4111,316 @@
         "is_crop": false
       }
     ]
+  },
+  "diagrams/optikz": {
+    "pdf": "optikz_doc.pdf",
+    "total_pages": 24,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "optikz 光路绘图手册封面",
+        "label_en": "optikz Manual Title Page",
+        "png": "diagrams/optikz/previews/01-cover.png",
+        "webp": "assets/previews/diagrams--optikz/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-elements",
+        "page": 10,
+        "label_zh": "光学元件绘制示例",
+        "label_en": "Optical Elements Showcase",
+        "png": "diagrams/optikz/previews/02-elements.png",
+        "webp": "assets/previews/diagrams--optikz/02-elements.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-butterfly",
+        "page": 18,
+        "label_zh": "蝶形多程激光放大器光路与源码",
+        "label_en": "Butterfly Multi-Pass Amplifier & Code",
+        "png": "diagrams/optikz/previews/03-butterfly.png",
+        "webp": "assets/previews/diagrams--optikz/03-butterfly.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-setup",
+        "page": 22,
+        "label_zh": "复合光学实验系统图",
+        "label_en": "Composite Optical Setup Diagram",
+        "png": "diagrams/optikz/previews/04-setup.png",
+        "webp": "assets/previews/diagrams--optikz/04-setup.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "diagrams/circuitikz-examples": {
+    "pdf": "phaseshiftosc.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-phaseshiftosc",
+        "page": 1,
+        "label_zh": "RC 相移振荡器电路",
+        "label_en": "RC Phase-Shift Oscillator",
+        "png": "diagrams/circuitikz-examples/previews/01-phaseshiftosc.png",
+        "webp": "assets/previews/diagrams--circuitikz-examples/01-phaseshiftosc.webp",
+        "width": 1069,
+        "height": 433,
+        "is_crop": false
+      },
+      {
+        "stem": "02-amplifier",
+        "page": 1,
+        "label_zh": "运算放大器电路",
+        "label_en": "Op-Amp Amplifier Circuit",
+        "png": "diagrams/circuitikz-examples/previews/02-amplifier.png",
+        "webp": "assets/previews/diagrams--circuitikz-examples/02-amplifier.webp",
+        "width": 636,
+        "height": 277,
+        "is_crop": false
+      },
+      {
+        "stem": "03-bandpass",
+        "page": 1,
+        "label_zh": "带通滤波器电路",
+        "label_en": "Bandpass Filter Schematic",
+        "png": "diagrams/circuitikz-examples/previews/03-bandpass.png",
+        "webp": "assets/previews/diagrams--circuitikz-examples/03-bandpass.webp",
+        "width": 893,
+        "height": 617,
+        "is_crop": false
+      },
+      {
+        "stem": "04-comparator",
+        "page": 1,
+        "label_zh": "比较器电路",
+        "label_en": "Comparator Circuit",
+        "png": "diagrams/circuitikz-examples/previews/04-comparator.png",
+        "webp": "assets/previews/diagrams--circuitikz-examples/04-comparator.webp",
+        "width": 795,
+        "height": 491,
+        "is_crop": false
+      },
+      {
+        "stem": "05-lpf",
+        "page": 1,
+        "label_zh": "低通滤波器电路",
+        "label_en": "Low-Pass Filter Schematic",
+        "png": "diagrams/circuitikz-examples/previews/05-lpf.png",
+        "webp": "assets/previews/diagrams--circuitikz-examples/05-lpf.webp",
+        "width": 1100,
+        "height": 314,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/loom-notes": {
+    "pdf": "main.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "织纹矢量封面（Overleaf Libertinus 版）",
+        "label_en": "Woven Cover (Libertinus Edition)",
+        "png": "notes/loom-notes/previews/01-cover.png",
+        "webp": "assets/previews/notes--loom-notes/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "目录与左侧织纹边线",
+        "label_en": "Table of Contents & Margin Rule",
+        "png": "notes/loom-notes/previews/02-toc.png",
+        "webp": "assets/previews/notes--loom-notes/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-active-recall",
+        "page": 3,
+        "label_zh": "主动回忆笔记与挖空练习",
+        "label_en": "Active-Recall Notes & Cloze Blocks",
+        "png": "notes/loom-notes/previews/03-active-recall.png",
+        "webp": "assets/previews/notes--loom-notes/03-active-recall.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-margins",
+        "page": 4,
+        "label_zh": "边注、问题与掌握度进度条",
+        "label_en": "Margins, Open Threads & Warmth Gauge",
+        "png": "notes/loom-notes/previews/04-margins.png",
+        "webp": "assets/previews/notes--loom-notes/04-margins.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/lecture-notes-class": {
+    "pdf": "lecturenotes-sample.pdf",
+    "total_pages": 5,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "课程讲义首页、目录与边注",
+        "label_en": "Course Header, TOC & Margin Note",
+        "png": "notes/lecture-notes-class/previews/01-cover.png",
+        "webp": "assets/previews/notes--lecture-notes-class/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 2,
+        "label_zh": "正文与边注排版",
+        "label_en": "Body & Margin Typography",
+        "png": "notes/lecture-notes-class/previews/02-body.png",
+        "webp": "assets/previews/notes--lecture-notes-class/02-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-tables",
+        "page": 3,
+        "label_zh": "章节结构与三线表",
+        "label_en": "Sections & Booktabs Table",
+        "png": "notes/lecture-notes-class/previews/03-tables.png",
+        "webp": "assets/previews/notes--lecture-notes-class/03-tables.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-refs",
+        "page": 5,
+        "label_zh": "结尾与排版细节",
+        "label_en": "Closing Page & Typography",
+        "png": "notes/lecture-notes-class/previews/04-refs.png",
+        "webp": "assets/previews/notes--lecture-notes-class/04-refs.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "posters/marrakech-poster": {
+    "pdf": "main.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "Marrakech A0 完整海报（暖陶土配色）",
+        "label_en": "Marrakech Full A0 Poster",
+        "png": "posters/marrakech-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--marrakech-poster/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-method",
+        "page": 1,
+        "label_zh": "图文摘要与方法论结构图",
+        "label_en": "Graphical Abstract & Methodology",
+        "png": "posters/marrakech-poster/previews/02-method.png",
+        "webp": "assets/previews/posters--marrakech-poster/02-method.webp",
+        "width": 1100,
+        "height": 499,
+        "is_crop": true
+      },
+      {
+        "stem": "03-results",
+        "page": 1,
+        "label_zh": "消融实验表与定性对比图",
+        "label_en": "Ablation Tables & Qualitative Results",
+        "png": "posters/marrakech-poster/previews/03-results.png",
+        "webp": "assets/previews/posters--marrakech-poster/03-results.webp",
+        "width": 1101,
+        "height": 542,
+        "is_crop": true
+      },
+      {
+        "stem": "04-footer",
+        "page": 1,
+        "label_zh": "致谢、二维码与机构占位栏",
+        "label_en": "Acknowledgements, QR & Logo Strip",
+        "png": "posters/marrakech-poster/previews/04-footer.png",
+        "webp": "assets/previews/posters--marrakech-poster/04-footer.webp",
+        "width": 1100,
+        "height": 437,
+        "is_crop": true
+      }
+    ]
+  },
+  "posters/modernposter": {
+    "pdf": "demo.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "Modernposter 双栏 A0 完整海报",
+        "label_en": "Modernposter Full 2-Column A0",
+        "png": "posters/modernposter/previews/01-full.png",
+        "webp": "assets/previews/posters--modernposter/01-full.webp",
+        "width": 1100,
+        "height": 1505,
+        "is_crop": false
+      },
+      {
+        "stem": "02-header",
+        "page": 1,
+        "label_zh": "顶部 Metropolis 风格标题横幅",
+        "label_en": "Metropolis-Inspired Header Banner",
+        "png": "posters/modernposter/previews/02-header.png",
+        "webp": "assets/previews/posters--modernposter/02-header.webp",
+        "width": 1100,
+        "height": 211,
+        "is_crop": true
+      },
+      {
+        "stem": "03-cards",
+        "page": 1,
+        "label_zh": "双栏卡片与强调列表",
+        "label_en": "Two-Column Cards & Lists",
+        "png": "posters/modernposter/previews/03-cards.png",
+        "webp": "assets/previews/posters--modernposter/03-cards.webp",
+        "width": 1100,
+        "height": 814,
+        "is_crop": true
+      },
+      {
+        "stem": "04-conclusion",
+        "page": 1,
+        "label_zh": "结论与参考文献卡片",
+        "label_en": "Conclusions & References Cards",
+        "png": "posters/modernposter/previews/04-conclusion.png",
+        "webp": "assets/previews/posters--modernposter/04-conclusion.webp",
+        "width": 1100,
+        "height": 467,
+        "is_crop": true
+      }
+    ]
   }
 }

@@ -736,5 +736,59 @@
     "time_s": 5.7,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "diagrams/optikz": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 24,
+    "size_kb": 458.3,
+    "time_s": 82.0,
+    "pdf": "optikz_doc.pdf",
+    "tail": ""
+  },
+  "diagrams/circuitikz-examples": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 51.5,
+    "time_s": 2.5,
+    "pdf": "phaseshiftosc.pdf",
+    "tail": ""
+  },
+  "notes/loom-notes": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 73.0,
+    "time_s": 18.3,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "notes/lecture-notes-class": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 42.1,
+    "time_s": 15.4,
+    "pdf": "sample/lecturenotes-sample.pdf",
+    "tail": ""
+  },
+  "posters/marrakech-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 340.3,
+    "time_s": 46.0,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "posters/modernposter": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 98.1,
+    "time_s": 5.7,
+    "pdf": "demo.pdf",
+    "tail": ""
   }
 }

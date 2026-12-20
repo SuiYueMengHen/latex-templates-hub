@@ -81,3 +81,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `diagrams/tikz-bayesnet` | Laura Dietz & Jaakko Luttinen | `MIT` | `6c6d1176d8` | [https://github.com/jluttine/tikz-bayesnet](https://github.com/jluttine/tikz-bayesnet) |
 | `diagrams/petarv-tikz` | Petar Veličković (PetarV-) | `MIT` | `86aee049f5` | [https://github.com/PetarV-/TikZ](https://github.com/PetarV-/TikZ) |
 | `thesis/itam-thesis` | Victor R. Martínez (vrmpx) | `MIT` | `b91372a410` | [https://github.com/vrmpx/templateTesisITAM](https://github.com/vrmpx/templateTesisITAM) |
+| `diagrams/optikz` | Martin Beyer (Tatze99) | `LPPL-1.3c` | `6226858d73` | [https://github.com/Tatze99/optikz](https://github.com/Tatze99/optikz) |
+| `diagrams/circuitikz-examples` | kroux | `MIT` | `a519adca7e` | [https://github.com/kroux/circuitikz-examples](https://github.com/kroux/circuitikz-examples) |
+| `notes/loom-notes` | Polaris (北极甜虾) | `MIT` | `290fa4042d` | [https://github.com/Polaris-Aeterna/loom-notes](https://github.com/Polaris-Aeterna/loom-notes) |
+| `notes/lecture-notes-class` | V.H. Belvadi | `MIT` | `790d027bca` | [https://github.com/vhbelvadi/LaTeX-lecture-notes-class](https://github.com/vhbelvadi/LaTeX-lecture-notes-class) |
+| `posters/marrakech-poster` | Amine Sadikine | `MIT` | `aee990aede` | [https://github.com/asadikine/marrakech-poster](https://github.com/asadikine/marrakech-poster) |
+| `posters/modernposter` | David Derler | `CC-BY-SA-4.0` | `ed15e51137` | [https://github.com/derlerd/modernposter](https://github.com/derlerd/modernposter) |

@@ -326,5 +326,29 @@
   "thesis/itam-thesis": {
     "url": "https://github.com/vrmpx/templateTesisITAM",
     "commit": "b91372a41054e3cc340693694083dbdcb6e2b02c"
+  },
+  "diagrams/optikz": {
+    "url": "https://github.com/Tatze99/optikz",
+    "commit": "6226858d73fa0ba4038935c70acc492be616b266"
+  },
+  "diagrams/circuitikz-examples": {
+    "url": "https://github.com/kroux/circuitikz-examples",
+    "commit": "a519adca7e2de61c436c9c51e52e67cabf1fea06"
+  },
+  "notes/loom-notes": {
+    "url": "https://github.com/Polaris-Aeterna/loom-notes",
+    "commit": "290fa4042d33a7dd11f290eb39fba7f5d5b71369"
+  },
+  "notes/lecture-notes-class": {
+    "url": "https://github.com/vhbelvadi/LaTeX-lecture-notes-class",
+    "commit": "790d027bca646e16e1b13a4dac55c8ec0f8ead76"
+  },
+  "posters/marrakech-poster": {
+    "url": "https://github.com/asadikine/marrakech-poster",
+    "commit": "aee990aedeb8f70045a59d174f43eb9bfc3effde"
+  },
+  "posters/modernposter": {
+    "url": "https://github.com/derlerd/modernposter",
+    "commit": "ed15e51137f7d0fc634c060bdb34120a638db0c9"
   }
 }

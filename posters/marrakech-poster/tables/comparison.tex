@@ -1,0 +1,20 @@
+% Synthetic numbers, for illustration only.
+\begin{table}
+  \caption{Comparison with baselines on a benchmark dataset (synthetic
+    numbers). Best results in bold, second best underlined.}
+  \resizebox{0.97\linewidth}{!}{%
+  \begin{tabular}{@{}llcccccc@{}}
+    \toprule
+    Method & $\lambda$ &
+      \shortstack{Acc. $\uparrow$\\(\%)} & \shortstack{F1 $\uparrow$\\(\%)} &
+      \shortstack{AUC $\uparrow$\\(\%)} & \shortstack{Err. $\downarrow$\\(\%)} &
+      \shortstack{Mem. $\downarrow$\\(GB)} & \shortstack{Time $\downarrow$\\(ms)} \\
+    \midrule
+    Baseline          & --                 & $81.2\pm1.4$ & $74.6\pm1.9$ & $88.1\pm1.1$ & $18.8\pm1.4$ & $3.1$ & $42$ \\
+    \quad + prior A & $\lambda=0.5$& $82.0\pm1.2$ & $75.3\pm1.7$ & $88.9\pm1.0$ & $18.0\pm1.2$ & $3.4$ & $45$ \\
+    \quad + prior B & $\lambda=1.0$& $81.8\pm1.5$ & $75.9\pm1.6$ & $89.2\pm0.9$ & $18.2\pm1.5$ & $3.6$ & $47$ \\
+    \quad + A + B & $\lambda=(0.5, 1.0)$ & $\underline{82.9}\pm1.1$ & $\underline{76.8}\pm1.5$ & $\underline{89.7}\pm0.8$ & $\underline{17.1}\pm1.1$ & $4.9$ & $61$ \\
+    \textbf{Ours}     & $\lambda=0.8$      & $\mathbf{84.1}\pm1.0$ & $\mathbf{78.2}\pm1.3$ & $\mathbf{90.6}\pm0.7$ & $\mathbf{15.9}\pm1.0$ & $\mathbf{3.3}$ & $\underline{44}$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}

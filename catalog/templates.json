@@ -9230,6 +9230,785 @@
       "build_time_s": 5.7,
       "vote_issue_number": null,
       "vote_comment_id": 7878599583
+    },
+    {
+      "id": "diagrams/optikz",
+      "category": "diagrams",
+      "slug": "optikz",
+      "name_zh": "optikz 光学实验光路 TikZ 绘图宏包",
+      "name_en": "optikz Optical Setup TikZ Package",
+      "tagline_zh": "LPPL-1.3c 激光与光学实验光路绘图包（24 页完整手册 + 20 个可运行示例）",
+      "tagline_en": "LPPL-1.3c TikZ package for laser & optics setups (24p manual + 20 examples)",
+      "description_zh": "由 Martin Beyer 持续维护的光学实验光路绘制宏包（Tatze99/optikz v1.3.0，LPPL-1.3c 协议）。内置反射镜、透镜、波片、普克尔盒、光栅、延迟线与激光放大器等光学元件命令，附带 24 页详尽中文/英文科研用户友好手册及 20 个可直接运行的光路源码（如蝶形多程放大器、再生放大器、CPA 系统）。零位图、零校徽、无 shell-escape 依赖。",
+      "description_en": "Actively maintained LPPL-1.3c TikZ package (optikz v1.3.0) by Martin Beyer for publication-grade laser and optical table diagrams. Covers mirrors, lenses, Pockels cells, gratings, delay stages, and multi-pass amplifiers with a 24-page manual and 20 runnable example snippets.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "LPPL-1.3c",
+      "origin": "github",
+      "author": "Martin Beyer (Tatze99)",
+      "upstream_url": "https://github.com/Tatze99/optikz",
+      "stars": 0,
+      "entry": "optikz_doc.tex",
+      "cls_file": "optikz.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf optikz_doc.tex",
+      "manual_cmd": "pdflatex optikz_doc.tex && pdflatex optikz_doc.tex",
+      "compile_status": "verified",
+      "tags": [
+        "科研绘图",
+        "光学",
+        "激光",
+        "TikZ",
+        "物理",
+        "LPPL-1.3c"
+      ],
+      "highlights_zh": [
+        "单文件 optikz.sty 即插即用，覆盖实验室常见光学器件",
+        "24 页图文对照手册，每个光路示例直接附带完整 TikZ 源码",
+        "含蝶形多程放大器、再生放大器与 CPA 啁啾脉冲放大系统范例",
+        "零位图与外部脚本依赖，pdfLaTeX 本地 rc=0（458.3 KB）"
+      ],
+      "highlights_en": [
+        "Drop-in optikz.sty with ready-made mirrors, lenses, gratings, and Pockels cells",
+        "24-page visual manual pairing rendered optics setups directly with TikZ source",
+        "Includes butterfly, regenerative, and CPA laser amplifier schematics",
+        "Zero raster images or shell-escape; compiles cleanly with pdfLaTeX (rc=0)"
+      ],
+      "options_table": [
+        [
+          "optikz.sty",
+          "核心宏包",
+          "-",
+          "原样保留以遵循 LPPL-1.3c"
+        ],
+        [
+          "optikz_doc.tex",
+          "完整手册入口",
+          "-",
+          "编译生成 24 页光路图谱与 API 文档"
+        ],
+        [
+          "optikz_doc_code/",
+          "示例片段",
+          "-",
+          "20 个可直接复制的光路代码片段"
+        ]
+      ],
+      "ai_tips_zh": [
+        "保持 optikz.sty 原样不变（LPPL-1.3c）；在新论文中引用时放置于同级目录并 \\usepackage{optikz}。",
+        "如需快速复用某个复杂光路，直接从 optikz_doc_code/ 选取对应 .tex 片段调整坐标与角度。"
+      ],
+      "troubleshooting_zh": [
+        "完整手册含 20 幅复杂矢量图与 listings 代码高亮，首次编译约需 60–90 秒属正常现象。",
+        "手册代码行有 3 处轻微 Overfull hbox（18–26pt），无缺字或绘图裁剪。"
+      ],
+      "pages": 24,
+      "pdf": "optikz_doc.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "optikz 光路绘图手册封面",
+          "label_en": "optikz Manual Title Page",
+          "png": "diagrams/optikz/previews/01-cover.png",
+          "webp": "assets/previews/diagrams--optikz/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-elements",
+          "page": 10,
+          "label_zh": "光学元件绘制示例",
+          "label_en": "Optical Elements Showcase",
+          "png": "diagrams/optikz/previews/02-elements.png",
+          "webp": "assets/previews/diagrams--optikz/02-elements.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-butterfly",
+          "page": 18,
+          "label_zh": "蝶形多程激光放大器光路与源码",
+          "label_en": "Butterfly Multi-Pass Amplifier & Code",
+          "png": "diagrams/optikz/previews/03-butterfly.png",
+          "webp": "assets/previews/diagrams--optikz/03-butterfly.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-setup",
+          "page": 22,
+          "label_zh": "复合光学实验系统图",
+          "label_en": "Composite Optical Setup Diagram",
+          "png": "diagrams/optikz/previews/04-setup.png",
+          "webp": "assets/previews/diagrams--optikz/04-setup.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/diagrams--optikz/01-cover.webp",
+      "cover_png": "diagrams/optikz/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/optikz/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/optikz/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/diagrams/optikz",
+      "upstream_commit": "6226858d73fa0ba4038935c70acc492be616b266",
+      "build_time_s": 82.0,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878742657
+    },
+    {
+      "id": "diagrams/circuitikz-examples",
+      "category": "diagrams",
+      "slug": "circuitikz-examples",
+      "name_zh": "CircuiTikZ 经典电子电路矢量图集",
+      "name_en": "CircuiTikZ Standalone Circuit Schematics",
+      "tagline_zh": "MIT 协议 8 套独立可编译电子电路矢量原理图（运放/滤波器/振荡器/比较器）",
+      "tagline_en": "MIT-licensed collection of 8 clean standalone CircuiTikZ schematics",
+      "description_zh": "基于 CircuiTikZ 的 8 套简洁、可独立编译的模拟电子与信号处理电路原理图（kroux/circuitikz-examples，MIT 协议）：包含 RC 相移振荡器、运算放大器、带通滤波器、低通滤波器、比较器、包络检波、锁存器与基础回路。已剔除上游无对应源码的孤立预编译 PDF。",
+      "description_en": "Collection of 8 standalone MIT-licensed CircuiTikZ circuit schematics: RC phase-shift oscillator, op-amp amplifier, bandpass filter, low-pass filter, comparator, envelope detector, latch, and basic circuit. Excluded orphan prebuilt PDF lacking matching .tex source.",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "kroux",
+      "upstream_url": "https://github.com/kroux/circuitikz-examples",
+      "stars": 0,
+      "entry": "phaseshiftosc.tex",
+      "cls_file": "phaseshiftosc.tex",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf phaseshiftosc.tex",
+      "manual_cmd": "pdflatex phaseshiftosc.tex",
+      "compile_status": "verified",
+      "tags": [
+        "科研绘图",
+        "电路图",
+        "CircuiTikZ",
+        "电子工程",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "8/8 全部独立电路源码实测 pdfLaTeX rc=0 通过",
+        "涵盖振荡器、运放、高低/带通滤波器、比较器与锁存器",
+        "纯矢量 standalone 格式，可直接嵌入论文、实验报告与试卷",
+        "零位图依赖、无多余脚本，体积轻量"
+      ],
+      "highlights_en": [
+        "All 8 standalone schematics verified cleanly (rc=0) with pdfLaTeX",
+        "Covers oscillators, op-amps, bandpass/LPF filters, comparators, and latches",
+        "Pure vector standalone outputs ideal for papers, lab reports, and exams",
+        "Lightweight with zero raster dependencies"
+      ],
+      "options_table": [
+        [
+          "phaseshiftosc.tex",
+          "RC 相移振荡器",
+          "-",
+          "三节 RC 移相 + 反相运放振荡电路（主入口）"
+        ],
+        [
+          "amplifier.tex",
+          "运放放大器",
+          "-",
+          "经典运算放大器电路"
+        ],
+        [
+          "bandpass.tex / lpf.tex",
+          "滤波器",
+          "-",
+          "带通与低通有源滤波器原理图"
+        ],
+        [
+          "comparator.tex / envelope.tex / latch.tex",
+          "信号调理",
+          "-",
+          "比较器、包络检波与锁存电路"
+        ]
+      ],
+      "ai_tips_zh": [
+        "每张原理图均为根目录下的独立 .tex 文件，直接用 pdflatex <name>.tex 即可生成紧致裁切 PDF。",
+        "上游 phaseshiftosc.tex 输出端标签写为 V_oss，正式投稿时可按需改为 V_osc 或 V_out。"
+      ],
+      "troubleshooting_zh": [
+        "若提示 circuitikz 版本参数兼容警告，可在 TeX Live 2024/2025 下正常编译，不影响输出。"
+      ],
+      "pages": 1,
+      "pdf": "phaseshiftosc.pdf",
+      "previews": [
+        {
+          "stem": "01-phaseshiftosc",
+          "page": 1,
+          "label_zh": "RC 相移振荡器电路",
+          "label_en": "RC Phase-Shift Oscillator",
+          "png": "diagrams/circuitikz-examples/previews/01-phaseshiftosc.png",
+          "webp": "assets/previews/diagrams--circuitikz-examples/01-phaseshiftosc.webp",
+          "width": 1069,
+          "height": 433,
+          "is_crop": false
+        },
+        {
+          "stem": "02-amplifier",
+          "page": 1,
+          "label_zh": "运算放大器电路",
+          "label_en": "Op-Amp Amplifier Circuit",
+          "png": "diagrams/circuitikz-examples/previews/02-amplifier.png",
+          "webp": "assets/previews/diagrams--circuitikz-examples/02-amplifier.webp",
+          "width": 636,
+          "height": 277,
+          "is_crop": false
+        },
+        {
+          "stem": "03-bandpass",
+          "page": 1,
+          "label_zh": "带通滤波器电路",
+          "label_en": "Bandpass Filter Schematic",
+          "png": "diagrams/circuitikz-examples/previews/03-bandpass.png",
+          "webp": "assets/previews/diagrams--circuitikz-examples/03-bandpass.webp",
+          "width": 893,
+          "height": 617,
+          "is_crop": false
+        },
+        {
+          "stem": "04-comparator",
+          "page": 1,
+          "label_zh": "比较器电路",
+          "label_en": "Comparator Circuit",
+          "png": "diagrams/circuitikz-examples/previews/04-comparator.png",
+          "webp": "assets/previews/diagrams--circuitikz-examples/04-comparator.webp",
+          "width": 795,
+          "height": 491,
+          "is_crop": false
+        },
+        {
+          "stem": "05-lpf",
+          "page": 1,
+          "label_zh": "低通滤波器电路",
+          "label_en": "Low-Pass Filter Schematic",
+          "png": "diagrams/circuitikz-examples/previews/05-lpf.png",
+          "webp": "assets/previews/diagrams--circuitikz-examples/05-lpf.webp",
+          "width": 1100,
+          "height": 314,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/diagrams--circuitikz-examples/01-phaseshiftosc.webp",
+      "cover_png": "diagrams/circuitikz-examples/previews/01-phaseshiftosc.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/circuitikz-examples/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/diagrams/circuitikz-examples/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/diagrams/circuitikz-examples",
+      "upstream_commit": "a519adca7e2de61c436c9c51e52e67cabf1fea06",
+      "build_time_s": 2.5,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878743547
+    },
+    {
+      "id": "notes/loom-notes",
+      "category": "notes",
+      "slug": "loom-notes",
+      "name_zh": "Loom 织纹主动回忆学习笔记模板（Overleaf Libertinus 版）",
+      "name_en": "Loom Woven Active-Recall Study Notes",
+      "tagline_zh": "184 星标 MIT 协议中英双语主动回忆笔记类（织纹封面 + 边注问题 + 掌握度条）",
+      "tagline_en": "184-star MIT bilingual CJK/EN active-recall notebook class with woven TikZ cover",
+      "description_zh": "面向深度学习与自我检测的开源笔记文档类（Polaris-Aeterna/loom-notes，MIT 协议，184 星）。采用靛蓝、茜红与木犀草黄三色织纹矢量封面与仿铁胆墨水暖色正文，提供挖空练习（主动回忆）、边注提问（\\loose）、交叉线索（\\warp）与掌握度进度条。本收录副本选用跨平台兼容的 Overleaf Libertinus 版本（loom.cls + main.tex），无需 macOS 专属字体。",
+      "description_en": "Distinctive 184-star MIT-licensed XeLaTeX notebook class for active-recall studying. Features a woven TikZ cover, indigo/madder/weld editorial palette, fill-in prompts, margin questions (\\loose), recurring thread tags (\\warp), and a visual warmth/mastery gauge. Curated copy uses the portable Overleaf Libertinus edition.",
+      "lang": "bilingual",
+      "engine": "XeLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Polaris (北极甜虾)",
+      "upstream_url": "https://github.com/Polaris-Aeterna/loom-notes",
+      "stars": 184,
+      "entry": "main.tex",
+      "cls_file": "loom.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex",
+      "manual_cmd": "xelatex main.tex && xelatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学习笔记",
+        "中英双语",
+        "主动回忆",
+        "XeLaTeX",
+        "Libertinus",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "极具辨识度的三色织纹 TikZ 封面与左侧纵纹页边距装饰",
+        "内置主动回忆留白答题区、边注开放问题与掌握度指示条",
+        "采用 Libertinus 开源字体版（替代 macOS 专属字体版），跨平台复现稳定",
+        "XeLaTeX 本地 clean build rc=0（4 页，0 缺字，0 未定义引用）"
+      ],
+      "highlights_en": [
+        "Signature indigo/madder/weld woven TikZ cover and subtle margin weave rule",
+        "Built-in active-recall workspaces, margin questions, and warmth mastery gauges",
+        "Portable Libertinus edition avoiding macOS-only system font dependencies",
+        "Clean XeLaTeX build (rc=0, 4p, 0 missing chars, 0 undefined refs)"
+      ],
+      "options_table": [
+        [
+          "loom.cls",
+          "核心文档类",
+          "-",
+          "定义织纹封面、配色、主动回忆框与边注宏"
+        ],
+        [
+          "main.tex",
+          "示例笔记入口",
+          "-",
+          "展示封面、目录、挖空、问题边注与掌握度条"
+        ]
+      ],
+      "ai_tips_zh": [
+        "必须使用 XeLaTeX 编译（支持 ctex/fontspec 与 Libertinus 字体）。",
+        "MIT 许可覆盖文档类与原始结构；编写个人笔记时保留 LICENSE 中的声明。"
+      ],
+      "troubleshooting_zh": [
+        "上游示例第 3 页右侧边注中 \\warp{key lemma} 与 \\loose{is this tight enough?} 距离较近，实际写作时建议错开段落放置。",
+        "macOS 上可能提示 PingFang SC 斜体回退警告，无缺字或排版错误。"
+      ],
+      "pages": 4,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "织纹矢量封面（Overleaf Libertinus 版）",
+          "label_en": "Woven Cover (Libertinus Edition)",
+          "png": "notes/loom-notes/previews/01-cover.png",
+          "webp": "assets/previews/notes--loom-notes/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-toc",
+          "page": 2,
+          "label_zh": "目录与左侧织纹边线",
+          "label_en": "Table of Contents & Margin Rule",
+          "png": "notes/loom-notes/previews/02-toc.png",
+          "webp": "assets/previews/notes--loom-notes/02-toc.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-active-recall",
+          "page": 3,
+          "label_zh": "主动回忆笔记与挖空练习",
+          "label_en": "Active-Recall Notes & Cloze Blocks",
+          "png": "notes/loom-notes/previews/03-active-recall.png",
+          "webp": "assets/previews/notes--loom-notes/03-active-recall.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-margins",
+          "page": 4,
+          "label_zh": "边注、问题与掌握度进度条",
+          "label_en": "Margins, Open Threads & Warmth Gauge",
+          "png": "notes/loom-notes/previews/04-margins.png",
+          "webp": "assets/previews/notes--loom-notes/04-margins.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/notes--loom-notes/01-cover.webp",
+      "cover_png": "notes/loom-notes/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/loom-notes/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/loom-notes/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/notes/loom-notes",
+      "upstream_commit": "290fa4042d33a7dd11f290eb39fba7f5d5b71369",
+      "build_time_s": 18.3,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878744364
+    },
+    {
+      "id": "notes/lecture-notes-class",
+      "category": "notes",
+      "slug": "lecture-notes-class",
+      "name_zh": "LaTeX Lecture Notes 学术课程/研讨/报告讲义类",
+      "name_en": "LaTeX Lecture Notes Class (CTAN)",
+      "tagline_zh": "112 星标 MIT 协议 CTAN 多模式讲义文档类（支持 course/seminar/talk 与边注）",
+      "tagline_en": "112-star MIT CTAN-listed class for course, seminar, and talk lecture notes",
+      "description_zh": "由 V.H. Belvadi 维护并收录于 CTAN 的经典讲义文档类（lecturenotes.cls v3，MIT 协议，112 星）。原生支持 course（课程）、seminar（研讨班）、talk（学术报告）三种版式，内置优雅的旁注讲次时间戳、三线表与多语言支持，零校徽零外部图片依赖。",
+      "description_en": "CTAN-listed MIT-licensed lecture-notes class (v3) by V.H. Belvadi. Supports course, seminar, and two-column talk modes with clean margin lecture timestamps, booktabs tables, and multilingual options with zero external logos or images.",
+      "lang": "en",
+      "engine": "XeLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "V.H. Belvadi",
+      "upstream_url": "https://github.com/vhbelvadi/LaTeX-lecture-notes-class",
+      "stars": 112,
+      "entry": "sample/lecturenotes-sample.tex",
+      "cls_file": "lecturenotes.cls",
+      "work_dir": "sample",
+      "compile_cmd": "TEXINPUTS=.:..: latexmk -norc -no-shell-escape -xelatex lecturenotes-sample.tex",
+      "manual_cmd": "TEXINPUTS=.:..: xelatex lecturenotes-sample.tex && TEXINPUTS=.:..: xelatex lecturenotes-sample.tex",
+      "compile_status": "verified",
+      "tags": [
+        "课程讲义",
+        "研讨笔记",
+        "边注",
+        "CTAN",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "CTAN 正式收录，2017–2025 长期维护的成熟讲义类",
+        "一键切换 course / seminar / talk（双栏）三种学术记录模式",
+        "经典人文与数学排版气息，自带边注讲次时间标记与 booktabs 表格",
+        "零外部图片与校徽，XeLaTeX 本地 rc=0（5 页）"
+      ],
+      "highlights_en": [
+        "CTAN-listed class maintained from 2017 to 2025",
+        "Switch effortlessly between course, seminar, and two-column talk layouts",
+        "Crisp editorial typography with margin lecture markers and booktabs tables",
+        "Zero external assets; clean XeLaTeX build (rc=0, 5p)"
+      ],
+      "options_table": [
+        [
+          "course / seminar / talk",
+          "文档模式",
+          "course",
+          "控制目录、讲次编号与单双栏布局"
+        ],
+        [
+          "\\spemail / \\email",
+          "邮箱占位",
+          "-",
+          "主讲人与记录人联系邮箱（示例为占位符）"
+        ],
+        [
+          "lecturenotes.cls",
+          "核心类",
+          "-",
+          "位于仓库根目录，从 sample/ 编译时加 TEXINPUTS=.:..:"
+        ]
+      ],
+      "ai_tips_zh": [
+        "因 lecturenotes.cls 位于上级目录，在 sample/ 编译时请携带 TEXINPUTS=.:..:（或将 .cls 复制到同目录）。",
+        "v3 默认依赖 unicode-math，请务必使用 XeLaTeX 或 LuaLaTeX 编译。"
+      ],
+      "troubleshooting_zh": [
+        "日志中存在少量 mathtools/unicode-math 加载顺序提示与 2 处 1–4pt 轻微 hbox 提示，无缺字与错误。"
+      ],
+      "pages": 5,
+      "pdf": "lecturenotes-sample.pdf",
+      "previews": [
+        {
+          "stem": "01-cover",
+          "page": 1,
+          "label_zh": "课程讲义首页、目录与边注",
+          "label_en": "Course Header, TOC & Margin Note",
+          "png": "notes/lecture-notes-class/previews/01-cover.png",
+          "webp": "assets/previews/notes--lecture-notes-class/01-cover.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-body",
+          "page": 2,
+          "label_zh": "正文与边注排版",
+          "label_en": "Body & Margin Typography",
+          "png": "notes/lecture-notes-class/previews/02-body.png",
+          "webp": "assets/previews/notes--lecture-notes-class/02-body.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "03-tables",
+          "page": 3,
+          "label_zh": "章节结构与三线表",
+          "label_en": "Sections & Booktabs Table",
+          "png": "notes/lecture-notes-class/previews/03-tables.png",
+          "webp": "assets/previews/notes--lecture-notes-class/03-tables.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "04-refs",
+          "page": 5,
+          "label_zh": "结尾与排版细节",
+          "label_en": "Closing Page & Typography",
+          "png": "notes/lecture-notes-class/previews/04-refs.png",
+          "webp": "assets/previews/notes--lecture-notes-class/04-refs.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        }
+      ],
+      "cover_webp": "assets/previews/notes--lecture-notes-class/01-cover.webp",
+      "cover_png": "notes/lecture-notes-class/previews/01-cover.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/lecture-notes-class/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/notes/lecture-notes-class/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/notes/lecture-notes-class",
+      "upstream_commit": "790d027bca646e16e1b13a4dac55c8ec0f8ead76",
+      "build_time_s": 15.4,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878745476
+    },
+    {
+      "id": "posters/marrakech-poster",
+      "category": "posters",
+      "slug": "marrakech-poster",
+      "name_zh": "Marrakech Poster 多配色 A0 科研海报主题",
+      "name_en": "Marrakech A0 Beamerposter (11 City Palettes)",
+      "tagline_zh": "MIT 协议 11 套城市配色 A0 三栏海报（含图文摘要、消融实验表与同步 TikZ 图）",
+      "tagline_en": "MIT A0 3-column beamerposter with 11 city palettes, TikZ diagrams, and ablation tables",
+      "description_zh": "设计水准极高的开源学术海报主题（asadikine/marrakech-poster，MIT 协议）。内置 11 套可一键切换的城市配色方案（默认暖陶土 Marrakech），所有 TikZ 方法图、双任务编解码结构图、booktabs 消融实验表、二维码与页脚徽标占位条全部与主题色联动。内置通用几何占位徽标（YOUR LAB 等），零真实大学商标。",
+      "description_en": "Exceptionally polished MIT-licensed A0 3-column beamerposter theme with 11 switchable city color palettes (default warm terracotta Marrakech). Features palette-synced TikZ graphical abstract and model diagrams, booktabs ablation tables, QR code block, and synthetic geometric logo placeholders (zero real university trademarks).",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "MIT",
+      "origin": "github",
+      "author": "Amine Sadikine",
+      "upstream_url": "https://github.com/asadikine/marrakech-poster",
+      "stars": 0,
+      "entry": "main.tex",
+      "cls_file": "beamerthememarrakech.sty",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex",
+      "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学术海报",
+        "beamerposter",
+        "A0",
+        "多配色",
+        "TikZ",
+        "MIT"
+      ],
+      "highlights_zh": [
+        "顶刊/顶会水准的 A0 三栏海报信息层级与暖陶土学术配色",
+        "内置 11 套城市配色一键切换，TikZ 框图与图表自动跟随主题色",
+        "包含图文摘要、公式建模、消融表、定性对比图、QR 码与通用占位徽标条",
+        "零真实校徽、零个人邮箱，pdfLaTeX 干净构建 rc=0（340.3 KB）"
+      ],
+      "highlights_en": [
+        "Conference-ready A0 3-column hierarchy with warm editorial typography",
+        "11 switchable city palettes automatically synced to TikZ figures and tables",
+        "Complete graphical abstract, equations, ablation tables, qualitative grid, QR & logo strip",
+        "100% synthetic placeholder logos and emails; clean pdfLaTeX build (rc=0)"
+      ],
+      "options_table": [
+        [
+          "beamerthememarrakech.sty",
+          "主题与配色",
+          "-",
+          "集中管理 11 套城市配色、卡片与字体样式"
+        ],
+        [
+          "figures/*.tex",
+          "矢量框图",
+          "-",
+          "随主题色自动同步的图文摘要与网络结构图"
+        ],
+        [
+          "tables/ablation.tex",
+          "实验表格",
+          "-",
+          "booktabs 三线表消融对比结果"
+        ]
+      ],
+      "ai_tips_zh": [
+        "编译时确保 figures/ 和 tables/ 与 main.tex 位于同级目录。",
+        "将 figures/logos.pdf 替换为你所在机构或课题组的授权横排徽标即可直接打印出图。"
+      ],
+      "troubleshooting_zh": [
+        "日志中会出现若干无害的 hyperref PDF-string 提示，不影响海报打印与高清矢量输出。"
+      ],
+      "pages": 1,
+      "pdf": "main.pdf",
+      "previews": [
+        {
+          "stem": "01-full",
+          "page": 1,
+          "label_zh": "Marrakech A0 完整海报（暖陶土配色）",
+          "label_en": "Marrakech Full A0 Poster",
+          "png": "posters/marrakech-poster/previews/01-full.png",
+          "webp": "assets/previews/posters--marrakech-poster/01-full.webp",
+          "width": 1100,
+          "height": 1556,
+          "is_crop": false
+        },
+        {
+          "stem": "02-method",
+          "page": 1,
+          "label_zh": "图文摘要与方法论结构图",
+          "label_en": "Graphical Abstract & Methodology",
+          "png": "posters/marrakech-poster/previews/02-method.png",
+          "webp": "assets/previews/posters--marrakech-poster/02-method.webp",
+          "width": 1100,
+          "height": 499,
+          "is_crop": true
+        },
+        {
+          "stem": "03-results",
+          "page": 1,
+          "label_zh": "消融实验表与定性对比图",
+          "label_en": "Ablation Tables & Qualitative Results",
+          "png": "posters/marrakech-poster/previews/03-results.png",
+          "webp": "assets/previews/posters--marrakech-poster/03-results.webp",
+          "width": 1101,
+          "height": 542,
+          "is_crop": true
+        },
+        {
+          "stem": "04-footer",
+          "page": 1,
+          "label_zh": "致谢、二维码与机构占位栏",
+          "label_en": "Acknowledgements, QR & Logo Strip",
+          "png": "posters/marrakech-poster/previews/04-footer.png",
+          "webp": "assets/previews/posters--marrakech-poster/04-footer.webp",
+          "width": 1100,
+          "height": 437,
+          "is_crop": true
+        }
+      ],
+      "cover_webp": "assets/previews/posters--marrakech-poster/01-full.webp",
+      "cover_png": "posters/marrakech-poster/previews/01-full.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/marrakech-poster/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/marrakech-poster/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/posters/marrakech-poster",
+      "upstream_commit": "aee990aedeb8f70045a59d174f43eb9bfc3effde",
+      "build_time_s": 46.0,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878746314
+    },
+    {
+      "id": "posters/modernposter",
+      "category": "posters",
+      "slug": "modernposter",
+      "name_zh": "Modernposter Metropolis 风格双栏 A0 海报类",
+      "name_en": "Modernposter 2-Column A0 Poster Class (CTAN)",
+      "tagline_zh": "CC-BY-SA-4.0 极简现代 Metropolis 配色双栏 a0poster 类（22 KB 零位图）",
+      "tagline_en": "CC-BY-SA-4.0 minimalist Metropolis-inspired 2-column a0poster class (zero assets)",
+      "description_zh": "收录于 CTAN 的轻量极简 A0 竖版学术海报文档类（derlerd/modernposter v1.03.1，CC-BY-SA-4.0 协议）。灵感来自经典 Metropolis Beamer 主题，采用深岩灰顶栏与琥珀橙强调色，提供 \\posterbox 与 \\doubleposterbox 卡片布局，源码仅约 22 KB 且零图片零校徽依赖。再分发修改版需遵守 CC-BY-SA-4.0 署名与相同方式共享条款。",
+      "description_en": "Lightweight CTAN-listed A0 portrait poster class (v1.03.1) inspired by the Metropolis Beamer theme. Uses slate-and-amber cards (\\posterbox, \\doubleposterbox) with zero external images or logos (~22 KB total). Licensed under CC-BY-SA-4.0 (attribution and ShareAlike apply).",
+      "lang": "en",
+      "engine": "pdfLaTeX",
+      "license": "CC-BY-SA-4.0",
+      "origin": "github",
+      "author": "David Derler",
+      "upstream_url": "https://github.com/derlerd/modernposter",
+      "stars": 0,
+      "entry": "demo.tex",
+      "cls_file": "modernposter.cls",
+      "work_dir": ".",
+      "compile_cmd": "latexmk -norc -no-shell-escape -pdf demo.tex",
+      "manual_cmd": "pdflatex demo.tex && pdflatex demo.tex",
+      "compile_status": "verified",
+      "tags": [
+        "学术海报",
+        "a0poster",
+        "Metropolis",
+        "极简",
+        "CTAN",
+        "CC-BY-SA-4.0"
+      ],
+      "highlights_zh": [
+        "极简现代 Metropolis 深岩灰+琥珀橙视觉语言，打印清晰高对比",
+        "全部源码约 22 KB，零外部图片/校徽依赖，秒级编译完成（5.7s）",
+        "内置 \\posterbox 与 \\doubleposterbox 双栏/通栏卡片排版命令",
+        "CTAN 收录，pdfLaTeX 干净构建 rc=0（98.1 KB）"
+      ],
+      "highlights_en": [
+        "Clean Metropolis slate-and-amber palette with high print contrast",
+        "Tiny ~22 KB codebase with zero image dependencies and fast builds",
+        "Simple \\posterbox and \\doubleposterbox commands for 1- or 2-column cards",
+        "CTAN-listed; verified clean pdfLaTeX build (rc=0, 98.1 KB)"
+      ],
+      "options_table": [
+        [
+          "\\posterbox{title}{body}",
+          "单栏卡片",
+          "-",
+          "在当前列生成带深色标题栏的卡片"
+        ],
+        [
+          "\\doubleposterbox{title}{body}",
+          "跨栏卡片",
+          "-",
+          "生成横跨双栏的宽幅内容框"
+        ],
+        [
+          "\\highlight{text}",
+          "强调色",
+          "-",
+          "使用琥珀橙强调关键词"
+        ]
+      ],
+      "ai_tips_zh": [
+        "本模板采用 CC-BY-SA-4.0 协议，衍生修改并公开再分发时请保留署名并继续以 CC-BY-SA-4.0 开源。",
+        "如需修改联系邮箱，请直接编辑 demo.tex 中的占位符 firstname.lastname@domain.com。"
+      ],
+      "troubleshooting_zh": [
+        "生成页面尺寸略宽于标准 ISO A0（约 2466x3373 pt），送印前可在打印对话框选择“适应纸张尺寸”或微调 geometry。"
+      ],
+      "pages": 1,
+      "pdf": "demo.pdf",
+      "previews": [
+        {
+          "stem": "01-full",
+          "page": 1,
+          "label_zh": "Modernposter 双栏 A0 完整海报",
+          "label_en": "Modernposter Full 2-Column A0",
+          "png": "posters/modernposter/previews/01-full.png",
+          "webp": "assets/previews/posters--modernposter/01-full.webp",
+          "width": 1100,
+          "height": 1505,
+          "is_crop": false
+        },
+        {
+          "stem": "02-header",
+          "page": 1,
+          "label_zh": "顶部 Metropolis 风格标题横幅",
+          "label_en": "Metropolis-Inspired Header Banner",
+          "png": "posters/modernposter/previews/02-header.png",
+          "webp": "assets/previews/posters--modernposter/02-header.webp",
+          "width": 1100,
+          "height": 211,
+          "is_crop": true
+        },
+        {
+          "stem": "03-cards",
+          "page": 1,
+          "label_zh": "双栏卡片与强调列表",
+          "label_en": "Two-Column Cards & Lists",
+          "png": "posters/modernposter/previews/03-cards.png",
+          "webp": "assets/previews/posters--modernposter/03-cards.webp",
+          "width": 1100,
+          "height": 814,
+          "is_crop": true
+        },
+        {
+          "stem": "04-conclusion",
+          "page": 1,
+          "label_zh": "结论与参考文献卡片",
+          "label_en": "Conclusions & References Cards",
+          "png": "posters/modernposter/previews/04-conclusion.png",
+          "webp": "assets/previews/posters--modernposter/04-conclusion.webp",
+          "width": 1100,
+          "height": 467,
+          "is_crop": true
+        }
+      ],
+      "cover_webp": "assets/previews/posters--modernposter/01-full.webp",
+      "cover_png": "posters/modernposter/previews/01-full.png",
+      "readme_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/modernposter/README.md",
+      "showcase_url": "https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/posters/modernposter/README_SHOWCASE.md",
+      "folder_url": "https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/posters/modernposter",
+      "upstream_commit": "ed15e51137f7d0fc634c060bdb34120a638db0c9",
+      "build_time_s": 5.7,
+      "vote_issue_number": null,
+      "vote_comment_id": 7878747126
     }
   ]
 }

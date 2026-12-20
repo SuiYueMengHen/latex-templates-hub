@@ -1,0 +1,45 @@
+% Architecture diagram drawn in TikZ: it follows the palette colours.
+% One shared encoder, a latent code and two task-specific decoders.
+\begin{tikzpicture}[x=1.9cm, y=1.9cm, font=\small, line width=1pt,
+  conv/.style={draw=posterPrimary!60!black, fill=posterPrimary!55},
+  pool/.style={draw=black!50, fill=posterSecondary},
+  up/.style  ={draw=posterAccent!60!black, fill=posterAccent!60},
+  lat/.style ={draw=posterAccent!60!black, fill=posterAccent!25},
+  halo/.style={fill=posterLight, rounded corners=10pt},
+  arr/.style ={-{Stealth[length=4mm]}, draw=black!70}]
+
+  % encoder
+  \fill[halo] (-0.25,-2.35) rectangle (4.75,2.35);
+  \node[font=\footnotesize\bfseries, anchor=south west] at (-0.2,2.4) {Shared encoder};
+  \foreach \i/\h in {0/4.2, 1/3.2, 2/2.3, 3/1.5} {
+    \fill[conv] (1.2*\i, -\h/2) rectangle ++(0.28, \h);
+    \fill[conv] (1.2*\i+0.35, -\h/2) rectangle ++(0.28, \h);
+    \fill[pool] (1.2*\i+0.72, -\h/2+0.2) rectangle ++(0.16, \h-0.4);
+  }
+  \node[anchor=east] at (-0.35,0) {$\boldsymbol{y}$};
+  \fill[lat] (5.2,-0.45) rectangle ++(0.45,0.9);
+  \node at (5.42,0) {$\boldsymbol{z}$};
+  \draw[arr] (4.65,0) -- (5.2,0);
+
+  % two decoders
+  \foreach \yy/\lbl/\out in {2.6/Decoder for task 1/\hat{\boldsymbol{y}}_1, -2.6/Decoder for task 2/\hat{\boldsymbol{y}}_2} {
+    \fill[halo] (6.3,\yy-1.55) rectangle (11.0,\yy+1.55);
+    \node[font=\footnotesize\bfseries, anchor=south east] at (11.0,\yy+1.6) {\lbl};
+    \foreach \i/\h in {0/1.0, 1/1.6, 2/2.3, 3/2.9} {
+      \fill[up]   (6.5+1.1*\i, \yy-\h/2+0.2) rectangle ++(0.16, \h-0.4);
+      \fill[conv] (6.72+1.1*\i, \yy-\h/2) rectangle ++(0.28, \h);
+      \fill[conv] (7.06+1.1*\i, \yy-\h/2) rectangle ++(0.28, \h);
+    }
+    \node[anchor=west] at (11.15,\yy) {$\out$};
+  }
+  \draw[arr] (5.65,0.2) |- (6.5,2.6);
+  \draw[arr] (5.65,-0.2) |- (6.5,-2.6);
+
+  % legend
+  \begin{scope}[shift={(0,-3.8)}, font=\footnotesize]
+    \fill[conv] (0,0) rectangle ++(0.3,0.3); \node[anchor=west] at (0.35,0.15) {conv + norm + act.};
+    \fill[pool] (0,-0.5) rectangle ++(0.3,0.3); \node[anchor=west] at (0.35,-0.35) {pooling};
+    \fill[up]   (3.6,0) rectangle ++(0.3,0.3); \node[anchor=west] at (3.95,0.15) {up-sampling};
+    \fill[lat]  (3.6,-0.5) rectangle ++(0.3,0.3); \node[anchor=west] at (3.95,-0.35) {latent code};
+  \end{scope}
+\end{tikzpicture}

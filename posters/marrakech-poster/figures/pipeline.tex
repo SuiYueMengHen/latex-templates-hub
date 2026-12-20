@@ -1,0 +1,70 @@
+% Graphical abstract drawn in TikZ: it follows the palette colours.
+% Needs \usetikzlibrary{arrows.meta,positioning,calc} (loaded in main.tex).
+\begin{tikzpicture}[x=2cm, y=2cm, font=\small, line width=1.2pt,
+  conv/.style={draw=posterPrimary!60!black, fill=posterPrimary!55, rounded corners=3pt},
+  enc/.style ={draw=posterAccent!60!black,  fill=posterAccent!70,  rounded corners=3pt},
+  loss/.style={draw=posterPrimary!70!black, fill=posterLight, rounded corners=6pt,
+               inner sep=6pt, font=\normalsize},
+  lat/.style ={circle, draw=posterAccent!60!black, fill=posterAccent!25, inner sep=3pt},
+  arr/.style ={-{Stealth[length=4mm]}, draw=black!75},
+  back/.style={arr, dashed}]
+
+  % input
+  \node[inner sep=0] (x) at (0,3) {\includegraphics[width=3cm]{figures/thumb-input.pdf}};
+  \node[below=4pt of x] {input $\boldsymbol{x}$};
+
+  % segmentation network (U shape)
+  \foreach \i/\h in {0/2.2, 1/1.6, 2/1.0} {
+    \fill[conv] (1.3+0.45*\i, 3-\h/2) rectangle ++(0.32, \h);
+    \fill[conv] (4.0-0.45*\i, 3-\h/2) rectangle ++(0.32, \h); }
+  \fill[conv] (2.7, 2.78) rectangle ++(0.45, 0.44);
+  \node at (2.92, 3.45) {$\phi$};
+  \draw[posterPrimary!60!black, line width=2pt] (1.46,4.15) to[bend left=30] (4.16,4.15);
+  \draw[posterPrimary!60!black, line width=2pt] (1.91,3.85) to[bend left=30] (3.71,3.85);
+  \draw[arr] (x.east) -- (1.3,3);
+
+  % prediction and ground truth
+  \node[inner sep=0] (p) at (6.2,4.6) {\includegraphics[width=3cm]{figures/thumb-pred.pdf}};
+  \node[above=4pt of p] {prediction $\hat{\boldsymbol{y}}$};
+  \node[inner sep=0] (g) at (6.2,1.0) {\includegraphics[width=3cm]{figures/thumb-gt.pdf}};
+  \node[below=4pt of g] {ground truth $\boldsymbol{y}$};
+  \draw[arr] (4.32,3) -| (5.0,4.6) -- (p.west);
+
+  % task loss
+  \node[loss] (lt) at (6.2,2.8) {$\mathcal{L}_{\text{task}}$};
+  \draw[arr] (p.south) -- (lt.north);
+  \draw[arr] (g.north) -- (lt.south);
+
+  % shared encoder E (twice) and latent codes
+  \foreach \yy in {4.6, 1.0} {
+    \fill[enc] (7.6, \yy-0.7) rectangle ++(0.3, 1.4);
+    \fill[enc] (8.0, \yy-0.48) rectangle ++(0.3, 0.96);
+    \fill[enc] (8.4, \yy-0.28) rectangle ++(0.3, 0.56);
+    \node[font=\small\bfseries] at (8.15,\yy+0.95) {E};
+  }
+  \draw[arr] (p.east) -- (7.6,4.6);
+  \draw[arr] (g.east) -- (7.6,1.0);
+  \node[lat] (zh) at (9.5,4.6) {$\hat{\boldsymbol{z}}$};
+  \node[lat] (z)  at (9.5,1.0) {$\boldsymbol{z}$};
+  \draw[arr] (8.7,4.6) -- (zh);
+  \draw[arr] (8.7,1.0) -- (z);
+
+  % prior loss
+  \node[loss] (lp) at (9.5,2.8) {$\lambda\,\mathcal{L}_{\text{prior}}$};
+  \draw[arr] (zh) -- (lp);
+  \draw[arr] (z) -- (lp);
+
+  % back-propagation
+  \node[circle, draw=black!75, inner sep=0pt, minimum size=0.75cm] (plus) at (2.92,1.0) {$+$};
+  \draw[back] (lt.west) -| (plus.north);
+  \draw[back] (lp.east) -- ++(0.45,0) |- (5.0,-0.6) -| (plus.south);
+  \draw[back] (plus.west) -| (1.46,1.85);
+
+  % legend
+  \begin{scope}[shift={(-0.75,0.35)}, font=\footnotesize]
+    \draw[fill=black!3, draw=black!30, line width=0.8pt, rounded corners=4pt]
+      (0,-0.75) rectangle (1.75,0.3);
+    \draw[arr] (0.12,0.0) -- (0.6,0.0);   \node[anchor=west] at (0.65,0.0) {forward};
+    \draw[back] (0.12,-0.45) -- (0.6,-0.45); \node[anchor=west] at (0.65,-0.45) {backward};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,220 @@
+%% ============================================================================
+%%  Marrakech poster template -- example poster
+%%  Compile with pdfLaTeX, XeLaTeX or LuaLaTeX (+ BibTeX).
+%%  Every figure, table and logo here is synthetic: replace them with yours.
+%%  Documentation: README.md
+%% ============================================================================
+\documentclass[final]{beamer}
+
+%% ---- 1. Paper size --------------------------------------------------------
+%% A0 portrait. Other choices:
+%%   size=a0, orientation=landscape
+%%   size=a1, scale=1.0
+%%   size=custom, width=91.44, height=121.92, scale=1.15   (36 x 48 in, in cm)
+\usepackage[orientation=portrait, size=a0, scale=1.15]{beamerposter}
+
+%% ---- 2. Theme and colours -------------------------------------------------
+%%  palette = marrakech | athens | chefchaouen | essaouira | fes | agadir
+%%            | kyoto | nordic | forest | classic | mono
+%%  header  = plain | filled
+\usetheme[palette=marrakech, header=plain]{marrakech}
+
+%% Any 4-colour palette from https://colorhunt.co (paste the URL or the codes):
+% \usecolorhunt{https://colorhunt.co/palette/f9f7f7dbe2ef3f72af112d4e}
+%
+%% Your own palette:
+% \definepalette{myconf}{primary=0B6E4F, primary text=FFFFFF,
+%                        secondary=CDE5DA, secondary text=0B3D2C,
+%                        accent=0B6E4F, light=EAF4EF}
+% \usepalette{myconf}
+%
+%% Or change a single colour:
+% \posterset{accent=E07A1F}
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usetikzlibrary{arrows.meta, positioning, calc}
+
+%% ---- 3. Title block -------------------------------------------------------
+\title{A short and clear title for your research poster}
+
+\author{First Author$^{\bullet,\star}$ $\cdot$ Second Author$^{\bullet}$ $\cdot$
+  Third Author$^{\circ}$ $\cdot$ Fourth Author$^{\sharp}$ $\cdot$
+  Last Author$^{\bullet,\diamond}$}
+
+\institute{$^{\bullet}$Your Lab, Your University, City, Country \quad
+  $^{\star}$Graduate School, City, Country \quad
+  $^{\circ}$Partner Institute, City, Country \\[0.3ex]
+  $^{\sharp}$Partner Hospital, City, Country \quad
+  $^{\diamond}$Another University, City, Country}
+
+%% Optional logos in the header:
+% \leftlogo{\includegraphics[height=6cm]{figures/your-logo.pdf}}
+% \rightlogo{\includegraphics[height=6cm]{figures/your-logo.pdf}}
+
+%% ---- 4. Footer (each line is optional) ------------------------------------
+\footerlogos{\includegraphics[width=0.85\paperwidth]{figures/logos.pdf}}
+\conference{Conference 2026 \;$\cdot$\; City, Country}
+\postercontact{\posteremail{first.author@university.edu}}
+
+\begin{document}
+\begin{frame}[t]
+\begin{columns}[t]
+
+%% ======================================================== column 1 =========
+\begin{column}{\onecolwid}
+
+\begin{exampleblock}{Graphical abstract}
+  \centering
+  \resizebox{\linewidth}{!}{\input{figures/pipeline.tex}}
+  \par\vspace{0.8cm}\justifying
+  \keybox{\scshape Contribution:}~State your contribution in two or three
+  sentences: what you propose, what it changes compared with existing work,
+  and why it matters. This is the block most visitors will read, so keep it
+  short and concrete.
+\end{exampleblock}
+
+\begin{alertblock}{Background}
+  \begin{figure}
+    \includegraphics[width=\linewidth]{figures/background.pdf}
+    \caption{Example data: raw image, image with annotation overlay, and a
+      3D view of the structure of interest.}
+  \end{figure}
+  \begin{itemize}
+    \item Introduce the application and why it is important.
+    \item Explain how the task is done today and what limits it
+      (cost, time, expertise, reproducibility).
+  \end{itemize}
+  \takeaway{Need for an automated, reliable approach}
+\end{alertblock}
+
+\begin{alertblock}{Challenges \& aims}
+  \begin{figure}
+    \includegraphics[width=\linewidth]{figures/samples.pdf}
+    \caption{Three samples of the same structure showing the variability
+      between cases.}
+  \end{figure}
+  \begin{itemize}
+    \item Strong variability between cases in shape, size and appearance.
+    \item Thin, multi-scale structures that are easy to break or miss.
+  \end{itemize}
+  \takeaway{Use prior knowledge to obtain plausible results}
+\end{alertblock}
+
+\begin{block}{}
+  \normalsize
+  \nocite{*}
+  \bibliographystyle{ieeetr}
+  \bibliography{refs}
+\end{block}
+
+\end{column}
+
+%% ======================================================== columns 2-3 ======
+\begin{column}{\twocolwid}
+
+\begin{block}{Methodology}
+  \begin{columns}[t, totalwidth=\linewidth]
+    \begin{column}{\onecolwid}
+      \subheading{Problem formulation}
+      Given an input $\boldsymbol{x}$, a network $f_{\theta}$ predicts a
+      label map $\hat{\boldsymbol{y}}$. The reference $\boldsymbol{y}$ is
+      defined, in a binary setting, as:
+      \begin{equation*}
+        \boldsymbol{y}(v) =
+        \begin{cases}
+          1 & \text{if } v \in \mathcal{S}\\
+          0 & \text{otherwise}
+        \end{cases}
+      \end{equation*}
+      where $v$ is a pixel and $\mathcal{S}$ the region of interest.
+
+      \bigskip
+      \textbf{Prior knowledge} is encoded through:
+      \begin{itemize}
+        \item a shape prior learned from the reference masks;
+        \item a structural prior, for example a distance map $D$ to the
+          nearest boundary $\partial\mathcal{S}$:
+      \end{itemize}
+      \begin{equation*}
+        D(v) =
+        \begin{cases}
+          \min_{u \in \partial\mathcal{S}} \|v-u\|_2 & \text{if } v \in \mathcal{S}\\
+          0 & \text{otherwise}
+        \end{cases}
+      \end{equation*}
+    \end{column}
+
+    \begin{column}{\onecolwid}
+      \subheading{Proposed model}
+      \begin{figure}
+        \resizebox{0.92\linewidth}{!}{\input{figures/network.tex}}
+        \caption{A shared encoder maps the masks to a latent code
+          $\boldsymbol{z}$ used by two task-specific decoders.}
+      \end{figure}
+      \begin{itemize}
+        \item $\mathcal{L}_{\text{prior}}(\boldsymbol{y},\hat{\boldsymbol{y}})
+          \propto d\big(E(\boldsymbol{y}), E(\hat{\boldsymbol{y}})\big)$
+        \item $d(\cdot)$: distance in the latent space (Cosine, $L_1$, $L_2$)
+      \end{itemize}
+      \medskip
+      \begin{center}
+        \keybox{$\mathcal{L}_{\text{total}} =
+          \mathcal{L}_{\text{task}}(\boldsymbol{y},\hat{\boldsymbol{y}})
+          + \lambda\,\mathcal{L}_{\text{prior}}(\boldsymbol{y},\hat{\boldsymbol{y}})$}
+      \end{center}
+    \end{column}
+  \end{columns}
+\end{block}
+
+\begin{block}{Results \& discussion}
+  \begin{columns}[t, totalwidth=\linewidth]
+    \begin{column}{\onecolwid}
+      \input{tables/ablation.tex}
+      \begin{itemize}
+        \item Comment the ablation in one or two lines: which setting works
+          best, and why.
+      \end{itemize}
+    \end{column}
+    \begin{column}{\onecolwid}
+      \input{tables/comparison.tex}
+      \input{tables/qualitative.tex}
+    \end{column}
+  \end{columns}
+  \takeaway{Summarise the results in one sentence: what improves, by how
+    much, and at what cost.}
+\end{block}
+
+\begin{alertblock}{Conclusion \& outlook}
+  \begin{itemize}
+    \item Main finding of the work and what it means for the field.
+    \item Limitations and next steps: other datasets, other tasks, or a
+      better model of the prior.
+  \end{itemize}
+\end{alertblock}
+
+\begin{block}{Acknowledgements \& contacts}
+  \begin{columns}[c, totalwidth=\linewidth]
+    \begin{column}{0.78\linewidth}
+      \normalsize
+      This work was funded by Funding Agency (grant XXX-0000) and
+      Another Programme (grant YYY-0000).
+      \par\bigskip
+      \posteremail{first.author@university.edu} \hspace{1.2cm}
+      \posteremail{last.author@university.edu}
+      \par\medskip
+      \posterweb{https://www.example.org} \hspace{1.2cm}
+      \postergithub{username/repository}
+    \end{column}
+    \begin{column}{0.18\linewidth}
+      \centering
+      \posterqr[5cm]{https://www.example.org}\par
+      \small Read the paper
+    \end{column}
+  \end{columns}
+\end{block}
+
+\end{column}
+\end{columns}
+\end{frame}
+\end{document}
