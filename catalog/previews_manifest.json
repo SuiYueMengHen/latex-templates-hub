@@ -1559,7 +1559,7 @@
   },
   "papers/arxiv-template-pro": {
     "pdf": "paper.pdf",
-    "total_pages": 12,
+    "total_pages": 11,
     "previews": [
       {
         "stem": "01-title",
@@ -1596,7 +1596,7 @@
       },
       {
         "stem": "04-end",
-        "page": 12,
+        "page": 11,
         "label_zh": "附录与收尾",
         "label_en": "Appendix",
         "png": "papers/arxiv-template-pro/previews/04-end.png",
@@ -7101,6 +7101,118 @@
         "webp": "assets/previews/diagrams--tikz-dimline/01-bracket.webp",
         "width": 966,
         "height": 614,
+        "is_crop": false
+      }
+    ]
+  },
+  "posters/aau-poster": {
+    "pdf": "aauposter.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "奥尔堡大学深蓝 A0 学术海报（无徽标）",
+        "label_en": "Aalborg Univ. A0 Poster (Logo-Free)",
+        "png": "posters/aau-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--aau-poster/01-full.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "slides/beamer-lncc": {
+    "pdf": "presentation.pdf",
+    "total_pages": 9,
+    "previews": [
+      {
+        "stem": "01-title",
+        "page": 1,
+        "label_zh": "LNCC 钴蓝标题页（占位徽标）",
+        "label_en": "LNCC Cobalt Title Slide",
+        "png": "slides/beamer-lncc/previews/01-title.png",
+        "webp": "assets/previews/slides--beamer-lncc/01-title.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "02-section",
+        "page": 3,
+        "label_zh": "分节编号过渡页",
+        "label_en": "Section Divider Slide",
+        "png": "slides/beamer-lncc/previews/02-section.png",
+        "webp": "assets/previews/slides--beamer-lncc/02-section.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      },
+      {
+        "stem": "03-theorem",
+        "page": 6,
+        "label_zh": "定理框与要点演示页",
+        "label_en": "Theorem & Bullet Layout",
+        "png": "slides/beamer-lncc/previews/03-theorem.png",
+        "webp": "assets/previews/slides--beamer-lncc/03-theorem.webp",
+        "width": 1089,
+        "height": 817,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/jp-lab-report": {
+    "pdf": "template/main.pdf",
+    "total_pages": 2,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "日语理工实验报告首页与表格",
+        "label_en": "Japanese STEM Lab Report Page 1",
+        "png": "notes/jp-lab-report/previews/01-page1.png",
+        "webp": "assets/previews/notes--jp-lab-report/01-page1.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "结论与参考文献页",
+        "label_en": "Conclusion & References",
+        "png": "notes/jp-lab-report/previews/02-page2.png",
+        "webp": "assets/previews/notes--jp-lab-report/02-page2.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/fsphys-protokoll": {
+    "pdf": "main.pdf",
+    "total_pages": 5,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "德语物理实验批改封面页（占位徽标）",
+        "label_en": "German Physics Lab Grading Cover",
+        "png": "notes/fsphys-protokoll/previews/01-cover.png",
+        "webp": "assets/previews/notes--fsphys-protokoll/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-body",
+        "page": 3,
+        "label_zh": "实验报告正文结构",
+        "label_en": "Lab Report Body Layout",
+        "png": "notes/fsphys-protokoll/previews/02-body.png",
+        "webp": "assets/previews/notes--fsphys-protokoll/02-body.webp",
+        "width": 1100,
+        "height": 1556,
         "is_crop": false
       }
     ]

@@ -149,3 +149,7 @@ All non-original templates remain licensed under their respective upstream open-
 | `diagrams/tikz-physics` | Matthew Feickert | `MIT` | `f501399096` | [https://github.com/matthewfeickert/tikz-physics](https://github.com/matthewfeickert/tikz-physics) |
 | `diagrams/latex-blochsphere` | Matthew Wardrop | `LPPL-1.3c` | `44b428329e` | [https://github.com/matthewwardrop/latex-blochsphere](https://github.com/matthewwardrop/latex-blochsphere) |
 | `diagrams/tikz-dimline` | Sebastien Gross | `LPPL / WTFPL` | `1967d09342` | [https://github.com/renard/tikz-dimline](https://github.com/renard/tikz-dimline) |
+| `posters/aau-poster` | Jesper Kjaer Nielsen | `BSD-3-Clause` | `74323cdaa6` | [https://github.com/jkjaer/aauLatexTemplates](https://github.com/jkjaer/aauLatexTemplates) |
+| `slides/beamer-lncc` | Diego T. Volpatto | `MIT` | `c8e5119fa5` | [https://github.com/volpatto/beamer-lncc](https://github.com/volpatto/beamer-lncc) |
+| `notes/jp-lab-report` | satotomoya63m-alt | `MIT` | `84f3907a26` | [https://github.com/satotomoya63m-alt/jp-lab-report-latex-template](https://github.com/satotomoya63m-alt/jp-lab-report-latex-template) |
+| `notes/fsphys-protokoll` | Fachschaft Physik am KIT | `MIT` | `dcef7074f1` | [https://github.com/fsphys/praktikum-protokollvorlage-latex](https://github.com/fsphys/praktikum-protokollvorlage-latex) |

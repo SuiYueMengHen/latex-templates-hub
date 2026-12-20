@@ -1297,6 +1297,34 @@ SPECS = {
             ("01-bracket", 1, "L 型机械零件工程尺寸标注图", "L-Bracket CAD Dimensioning"),
         ],
     ),
+    "posters/aau-poster": (
+        "aauposter.pdf",
+        [
+            ("01-full", 1, "奥尔堡大学深蓝 A0 学术海报（无徽标）", "Aalborg Univ. A0 Poster (Logo-Free)"),
+        ],
+    ),
+    "slides/beamer-lncc": (
+        "presentation.pdf",
+        [
+            ("01-title", 1, "LNCC 钴蓝标题页（占位徽标）", "LNCC Cobalt Title Slide"),
+            ("02-section", 3, "分节编号过渡页", "Section Divider Slide"),
+            ("03-theorem", 6, "定理框与要点演示页", "Theorem & Bullet Layout"),
+        ],
+    ),
+    "notes/jp-lab-report": (
+        "template/main.pdf",
+        [
+            ("01-page1", 1, "日语理工实验报告首页与表格", "Japanese STEM Lab Report Page 1"),
+            ("02-page2", 2, "结论与参考文献页", "Conclusion & References"),
+        ],
+    ),
+    "notes/fsphys-protokoll": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "德语物理实验批改封面页（占位徽标）", "German Physics Lab Grading Cover"),
+            ("02-body", 3, "实验报告正文结构", "Lab Report Body Layout"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

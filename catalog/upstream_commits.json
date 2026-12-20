@@ -594,5 +594,21 @@
   "diagrams/tikz-dimline": {
     "url": "https://github.com/renard/tikz-dimline",
     "commit": "1967d09342080cf8ef90e5c47ce0d5a7aabfff47"
+  },
+  "posters/aau-poster": {
+    "url": "https://github.com/jkjaer/aauLatexTemplates",
+    "commit": "74323cdaa6322e84463f0fd15f565b81b3fff042"
+  },
+  "slides/beamer-lncc": {
+    "url": "https://github.com/volpatto/beamer-lncc",
+    "commit": "c8e5119fa55d913d664cb2d8360ba0b1851945d3"
+  },
+  "notes/jp-lab-report": {
+    "url": "https://github.com/satotomoya63m-alt/jp-lab-report-latex-template",
+    "commit": "84f3907a269d10bc2e486c85c17139dcafcd8572"
+  },
+  "notes/fsphys-protokoll": {
+    "url": "https://github.com/fsphys/praktikum-protokollvorlage-latex",
+    "commit": "dcef7074f10f80b8d4f8c084ee891e266510421c"
   }
 }

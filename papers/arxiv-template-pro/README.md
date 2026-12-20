@@ -16,7 +16,7 @@
 | **推荐编译引擎** | **pdfLaTeX** |
 | **主入口文件** | `paper.tex` |
 | **核心类/样式** | `onethree.cls` |
-| **示例页数** | 12 页 |
+| **示例页数** | 11 页 |
 | **开源协议** | `MIT` |
 | **作者 / 原始地址** | choucisan · [choucisan/arXiv-Template](https://github.com/choucisan/arXiv-Template) (`60c79dff`) |
 | **本地编译状态** | 已通过本地编译验证 (`rc=0`) |
@@ -67,7 +67,7 @@ pdflatex paper.tex && bibtex paper && pdflatex paper.tex
 
 ## 常见问题排查（FAQ）
 
-- 部分示例交叉引用未定义：补充对应 \label 或删除示例占位引用即可。
+- 已将缺失的 pngs/image*.png 示例引用替换为 TeX Live 内置 mwe 占位图（example-image-a/b/c），pdfLaTeX 干净编译（rc=0，11 页，629.6 KB）。
 
 ---
 

@@ -234,13 +234,13 @@
     "tail": " file produced!SyncTeX written on main-basic-listings-english.synctex.\n\nTranscript written on main-basic-listings-english.log.\nLatexmk: Getting log file 'main-basic-listings-english.log'\nLatexmk: Examining 'main-basic-listings-english.fls'\nLatexmk: Examining 'main-basic-listings-english.log'\nLatexmk: Errors, so I did not complete making targets\nCollected error summary (may duplicate other messages):\n  pdflatex: Command for 'pdflatex' gave return code 1\n      Refer to 'main-basic-listings-english.log' and/or above output for details\n\n\nLatexmk: Missing input file 'zebra.sty' (or dependence on it) from following:\n  ! LaTeX Error: File `zebra.sty' not found.\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
   },
   "papers/arxiv-template-pro": {
-    "status": "PDF_WITH_WARN",
-    "rc": 12,
-    "pages": 12,
-    "size_kb": 637.5,
-    "time_s": 1.1,
+    "status": "OK",
+    "rc": 0,
+    "pages": 11,
+    "size_kb": 629.6,
+    "time_s": 13.2,
     "pdf": "paper.pdf",
-    "tail": "  LaTeX Warning: File `pngs/image3.png' not found on input line 9.\nLatexmk: Missing input file 'pngs/image4.png' (or dependence on it) from following:\n  LaTeX Warning: File `pngs/image4.png' not found on input line 10.\nLatexmk: Missing bbl file 'paper.bbl' in following:\n No file paper.bbl.\nLatexmk: ====Undefined refs and citations with line #s in .tex file:\n  Reference `fig:teaser' on page 4 undefined on input line 13\n  Reference `fig:method_overview' on page 5 undefined on input line 21\n  Reference `fig:data_pipeline' on page 5 undefined on input line 20\n  Citation `sample_reference' on page 5 undefined on input line 28\n  Reference `sec:evaluation' on page 6 undefined on input line 20\n  Reference `sec:evaluation' on page 6 undefined on input line 20\n  Reference `fig:application_example' on page 7 undefined on input line 16\n And 2 more --- see log file 'paper.log'\nLatexmk: Sometimes, the -f option can be used to get latexmk\n  to try to force complete processing.\n  But normally, you will need to correct the file(s) that caused the\n  error, and then rerun latexmk.\n  In some cases, it is best to clean out generated files before rerunning\n  latexmk after you've corrected the files."
+    "tail": ""
   },
   "papers/scientific-article": {
     "status": "OK",
@@ -1337,6 +1337,42 @@
     "pages": 1,
     "size_kb": 40.1,
     "time_s": 1.8,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "posters/aau-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 112.8,
+    "time_s": 5.1,
+    "pdf": "aauposter.pdf",
+    "tail": ""
+  },
+  "slides/beamer-lncc": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 9,
+    "size_kb": 129.7,
+    "time_s": 5.8,
+    "pdf": "presentation.pdf",
+    "tail": ""
+  },
+  "notes/jp-lab-report": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 76.6,
+    "time_s": 7.8,
+    "pdf": "template/main.pdf",
+    "tail": ""
+  },
+  "notes/fsphys-protokoll": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 200.5,
+    "time_s": 16.8,
     "pdf": "main.pdf",
     "tail": ""
   }

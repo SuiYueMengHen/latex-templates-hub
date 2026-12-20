@@ -617,7 +617,7 @@ TEMPLATES = [
             "已清理上游演示用 21MB 冗余 pngs/ 目录；编译使用 pdfLaTeX，确保 assets/ 图标完整。",
         ],
         "troubleshooting_zh": [
-            "部分示例交叉引用未定义：补充对应 \\label 或删除示例占位引用即可。",
+            "已将缺失的 pngs/image*.png 示例引用替换为 TeX Live 内置 mwe 占位图（example-image-a/b/c），pdfLaTeX 干净编译（rc=0，11 页，629.6 KB）。",
         ],
     },
     {
@@ -5186,6 +5186,161 @@ TEMPLATES = [
         ],
         "troubleshooting_zh": [
             "若使用 \\varnothing 直径符号，请确保导言区加载 \\usepackage{amssymb}。"
+        ],
+    },
+    {
+        "id": "posters/aau-poster",
+        "category": "posters", "slug": "aau-poster",
+        "name_zh": "丹麦奥尔堡大学深蓝 A0 学术海报（无徽标版）",
+        "name_en": "Aalborg University Deep-Blue A0 Poster (Denmark, Logo-Free)",
+        "tagline_zh": "BSD-3-Clause 北欧高校 xebaposter 三栏海报，配深海蓝标题带与简洁表公式",
+        "tagline_en": "BSD-3-Clause Danish xebaposter 3-column layout with deep-blue banner",
+        "description_zh": "提取自丹麦奥尔堡大学开源模板集（jkjaer/aauLatexTemplates 中 aauPoster 子目录，BSD-3-Clause 协议）。基于 xebaposter 构建清爽的三栏深蓝学术海报，完整演示多级列表、高斯分布公式、booktabs 三线表与参考文献。本仓库已移除校徽文件并保留占位框。",
+        "description_en": "A0 three-column conference poster from Aalborg University's open template suite (jkjaer/aauLatexTemplates, BSD-3-Clause). Built on xebaposter with deep-blue banner, structured lists, equations, booktabs tables, and references. University logos removed with a clean placeholder.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "BSD-3-Clause", "origin": "github",
+        "author": "Jesper Kjaer Nielsen", "upstream_url": "https://github.com/jkjaer/aauLatexTemplates", "stars": 0,
+        "entry": "aauposter.tex", "cls_file": "xebaposter.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf aauposter.tex", "manual_cmd": "pdflatex aauposter.tex && pdflatex aauposter.tex",
+        "compile_status": "verified",
+        "tags": ["海报", "丹麦", "欧洲", "xebaposter", "BSD-3-Clause", "无校徽"],
+        "highlights_zh": [
+            "经典北欧深海蓝学术配色与高对比三栏卡片结构",
+            "仅 2 个文件（16.3 KB），极速轻量",
+            "已剥离校徽与冗余资源，零版权隐患",
+            "pdfLaTeX 干净编译（rc=0，1 页，112.8 KB，5.1s），0 缺字 0 报错"
+        ],
+        "highlights_en": [
+            "Classic deep-navy academic header and high-contrast 3-column grid",
+            "Ultra-compact 2-file source (16.3 KB)",
+            "University crests removed cleanly in favor of placeholder",
+            "Clean pdfLaTeX build (rc=0, 1 page, 112.8 KB, 5.1s, 0 errors)"
+        ],
+        "options_table": [
+            ("boxColorOne", "卡片底色", "white", "可自定义内容块背景色调"),
+            ("headerbox", "内容块", "-", "通过 column/span/below 控制三栏网格排版")
+        ],
+        "ai_tips_zh": [
+            "建议在 xebaposter 中使用 \\captionof 而非浮动体环境添加图表题注。"
+        ],
+        "troubleshooting_zh": [
+            "已将示例中的 matrix 环境说明原样保留；如使用 MiKTeX 请确认已安装 xebaposter 与 sfmath。"
+        ],
+    },
+    {
+        "id": "slides/beamer-lncc",
+        "category": "slides", "slug": "beamer-lncc",
+        "name_zh": "巴西 LNCC 国家科学计算实验室 Beamer 主题（无徽标版）",
+        "name_en": "LNCC Scientific Computing Beamer Theme (Brazil, Logo-Free)",
+        "tagline_zh": "MIT 拉美科研机构钴蓝幻灯片，含醒目分节编号条与阴影定理框",
+        "tagline_en": "MIT Brazilian research lab cobalt Beamer theme with numbered section dividers",
+        "description_zh": "源自巴西国家科学计算实验室（LNCC）社区维护的轻量 Beamer 主题（volpatto/beamer-lncc，MIT 协议）。采用明快钴蓝色块标题页、独特左置浅蓝编号分节过渡页与柔和阴影定理卡片。本仓库已移除 logos/ 下全部机构徽标并替换为占位框。",
+        "description_en": "Lightweight cobalt-blue Beamer theme from Brazil's National Laboratory for Scientific Computing community (MIT). Features rounded title banner, numbered section divider bars, and shadowed theorem blocks. Institutional logos omitted in favor of a subtle placeholder box.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Diego T. Volpatto", "upstream_url": "https://github.com/volpatto/beamer-lncc", "stars": 0,
+        "entry": "presentation.tex", "cls_file": "beamer + beamerthemelncc.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf presentation.tex", "manual_cmd": "pdflatex presentation.tex && pdflatex presentation.tex",
+        "compile_status": "verified",
+        "tags": ["幻灯片", "Beamer", "巴西", "拉丁美洲", "MIT", "无校徽"],
+        "highlights_zh": [
+            "极具辨识度的分节过渡页（左侧浅蓝编号块 + 右侧钴蓝横幅）",
+            "仅 7 个文件（7.1 KB），零位图依赖，开箱即用",
+            "已剥离 LNCC 与 EAMC 徽标并保留简洁占位框",
+            "pdfLaTeX 干净编译（rc=0，9 页，129.7 KB，5.8s）"
+        ],
+        "highlights_en": [
+            "Distinctive section divider bar with pale-blue numbered badge",
+            "Minimal 7-file theme (7.1 KB), zero raster dependencies",
+            "Institutional logos safely replaced with placeholder box",
+            "Clean pdfLaTeX build (rc=0, 9 pages, 129.7 KB, 5.8s)"
+        ],
+        "options_table": [
+            ("beamercolorthemelncc.sty", "配色", "-", "集中定义主钴蓝与浅蓝强调色"),
+            ("beamerinnerthemelncc.sty", "内主题", "-", "控制标题页、分节页与定理块样式"),
+            ("beamerouterthemelncc.sty", "外主题", "-", "定义页眉横带、页码与右下角预留位")
+        ],
+        "ai_tips_zh": [
+            "如需 16:9 宽屏，可在 \\documentclass[aspectratio=169]{beamer} 中切换并微调横幅宽度。"
+        ],
+        "troubleshooting_zh": [
+            "日志中的 TikZ nullfont 分号提示为上游坐标语法遗留，不影响幻灯片输出。"
+        ],
+    },
+    {
+        "id": "notes/jp-lab-report",
+        "category": "notes", "slug": "jp-lab-report",
+        "name_zh": "日本理工科实验报告极简模板（LuaLaTeX）",
+        "name_en": "Japanese STEM Lab Report Template (LuaLaTeX)",
+        "tagline_zh": "MIT 日语 ltjsarticle 现代实验报告，附公式/表格/SI 单位代码片段与完整文档",
+        "tagline_en": "MIT clean Japanese ltjsarticle lab report with modular snippets",
+        "description_zh": "面向日本大学理工科本科与研究生实验课程的极简 LuaLaTeX 模板（satotomoya63m-alt/jp-lab-report-latex-template，MIT 协议）。使用标准 ltjsarticle 与独立 preamble.tex，并配套 equations/figures/tables/si-units 四个即插即用代码片段及 VSCode/Overleaf 中文/英文指南。",
+        "description_en": "Minimalist LuaLaTeX template for Japanese STEM laboratory reports (MIT). Built on ltjsarticle with a clean preamble.tex, minimal starter, reusable snippets (equations, figures, tables, SI units), and setup guides.",
+        "lang": "ja", "engine": "LuaLaTeX", "license": "MIT", "origin": "github",
+        "author": "satotomoya63m-alt", "upstream_url": "https://github.com/satotomoya63m-alt/jp-lab-report-latex-template", "stars": 0,
+        "entry": "template/main.tex", "cls_file": "ltjsarticle", "work_dir": "template",
+        "compile_cmd": "latexmk -norc -no-shell-escape -lualatex main.tex", "manual_cmd": "lualatex main.tex && lualatex main.tex",
+        "compile_status": "verified",
+        "tags": ["实验记录", "日本", "日语", "LuaLaTeX", "ltjsarticle", "MIT"],
+        "highlights_zh": [
+            "原生兼容 TeX Live 2025 原野味（HaranoAji）日文字体，零额外字体配置",
+            "按目的-原理-方法-结果-讨论-参考文献组织的标准理工实验结构",
+            "附带 snippets/ 常用公式、图表与 SI 单位片段库",
+            "LuaLaTeX 零错误零缺字编译（rc=0，2 页，76.6 KB，7.8s）"
+        ],
+        "highlights_en": [
+            "Works out of the box with TeX Live 2025 HaranoAji Japanese fonts",
+            "Standard STEM lab structure (Objective, Theory, Method, Results, Discussion)",
+            "Includes reusable snippets/ for equations, figures, tables, and SI units",
+            "Clean LuaLaTeX build (rc=0, 2 pages, 76.6 KB, 7.8s, 0 errors)"
+        ],
+        "options_table": [
+            ("template/main.tex", "主模板", "-", "完整实验报告骨架"),
+            ("examples/minimal/main.tex", "最小示例", "-", "极简起步文件"),
+            ("snippets/", "片段库", "-", "公式、图片、表格与 siunitx 速查代码")
+        ],
+        "ai_tips_zh": [
+            "直接进入 template/ 目录执行 lualatex main.tex 即可快速出稿。"
+        ],
+        "troubleshooting_zh": [
+            "在受限环境下编译 LuaLaTeX 时需确保 TEXMFVAR / TEXMFCACHE 目录可写。"
+        ],
+    },
+    {
+        "id": "notes/fsphys-protokoll",
+        "category": "notes", "slug": "fsphys-protokoll",
+        "name_zh": "德国物理系经典实验批改封面与报告模板（Praktikumsprotokoll）",
+        "name_en": "German Physics Praktikumsprotokoll Grading Cover & Report",
+        "tagline_zh": "MIT 经典德式实验报告评分表封面（初交/返工/误差分析勾选框，无校徽）",
+        "tagline_en": "MIT authentic German physics lab grading cover sheet and report (logo-free)",
+        "description_zh": "源于卡尔斯鲁厄理工学院物理系学生会开源项目（fsphys/praktikum-protokollvorlage-latex，MIT 协议）。其极具特色的评分封面（deckblatt / titlepage）包含实验组员、初交与二次提交日期、返工理由框、误差计算勾选与助教签字栏，高度还原德国大学物理基础实验规范。本仓库已移除校徽 PDF 并匿名化联系邮箱。",
+        "description_en": "Classic German physics lab report class created by the KIT Physics Student Council (MIT). Features the authentic boxed Praktikumsprotokoll grading cover sheet (submission dates, revision box, error analysis checkbox, tutor remarks). Institutional crest removed and email sanitized.",
+        "lang": "de", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Fachschaft Physik am KIT", "upstream_url": "https://github.com/fsphys/praktikum-protokollvorlage-latex", "stars": 0,
+        "entry": "main.tex", "cls_file": "include/protokollclass.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["实验记录", "物理", "德国", "德语", "评分表", "MIT", "无校徽"],
+        "highlights_zh": [
+            "高度拟真的德式大学物理实验提交/批改/返工评分表封面",
+            "同时提供完整报告 main.tex 与独立封面 deckblatt.tex 两种用法",
+            "已安全移除 include/kitlogo.pdf 校徽并替换为占位框，邮箱已匿名化",
+            "pdfLaTeX 干净编译（rc=0，5 页，200.5 KB，16.8s）"
+        ],
+        "highlights_en": [
+            "Authentic boxed German physics lab submission and grading cover sheet",
+            "Supports both full report (main.tex) and standalone cover sheet (deckblatt.tex)",
+            "Excluded kitlogo.pdf crest with placeholder frame and sanitized email",
+            "Clean pdfLaTeX build (rc=0, 5 pages, 200.5 KB, 16.8s)"
+        ],
+        "options_table": [
+            ("\\praktikum", "实验课程", "P2", "填写实验阶段编号（如 P1 / P2）"),
+            ("\\gruppennr", "组号", "21", "实验小组两位编号"),
+            ("deckblatt.tex", "独立封面", "-", "仅打印单页实验评分封面")
+        ],
+        "ai_tips_zh": [
+            "正文章节拆分在 chap/ 下，可通过 \\input 灵活扩充数据分析与误差传递内容。"
+        ],
+        "troubleshooting_zh": [
+            "如需去除封面底部默认学校文字，可按需修改 include/titlepage.tex 末行。"
         ],
     },
 ]

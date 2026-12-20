@@ -28,7 +28,7 @@
 
 ## 模块截图
 
-以下截图均由真实编译 PDF（`paper.pdf`，共 12 页）通过 PyMuPDF 渲染生成：
+以下截图均由真实编译 PDF（`paper.pdf`，共 11 页）通过 PyMuPDF 渲染生成：
 
 ### 1. 标题、作者与资源图标栏 (Title & Resource Links)
 
@@ -56,7 +56,7 @@
 
 ### 4. 附录与收尾 (Appendix)
 
-> 来源：第 12 页 · 尺寸：1100x1424 px
+> 来源：第 11 页 · 尺寸：1100x1424 px
 
 ![附录与收尾](./previews/04-end.png)
 

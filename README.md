@@ -2,13 +2,13 @@
 
 <div align="center">
 
-**143 套精选开源 LaTeX 模板 · 9 大分类 · 568 张真实编译截图 · 含 22 套 Beamer 主题与国内外高校汇总**
+**147 套精选开源 LaTeX 模板 · 9 大分类 · 576 张真实编译截图 · 含 23 套 Beamer 主题与国内外高校汇总**
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)](https://suiyuemenghen.github.io/latex-templates-hub/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-143-334155?style=flat-square)](#模板总目录)
-[![Beamer](https://img.shields.io/badge/Beamer_Themes-22-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-568-64748b?style=flat-square)](#模板总目录)
+[![Templates](https://img.shields.io/badge/Templates-147-334155?style=flat-square)](#模板总目录)
+[![Beamer](https://img.shields.io/badge/Beamer_Themes-23-475569?style=flat-square)](#模板总目录)
+[![Previews](https://img.shields.io/badge/Screenshots-576-64748b?style=flat-square)](#模板总目录)
 
 **[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点](https://suiyuemenghen.github.io/latex-templates-hub/)** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
 
@@ -32,13 +32,13 @@
 
 ```text
 latex-templates-hub/
-|-- slides/              # 演示文稿 Beamer（22 套）
+|-- slides/              # 演示文稿 Beamer（23 套）
 |-- thesis/              # 学位论文（24 套）
 |-- books/               # 书籍与教材（12 套）
 |-- papers/              # 学术论文与预印本（15 套）
 |-- resumes/             # 简历与 CV（13 套）
-|-- posters/             # 学术海报（13 套）
-|-- notes/               # 笔记与速查表（12 套）
+|-- posters/             # 学术海报（14 套）
+|-- notes/               # 笔记与速查表（14 套）
 |-- homework-exams/      # 作业、实验报告、试卷与基金申请（17 套）
 |-- diagrams/            # 科研绘图与 TikZ（15 套）
 |-- catalog/             # 结构化 JSON 数据清单
@@ -53,7 +53,7 @@ latex-templates-hub/
 
 > 状态说明：`Verified` 表示本地 TeX Live 2025 编译通过；`Extra Pkg` 表示上游需要额外安装 `fontawesome6`（已保留上游编译 PDF 供预览）。
 
-### 演示文稿 (Beamer) (22)
+### 演示文稿 (Beamer) (23)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -79,6 +79,7 @@ latex-templates-hub/
 | <img src="slides/sustech-slides/previews/01-title.png" width="104" alt="南科大风格双语组会与论文汇报 Beamer（无校徽版）"/> | **南科大风格双语组会与论文汇报 Beamer（无校徽版）**<br/><sub>Apache-2.0 石板蓝圆角标题+暖橙强调色中文科研组会/论文分享模板（25 页）</sub> | `XeLaTeX` | `Apache-2.0` | `Verified` | [上游仓库](https://github.com/yhbcode000/sustech-slides-template) | [使用/AI指南](./slides/sustech-slides/README.md)<br/>[模块截图](./slides/sustech-slides/README_SHOWCASE.md) |
 | <img src="slides/abntex2-slides/previews/01-title.png" width="104" alt="巴西 abnTeX2 官方 Beamer 幻灯片示例模板"/> | **巴西 abnTeX2 官方 Beamer 幻灯片示例模板**<br/><sub>LPPL-1.3c 巴西国家 ABNT2 规范演示文稿模板，内置 ABNT 引用演示（13 页）</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/abntex/abntex2) | [使用/AI指南](./slides/abntex2-slides/README.md)<br/>[模块截图](./slides/abntex2-slides/README_SHOWCASE.md) |
 | <img src="slides/beamer-academic/previews/01-title.png" width="104" alt="深蓝极简学术答辩与论文汇报 Beamer（Transformer 示例）"/> | **深蓝极简学术答辩与论文汇报 Beamer（Transformer 示例）**<br/><sub>MIT 极简深蓝中文双语 28 页论文精读示范（便携 Fandol 字体 + 纯 TikZ 结构图）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Faust-Donf/beamer-academic) | [使用/AI指南](./slides/beamer-academic/README.md)<br/>[模块截图](./slides/beamer-academic/README_SHOWCASE.md) |
+| <img src="slides/beamer-lncc/previews/01-title.png" width="104" alt="巴西 LNCC 国家科学计算实验室 Beamer 主题（无徽标版）"/> | **巴西 LNCC 国家科学计算实验室 Beamer 主题（无徽标版）**<br/><sub>MIT 拉美科研机构钴蓝幻灯片，含醒目分节编号条与阴影定理框</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/volpatto/beamer-lncc) | [使用/AI指南](./slides/beamer-lncc/README.md)<br/>[模块截图](./slides/beamer-lncc/README_SHOWCASE.md) |
 
 ### 学位论文 (24)
 
@@ -164,7 +165,7 @@ latex-templates-hub/
 | <img src="resumes/altacv/previews/01-page1.png" width="104" alt="AltaCV 双栏现代学术与求职简历类"/> | **AltaCV 双栏现代学术与求职简历类**<br/><sub>LPPL-1.3+ 社区高星经典双栏简历类，含技能标签、语言点阵与时间饼图</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [上游仓库](https://github.com/liantze/AltaCV) | [使用/AI指南](./resumes/altacv/README.md)<br/>[模块截图](./resumes/altacv/README_SHOWCASE.md) |
 | <img src="resumes/bilingual-ats-resume/previews/01-cn.png" width="104" alt="中英双语 ATS 友好极简简历模板（含 AI 协作指引）"/> | **中英双语 ATS 友好极简简历模板（含 AI 协作指引）**<br/><sub>MIT 模块化中英双语单页求职简历，内置 AI 岗位定制说明卡（XeLaTeX）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Errno722/latex-resume-template-cn-en) | [使用/AI指南](./resumes/bilingual-ats-resume/README.md)<br/>[模块截图](./resumes/bilingual-ats-resume/README_SHOWCASE.md) |
 
-### 学术海报 (13)
+### 学术海报 (14)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -181,8 +182,9 @@ latex-templates-hub/
 | <img src="posters/smkwlab-poster/previews/01-full.png" width="104" alt="东京电机大学日文 A0 极简 TikZposter 模板"/> | **东京电机大学日文 A0 极简 TikZposter 模板**<br/><sub>MIT 日本研究室单文件天蓝顶栏 A0 竖版学术海报（LuaLaTeX）</sub> | `LuaLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/smkwlab/poster-template) | [使用/AI指南](./posters/smkwlab-poster/README.md)<br/>[模块截图](./posters/smkwlab-poster/README_SHOWCASE.md) |
 | <img src="posters/inria-poster/previews/01-full.png" width="104" alt="Inria Chile 彩虹渐变纯矢量学术海报模板（无 minted 版）"/> | **Inria Chile 彩虹渐变纯矢量学术海报模板（无 minted 版）**<br/><sub>MIT 极高颜值双栏渐变标题条海报，内含 5 幅纯 TikZ 矢量示意图（61 KB）</sub> | `XeLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/Inria-Chile/inria-latex-poster) | [使用/AI指南](./posters/inria-poster/README.md)<br/>[模块截图](./posters/inria-poster/README_SHOWCASE.md) |
 | <img src="posters/aig-poster/previews/01-full.png" width="104" alt="哈根大学 AI 组学术海报模板（A1/A0 无徽标版）"/> | **哈根大学 AI 组学术海报模板（A1/A0 无徽标版）**<br/><sub>CC-BY-4.0 德国高校 tikzposter 海报，含主题底纹、图标卡片与二维码</sub> | `pdfLaTeX` | `CC-BY-4.0` | `Verified` | [上游仓库](https://github.com/aig-hagen/aig-templates) | [使用/AI指南](./posters/aig-poster/README.md)<br/>[模块截图](./posters/aig-poster/README_SHOWCASE.md) |
+| <img src="posters/aau-poster/previews/01-full.png" width="104" alt="丹麦奥尔堡大学深蓝 A0 学术海报（无徽标版）"/> | **丹麦奥尔堡大学深蓝 A0 学术海报（无徽标版）**<br/><sub>BSD-3-Clause 北欧高校 xebaposter 三栏海报，配深海蓝标题带与简洁表公式</sub> | `pdfLaTeX` | `BSD-3-Clause` | `Verified` | [上游仓库](https://github.com/jkjaer/aauLatexTemplates) | [使用/AI指南](./posters/aau-poster/README.md)<br/>[模块截图](./posters/aau-poster/README_SHOWCASE.md) |
 
-### 笔记与讲义 (12)
+### 笔记与讲义 (14)
 
 | 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -198,6 +200,8 @@ latex-templates-hub/
 | <img src="notes/latex-year/previews/01-full.png" width="104" alt="Year-at-a-Glance 年度日历与重要节点规划图"/> | **Year-at-a-Glance 年度日历与重要节点规划图**<br/><sub>BlueOak-1.0.0 极简一页全年日历规划工具（彩色事件徽标与时间表）</sub> | `pdfLaTeX` | `BlueOak-1.0.0` | `Verified` | [上游仓库](https://github.com/lukehsiao/latex-year) | [使用/AI指南](./notes/latex-year/README.md)<br/>[模块截图](./notes/latex-year/README_SHOWCASE.md) |
 | <img src="notes/matsukawa-report/previews/01-cover.png" width="104" alt="日本研究室简约双线实验与技术报告模板（LuaLaTeX）"/> | **日本研究室简约双线实验与技术报告模板（LuaLaTeX）**<br/><sub>MIT 日本 Matsukawa 研究室 7 页完整报告模板，含详尽图表与文献示范</sub> | `LuaLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/matsukawa-group/report_template_LaTeX) | [使用/AI指南](./notes/matsukawa-report/README.md)<br/>[模块截图](./notes/matsukawa-report/README_SHOWCASE.md) |
 | <img src="notes/uol-physics-report/previews/01-cover.png" width="104" alt="奥尔登堡大学物理实验报告文档类（德语/英语示例）"/> | **奥尔登堡大学物理实验报告文档类（德语/英语示例）**<br/><sub>LPPL-1.3c 德语 CTAN 实验报告类，含 siunitx 德式小数逗号与 circuitikz</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [上游仓库](https://github.com/captainsuchard/uol-physics-report) | [使用/AI指南](./notes/uol-physics-report/README.md)<br/>[模块截图](./notes/uol-physics-report/README_SHOWCASE.md) |
+| <img src="notes/jp-lab-report/previews/01-page1.png" width="104" alt="日本理工科实验报告极简模板（LuaLaTeX）"/> | **日本理工科实验报告极简模板（LuaLaTeX）**<br/><sub>MIT 日语 ltjsarticle 现代实验报告，附公式/表格/SI 单位代码片段与完整文档</sub> | `LuaLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/satotomoya63m-alt/jp-lab-report-latex-template) | [使用/AI指南](./notes/jp-lab-report/README.md)<br/>[模块截图](./notes/jp-lab-report/README_SHOWCASE.md) |
+| <img src="notes/fsphys-protokoll/previews/01-cover.png" width="104" alt="德国物理系经典实验批改封面与报告模板（Praktikumsprotokoll）"/> | **德国物理系经典实验批改封面与报告模板（Praktikumsprotokoll）**<br/><sub>MIT 经典德式实验报告评分表封面（初交/返工/误差分析勾选框，无校徽）</sub> | `pdfLaTeX` | `MIT` | `Verified` | [上游仓库](https://github.com/fsphys/praktikum-protokollvorlage-latex) | [使用/AI指南](./notes/fsphys-protokoll/README.md)<br/>[模块截图](./notes/fsphys-protokoll/README_SHOWCASE.md) |
 
 ### 作业与试卷 (17)
 
@@ -297,7 +301,7 @@ latexmk
 <a id="english-documentation"></a>
 ## English Documentation
 
-**Awesome LaTeX Templates Hub** is a curated collection of **143 open-source LaTeX templates** across **9 categories** (including **22 Beamer presentation themes** and **24 university thesis classes**), verified locally with **568 rendered module screenshots**.
+**Awesome LaTeX Templates Hub** is a curated collection of **147 open-source LaTeX templates** across **9 categories** (including **23 Beamer presentation themes** and **24 university thesis classes**), verified locally with **576 rendered module screenshots**.
 
 Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
 
@@ -308,7 +312,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 
 ### Template Directory
 
-### Beamer Slides (22)
+### Beamer Slides (23)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -334,6 +338,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="slides/sustech-slides/previews/01-title.png" width="104" alt="SUSTech-Style Bilingual Research Group Beamer (Logo-Free)"/> | **SUSTech-Style Bilingual Research Group Beamer (Logo-Free)**<br/><sub>Apache-2.0 slate-blue and amber bilingual Chinese research group slides (25 pp)</sub> | `XeLaTeX` | `Apache-2.0` | `Verified` | [Upstream](https://github.com/yhbcode000/sustech-slides-template) | [Guide](./slides/sustech-slides/README.md)<br/>[Showcase](./slides/sustech-slides/README_SHOWCASE.md) |
 | <img src="slides/abntex2-slides/previews/01-title.png" width="104" alt="abnTeX2 Official Brazilian Beamer Presentation Template"/> | **abnTeX2 Official Brazilian Beamer Presentation Template**<br/><sub>LPPL-1.3c official abnTeX2 Beamer presentation template w/ ABNT2 citations</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/abntex/abntex2) | [Guide](./slides/abntex2-slides/README.md)<br/>[Showcase](./slides/abntex2-slides/README_SHOWCASE.md) |
 | <img src="slides/beamer-academic/previews/01-title.png" width="104" alt="Deep-Blue Academic Paper Defense Beamer (Transformer Demo)"/> | **Deep-Blue Academic Paper Defense Beamer (Transformer Demo)**<br/><sub>MIT minimalist deep-blue 28-slide Chinese paper-reading deck w/ TikZ diagrams</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Faust-Donf/beamer-academic) | [Guide](./slides/beamer-academic/README.md)<br/>[Showcase](./slides/beamer-academic/README_SHOWCASE.md) |
+| <img src="slides/beamer-lncc/previews/01-title.png" width="104" alt="LNCC Scientific Computing Beamer Theme (Brazil, Logo-Free)"/> | **LNCC Scientific Computing Beamer Theme (Brazil, Logo-Free)**<br/><sub>MIT Brazilian research lab cobalt Beamer theme with numbered section dividers</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/volpatto/beamer-lncc) | [Guide](./slides/beamer-lncc/README.md)<br/>[Showcase](./slides/beamer-lncc/README_SHOWCASE.md) |
 
 ### Theses & Dissertations (24)
 
@@ -419,7 +424,7 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="resumes/altacv/previews/01-page1.png" width="104" alt="AltaCV Modern Two-Column CV/Resume Class"/> | **AltaCV Modern Two-Column CV/Resume Class**<br/><sub>LPPL-1.3+ flagship 2-column CV class with skill chips, rating dots, and chart</sub> | `pdfLaTeX` | `LPPL-1.3+` | `Verified` | [Upstream](https://github.com/liantze/AltaCV) | [Guide](./resumes/altacv/README.md)<br/>[Showcase](./resumes/altacv/README_SHOWCASE.md) |
 | <img src="resumes/bilingual-ats-resume/previews/01-cn.png" width="104" alt="Bilingual CN/EN ATS-Friendly Resume Template"/> | **Bilingual CN/EN ATS-Friendly Resume Template**<br/><sub>MIT modular bilingual CN/EN ATS-friendly resume with AI customization notes</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Errno722/latex-resume-template-cn-en) | [Guide](./resumes/bilingual-ats-resume/README.md)<br/>[Showcase](./resumes/bilingual-ats-resume/README_SHOWCASE.md) |
 
-### Academic Posters (13)
+### Academic Posters (14)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -436,8 +441,9 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="posters/smkwlab-poster/previews/01-full.png" width="104" alt="Japanese A0 Minimalist TikZposter Template (LuaLaTeX)"/> | **Japanese A0 Minimalist TikZposter Template (LuaLaTeX)**<br/><sub>MIT single-file Japanese A0 portrait tikzposter template (LuaLaTeX)</sub> | `LuaLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/smkwlab/poster-template) | [Guide](./posters/smkwlab-poster/README.md)<br/>[Showcase](./posters/smkwlab-poster/README_SHOWCASE.md) |
 | <img src="posters/inria-poster/previews/01-full.png" width="104" alt="Inria Chile Gradient Pure-TikZ Academic Poster"/> | **Inria Chile Gradient Pure-TikZ Academic Poster**<br/><sub>MIT striking gradient-header 2-column poster with 5 pure-TikZ vector diagrams</sub> | `XeLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/Inria-Chile/inria-latex-poster) | [Guide](./posters/inria-poster/README.md)<br/>[Showcase](./posters/inria-poster/README_SHOWCASE.md) |
 | <img src="posters/aig-poster/previews/01-full.png" width="104" alt="FernUni Hagen AIG Academic Poster Template (A1/A0, Logo-Free)"/> | **FernUni Hagen AIG Academic Poster Template (A1/A0, Logo-Free)**<br/><sub>CC-BY-4.0 German tikzposter theme with header motifs, icon blocks, and QR code</sub> | `pdfLaTeX` | `CC-BY-4.0` | `Verified` | [Upstream](https://github.com/aig-hagen/aig-templates) | [Guide](./posters/aig-poster/README.md)<br/>[Showcase](./posters/aig-poster/README_SHOWCASE.md) |
+| <img src="posters/aau-poster/previews/01-full.png" width="104" alt="Aalborg University Deep-Blue A0 Poster (Denmark, Logo-Free)"/> | **Aalborg University Deep-Blue A0 Poster (Denmark, Logo-Free)**<br/><sub>BSD-3-Clause Danish xebaposter 3-column layout with deep-blue banner</sub> | `pdfLaTeX` | `BSD-3-Clause` | `Verified` | [Upstream](https://github.com/jkjaer/aauLatexTemplates) | [Guide](./posters/aau-poster/README.md)<br/>[Showcase](./posters/aau-poster/README_SHOWCASE.md) |
 
-### Notes & Handouts (12)
+### Notes & Handouts (14)
 
 | Preview | Template | Engine | License | Status | Source | Docs |
 | :---: | --- | :---: | :---: | :---: | :---: | :---: |
@@ -453,6 +459,8 @@ Visit the **[Interactive GitHub Pages Gallery](https://suiyuemenghen.github.io/l
 | <img src="notes/latex-year/previews/01-full.png" width="104" alt="Year-at-a-Glance Annual Calendar & Milestones Planner"/> | **Year-at-a-Glance Annual Calendar & Milestones Planner**<br/><sub>BlueOak-1.0.0 clean single-page annual calendar with color-coded milestones</sub> | `pdfLaTeX` | `BlueOak-1.0.0` | `Verified` | [Upstream](https://github.com/lukehsiao/latex-year) | [Guide](./notes/latex-year/README.md)<br/>[Showcase](./notes/latex-year/README_SHOWCASE.md) |
 | <img src="notes/matsukawa-report/previews/01-cover.png" width="104" alt="Japanese Lab Minimalist Report Template (LuaLaTeX)"/> | **Japanese Lab Minimalist Report Template (LuaLaTeX)**<br/><sub>MIT clean 7-page Japanese lab report template with figures & bibliography</sub> | `LuaLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/matsukawa-group/report_template_LaTeX) | [Guide](./notes/matsukawa-report/README.md)<br/>[Showcase](./notes/matsukawa-report/README_SHOWCASE.md) |
 | <img src="notes/uol-physics-report/previews/01-cover.png" width="104" alt="University of Oldenburg Physics Lab Report Class (DE/EN Sample)"/> | **University of Oldenburg Physics Lab Report Class (DE/EN Sample)**<br/><sub>LPPL-1.3c German CTAN physics lab class with siunitx DE locale and circuitikz</sub> | `pdfLaTeX` | `LPPL-1.3c` | `Verified` | [Upstream](https://github.com/captainsuchard/uol-physics-report) | [Guide](./notes/uol-physics-report/README.md)<br/>[Showcase](./notes/uol-physics-report/README_SHOWCASE.md) |
+| <img src="notes/jp-lab-report/previews/01-page1.png" width="104" alt="Japanese STEM Lab Report Template (LuaLaTeX)"/> | **Japanese STEM Lab Report Template (LuaLaTeX)**<br/><sub>MIT clean Japanese ltjsarticle lab report with modular snippets</sub> | `LuaLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/satotomoya63m-alt/jp-lab-report-latex-template) | [Guide](./notes/jp-lab-report/README.md)<br/>[Showcase](./notes/jp-lab-report/README_SHOWCASE.md) |
+| <img src="notes/fsphys-protokoll/previews/01-cover.png" width="104" alt="German Physics Praktikumsprotokoll Grading Cover & Report"/> | **German Physics Praktikumsprotokoll Grading Cover & Report**<br/><sub>MIT authentic German physics lab grading cover sheet and report (logo-free)</sub> | `pdfLaTeX` | `MIT` | `Verified` | [Upstream](https://github.com/fsphys/praktikum-protokollvorlage-latex) | [Guide](./notes/fsphys-protokoll/README.md)<br/>[Showcase](./notes/fsphys-protokoll/README_SHOWCASE.md) |
 
 ### Homework & Exams (17)
 
