@@ -5919,6 +5919,200 @@ TEMPLATES = [
             "默认编译零错误零缺字；如需放置校徽可在 uo-theme.sty 顶部恢复 \\includegraphics。"
         ],
     },
+    {
+        "id": "thesis/ntu-sg-thesis",
+        "category": "thesis", "slug": "ntu-sg-thesis",
+        "name_zh": "新加坡南洋理工大学 NTU 学位论文模板（无校徽版）",
+        "name_en": "Nanyang Technological University (NTU Singapore) Thesis Template (Logo-Free)",
+        "tagline_zh": "MIT 新加坡南大博士/硕士论文完整架构，含原创声明、符号缩略语与定理环境",
+        "tagline_en": "MIT NTU Singapore thesis class with declarations, nomenclature, and theorems",
+        "description_zh": "面向新加坡南洋理工大学（NTU）研究生论文规范的 LaTeX 模板（wang-chen/thesis_template_ntu，MIT 协议）。涵盖封面、原创声明、导师声明、署名归属页、中/英文摘要、符号缩略语表、分章附录与参考文献。本仓库已移除校徽、水印、签名与预览图，并将水印节点替换为空 TikZ 节点以保持干净编译。",
+        "description_en": "LaTeX thesis template following NTU Singapore graduate submission guidelines (MIT). Covers cover page, originality/supervisor/authorship declarations, nomenclature, chapters, appendices, and bibliography. Removed institutional logos, watermark PNG, signature, and unused README screenshots.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Chen Wang", "upstream_url": "https://github.com/wang-chen/thesis_template_ntu", "stars": 0,
+        "entry": "mythesis.tex", "cls_file": "Thesis.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf mythesis.tex", "manual_cmd": "pdflatex mythesis.tex && bibtex mythesis && pdflatex mythesis && pdflatex mythesis",
+        "compile_status": "verified",
+        "tags": ["学位论文", "新加坡", "NTU", "MIT", "无校徽"],
+        "highlights_zh": [
+            "补齐新加坡高校（南洋理工大学）研究生学位论文缺口",
+            "内置原创性声明、导师声明与作者贡献归属等 NTU 专属前置页",
+            "已剥离校徽、水印、签名与 449 KB 冗余截图，仅 17 个轻量文件（84 KB）",
+            "pdfLaTeX 干净编译（rc=0，41 页，234.1 KB）"
+        ],
+        "highlights_en": [
+            "Adds NTU Singapore graduate thesis guidelines to the hub",
+            "Includes NTU-specific originality, supervisor, and authorship declarations",
+            "Logo-, watermark-, and screenshot-free 17-file clean source (84 KB)",
+            "Clean pdfLaTeX build (rc=0, 41 pages, 234.1 KB)"
+        ],
+        "options_table": [
+            ("Thesis.cls", "论文文档类", "-", "定义页眉、封面占位、声明页与章节样式"),
+            ("Hardbound-cover.tex", "精装封面", "-", "独立的精装外封面示例源文件"),
+            ("Styles/mydefs.sty", "常用宏", "-", "集中管理数学符号与自定义环境")
+        ],
+        "ai_tips_zh": [
+            "正式提交前可在 Thesis.cls 中恢复经授权的 NTU 校徽图片与背景水印。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字；已将原水印 \\includegraphics 替换为空 TikZ 节点避免语法报错。"
+        ],
+    },
+    {
+        "id": "thesis/nus-thesis",
+        "category": "thesis", "slug": "nus-thesis",
+        "name_zh": "新加坡国立大学 NUS 学位论文模板（示例图占位版）",
+        "name_en": "National University of Singapore (NUS) Thesis Template (Placeholder Figures)",
+        "tagline_zh": "MIT 新加坡国大博士/硕士论文模板，含 algorithm2e 伪代码与幽默演示正文",
+        "tagline_en": "MIT NUS thesis class featuring algorithm2e pseudocode and clean chapter layout",
+        "description_zh": "面向新加坡国立大学（NUS）博士与硕士论文规范的 LaTeX 模板（streamjoin/nusthesis，MIT 协议）。结构清晰，涵盖声明页、致谢、目录、图表清单、多章示例、algorithm2e 伪代码框、附录及攻读期间发表论文列表。本仓库已移除 signature.jpg、pic/ 与 exp/ 示例图目录（改用 TeX Live 内置 mwe 占位图）及 build.sh。",
+        "description_en": "Clean LaTeX thesis template following NUS Singapore graduate formatting (MIT). Includes declaration, TOC, figures/tables lists, structured chapters, algorithm2e pseudocode blocks, appendices, and publications list. Removed signature/photo assets in favor of built-in mwe placeholders.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Qian Lin", "upstream_url": "https://github.com/streamjoin/nusthesis", "stars": 0,
+        "entry": "main.tex", "cls_file": "nusthesis.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "新加坡", "NUS", "MIT", "算法伪代码"],
+        "highlights_zh": [
+            "补齐新加坡国立大学（NUS）学位论文模板，与南大构成新加坡双校覆盖",
+            "内置精致 algorithm2e 伪代码竖线连接样式与多级子图示例",
+            "零外部位图与脚本依赖，仅 22 个纯源码文件（54.9 KB）",
+            "pdfLaTeX 干净编译（rc=0，41 页，296.4 KB）"
+        ],
+        "highlights_en": [
+            "Adds NUS Singapore thesis guidelines alongside NTU",
+            "Includes polished algorithm2e pseudocode blocks and subfigure layouts",
+            "Pure 22-file source (54.9 KB) with zero external bitmap or script dependencies",
+            "Clean pdfLaTeX build (rc=0, 41 pages, 296.4 KB)"
+        ],
+        "options_table": [
+            ("nusthesis.cls", "论文文档类", "-", "定义 NUS 封面、声明、页眉与附录版式"),
+            ("_global_settings.tex", "宏包配置", "-", "集中管理字体、超链接与算法环境设置")
+        ],
+        "ai_tips_zh": [
+            "替换 chapters/ 中的 example-image 占位符即可快速填入自有实验图。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字；已移除上游 build.sh，直接使用 latexmk 即可复现。"
+        ],
+    },
+    {
+        "id": "thesis/iitd-thesis",
+        "category": "thesis", "slug": "iitd-thesis",
+        "name_zh": "印度理工学院德里分校 IIT Delhi 学位论文模板（无校徽版）",
+        "name_en": "IIT Delhi Thesis & Synopsis Template (India / South Asia, Logo-Free)",
+        "tagline_zh": "MIT 库内首个南亚/印度高校模板，支持 PhD/MS/MTech/BTech 与摘要模式",
+        "tagline_en": "MIT first South Asian / Indian university template (PhD/MS/MTech/BTech & synopsis)",
+        "description_zh": "库内首个南亚/印度高校模板（Saipraneet/iitdthesis，MIT 协议），适配印度理工学院德里分校（IIT Delhi）规范。通过文档类选项一站切换 PhD、MS、MTech、Dual、BTech、Other 及 synopsis 摘要模式，附带专属 iitd.bst 参考文献样式。本仓库已移除校徽 PNG 并替换为规整占位框，正文双图示例调用内置 mwe 占位图。",
+        "description_en": "First South Asian / Indian university template in the hub (MIT, IIT Delhi). Supports PhD, MS, MTech, Dual, BTech, Other, and synopsis modes via class options, bundled with iitd.bst. Replaced institutional emblem PNGs with a clean framed placeholder and mwe sample figures.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Saipraneet Reddy K", "upstream_url": "https://github.com/Saipraneet/iitdthesis", "stars": 0,
+        "entry": "thesis.tex", "cls_file": "iitddiss.cls + iitd.bst", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf thesis.tex", "manual_cmd": "pdflatex thesis.tex && bibtex thesis && pdflatex thesis.tex && pdflatex thesis.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "印度", "南亚", "IIT", "MIT", "无校徽"],
+        "highlights_zh": [
+            "实现南亚/印度高校模板零的突破（IIT Delhi 官方规范适配）",
+            "同时支持学位论文与开题/摘要（synopsis）双形态及专属 iitd.bst",
+            "纯源码 9 个文件（59.6 KB），已优化封面占位框底部间距",
+            "pdfLaTeX 极速编译（rc=0，16 页，215.0 KB，2.3s）"
+        ],
+        "highlights_en": [
+            "First South Asian / Indian institutional template in the collection",
+            "Supports both full dissertations and synopsis mode with custom iitd.bst",
+            "Clean 9-file source (59.6 KB) with balanced cover placeholder spacing",
+            "Fast pdfLaTeX build (rc=0, 16 pages, 215.0 KB, 2.3s)"
+        ],
+        "options_table": [
+            ("PhD / MS / MTech / BTech / Dual", "学位选项", "Other", "自动生成对应学位标题页与证书页"),
+            ("synopsis", "文档形态", "关闭", "切换为 article 基类以生成论文摘要"),
+            ("iitd.bst", "文献样式", "-", "按 IIT Delhi 格式排布 BibTeX 参考文献")
+        ],
+        "ai_tips_zh": [
+            "使用 Other 选项时务必通过 \\program{...} 指定自定义学位名称。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字；已为封面占位框增加 0.25in 间距避免紧贴院系名。"
+        ],
+    },
+    {
+        "id": "posters/oist-poster",
+        "category": "posters", "slug": "oist-poster",
+        "name_zh": "日本冲绳科学技术大学院大学 OIST 四栏横版 baposter 海报（无徽标版）",
+        "name_en": "OIST 4-Column Landscape baposter Template (Japan, Logo-Free)",
+        "tagline_zh": "MIT 日本高校绯红圆角渐变头 A0 横版网格海报（Palatino 字体）",
+        "tagline_en": "MIT Japanese university 4-col landscape A0 baposter with crimson rounded headers",
+        "description_zh": "源自日本冲绳科学技术大学院大学（OIST）官方海报仓库的 Baposter 2 四栏横版模板（oist/LaTeX-template-OIST-posters，MIT 协议）。采用白底绯红圆角渐变标题栏与 Palatino 衬线字体，网格跨栏（span）与底端对齐（bottomaligned）简洁清晰。本仓库仅收录纯源码 5 个文件（53.4 KB），移除 28 MB 示例位图与校徽并替换为轻量占位框。",
+        "description_en": "Clean 4-column landscape A0 academic poster extracted from OIST Japan's official poster repository (MIT, Baposter 2). Features crimson-accented rounded-right box headers, Palatino typography, and grid spanning. Excluded 28 MB of sample rasters and logos for a crisp 5-file source.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Jeremie Gillet (OIST)", "upstream_url": "https://github.com/oist/LaTeX-template-OIST-posters", "stars": 0,
+        "entry": "Poster_Template.tex", "cls_file": "baposter.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf Poster_Template.tex", "manual_cmd": "pdflatex Poster_Template.tex && bibtex Poster_Template && pdflatex Poster_Template && pdflatex Poster_Template",
+        "compile_status": "verified",
+        "tags": ["海报", "日本", "baposter", "MIT", "无校徽"],
+        "highlights_zh": [
+            "补齐日本高校 A0 横版网格学术海报代表作（OIST 绯红视觉）",
+            "灵活演示跨栏（span=3）与 bottomaligned 等高对齐技巧",
+            "精简剥离 28 MB 示例大图与校徽，仅 5 个纯源码文件（53.4 KB）",
+            "pdfLaTeX 干净编译（rc=0，1 页，51.4 KB，7.7s）"
+        ],
+        "highlights_en": [
+            "Adds a Japanese institutional A0 landscape baposter layout",
+            "Demonstrates multi-column spanning and bottomaligned box alignment",
+            "Stripped 28 MB sample images and logos to a 5-file pure source (53.4 KB)",
+            "Clean pdfLaTeX build (rc=0, 1 page, 51.4 KB, 7.7s)"
+        ],
+        "options_table": [
+            ("columns", "网格列数", "4", "baposter 最多支持 6 列"),
+            ("OIST", "主题色", "#C80019", "可在 Poster_Template.tex 顶部自由替换色值"),
+            ("baposter.cls", "海报文档类", "-", "内置网格定位、圆角边框与渐变标题栏")
+        ],
+        "ai_tips_zh": [
+            "如需切换竖版 A0，修改 \\documentclass 中的 landscape 为 portrait 并调整列数。"
+        ],
+        "troubleshooting_zh": [
+            "默认编译零错误零缺字；已清理 UPSTREAM_README.md 中的个人邮箱。"
+        ],
+    },
+    {
+        "id": "notes/lecture-note-subfiles",
+        "category": "notes", "slug": "lecture-note-subfiles",
+        "name_zh": "模块化 subfiles 课程讲义模板（含 3D pgfplots 曲面图）",
+        "name_en": "Modular subfiles Lecture Notes Template with 3D pgfplots Surface",
+        "tagline_zh": "MIT 土耳其 METU 物理系风格，支持章节独立编译与分离坐标轴 3D 绘图",
+        "tagline_en": "MIT KOMA-Script + subfiles modular notes with detached-axis 3D pgfplots",
+        "description_zh": "基于 scrartcl 与 subfiles 的轻量模块化课程讲义模板（kurabirko/latex-lecture-note-template，MIT 协议，源于土耳其 METU 物理系）。将封面、目录、各节及图表 assets 彻底拆分，支持多人协同与单节独立编译；内置分离式三维坐标轴（range3frame）pgfplots 曲面图示例。本仓库修复了主入口缺少封面宏定义导致的编译报错。",
+        "description_en": "Ultra-light modular lecture notes built on scrartcl and subfiles (MIT, METU Physics style). Separates cover, TOC, sections, and TikZ/table assets for collaborative or standalone compilation. Includes a detached-axis 3D pgfplots surface example and fixes missing root cover macros.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Utku Birkan", "upstream_url": "https://github.com/kurabirko/latex-lecture-note-template", "stars": 0,
+        "entry": "main.tex", "cls_file": "lecturenote.cls (scrartcl)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["笔记", "讲义", "subfiles", "pgfplots", "土耳其", "MIT"],
+        "highlights_zh": [
+            "演示 KOMA-Script + subfiles 多级目录协作与资产分离架构",
+            "内含精致的 range3frame 分离坐标轴 3D pgfplots 曲面图代码",
+            "极其轻巧，14 个纯源码文件仅 7.7 KB",
+            "修复主文档封面宏缺失后 pdfLaTeX 干净编译（rc=0，4 页，202.0 KB）"
+        ],
+        "highlights_en": [
+            "Clean KOMA-Script + subfiles hierarchy with separated assets",
+            "Includes a striking range3frame detached-axis 3D pgfplots surface",
+            "Featherweight 14-file pure source (7.7 KB)",
+            "Clean pdfLaTeX build after fixing root cover macros (rc=0, 4 pages, 202.0 KB)"
+        ],
+        "options_table": [
+            ("lecturenote.cls", "主文档类", "-", "基于 scrartcl，集成 mathtools/tikz/pgfplots/subfiles"),
+            ("lecturenotePrint.cls", "打印样式", "-", "可选打印精简文档类变体"),
+            ("tex/section01/sub03/assets/plot1.tex", "3D 绘图", "-", "可复用的分离坐标轴曲面图示例")
+        ],
+        "ai_tips_zh": [
+            "新增章节时参照 tex/section01 复制目录并在 main.tex 中添加 \\subfile{}。"
+        ],
+        "troubleshooting_zh": [
+            "已在 main.tex 补全 \\courseName 等宏并将 tex/cover.tex 改为 \\providecommand，主文件与单节均可编译。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

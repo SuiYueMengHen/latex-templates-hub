@@ -7724,5 +7724,189 @@
         "is_crop": false
       }
     ]
+  },
+  "thesis/ntu-sg-thesis": {
+    "pdf": "mythesis.pdf",
+    "total_pages": 41,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "新加坡南大论文封面（无校徽占位）",
+        "label_en": "NTU Singapore Thesis Cover (Placeholder)",
+        "png": "thesis/ntu-sg-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--ntu-sg-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 15,
+        "label_zh": "目录层次与编号",
+        "label_en": "Table of Contents",
+        "png": "thesis/ntu-sg-thesis/previews/02-toc.png",
+        "webp": "assets/previews/thesis--ntu-sg-thesis/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-figure",
+        "page": 24,
+        "label_zh": "插图与正文章节",
+        "label_en": "Figure & Chapter Layout",
+        "png": "thesis/ntu-sg-thesis/previews/03-figure.png",
+        "webp": "assets/previews/thesis--ntu-sg-thesis/03-figure.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-theorem",
+        "page": 27,
+        "label_zh": "文献引用、引理与定理环境",
+        "label_en": "Citations, Lemma & Theorem",
+        "png": "thesis/ntu-sg-thesis/previews/04-theorem.png",
+        "webp": "assets/previews/thesis--ntu-sg-thesis/04-theorem.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/nus-thesis": {
+    "pdf": "main.pdf",
+    "total_pages": 41,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "新加坡国大论文封面",
+        "label_en": "NUS Thesis Cover Page",
+        "png": "thesis/nus-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--nus-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 6,
+        "label_zh": "目录结构",
+        "label_en": "Table of Contents",
+        "png": "thesis/nus-thesis/previews/02-toc.png",
+        "webp": "assets/previews/thesis--nus-thesis/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-figure",
+        "page": 13,
+        "label_zh": "正文图文与公式示例",
+        "label_en": "Figure & Equations Layout",
+        "png": "thesis/nus-thesis/previews/03-figure.png",
+        "webp": "assets/previews/thesis--nus-thesis/03-figure.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-algorithm",
+        "page": 21,
+        "label_zh": "algorithm2e 伪代码框",
+        "label_en": "Algorithm2e Pseudocode Box",
+        "png": "thesis/nus-thesis/previews/04-algorithm.png",
+        "webp": "assets/previews/thesis--nus-thesis/04-algorithm.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "thesis/iitd-thesis": {
+    "pdf": "thesis.pdf",
+    "total_pages": 16,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "印度理工德里分校封面（无校徽占位）",
+        "label_en": "IIT Delhi Cover Page (Placeholder)",
+        "png": "thesis/iitd-thesis/previews/01-cover.png",
+        "webp": "assets/previews/thesis--iitd-thesis/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 5,
+        "label_zh": "目录层次",
+        "label_en": "Table of Contents",
+        "png": "thesis/iitd-thesis/previews/02-toc.png",
+        "webp": "assets/previews/thesis--iitd-thesis/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-fig-table",
+        "page": 11,
+        "label_zh": "双图与表格排版",
+        "label_en": "Figures & Table Layout",
+        "png": "thesis/iitd-thesis/previews/03-fig-table.png",
+        "webp": "assets/previews/thesis--iitd-thesis/03-fig-table.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "posters/oist-poster": {
+    "pdf": "Poster_Template.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "日本 OIST 绯红四栏横版 A0 海报",
+        "label_en": "OIST Crimson 4-Col A0 Poster",
+        "png": "posters/oist-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--oist-poster/01-full.webp",
+        "width": 1180,
+        "height": 835,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/lecture-note-subfiles": {
+    "pdf": "main.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "物理课程讲义封面",
+        "label_en": "Physics Lecture Notes Cover",
+        "png": "notes/lecture-note-subfiles/previews/01-cover.png",
+        "webp": "assets/previews/notes--lecture-note-subfiles/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-plot3d",
+        "page": 3,
+        "label_zh": "subfiles 分节与 3D pgfplots 曲面图",
+        "label_en": "Subfiles Section & 3D pgfplots",
+        "png": "notes/lecture-note-subfiles/previews/02-plot3d.png",
+        "webp": "assets/previews/notes--lecture-note-subfiles/02-plot3d.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

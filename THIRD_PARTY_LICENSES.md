@@ -168,3 +168,8 @@ All non-original templates remain licensed under their respective upstream open-
 | `slides/bilkent-beamer` | Alican Buyukcakir | `MIT` | `937cf76c74` | [https://github.com/abuyukcakir/bilkent-beamer-template](https://github.com/abuyukcakir/bilkent-beamer-template) |
 | `slides/hkust-beamer` | Arthur Morris | `MIT` | `ae651b2b4d` | [https://github.com/ArthurHowardMorris/HKUST_Beamer_Template](https://github.com/ArthurHowardMorris/HKUST_Beamer_Template) |
 | `posters/uo-poster` | Zayd Hammoudeh | `MIT` | `5a49a77f7b` | [https://github.com/ZaydH/uo_poster_template](https://github.com/ZaydH/uo_poster_template) |
+| `thesis/ntu-sg-thesis` | Chen Wang | `MIT` | `e653c18bf6` | [https://github.com/wang-chen/thesis_template_ntu](https://github.com/wang-chen/thesis_template_ntu) |
+| `thesis/nus-thesis` | Qian Lin | `MIT` | `bc7bfcec7e` | [https://github.com/streamjoin/nusthesis](https://github.com/streamjoin/nusthesis) |
+| `thesis/iitd-thesis` | Saipraneet Reddy K | `MIT` | `fc490ac233` | [https://github.com/Saipraneet/iitdthesis](https://github.com/Saipraneet/iitdthesis) |
+| `posters/oist-poster` | Jeremie Gillet (OIST) | `MIT` | `201bed791c` | [https://github.com/oist/LaTeX-template-OIST-posters](https://github.com/oist/LaTeX-template-OIST-posters) |
+| `notes/lecture-note-subfiles` | Utku Birkan | `MIT` | `8876fb38d5` | [https://github.com/kurabirko/latex-lecture-note-template](https://github.com/kurabirko/latex-lecture-note-template) |

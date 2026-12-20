@@ -1510,5 +1510,50 @@
     "time_s": 12.0,
     "pdf": "uo_poster_template.pdf",
     "tail": ""
+  },
+  "thesis/ntu-sg-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 41,
+    "size_kb": 234.1,
+    "time_s": 15.0,
+    "pdf": "mythesis.pdf",
+    "tail": ""
+  },
+  "thesis/nus-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 41,
+    "size_kb": 296.4,
+    "time_s": 21.6,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "thesis/iitd-thesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 16,
+    "size_kb": 215.0,
+    "time_s": 2.3,
+    "pdf": "thesis.pdf",
+    "tail": ""
+  },
+  "posters/oist-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 51.4,
+    "time_s": 7.7,
+    "pdf": "Poster_Template.pdf",
+    "tail": ""
+  },
+  "notes/lecture-note-subfiles": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 202.0,
+    "time_s": 26.3,
+    "pdf": "main.pdf",
+    "tail": ""
   }
 }

@@ -1438,6 +1438,45 @@ SPECS = {
             ("01-full", 1, "俄勒冈大学森绿三栏 A0 海报", "Oregon Forest-Green A0 Poster"),
         ],
     ),
+    "thesis/ntu-sg-thesis": (
+        "mythesis.pdf",
+        [
+            ("01-cover", 1, "新加坡南大论文封面（无校徽占位）", "NTU Singapore Thesis Cover (Placeholder)"),
+            ("02-toc", 15, "目录层次与编号", "Table of Contents"),
+            ("03-figure", 24, "插图与正文章节", "Figure & Chapter Layout"),
+            ("04-theorem", 27, "文献引用、引理与定理环境", "Citations, Lemma & Theorem"),
+        ],
+    ),
+    "thesis/nus-thesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "新加坡国大论文封面", "NUS Thesis Cover Page"),
+            ("02-toc", 6, "目录结构", "Table of Contents"),
+            ("03-figure", 13, "正文图文与公式示例", "Figure & Equations Layout"),
+            ("04-algorithm", 21, "algorithm2e 伪代码框", "Algorithm2e Pseudocode Box"),
+        ],
+    ),
+    "thesis/iitd-thesis": (
+        "thesis.pdf",
+        [
+            ("01-cover", 1, "印度理工德里分校封面（无校徽占位）", "IIT Delhi Cover Page (Placeholder)"),
+            ("02-toc", 5, "目录层次", "Table of Contents"),
+            ("03-fig-table", 11, "双图与表格排版", "Figures & Table Layout"),
+        ],
+    ),
+    "posters/oist-poster": (
+        "Poster_Template.pdf",
+        [
+            ("01-full", 1, "日本 OIST 绯红四栏横版 A0 海报", "OIST Crimson 4-Col A0 Poster"),
+        ],
+    ),
+    "notes/lecture-note-subfiles": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "物理课程讲义封面", "Physics Lecture Notes Cover"),
+            ("02-plot3d", 3, "subfiles 分节与 3D pgfplots 曲面图", "Subfiles Section & 3D pgfplots"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

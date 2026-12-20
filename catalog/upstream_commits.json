@@ -670,5 +670,25 @@
   "posters/uo-poster": {
     "url": "https://github.com/ZaydH/uo_poster_template",
     "commit": "5a49a77f7bd2d96fd83caae19b09dc1e14a28e1a"
+  },
+  "thesis/ntu-sg-thesis": {
+    "url": "https://github.com/wang-chen/thesis_template_ntu",
+    "commit": "e653c18bf62c928161442dc357078ce8ac24617f"
+  },
+  "thesis/nus-thesis": {
+    "url": "https://github.com/streamjoin/nusthesis",
+    "commit": "bc7bfcec7ecd1ead7fa9c84f8ba8a2b2f97005c6"
+  },
+  "thesis/iitd-thesis": {
+    "url": "https://github.com/Saipraneet/iitdthesis",
+    "commit": "fc490ac2332a408e1b2fae5ef80caca7449de419"
+  },
+  "posters/oist-poster": {
+    "url": "https://github.com/oist/LaTeX-template-OIST-posters",
+    "commit": "201bed791c07a92299361379fa241103d2e91ce8"
+  },
+  "notes/lecture-note-subfiles": {
+    "url": "https://github.com/kurabirko/latex-lecture-note-template",
+    "commit": "8876fb38d5ffaa9342d4bf2ee67ccb201c01aecf"
   }
 }
