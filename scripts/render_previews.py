@@ -1213,6 +1213,52 @@ SPECS = {
             ("03-body", 6, "章节示例排版", "Sample Chapter Layout"),
         ],
     ),
+    "books/acm-templates": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "纯 TikZ 有向图封面", "TikZ Directed Graph Cover"),
+            ("02-toc", 3, "全书章节目录（12 章）", "Table of Contents (12 Chapters)"),
+            ("03-binary-search", 21, "算法说明与代码高亮排版", "Algorithm Notes & Code Listings"),
+            ("04-data-struct", 81, "高级数据结构代码页", "Data Structures Code Page"),
+        ],
+    ),
+    "books/reledmac-critical-edition": (
+        "1-criticalnotes.pdf",
+        [
+            ("01-critical-apparatus", 1, "四层校勘记（A/B/C/D 系列）", "Four-Tier Critical Apparatus"),
+            ("02-parallel-cols", 1, "reledpar 双栏对勘排版", "Parallel Columns (reledpar)"),
+            ("03-parallel-pages", 2, "reledpar 对页平行文本", "Facing-Page Parallel Text"),
+        ],
+    ),
+    "posters/aig-poster": (
+        "aigposter.pdf",
+        [
+            ("01-full", 1, "A1 纵向学术海报全景（无徽标）", "A1 Portrait Poster Overview"),
+        ],
+    ),
+    "homework-exams/exam-randomizechoices": (
+        "exam-randomizechoices.pdf",
+        [
+            ("01-questions", 1, "随机选项与复选框题型", "Randomized MCQ & Checkbox Layouts"),
+            ("02-keytable", 10, "自动生成答案表与换行密钥列表", "Auto Answer Key Table & Wrapped List"),
+        ],
+    ),
+    "papers/template-articulo": (
+        "main.pdf",
+        [
+            ("01-page1", 1, "西语双栏论文首页与图文环绕", "Spanish Two-Column First Page"),
+            ("02-page2", 2, "多行公式与栏内插图", "Multi-Line Equations & Inline Figure"),
+            ("03-page3", 3, "参考文献与附录排版", "References & Appendix"),
+        ],
+    ),
+    "notes/uol-physics-report": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "德语物理实验封面（导师/组员）", "German Physics Lab Cover"),
+            ("02-toc", 2, "自动目录页", "Table of Contents"),
+            ("03-body", 3, "公式框、RC 电路图与不确定度表", "Formula Box, Circuit & Uncertainty Table"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)
@@ -1249,6 +1295,11 @@ MODULE_PDFS = {
         "02-pvc": "example-01-pvc-production.pdf",
         "03-heatpump": "example-04-heat-pump-exergy-analysis.pdf",
         "04-district": "district-heating.pdf",
+    },
+    "books/reledmac-critical-edition": {
+        "01-critical-apparatus": "1-criticalnotes.pdf",
+        "02-parallel-cols": "3-reledpar_mwe.pdf",
+        "03-parallel-pages": "3-reledpar_mwe.pdf",
     },
 }
 

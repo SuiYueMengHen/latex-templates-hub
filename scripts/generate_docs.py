@@ -4764,6 +4764,239 @@ TEMPLATES = [
             "默认编译零错误零未解引用。"
         ],
     },
+    {
+        "id": "books/acm-templates",
+        "category": "books", "slug": "acm-templates",
+        "name_zh": "ACM/ICPC 算法竞赛代码模板书（中文 214 页）",
+        "name_en": "ACM/ICPC Competitive Programming Algorithm Book (214 pp, Chinese)",
+        "tagline_zh": "MIT 中文算法书籍模板（12 章、C++ 代码高亮、纯 TikZ 图论封面）",
+        "tagline_en": "MIT Chinese algorithm book (12 chapters, listings C++, pure-TikZ graph cover)",
+        "description_zh": "面向算法竞赛与数据结构课程的中文书籍型 LaTeX 模板（gyshgx868/acm-templates，MIT 协议）。全书共 12 章、214 页，涵盖 STL、搜索、数据结构、图论、动态规划、字符串、数学与计算几何等模块，通过 listings 自动引入独立 .cpp 源文件。本仓库已移除来源不明的 cover.jpg，改绘纯 TikZ 有向图封面。",
+        "description_en": "Chinese book-class LaTeX template for competitive programming and algorithms (MIT). Spans 12 chapters and 214 pages covering STL, search, data structures, graphs, DP, strings, math, and geometry, pulling standalone .cpp sources via listings. Replaced unverified cover.jpg with a pure-TikZ directed graph cover.",
+        "lang": "zh", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "gyshgx868", "upstream_url": "https://github.com/gyshgx868/acm-templates", "stars": 0,
+        "entry": "main.tex", "cls_file": "book + ctexcap", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex main.tex", "manual_cmd": "xelatex main.tex && xelatex main.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "算法", "中文", "listings", "MIT", "ACM"],
+        "highlights_zh": [
+            "模块化目录组织：各章节直接引入独立 .cpp 代码文件，便于维护与复用",
+            "已替换为简洁纯 TikZ 有向图矢量封面，无版权存疑位图",
+            "XeLaTeX 干净编译（rc=0，214 页，1677.1 KB，23.3s）",
+            "覆盖 STL、图论、数据结构、数论与计算几何等完整竞赛专题"
+        ],
+        "highlights_en": [
+            "Modular chapter layout importing standalone .cpp files via listings",
+            "Replaced unverified cover bitmap with a clean pure-TikZ graph cover",
+            "Clean XeLaTeX build (rc=0, 214 pages, 1677.1 KB, 23.3s)",
+            "Comprehensive coverage across STL, graphs, DP, strings, math, and geometry"
+        ],
+        "options_table": [
+            ("main.tex", "主控文件", "-", "组织 12 个算法章节与目录"),
+            ("format.tex", "格式与代码高亮", "-", "自定义 listings C++ 配色与页眉页脚"),
+            ("cover.tex", "矢量封面", "-", "纯 TikZ 有向图封面与版权信息")
+        ],
+        "ai_tips_zh": [
+            "新增算法模块时只需添加 .cpp 与对应 .tex，并在主控文件 \\input 引入即可。"
+        ],
+        "troubleshooting_zh": [
+            "ctexcap 在新版 TeX Live 中会产生弃用警告但不影响输出；game_theory 中存在 1 个 lmroman 缺失字符提示。"
+        ],
+    },
+    {
+        "id": "books/reledmac-critical-edition",
+        "category": "books", "slug": "reledmac-critical-edition",
+        "name_zh": "reledmac / reledpar 古籍校勘与双语对勘示例",
+        "name_en": "reledmac / reledpar Critical Edition and Parallel Text Examples",
+        "tagline_zh": "CTAN 权威四层校勘记与双栏/对页平行文本排版（LPPL-1.3+）",
+        "tagline_en": "Canonical CTAN four-tier critical apparatus and parallel text (LPPL-1.3+)",
+        "description_zh": "收录自上游 maieul/ledmac（CTAN reledmac/reledpar，LPPL-1.3+ 协议）的最小可复现官方示例集：1-criticalnotes.tex 展示四层脚注校勘记（A 段落、B 双栏、C 三栏、D 行内）与边注行号；3-reledpar_mwe.tex 展示双栏及对页平行文本对勘。直接复用 TeX Live 内置宏包，体积极致轻量。",
+        "description_en": "Minimal canonical upstream examples from maieul/ledmac (CTAN reledmac/reledpar, LPPL-1.3+): 1-criticalnotes.tex demonstrates four-series critical apparatus footnotes (paragraph, 2-col, 3-col, inline) with marginal line numbers, and 3-reledpar_mwe.tex demonstrates parallel column and facing-page typesetting using TeX Live packages.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3+", "origin": "github",
+        "author": "Maieul Rouquette, Peter R. Wilson", "upstream_url": "https://github.com/maieul/ledmac", "stars": 0,
+        "entry": "1-criticalnotes.tex", "cls_file": "article + reledmac/reledpar", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf 1-criticalnotes.tex", "manual_cmd": "pdflatex 1-criticalnotes.tex && pdflatex 1-criticalnotes.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "人文", "校勘记", "平行文本", "CTAN", "LPPL"],
+        "highlights_zh": [
+            "完整演示 A/B/C/D 四套独立校勘脚注版式与长词条缩写 \\lemma",
+            "附带 3-reledpar_mwe.tex 双栏与对页（facing pages）平行文本示例",
+            "直接调用 TeX Live 内置宏包，仅 3 个文件（7.4 KB）",
+            "两个示例均由 pdfLaTeX 零错误零警告编译（rc=0）"
+        ],
+        "highlights_en": [
+            "Shows A/B/C/D critical apparatus series with \\lemma abbreviations",
+            "Includes 3-reledpar_mwe.tex for side-by-side column and facing-page texts",
+            "Lightweight 3-file starter (7.4 KB) relying on TeX Live packages",
+            "Both examples compile cleanly with pdfLaTeX (rc=0, 0 warnings)"
+        ],
+        "options_table": [
+            ("1-criticalnotes.tex", "校勘记主示例", "-", "四层脚注与行号引用"),
+            ("3-reledpar_mwe.tex", "平行文本示例", "-", "左右栏与跨页对勘排版")
+        ],
+        "ai_tips_zh": [
+            "编写古籍、法典或双语对照书籍时，可在 reledpar 中同步编号两端段落。"
+        ],
+        "troubleshooting_zh": [
+            "需至少编译两遍以稳定行号与脚注锚点，使用 latexmk 可自动完成。"
+        ],
+    },
+    {
+        "id": "posters/aig-poster",
+        "category": "posters", "slug": "aig-poster",
+        "name_zh": "哈根大学 AI 组学术海报模板（A1/A0 无徽标版）",
+        "name_en": "FernUni Hagen AIG Academic Poster Template (A1/A0, Logo-Free)",
+        "tagline_zh": "CC-BY-4.0 德国高校 tikzposter 海报，含主题底纹、图标卡片与二维码",
+        "tagline_en": "CC-BY-4.0 German tikzposter theme with header motifs, icon blocks, and QR code",
+        "description_zh": "源自德国哈根函授大学人工智能研究组开源模板集（aig-hagen/aig-templates 中 AIG_poster 子目录，CC-BY-4.0 协议）。基于 tikzposter 与 FiraSans，内置 argumentation / logic / learning 等多套矢量页眉底纹、Font Awesome 图标标题块、TikZ 论辩框架图及底部二维码。本仓库已移除校徽图片并隐藏空徽标白底标签。",
+        "description_en": "Academic poster sub-template from FernUniversitaet in Hagen's Artificial Intelligence Group (CC-BY-4.0). Built on tikzposter and FiraSans with selectable vector header motifs (argumentation, logic, learning), Font Awesome icon blocks, a pure-TikZ argumentation graph, and footer QR code. Institutional logos removed and empty tab suppressed.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "CC-BY-4.0", "origin": "github",
+        "author": "Artificial Intelligence Group, FernUni Hagen", "upstream_url": "https://github.com/aig-hagen/aig-templates", "stars": 0,
+        "entry": "aigposter.tex", "cls_file": "tikzposter + aigpostersettings.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf aigposter.tex", "manual_cmd": "pdflatex aigposter.tex && pdflatex aigposter.tex",
+        "compile_status": "verified",
+        "tags": ["海报", "德国", "tikzposter", "二维码", "CC-BY-4.0", "无校徽"],
+        "highlights_zh": [
+            "支持一键切换 A1/A0 与竖版/横版四种尺寸配置",
+            "内置 argumentation、logic、learning 等矢量背景纹样与醒目赭黄分割线",
+            "已移除机构徽标并将 \\aig@drawtab 改为仅在传入 \\posterlogos 时渲染",
+            "pdfLaTeX 干净编译（rc=0，1 页，187.5 KB，5.9s）"
+        ],
+        "highlights_en": [
+            "Switchable A1/A0 portrait and landscape layout presets",
+            "Built-in vector header motifs with crisp navy/ochre academic palette",
+            "Logos removed and floating white tab hidden when \\posterlogos is empty",
+            "Clean pdfLaTeX build (rc=0, 1 page, 187.5 KB, 5.9s)"
+        ],
+        "options_table": [
+            ("\\postermotif", "页眉底纹", "argumentation", "可选 argumentation / logic / beliefchange / learning / inconsistency / none"),
+            ("\\posterlogos", "徽标插槽", "空", "默认留空不绘制白底框；可按需传入合作机构徽标"),
+            ("\\posterqr", "底部二维码", "URL + 文本", "自动生成论文或代码仓库二维码")
+        ],
+        "ai_tips_zh": [
+            "可将左侧空白区域扩展为实验结果柱状图或方法流程图，保持 1-2 米可读字号。"
+        ],
+        "troubleshooting_zh": [
+            "日志中会出现 3 行无害的 TikZ nullfont 提示，不影响海报矢量渲染与导出。"
+        ],
+    },
+    {
+        "id": "homework-exams/exam-randomizechoices",
+        "category": "homework-exams", "slug": "exam-randomizechoices",
+        "name_zh": "exam-randomizechoices 随机选项选择题试卷宏包",
+        "name_en": "exam-randomizechoices Randomized MCQ Exam Package",
+        "tagline_zh": "CTAN 扩展 exam 文档类，支持打乱选项顺序与自动生成三栏答案表",
+        "tagline_en": "CTAN exam.cls extension with shuffled MCQ choices and auto answer key table",
+        "description_zh": "基于经典 exam 文档类的 CTAN 宏包与 10 页完整演示（jesseopdenbrouw/exam-randomizechoices，LPPL-1.3+ 协议）。可自动随机打乱竖排、行内与复选框选择题的选项顺序，并用红斜体标出正确答案、导出 .keylist 文件及三栏答案对照表。本仓库已为示例末尾的超长密钥行添加 seqsplit 自动换行以消除 Overfull hbox。",
+        "description_en": "CTAN package and 10-page demo extending exam.cls with randomized multiple-choice options across vertical, inline, and checkbox layouts (LPPL-1.3+). Automatically highlights correct choices, exports .keylist files, and renders a 3-column key table. Wrapped the demo's raw keylist line with seqsplit to eliminate a 1708pt overfull hbox.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3+", "origin": "github",
+        "author": "Jesse E. J. op den Brouw", "upstream_url": "https://github.com/jesseopdenbrouw/exam-randomizechoices", "stars": 0,
+        "entry": "exam-randomizechoices.tex", "cls_file": "exam + exam-randomizechoices.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf exam-randomizechoices.tex", "manual_cmd": "pdflatex exam-randomizechoices.tex && pdflatex exam-randomizechoices.tex",
+        "compile_status": "verified",
+        "tags": ["试卷", "题库", "随机选项", "CTAN", "LPPL", "exam"],
+        "highlights_zh": [
+            "原生支持竖排、行内与复选框三种随机选项布局，并支持 keeplast 固定末项",
+            "自动汇总生成分栏答案对照表（\\printkeytable）及可导出文本密钥列表",
+            "已修复上游第 10 页超宽密钥行溢出问题",
+            "pdfLaTeX 零错误、零溢出、零缺字编译（rc=0，10 页，84.7 KB，4.0s）"
+        ],
+        "highlights_en": [
+            "Supports vertical, inline, and checkbox randomized MCQs with keeplast option",
+            "Auto-generates multi-column answer key tables and exportable .keylist files",
+            "Fixed upstream p.10 overfull keylist line via seqsplit",
+            "Clean pdfLaTeX build (rc=0, 10 pages, 84.7 KB, 4.0s, 0 overfull/missing)"
+        ],
+        "options_table": [
+            ("keeplast", "选项固定", "关", "保留“以上皆非”等末位选项位置"),
+            ("\\printkeytable", "答案表", "-", "按题号范围输出三栏答案对照表"),
+            ("\\writekeylist", "导出密钥", "-", "将随机化答案顺序写入本地 .keylist 文件")
+        ],
+        "ai_tips_zh": [
+            "通过修改随机种子即可一次生成多套防作弊 A/B/C 卷及对应教师答案表。"
+        ],
+        "troubleshooting_zh": [
+            "使用复选框题型时默认答案表可能显示 ??，建议正式制卷前核对 \\printkeytable 输出。"
+        ],
+    },
+    {
+        "id": "papers/template-articulo",
+        "category": "papers", "slug": "template-articulo",
+        "name_zh": "Template-Articulo 拉美西语双栏学术论文模板",
+        "name_en": "Template-Articulo Spanish Two-Column Article Template (LATAM)",
+        "tagline_zh": "MIT 智利高校社区西语论文模板（含多作者 ORCID、环绕图与公式工具）",
+        "tagline_en": "MIT Chilean community Spanish article template (ORCID authors, wrapped figs)",
+        "description_zh": "由拉丁美洲智利开发者维护的西班牙语学术论文模板（Template-Latex/Template-Articulo，MIT 协议）。采用清爽的 letter 纸双栏排版，提供模块化配置、多作者/机构/ORCID 宏、环绕插图、多行公式、三线表与附录支持。本仓库已移除来源不明的示例插图并替换为 mwe 标准占位图，同时将作者邮箱与 ORCID 匿名化为示例占位值。",
+        "description_en": "Spanish two-column academic article template maintained by Chilean contributors (MIT). Features modular configs, multi-author ORCID macros, wrapped figures, multi-line equations, tables, and appendices. Replaced unverified sample images with mwe placeholders and anonymized sample author email/ORCID.",
+        "lang": "es", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Pablo Pizarro R.", "upstream_url": "https://github.com/Template-Latex/Template-Articulo", "stars": 0,
+        "entry": "main.tex", "cls_file": "article (modular)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["论文", "西班牙语", "拉丁美洲", "双栏", "MIT", "ORCID"],
+        "highlights_zh": [
+            "开箱即用支持西语标题、摘要、脚注、参考文献与附录双栏切换",
+            "内置 \\addauthor 与 \\insertimageleft 等简洁封装宏",
+            "已将示例位图替换为 mwe 矢量占位图，邮箱/ORCID 已匿名化",
+            "pdfLaTeX 干净编译（rc=0，5 页，448.8 KB，10.1s）"
+        ],
+        "highlights_en": [
+            "Turnkey Spanish article layout with abstracts, footnotes, refs, and appendix",
+            "Convenient \\addauthor and \\insertimageleft helper macros",
+            "Clean mwe placeholder figures and anonymized email/ORCID metadata",
+            "Clean pdfLaTeX build (rc=0, 5 pages, 448.8 KB, 10.1s)"
+        ],
+        "options_table": [
+            ("spanish", "babel 语言", "spanish", "支持切换 spanish / english 等语言选项"),
+            ("template_config.tex", "全局配置", "-", "集中控制页边距、图片目录、颜色与超链接"),
+            ("\\addauthor", "作者元数据", "-", "支持可选 ORCID 编号与单位脚注")
+        ],
+        "ai_tips_zh": [
+            "切换到英文论文时只需修改 \\documentclass 中的语言选项并更新标题字段。"
+        ],
+        "troubleshooting_zh": [
+            "替换自己的图片时只需将图片放入新建的 img/ 目录并在 template_config.tex 设置 \\defaultimagefolder。"
+        ],
+    },
+    {
+        "id": "notes/uol-physics-report",
+        "category": "notes", "slug": "uol-physics-report",
+        "name_zh": "奥尔登堡大学物理实验报告文档类（德语/英语示例）",
+        "name_en": "University of Oldenburg Physics Lab Report Class (DE/EN Sample)",
+        "tagline_zh": "LPPL-1.3c 德语 CTAN 实验报告类，含 siunitx 德式小数逗号与 circuitikz",
+        "tagline_en": "LPPL-1.3c German CTAN physics lab class with siunitx DE locale and circuitikz",
+        "description_zh": "基于 CTAN 文档类 uol-physics-report（captainsuchard/uol-physics-report，LPPL-1.3c 协议）构建的完整实验报告示例。由官方 .dtx/.ins 安全解包生成文档类，并附带原创 RC 低通滤波实验报告 main.tex，完整展示导师/助教/实验组员封面、自动目录、tcolorbox 公式框、circuitikz 电路图及 siunitx 德语逗号不确定度表格。",
+        "description_en": "Complete physics lab report starter built on the CTAN uol-physics-report class (LPPL-1.3c), unpacked safely from .dtx/.ins. Includes an original RC low-pass filter lab report demonstrating supervisor/tutor/partner cover metadata, auto TOC, tcolorbox formula box, circuitikz schematic, and siunitx German decimal-comma uncertainty tables.",
+        "lang": "de", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Jan Eike Suchard", "upstream_url": "https://github.com/captainsuchard/uol-physics-report", "stars": 0,
+        "entry": "main.tex", "cls_file": "uol-physics-report.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["实验记录", "物理", "德语", "siunitx", "circuitikz", "CTAN", "LPPL"],
+        "highlights_zh": [
+            "原生配置 siunitx 德语小数逗号与不确定度括号（locale=DE）",
+            "自动生成含 Betreuer/Tutor/Gruppenmitglieder 信息块的封面与目录页",
+            "内置 circuitikz、tcolorbox 与 cleveref，适合大学基础物理实验报告",
+            "pdfLaTeX 干净编译（rc=0，4 页，187.8 KB，7.6s）"
+        ],
+        "highlights_en": [
+            "Preconfigured siunitx German decimal comma and separated uncertainties",
+            "Automatic cover page and TOC with supervisor, tutor, and partner entries",
+            "Ready-to-use circuitikz, tcolorbox, and cleveref integration",
+            "Clean pdfLaTeX build (rc=0, 4 pages, 187.8 KB, 7.6s)"
+        ],
+        "options_table": [
+            ("\\partner", "实验组员", "-", "四个参数：名、姓、邮箱与学号"),
+            ("\\module", "课程编号", "-", "自动填充封面与页眉课程名称"),
+            ("\\group", "组号", "04", "文档类自动添加前缀 Gruppe ")
+        ],
+        "ai_tips_zh": [
+            "\\maketitle 已自动生成目录，无需在正文中重复调用 \\tableofcontents。"
+        ],
+        "troubleshooting_zh": [
+            "如使用英语撰写，可将文档类选项由 ngerman 改为 english 并调整 siunitx locale。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

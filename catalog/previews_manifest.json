@@ -6719,5 +6719,217 @@
         "is_crop": false
       }
     ]
+  },
+  "books/acm-templates": {
+    "pdf": "main.pdf",
+    "total_pages": 214,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "纯 TikZ 有向图封面",
+        "label_en": "TikZ Directed Graph Cover",
+        "png": "books/acm-templates/previews/01-cover.png",
+        "webp": "assets/previews/books--acm-templates/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 3,
+        "label_zh": "全书章节目录（12 章）",
+        "label_en": "Table of Contents (12 Chapters)",
+        "png": "books/acm-templates/previews/02-toc.png",
+        "webp": "assets/previews/books--acm-templates/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-binary-search",
+        "page": 21,
+        "label_zh": "算法说明与代码高亮排版",
+        "label_en": "Algorithm Notes & Code Listings",
+        "png": "books/acm-templates/previews/03-binary-search.png",
+        "webp": "assets/previews/books--acm-templates/03-binary-search.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "04-data-struct",
+        "page": 81,
+        "label_zh": "高级数据结构代码页",
+        "label_en": "Data Structures Code Page",
+        "png": "books/acm-templates/previews/04-data-struct.png",
+        "webp": "assets/previews/books--acm-templates/04-data-struct.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "books/reledmac-critical-edition": {
+    "pdf": "1-criticalnotes.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-critical-apparatus",
+        "page": 1,
+        "label_zh": "四层校勘记（A/B/C/D 系列）",
+        "label_en": "Four-Tier Critical Apparatus",
+        "png": "books/reledmac-critical-edition/previews/01-critical-apparatus.png",
+        "webp": "assets/previews/books--reledmac-critical-edition/01-critical-apparatus.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-parallel-cols",
+        "page": 1,
+        "label_zh": "reledpar 双栏对勘排版",
+        "label_en": "Parallel Columns (reledpar)",
+        "png": "books/reledmac-critical-edition/previews/02-parallel-cols.png",
+        "webp": "assets/previews/books--reledmac-critical-edition/02-parallel-cols.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-parallel-pages",
+        "page": 2,
+        "label_zh": "reledpar 对页平行文本",
+        "label_en": "Facing-Page Parallel Text",
+        "png": "books/reledmac-critical-edition/previews/03-parallel-pages.png",
+        "webp": "assets/previews/books--reledmac-critical-edition/03-parallel-pages.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "posters/aig-poster": {
+    "pdf": "aigposter.pdf",
+    "total_pages": 1,
+    "previews": [
+      {
+        "stem": "01-full",
+        "page": 1,
+        "label_zh": "A1 纵向学术海报全景（无徽标）",
+        "label_en": "A1 Portrait Poster Overview",
+        "png": "posters/aig-poster/previews/01-full.png",
+        "webp": "assets/previews/posters--aig-poster/01-full.webp",
+        "width": 1100,
+        "height": 1558,
+        "is_crop": false
+      }
+    ]
+  },
+  "homework-exams/exam-randomizechoices": {
+    "pdf": "exam-randomizechoices.pdf",
+    "total_pages": 10,
+    "previews": [
+      {
+        "stem": "01-questions",
+        "page": 1,
+        "label_zh": "随机选项与复选框题型",
+        "label_en": "Randomized MCQ & Checkbox Layouts",
+        "png": "homework-exams/exam-randomizechoices/previews/01-questions.png",
+        "webp": "assets/previews/homework-exams--exam-randomizechoices/01-questions.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-keytable",
+        "page": 10,
+        "label_zh": "自动生成答案表与换行密钥列表",
+        "label_en": "Auto Answer Key Table & Wrapped List",
+        "png": "homework-exams/exam-randomizechoices/previews/02-keytable.png",
+        "webp": "assets/previews/homework-exams--exam-randomizechoices/02-keytable.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
+  },
+  "papers/template-articulo": {
+    "pdf": "main.pdf",
+    "total_pages": 5,
+    "previews": [
+      {
+        "stem": "01-page1",
+        "page": 1,
+        "label_zh": "西语双栏论文首页与图文环绕",
+        "label_en": "Spanish Two-Column First Page",
+        "png": "papers/template-articulo/previews/01-page1.png",
+        "webp": "assets/previews/papers--template-articulo/01-page1.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "02-page2",
+        "page": 2,
+        "label_zh": "多行公式与栏内插图",
+        "label_en": "Multi-Line Equations & Inline Figure",
+        "png": "papers/template-articulo/previews/02-page2.png",
+        "webp": "assets/previews/papers--template-articulo/02-page2.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      },
+      {
+        "stem": "03-page3",
+        "page": 3,
+        "label_zh": "参考文献与附录排版",
+        "label_en": "References & Appendix",
+        "png": "papers/template-articulo/previews/03-page3.png",
+        "webp": "assets/previews/papers--template-articulo/03-page3.webp",
+        "width": 1100,
+        "height": 1424,
+        "is_crop": false
+      }
+    ]
+  },
+  "notes/uol-physics-report": {
+    "pdf": "main.pdf",
+    "total_pages": 4,
+    "previews": [
+      {
+        "stem": "01-cover",
+        "page": 1,
+        "label_zh": "德语物理实验封面（导师/组员）",
+        "label_en": "German Physics Lab Cover",
+        "png": "notes/uol-physics-report/previews/01-cover.png",
+        "webp": "assets/previews/notes--uol-physics-report/01-cover.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "02-toc",
+        "page": 2,
+        "label_zh": "自动目录页",
+        "label_en": "Table of Contents",
+        "png": "notes/uol-physics-report/previews/02-toc.png",
+        "webp": "assets/previews/notes--uol-physics-report/02-toc.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      },
+      {
+        "stem": "03-body",
+        "page": 3,
+        "label_zh": "公式框、RC 电路图与不确定度表",
+        "label_en": "Formula Box, Circuit & Uncertainty Table",
+        "png": "notes/uol-physics-report/previews/03-body.png",
+        "webp": "assets/previews/notes--uol-physics-report/03-body.webp",
+        "width": 1100,
+        "height": 1556,
+        "is_crop": false
+      }
+    ]
   }
 }

@@ -138,3 +138,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `papers/algorithmlite` | Munehiro Yamamoto | `LPPL-1.3c+` | `b885ed3ef5` | [https://github.com/munepi/algorithmlite](https://github.com/munepi/algorithmlite) |
 | `notes/matsukawa-report` | Matsukawa Group | `MIT` | `339c1b1b22` | [https://github.com/matsukawa-group/report_template_LaTeX](https://github.com/matsukawa-group/report_template_LaTeX) |
 | `thesis/unitn-thesis` | unitn-drive | `MIT` | `24b1d7931f` | [https://github.com/unitn-drive/thesis](https://github.com/unitn-drive/thesis) |
+| `books/acm-templates` | gyshgx868 | `MIT` | `5d910fe584` | [https://github.com/gyshgx868/acm-templates](https://github.com/gyshgx868/acm-templates) |
+| `books/reledmac-critical-edition` | Maieul Rouquette, Peter R. Wilson | `LPPL-1.3+` | `c19796721c` | [https://github.com/maieul/ledmac](https://github.com/maieul/ledmac) |
+| `posters/aig-poster` | Artificial Intelligence Group, FernUni Hagen | `CC-BY-4.0` | `ddf1906615` | [https://github.com/aig-hagen/aig-templates](https://github.com/aig-hagen/aig-templates) |
+| `homework-exams/exam-randomizechoices` | Jesse E. J. op den Brouw | `LPPL-1.3+` | `77f44b8f49` | [https://github.com/jesseopdenbrouw/exam-randomizechoices](https://github.com/jesseopdenbrouw/exam-randomizechoices) |
+| `papers/template-articulo` | Pablo Pizarro R. | `MIT` | `930a12e904` | [https://github.com/Template-Latex/Template-Articulo](https://github.com/Template-Latex/Template-Articulo) |
+| `notes/uol-physics-report` | Jan Eike Suchard | `LPPL-1.3c` | `7f13ae043f` | [https://github.com/captainsuchard/uol-physics-report](https://github.com/captainsuchard/uol-physics-report) |

@@ -1,0 +1,33 @@
+\begin{titlepage}
+  \vspace*{2.5cm}
+  \begin{center}
+    \fontsize{32pt}{38pt}\selectfont\textbf{ACM/ICPC Templates}
+    \vspace{1.2cm}
+
+    {\large \textcolor{gray}{算法竞赛代码模板合集（非官方整理）}}
+    \vspace{2.2cm}
+
+    {\normalsize\begin{tikzpicture}[>=stealth, line width=1pt]
+      \fill[blue!6, rounded corners=8pt] (-4.0,-2.5) rectangle (4.0,2.5);
+      \draw[blue!60!black, line width=1.1pt, rounded corners=8pt] (-4.0,-2.5) rectangle (4.0,2.5);
+      \node[circle, draw=blue!70!black, fill=white, minimum size=0.95cm, font=\bfseries] (S) at (-2.6, 0.2) {S};
+      \node[circle, draw=blue!70!black, fill=white, minimum size=0.95cm, font=\bfseries] (A) at (-0.6, 1.35) {A};
+      \node[circle, draw=blue!70!black, fill=white, minimum size=0.95cm, font=\bfseries] (B) at ( 1.2, 0.9) {B};
+      \node[circle, draw=blue!70!black, fill=white, minimum size=0.95cm, font=\bfseries] (C) at (-0.8,-1.15) {C};
+      \node[circle, draw=blue!70!black, fill=white, minimum size=0.95cm, font=\bfseries] (T) at ( 2.6,-0.55) {T};
+      \draw[blue!65!black, ->] (S) -- (A);
+      \draw[blue!65!black, ->] (A) -- (B);
+      \draw[blue!65!black, ->] (B) -- (T);
+      \draw[blue!65!black, ->] (S) -- (C);
+      \draw[blue!65!black, ->] (C) -- (T);
+      \draw[blue!45!black, dashed, ->] (A) -- (C);
+      \draw[blue!45!black, dashed, ->] (B) -- (C);
+    \end{tikzpicture}}
+    \vspace{2.5cm}
+
+    {\normalsize GYSHGX868 (2020) --- MIT License}
+  \end{center}
+\end{titlepage}
+
+\newpage
+\thispagestyle{empty}

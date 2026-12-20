@@ -1,0 +1,85 @@
+\documentclass[ngerman]{uol-physics-report}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+
+\title{Versuch 1.2: RC-Tiefpassfilter und Grenzfrequenz}
+\date{\today}
+\module{PHY-101}{Grundpraktikum Physik}
+\semester{Wintersemester 2026/27}
+\group{04}
+\tutor{M. Muster}
+\supervisor{Dr. E. Beispiel}
+
+\partner{Anna}{Beispiel}{anna.beispiel@university.example}{100001}
+\partner{Lukas}{Muster}{lukas.muster@university.example}{100002}
+
+\begin{document}
+\maketitle
+
+\section{Zielsetzung}
+In diesem Versuch wird das frequenzabh\"angige \"Ubertragungsverhalten eines passiven RC-Tiefpassfilters untersucht. Die Grenzfrequenz $f_g$ wird theoretisch aus den Bauteilwerten berechnet und experimentell \"uber das Amplitudenverh\"altnis $U_A / U_E$ bestimmt.
+
+\section{Theoretische Grundlagen}
+F\"ur die Spannung \"uber dem Kondensator $C$ gilt bei sinusf\"ormiger Eingangsspannung $U_E$ mit Kreisfrequenz $\omega = 2\pi f$:
+\begin{tcolorbox}[colback=blue!4,colframe=blue!45!black,title={\"Ubertragungsfunktion}]
+\begin{equation}
+  \left|\frac{U_A}{U_E}\right| = \frac{1}{\sqrt{1 + (\omega R C)^2}}, \qquad
+  f_g = \frac{1}{2\pi R C}.
+  \label{eq:tf}
+\end{equation}
+\end{tcolorbox}
+
+Die Fehlerfortpflanzung nach Gau\ss{} ergibt f\"ur die Grenzfrequenz:
+\begin{equation}
+  \Delta f_g = f_g \sqrt{\left(\frac{\Delta R}{R}\right)^2 + \left(\frac{\Delta C}{C}\right)^2}.
+  \label{eq:err}
+\end{equation}
+
+\section{Versuchsaufbau}
+Die Schaltung aus \cref{fig:rc} besteht aus einem Schichtwiderstand $R = \SI{1.00(2)}{\kilo\ohm}$ und einem Folienkondensator $C = \SI{100(5)}{\nano\farad}$.
+
+\begin{figure}[H]
+  \centering
+  \begin{circuitikz}[american voltages]
+    \draw (0,0) to[sV, l=$U_E$] (0,2.5)
+          to[R, l=$R$] (3.5,2.5)
+          to[short, -o] (5,2.5) node[right] {$U_A$};
+    \draw (3.5,2.5) to[C, l=$C$] (3.5,0)
+          to[short, -o] (5,0);
+    \draw (0,0) -- (3.5,0);
+    \draw (3.5,0) node[ground] {};
+  \end{circuitikz}
+  \caption{Schaltbild des passiven RC-Tiefpassfilters.}
+  \label{fig:rc}
+\end{figure}
+
+\section{Messwerte und Auswertung}
+Aus \cref{eq:tf,eq:err} folgt der theoretische Erwartungswert
+$f_{g,\mathrm{theo}} = \SI{1.59(9)}{\kilo\hertz}$.
+\Cref{tab:messwerte} fasst ausgew\"ahlte Messpunkte zusammen.
+
+\begin{table}[H]
+  \centering
+  \caption{Gemessene Ausgangsspannung bei konstanter Eingangsspannung $U_E = \SI{5.00(5)}{\volt}$.}
+  \label{tab:messwerte}
+  \begin{tabular}{S[table-format=4.0] S[table-format=1.2(2)] S[table-format=1.3(2)]}
+    \toprule
+    {$f$ / \si{\hertz}} & {$U_A$ / \si{\volt}} & {$|U_A / U_E|$} \\
+    \midrule
+    200  & 4.96(5) & 0.992(14) \\
+    500  & 4.77(5) & 0.954(14) \\
+    1000 & 4.24(5) & 0.848(13) \\
+    1590 & 3.53(4) & 0.706(11) \\
+    3000 & 2.34(4) & 0.468(9)  \\
+    5000 & 1.52(3) & 0.304(7)  \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Bei $f = \SI{1590}{\hertz}$ liegt das Spannungsverh\"altnis wie erwartet nahe bei $1/\sqrt{2} \approx \num{0.707}$.
+
+\section{Diskussion}
+Der experimentelle Verlauf stimmt innerhalb der angegebenen Messunsicherheiten mit der theoretischen Kurve aus \cref{eq:tf} \"uberein. Geringe systematische Abweichungen bei hohen Frequenzen lassen sich auf den Ausgangswiderstand des Funktionsgenerators und parasit\"are Leitungskapazit\"aten zur\"uckf\"uhren.
+
+\end{document}

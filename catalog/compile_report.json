@@ -1240,5 +1240,59 @@
     "time_s": 7.1,
     "pdf": "main.pdf",
     "tail": ""
+  },
+  "books/acm-templates": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 214,
+    "size_kb": 1677.1,
+    "time_s": 23.3,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "books/reledmac-critical-edition": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 212.5,
+    "time_s": 3.8,
+    "pdf": "1-criticalnotes.pdf",
+    "tail": ""
+  },
+  "posters/aig-poster": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 187.5,
+    "time_s": 5.9,
+    "pdf": "aigposter.pdf",
+    "tail": ""
+  },
+  "homework-exams/exam-randomizechoices": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 10,
+    "size_kb": 84.7,
+    "time_s": 4.0,
+    "pdf": "exam-randomizechoices.pdf",
+    "tail": ""
+  },
+  "papers/template-articulo": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 5,
+    "size_kb": 448.8,
+    "time_s": 10.1,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "notes/uol-physics-report": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 187.8,
+    "time_s": 7.6,
+    "pdf": "main.pdf",
+    "tail": ""
   }
 }

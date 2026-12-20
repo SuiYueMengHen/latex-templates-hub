@@ -550,5 +550,29 @@
   "thesis/unitn-thesis": {
     "url": "https://github.com/unitn-drive/thesis",
     "commit": "24b1d7931f52368ea1db95710c4de493aa7441c9"
+  },
+  "books/acm-templates": {
+    "url": "https://github.com/gyshgx868/acm-templates",
+    "commit": "5d910fe5842e1bd57bc0fa1e13a3fd74849b1249"
+  },
+  "books/reledmac-critical-edition": {
+    "url": "https://github.com/maieul/ledmac",
+    "commit": "c19796721c405b7f524a0cd5e149a5c34746ea9b"
+  },
+  "posters/aig-poster": {
+    "url": "https://github.com/aig-hagen/aig-templates",
+    "commit": "ddf1906615db4af90623d441de6307b951291a4a"
+  },
+  "homework-exams/exam-randomizechoices": {
+    "url": "https://github.com/jesseopdenbrouw/exam-randomizechoices",
+    "commit": "77f44b8f49edbfb20fd3d3e289c19e6287367428"
+  },
+  "papers/template-articulo": {
+    "url": "https://github.com/Template-Latex/Template-Articulo",
+    "commit": "930a12e904d63024a5a64c3af2b479a4032bfe5b"
+  },
+  "notes/uol-physics-report": {
+    "url": "https://github.com/captainsuchard/uol-physics-report",
+    "commit": "7f13ae043f8f04ac6e81d4901b074697c7b24497"
   }
 }
