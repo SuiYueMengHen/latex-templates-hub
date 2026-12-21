@@ -1,5 +1,10 @@
+\PassOptionsToClass{fontset=fandol}{ctexbeamer}
 % 使用文档推荐不超过 9 页
 \documentclass[aspectratio=169]{ctexbeamer} % 使用 16:9 比例
+% TeX Index: use a neutral placeholder when the university marks are absent.
+\let\IndexInclude\includegraphics
+\RenewDocumentCommand{\includegraphics}{O{}m}{%
+  \IfFileExists{#2}{\IndexInclude[#1]{#2}}{\IndexInclude[#1]{example-image-a.pdf}}}
 \usetheme[my]{sjtubeamer}
 \usesjtutheme{sjtug} % 可以添加 debug 参数
 \begin{document}

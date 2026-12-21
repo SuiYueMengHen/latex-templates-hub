@@ -1,0 +1,2 @@
+# Example pipeline
+printf "%s\n" "Sample data"

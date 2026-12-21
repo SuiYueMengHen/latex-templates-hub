@@ -1,0 +1,161 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{bensz-fonts}[2026/03/16 f_v20260316 ChineseResearchLaTeX Shared Fonts]
+
+\RequirePackage[abspath]{currfile}
+
+\getabspath{bensz-fonts.sty}
+\edef\BenszFontsPackageDir{\theabsdir}
+
+\newcommand{\BenszFontsSetPackageDir}[1]{\renewcommand{\BenszFontsPackageDir}{#1}}
+\newcommand{\BenszFontsDir}{\BenszFontsPackageDir fonts/}
+\newcommand{\BenszFontsFile}[1]{\BenszFontsPackageDir fonts/#1}
+
+\newcommand{\BenszFontsDefineCVAliases}{%
+  \providecommand*{\songti}{}%
+  \providecommand*{\heiti}{}%
+  \providecommand*{\kaishu}{}%
+  \providecommand*{\fangsong}{}%
+  \renewcommand*{\songti}{\CJKfamily{zhsong}}%
+  \renewcommand*{\heiti}{\CJKfamily{zhhei}}%
+  \renewcommand*{\kaishu}{\CJKfamily{zhkai}}%
+  \renewcommand*{\fangsong}{\CJKfamily{zhfs}}%
+}
+
+\newcommand{\BenszFontsSetupNSFCBundled}{%
+  \setCJKfamilyfont{sectionzhfont}[AutoFakeBold=5]{FandolKai-Regular.otf}%
+  \newcommand{\sectionzhfont}{\CJKfamily{sectionzhfont}}%
+  \newfontfamily\sectionenfont[AutoFakeBold=5]{FandolKai-Regular.otf}%
+  \NewDocumentCommand \templatefont {} {\sectionzhfont \sectionenfont}%
+  \setCJKmainfont[AutoFakeBold=5]{FandolKai-Regular.otf}%
+  \setCJKmonofont[AutoFakeBold=5]{FandolKai-Regular.otf}%
+  \IfFontExistsTF{Times New Roman}{%
+    \setmainfont[BoldFont=Times New Roman,AutoFakeBold=5]{Times New Roman}%
+  }{%
+    \setmainfont[Extension=.ttf,AutoFakeBold=5,AutoFakeSlant=0.2]{TimesNewRoman}%
+  }%
+  \xeCJKsetup{PunctStyle=quanjiao}%
+}
+
+\newcommand{\BenszFontsSetupCVResumeMain}{%
+  \setmainfont[
+    Extension=.otf,
+    UprightFont=*-regular,
+    BoldFont=*-bold,
+    ItalicFont=*-italic,
+    BoldItalicFont=*-bolditalic,
+    SmallCapsFont=texgyretermes-regular.otf
+  ]{texgyretermes}%
+}
+
+\newcommand{\BenszFontsSetupCVNotoSansSC}{%
+  \defaultfontfeatures{Mapping=tex-text}%
+  \setCJKmainfont[
+    BoldFont=FandolSong-Bold.otf,
+    ItalicFont=FandolSong-Regular.otf,
+    SmallCapsFont=FandolSong-Bold.otf
+  ]{FandolSong-Regular.otf}%
+  \setCJKsansfont[]{FandolSong-Bold.otf}%
+  \setCJKmonofont[]{FandolSong-Regular.otf}%
+  \setCJKfamilyfont{zhsong}[]{FandolSong-Regular.otf}%
+  \setCJKfamilyfont{zhhei}[]{FandolSong-Bold.otf}%
+  \setCJKfamilyfont{zhfs}[]{FandolSong-Regular.otf}%
+  \setCJKfamilyfont{zhkai}[]{FandolSong-Regular.otf}%
+  \BenszFontsDefineCVAliases%
+}
+
+\newcommand{\BenszFontsSetupCVNotoSerifCJKsc}{%
+  \defaultfontfeatures{Mapping=tex-text}%
+  \setCJKmainfont[
+    BoldFont=FandolSong-Bold.otf,
+    ItalicFont=FandolSong-Regular.otf,
+    SmallCapsFont=FandolSong-Bold.otf
+  ]{FandolSong-Regular.otf}%
+  \setCJKsansfont[]{FandolSong-Bold.otf}%
+  \setCJKmonofont[]{FandolSong-Regular.otf}%
+  \setCJKfamilyfont{zhsong}[]{FandolSong-Regular.otf}%
+  \setCJKfamilyfont{zhhei}[]{FandolSong-Bold.otf}%
+  \setCJKfamilyfont{zhfs}[]{FandolSong-Regular.otf}%
+  \setCJKfamilyfont{zhkai}[]{FandolSong-Regular.otf}%
+  \BenszFontsDefineCVAliases%
+}
+
+\newcommand{\BenszFontsSetupCVAdobeExternal}{%
+  \defaultfontfeatures{Mapping=tex-text}%
+  \setCJKmainfont[
+    BoldFont=AdobeHeitiStd-Regular.otf,
+    ItalicFont=AdobeKaitiStd-Regular.otf,
+    SmallCapsFont=AdobeHeitiStd-Regular.otf
+  ]{AdobeSongStd-Light.otf}%
+  \setCJKsansfont[]{AdobeHeitiStd-Regular.otf}%
+  \setCJKmonofont[]{FandolFang-Regular.otf}%
+  \setCJKfamilyfont{zhsong}[]{AdobeSongStd-Light.otf}%
+  \setCJKfamilyfont{zhhei}[]{AdobeHeitiStd-Regular.otf}%
+  \setCJKfamilyfont{zhfs}[]{FandolFang-Regular.otf}%
+  \setCJKfamilyfont{zhkai}[]{AdobeKaitiStd-Regular.otf}%
+  \BenszFontsDefineCVAliases%
+}
+
+\newcommand{\BenszFontsSetMainTimesFallback}{%
+  \IfFontExistsTF{Times New Roman}{%
+    \setmainfont{Times New Roman}%
+  }{%
+    \IfFileExists{\BenszFontsFile{texgyretermes-regular.otf}}{%
+      \setmainfont[Extension=.ttf,AutoFakeBold=5,AutoFakeSlant=0.2]{TimesNewRoman}%
+    }{%
+      \setmainfont{TeX Gyre Termes}%
+    }%
+  }%
+}
+
+\newcommand{\BenszFontsUseTimesFallback}{%
+  \IfFontExistsTF{Times New Roman}{%
+    \fontspec{Times New Roman}%
+  }{%
+    \IfFileExists{\BenszFontsFile{texgyretermes-regular.otf}}{%
+      \fontspec[Extension=.ttf,AutoFakeBold=5,AutoFakeSlant=0.2]{TimesNewRoman}%
+    }{%
+      \fontspec{TeX Gyre Termes}%
+    }%
+  }%
+}
+
+% 广西自然科学基金项目原 DOCX 使用方正仿宋/楷体。系统已安装时由项目优先
+% 使用系统字体；以下接口负责共享包内精确字形与现有跨平台回退字体之间的兜底。
+\newcommand{\BenszFontsGXNSFSetBundledFangsong}{%
+  \setCJKmainfont[AutoFakeBold=2.5]{FZFangSong-Z02.ttf}%
+  \setCJKfamilyfont{gxnsffangsong}[AutoFakeBold=2.5]{FZFangSong-Z02.ttf}%
+}
+
+\newcommand{\BenszFontsGXNSFSetBundledKai}{%
+  \setCJKfamilyfont{gxnsfkai}[AutoFakeBold=2.5]{FZKai-Z03.ttf}%
+}
+
+\newcommand{\BenszFontsGXNSFSetAdobeFangsongFallback}{%
+  \setCJKmainfont[AutoFakeBold=2.5]{FandolFang-Regular.otf}%
+  \setCJKfamilyfont{gxnsffangsong}[AutoFakeBold=2.5]{FandolFang-Regular.otf}%
+}
+
+\newcommand{\BenszFontsGXNSFSetKaitiFallback}{%
+  \setCJKfamilyfont{gxnsfkai}[AutoFakeBold=2.5]{FandolKai-Regular.otf}%
+}
+
+\newcommand{\BenszFontsGXNSFSetupFangsongFallback}{%
+  \IfFileExists{\BenszFontsFile{FZFangSong-Z02.ttf}}{%
+    \BenszFontsGXNSFSetBundledFangsong
+  }{%
+    \IfFontExistsTF{Microsoft YaHei}{%
+      \setCJKmainfont[AutoFakeBold=2.5]{Microsoft YaHei}%
+      \setCJKfamilyfont{gxnsffangsong}[AutoFakeBold=2.5]{Microsoft YaHei}%
+    }{\BenszFontsGXNSFSetAdobeFangsongFallback}%
+  }%
+}
+
+\newcommand{\BenszFontsGXNSFSetupKaiFallback}{%
+  \IfFileExists{\BenszFontsFile{FZKai-Z03.ttf}}{%
+    \BenszFontsGXNSFSetBundledKai
+  }{%
+    \IfFontExistsTF{Microsoft YaHei}{%
+      \setCJKfamilyfont{gxnsfkai}[AutoFakeBold=2.5]{Microsoft YaHei}%
+    }{\BenszFontsGXNSFSetKaitiFallback}%
+  }%
+}

@@ -44,8 +44,8 @@ const I18N = {
     navCollections: "合集与高校",
     colEyebrow: "Mega Collections & Global University Directory",
     colTitle: "超大集合仓库与国内外高校索引",
-    colDesc: "汇总百兆级开源合集、权威总索引仓库以及更多国内外高校论文模板链接（避免重复克隆臃肿历史，保留直达原始仓库入口）。",
-    megaPanelTitle: "超大 LaTeX 集合与权威总索引",
+    colDesc: "点选合集，逐个查看其中的源文件。下方的导航清单和高校链接供继续查找，不计入收录数。",
+    megaPanelTitle: "独立文档与外部索引",
     uniPanelTitle: "国内外高校学位论文外部索引",
     catSection: "分类索引",
     filterSection: "筛选条件",
@@ -53,7 +53,7 @@ const I18N = {
     langFieldLabel: "模板语言",
     licenseLabel: "开源协议",
     resetFilters: "重置筛选",
-    searchPlaceholder: "搜索模板、Beamer、作者、协议...",
+    searchPlaceholder: "搜用途、学校、引擎…",
     all: "全部",
     allEngines: "全部引擎",
     allLangs: "全部语言",
@@ -66,14 +66,14 @@ const I18N = {
     sortStars: "按星标",
     sortPages: "按页数",
     sortName: "按名称",
-    heroEyebrow: "Curated Open-Source LaTeX Archive · MIT License",
-    heroTitle: "精选开源 LaTeX 模板档案库",
-    heroDesc: "收录书籍、学位论文、Beamer 幻灯片、预印本、简历、海报与试卷。每一套模板均附真实编译截图、人类与 AI 编译指南，并明确标注原始仓库地址。",
+    heroEyebrow: "TeX Index  /  Open Source Library",
+    heroTitle: "找到你的 LaTeX 模板",
+    heroDesc: "从论文、答辩到一幅科研插图。试试搜索「中文 答辩」或「卷积」，打开预览即可查看准确的源文件。",
     kpiTpl: "收录模板",
     kpiBeamer: "Beamer 主题",
     kpiShots: "模块截图",
     kpiVotes: "累计票数",
-    showing: (n, t) => `显示 ${n} / ${t} 套模板`,
+    showing: (n, t) => `显示 ${n} / ${t} 个入口`,
     syncing: "同步中",
     synced: (n) => `${n} 条投票已同步`,
     syncFail: "离线模式",
@@ -81,7 +81,7 @@ const I18N = {
     shots: (n) => `${n} 图`,
     inspect: "预览详情",
     statusOk: "编译通过",
-    statusWarn: "需额外宏包",
+    statusWarn: "待检查",
     original: "原创模板",
     upstreamLabel: "原始地址",
     voteTip: "前往 GitHub Issue 投票",
@@ -125,8 +125,8 @@ const I18N = {
     navCollections: "Collections",
     colEyebrow: "Mega Collections & Global University Directory",
     colTitle: "Mega Collections & University Directory",
-    colDesc: "Direct links to multi-hundred-MB LaTeX collections, authoritative awesome lists, and additional global/Chinese university thesis repositories.",
-    megaPanelTitle: "Mega Collections & Curated Meta-Lists",
+    colDesc: "Explore individual documents by collection. External directories and university links below are for reference only.",
+    megaPanelTitle: "Document families and external indexes",
     uniPanelTitle: "Global & Chinese University Thesis Index",
     catSection: "Categories",
     filterSection: "Filters",
@@ -134,7 +134,7 @@ const I18N = {
     langFieldLabel: "Language",
     licenseLabel: "License",
     resetFilters: "Reset filters",
-    searchPlaceholder: "Search templates, Beamer, authors, licenses...",
+    searchPlaceholder: "Search templates…",
     all: "All",
     allEngines: "All engines",
     allLangs: "All languages",
@@ -147,14 +147,14 @@ const I18N = {
     sortStars: "GitHub stars",
     sortPages: "Page count",
     sortName: "Name",
-    heroEyebrow: "Curated Open-Source LaTeX Archive · MIT License",
-    heroTitle: "Curated LaTeX Template Specimen Archive",
-    heroDesc: "Books, university theses, Beamer decks, preprints, resumes, posters, and exams—every entry ships with rendered module screenshots, dual human/AI READMEs, and explicit upstream attribution.",
+    heroEyebrow: "TeX Index  /  Open Source Library",
+    heroTitle: "Find your LaTeX template",
+    heroDesc: "Search for a thesis, a slide deck or a single diagram. Try “Chinese Beamer” or “convolution” to open the exact source.",
     kpiTpl: "Templates",
     kpiBeamer: "Beamer Themes",
     kpiShots: "Screenshots",
     kpiVotes: "Total Votes",
-    showing: (n, t) => `Showing ${n} of ${t} templates`,
+    showing: (n, t) => `Showing ${n} of ${t} entries`,
     syncing: "Syncing",
     synced: (n) => `${n} templates synced`,
     syncFail: "Offline",
@@ -162,7 +162,7 @@ const I18N = {
     shots: (n) => `${n} shots`,
     inspect: "Inspect",
     statusOk: "Verified",
-    statusWarn: "Extra pkg",
+    statusWarn: "Check setup",
     original: "Original",
     upstreamLabel: "Upstream",
     voteTip: "Vote via GitHub Issue reaction",
@@ -209,7 +209,8 @@ const state = {
   engine: "all",
   docLang: "all",
   license: "all",
-  sort: "votes",
+  sort: "smart", group: "all", verified: false, saved: false,
+  limit: 24, last: "", favorites: new Set(JSON.parse(localStorage.getItem("tex-saved") || "[]")),
   query: "",
   data: null,
   collections: null,
@@ -220,6 +221,100 @@ const state = {
 
 const $ = (id) => document.getElementById(id);
 const tr = () => I18N[state.lang];
+
+const ui = (zh, en) => state.lang === "zh" ? zh : en;
+const launch = new URLSearchParams(location.search);
+const featured = ["books/gaoxian-classical-mechanics","slides/thu-beamer-theme","resumes/billryan-resume",
+  "bithesis--presentation-slide","cn-research--nsfc_general","diagrams/awesome-latex-drawing",
+  "books/elegantbook","slides/moloch","eisvogel--book"];
+const families = {bithesis:"BIThesis","cn-research":"ChineseResearchLaTeX",hagenberg:"HagenbergThesis",eisvogel:"Eisvogel"};
+const fold = s => s.toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").replace(/[-_.\/]+/g," ");
+const hasLang = (t,l) => t.lang === l || (t.lang === "bilingual" && ["zh","en"].includes(l)) ||
+  t.lang.split("/").some(x => x.split("-")[0] === l);
+
+function loadIndex(rows) {
+  state.base = state.data.templates;
+  const base = new Map(state.base.map(t=>[t.id,t]));
+  state.groups = new Map();
+  state.data.templates = rows.map(r=>{
+    const parent = base.get(r.id);
+    const cover = r.preview ? "assets/"+r.preview.split("/assets/")[1] : "assets/setup.svg";
+    const folder = state.data.repo_url+"/tree/main/"+r.directory;
+    const tpl = parent || {
+      name_zh:r.zh, name_en:r.en, tagline_zh:r.entry, tagline_en:r.entry,
+      description_zh:r.entry, description_en:r.entry,
+      highlights_zh:["此入口与同一合集共享资源。请保留依赖和原始协议。","从仓库根目录执行命令，引用可能需要再次编译。"],
+      highlights_en:["Keep shared files and upstream licenses.","Run from the repository root. References may require additional passes."],
+      upstream_url:r.upstream, upstream_commit:r.commit,
+      cover_webp:cover, previews:[{webp:cover,png:"docs/"+cover,label_zh:r.zh,label_en:r.en}],
+      readme_url:folder.replace("/tree/main/","/blob/main/")+"/README.md",
+      folder_url:folder+(r.work_dir==="." ? "" : "/"+encodeURI(r.work_dir)), showcase_url:r.source
+    };
+    state.groups.set(r.group,1+(state.groups.get(r.group)||0));
+    const category = state.data.categories.find(c=>c.id===r.category);
+    const title = fold([r.zh,r.en,r.entry].join(" "));
+    const hay = fold([title,r.keywords,r.group,r.category,category.name_zh,category.name_en,r.author,r.engine,r.license,r.upstream,
+      hasLang(r,"zh")?"中文 chinese":"",hasLang(r,"en")?"英文 english":"",
+      {slides:"答辩 汇报 幻灯片 ppt presentation beamer",thesis:"毕业论文 学位论文 thesis",resumes:"简历 cv resume",posters:"海报 poster",diagrams:"示意图 插图 tikz diagram"}[r.category]||""].join(" "));
+    return {...tpl,...r,extra:!parent,compile_status:r.status==="OK"?"verified":"check",title,hay};
+  });
+  for (const [key,prop] of [["cat","category"],["group","group"],["lang","docLang"],["engine","engine"],["license","license"]]) {
+    const value=launch.get(key);
+    if (state.data.templates.some(t=>t[prop==="docLang"?"lang":prop]===value)) state[prop]=value;
+  }
+  if(launch.get("ui")==="en") state.lang="en";
+  state.verified = launch.get("ok")==="1";
+  state.query = $("searchInput").value = launch.get("q")||"";
+}
+
+function updateUrl() {
+  const p = new URLSearchParams();
+  for (const [key,value] of Object.entries({cat:state.category,group:state.group,lang:state.docLang,engine:state.engine,license:state.license})) {
+    if (value!=="all") p.set(key,value);
+  }
+  if(state.lang==="en") p.set("ui","en");
+  if(state.query) p.set("q",state.query);
+  if(state.verified) p.set("ok","1");
+  if(state.modalTpl) p.set("id",state.modalTpl.id);
+  if($("film").open) p.set("film","1");
+  history.replaceState(null,"",location.pathname+(p.size?"?"+p:""));
+}
+
+function saveButton(tpl) {
+  const on=state.favorites.has(tpl.id);
+  return `<button class="btn" data-save="${tpl.id}" aria-pressed="${on}">${on?ui("已收藏","Saved"):ui("收藏","Save")}</button>`;
+}
+
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); toast(tr().copied); }
+  catch { window.prompt(ui("请手动复制","Copy manually"),text); }
+}
+
+function showFilm() {
+  $("film").showModal();
+  updateUrl();
+}
+
+function startControls() {
+  $("playFilm").onclick=()=>{showFilm(); $("film").querySelector("video").play().catch(()=>{});};
+  $("endFilm").onclick=()=>$("film").close();
+  $("film").onclose=()=>{$("film").querySelector("video").pause();updateUrl();};
+  $("group").onchange=e=>{state.group=e.target.value; renderGallery();};
+  for (const k of ["verified","saved"]) $(k).onclick=()=>{state[k]=!state[k];renderGallery();};
+  $("clear").onclick=()=>$("resetFiltersBtn").click();
+  $("more").onclick=()=>{state.limit+=24;renderGallery();};
+  document.addEventListener("click",e=>{
+    const b=e.target.closest("[data-save]");
+    if(!b) return;
+    const id=b.dataset.save, saved=state.favorites;
+    if(saved.has(id)) saved.delete(id); else saved.add(id);
+    localStorage.setItem("tex-saved",JSON.stringify([...saved]));
+    renderGallery();
+    if(state.modalTpl) renderModal();
+  });
+  if(launch.get("film")==="1") showFilm();
+  else if(launch.get("id")) openModal(launch.get("id"));
+}
 
 function toast(msg) {
   const el = $("toast");
@@ -287,9 +382,18 @@ function applyI18n() {
     sel.value = cur;
   };
   fillSelect("engineFilter", [["all", t.allEngines], ["XeLaTeX", "XeLaTeX"], ["pdfLaTeX", "pdfLaTeX"], ["LuaLaTeX", "LuaLaTeX"]], state.engine);
-  fillSelect("langFilter", [["all", t.allLangs], ["zh", t.langZh], ["bilingual", t.langBi], ["en", t.langEn]], state.docLang);
-  fillSelect("licenseFilter", [["all", t.allLicenses], ["MIT", "MIT"], ["LPPL-1.3c", "LPPL-1.3c"], ["Apache-2.0", "Apache-2.0"], ["Unlicense", "Unlicense"], ["CC-BY-4.0", "CC-BY-4.0"], ["CC-BY-SA-4.0", "CC-BY-SA-4.0"]], state.license);
-  fillSelect("sortSelect", [["votes", t.sortVotes], ["stars", t.sortStars], ["pages", t.sortPages], ["name", t.sortName]], state.sort);
+  $("playFilm").textContent=ui("播放宣传片  /  0:36","Watch film  /  0:36");
+  $("shareWork").textContent=ui("分享模板","Submit template");
+  $("endFilm").textContent=ui("关闭","Close");
+  $("filmName").textContent=ui("TeX Index  ·  片中数字为拍摄时快照","TeX Index  ·  Figures at time of filming");
+  $("verified").textContent=ui("仅编译通过","Verified only");
+  $("clear").textContent=t.resetFilters;
+  const choices = k=>[...new Set(state.data.templates.map(x=>x[k]))].sort();
+  const langs = {zh:t.langZh,en:t.langEn,bilingual:t.langBi,de:"Deutsch",ja:"日本語",fr:"Français",es:"Español"};
+  fillSelect("langFilter", [["all",t.allLangs], ...choices("lang").map(x=>[x,langs[x]||x])],state.docLang);
+  fillSelect("licenseFilter", [["all",t.allLicenses], ...choices("license").map(x=>[x,x])],state.license);
+  fillSelect("group",[["all",ui("全部合集","All collections")], ...[...state.groups].filter(([,n])=>n>1).sort((a,b)=>b[1]-a[1]).map(([g,n])=>[g,(families[g]||g)+" · "+n])],state.group);
+  fillSelect("sortSelect", [["smart",ui("推荐排序","Relevance")],["votes", t.sortVotes], ["stars", t.sortStars], ["pages", t.sortPages], ["name", t.sortName]], state.sort);
 }
 
 function voteInfo(tpl) {
@@ -310,15 +414,10 @@ function shortUpstream(url) {
 function renderKPIs() {
   const t = tr();
   const list = state.data.templates;
-  const beamerCount = list.filter((x) => x.category === "slides").length;
-  const shotCount = list.reduce((a, b) => a + b.previews.length, 0);
-  const voteCount = list.reduce((a, b) => a + voteInfo(b).count, 0);
-  $("kpiStrip").innerHTML = `
-    <div class="kpi-cell"><strong>${list.length}</strong><span>${t.kpiTpl}</span></div>
-    <div class="kpi-cell"><strong>${beamerCount}</strong><span>${t.kpiBeamer}</span></div>
-    <div class="kpi-cell"><strong>${shotCount}</strong><span>${t.kpiShots}</span></div>
-    <div class="kpi-cell"><strong>${voteCount}</strong><span>${t.kpiVotes}</span></div>
-  `;
+  const stats = [[state.base.length,ui("主模板","Sets")],[list.length,ui("独立入口","Entries")],
+    [list.filter(t=>t.status==="OK").length,t.statusOk],
+    [list.reduce((n,t)=>n+(t.preview?t.previews.length:0),0),t.kpiShots]];
+  $("kpiStrip").innerHTML=stats.map(([n,label])=>`<div class="kpi-cell"><strong>${n}</strong><span>${label}</span></div>`).join("");
 }
 
 function renderCategoryList() {
@@ -353,23 +452,25 @@ function renderCategoryList() {
 }
 
 function getFiltered() {
-  const q = state.query.trim().toLowerCase();
-  const list = state.data.templates.filter((tpl) => {
-    if (state.category !== "all" && tpl.category !== state.category) return false;
-    if (state.engine !== "all" && tpl.engine !== state.engine) return false;
-    if (state.docLang !== "all" && tpl.lang !== state.docLang) return false;
-    if (state.license !== "all" && tpl.license !== state.license) return false;
-    if (q) {
-      const hay = [
-        tpl.name_zh, tpl.name_en, tpl.tagline_zh, tpl.tagline_en,
-        tpl.author, tpl.engine, tpl.license, tpl.upstream_url, ...(tpl.tags || []),
-      ].join(" ").toLowerCase();
-      if (!hay.includes(q)) return false;
+  const words = fold(state.query).replace(/(中文|英文|答辩|简历|毕业论文|海报|汇报)/g," $1 ").trim().split(/\s+/).filter(Boolean);
+  const list = state.data.templates.filter(x =>
+    (state.category==="all" || x.category===state.category) &&
+    (state.engine==="all" || x.engine===state.engine) &&
+    (state.docLang==="all" || hasLang(x,state.docLang)) &&
+    (state.license==="all" || x.license===state.license) &&
+    (state.group==="all" || x.group===state.group) &&
+    (!state.saved || state.favorites.has(x.id)) &&
+    (!state.verified || x.status==="OK") &&
+    words.every(w=>x.hay.includes(w)));
+  const score=x=>words.filter(w=>x.title.includes(w)).length*4+(x.status==="OK"?2:0)+(x.extra?0:1);
+  list.sort((a,b)=>{
+    if (state.sort==="smart") {
+      if (!words.length && state.category==="all" && state.group==="all") {
+        const rank=x=>featured.includes(x.id)?featured.indexOf(x.id):featured.length;
+        if(rank(a)!==rank(b)) return rank(a)-rank(b);
+      }
+      return score(b)-score(a);
     }
-    return true;
-  });
-
-  list.sort((a, b) => {
     if (state.sort === "votes") {
       const dv = voteInfo(b).count - voteInfo(a).count;
       return dv !== 0 ? dv : (b.stars || 0) - (a.stars || 0);
@@ -383,9 +484,18 @@ function getFiltered() {
 
 function renderGallery() {
   const t = tr();
-  const items = getFiltered();
+  const all = getFiltered();
+  updateUrl();
+  const signature = JSON.stringify([state.query,state.category,state.group,state.saved,state.verified,state.engine,state.license,state.docLang,state.sort,state.display]);
+  if(signature!==state.last) state.limit=24;
+  state.last=signature;
+  const items=all.slice(0,state.limit);
+  $("more").hidden=items.length>=all.length;
+  $("more").textContent=ui("加载更多","Load more")+"  ·  "+items.length+" / "+all.length;
+  $("saved").textContent=ui("我的收藏","Saved")+" · "+state.favorites.size;
+  for(const k of ["verified","saved"]) $(k).setAttribute("aria-pressed",state[k]);
   const catMap = Object.fromEntries(state.data.categories.map((c) => [c.id, c]));
-  $("resultCount").textContent = t.showing(items.length, state.data.templates.length);
+  $("resultCount").textContent = t.showing(all.length, state.data.templates.length);
   $("modeCards").classList.toggle("active", state.display === "cards");
   $("modeList").classList.toggle("active", state.display === "list");
 
@@ -420,7 +530,7 @@ function renderGallery() {
           <div class="specimen-stage" data-open="${tpl.id}">
             <div class="stage-top-meta">
               <span class="stage-tag">${icon(cat.icon)}<span>${catLabel}</span></span>
-              <span class="stage-tag">${t.shots(tpl.previews.length)}</span>
+              <span class="stage-tag">${tpl.preview?t.shots(tpl.previews.length):ui("仅源码","Source only")}</span>
             </div>
             <img src="./${tpl.cover_webp}" alt="${title}" loading="lazy" />
             <span class="stage-hover-bar">${icon("eye")}<span>${t.inspect}</span></span>
@@ -435,12 +545,12 @@ function renderGallery() {
             </div>
             <div class="spec-source">${srcHtml}</div>
             <div class="spec-actions">
-              <a class="btn vote-btn" href="${v.issueUrl}" target="_blank" rel="noopener" title="${t.voteTip}">
+              <a class="btn vote-btn" ${tpl.extra?"hidden":""} href="${v.issueUrl}" target="_blank" rel="noopener" title="${t.voteTip}">
                 ${icon("thumbs-up")}<span>${v.count}</span>
               </a>
-              <div class="act-group">
+              <div class="act-group">${saveButton(tpl)}
                 <button class="btn" data-open="${tpl.id}">${t.inspect}</button>
-                <a class="btn primary" href="${tpl.readme_url}" target="_blank" rel="noopener">README</a>
+                <a class="btn primary" href="${tpl.source}" target="_blank" rel="noopener">${ui("源码","Source")}</a>
               </div>
             </div>
           </div>
@@ -483,8 +593,8 @@ function renderGallery() {
                 <td class="mono">${tpl.license}</td>
                 <td class="mono">${tpl.pages}</td>
                 <td>${src}</td>
-                <td><a class="btn vote-btn" href="${v.issueUrl}" target="_blank" rel="noopener">${icon("thumbs-up")}<span>${v.count}</span></a></td>
-                <td><a class="btn" href="${tpl.readme_url}" target="_blank" rel="noopener">README</a></td>
+                <td>${tpl.extra?"—":""}<a class="btn vote-btn" ${tpl.extra?"hidden":""} href="${v.issueUrl}" target="_blank" rel="noopener">${icon("thumbs-up")}<span>${v.count}</span></a></td>
+                <td>${saveButton(tpl)} <a class="btn" href="${tpl.source}" target="_blank" rel="noopener">${ui("源码","Source")}</a></td>
               </tr>
             `;
           }).join("")}
@@ -498,7 +608,7 @@ function renderGallery() {
 function renderLeaderboard() {
   const t = tr();
   const catMap = Object.fromEntries(state.data.categories.map((c) => [c.id, c]));
-  const sorted = [...state.data.templates].sort((a, b) => {
+  const sorted = [...state.base].sort((a, b) => {
     const dv = voteInfo(b).count - voteInfo(a).count;
     return dv !== 0 ? dv : (b.stars || 0) - (a.stars || 0);
   });
@@ -527,9 +637,9 @@ function renderLeaderboard() {
   }).join("");
   $("leaderboardList").querySelectorAll("[data-open]").forEach((el) => el.addEventListener("click", () => openModal(el.dataset.open)));
 
-  const maxCat = Math.max(1, ...state.data.categories.map((c) => state.data.templates.filter((x) => x.category === c.id).length));
+  const maxCat = Math.max(1, ...state.data.categories.map((c) => state.base.filter((x) => x.category === c.id).length));
   $("categoryBreakdown").innerHTML = state.data.categories.map((c) => {
-    const list = state.data.templates.filter((x) => x.category === c.id);
+    const list = state.base.filter((x) => x.category === c.id);
     const votes = list.reduce((a, b) => a + voteInfo(b).count, 0);
     const pct = Math.round((list.length / maxCat) * 100);
     return `
@@ -547,7 +657,8 @@ function renderLeaderboard() {
 function renderCollections() {
   if (!state.collections) return;
   const t = tr();
-  const mega = state.collections.mega_collections || [];
+  const mega = state.collections.mega_collections.filter(c=>!state.data.templates.some(r=>r.upstream===c.url));
+  $("families").innerHTML=Object.entries(families).map(([g,name])=>`<a class="btn" href="?group=${g}">${name} · ${state.groups.get(g)}</a>`).join("");
   const unis = state.collections.university_directory || [];
   $("megaTableWrap").innerHTML = `
     <table class="data-table">
@@ -615,7 +726,7 @@ function renderSources() {
               <td class="mono">${tpl.license}</td>
               <td class="mono">${sha}</td>
               <td>${src}</td>
-              <td><a class="btn" href="${tpl.readme_url}" target="_blank" rel="noopener">README</a></td>
+              <td><a class="btn" href="${tpl.source}" target="_blank" rel="noopener">${ui("源码","Source")}</a></td>
             </tr>
           `;
         }).join("")}
@@ -628,14 +739,14 @@ function renderSources() {
 function openModal(id) {
   const tpl = state.data.templates.find((x) => x.id === id);
   if (!tpl) return;
-  state.modalTpl = tpl;
+  state.modalTpl = tpl; updateUrl();
   state.modalIdx = 0;
   renderModal();
   $("modalBackdrop").classList.remove("hidden");
   document.body.style.overflow = "hidden";
 }
 function closeModal() {
-  state.modalTpl = null;
+  state.modalTpl = null; updateUrl();
   $("modalBackdrop").classList.add("hidden");
   document.body.style.overflow = "";
 }
@@ -649,9 +760,10 @@ function renderModal() {
   const cur = tpl.previews[state.modalIdx] || tpl.previews[0];
   const label = state.lang === "zh" ? cur.label_zh : cur.label_en;
   const v = voteInfo(tpl);
-  const fullPng = `${state.data.repo_url}/blob/main/${cur.png}`;
-  const cmd = `cd ${tpl.id}${tpl.work_dir !== "." ? "/" + tpl.work_dir : ""} && ${tpl.compile_cmd}`;
-
+  const fullPng = tpl.extra?tpl.preview:`${state.data.repo_url}/blob/main/${cur.png}`;
+  const path = tpl.directory+(tpl.work_dir==="."?"":"/"+tpl.work_dir);
+  const cmd = tpl.command ? "cd '"+path.replaceAll("'","'\\''")+"' && "+tpl.command : ui("待检查编译环境，暂不提供命令。","Check dependencies first.");
+  const archive = tpl.directory.startsWith("bundles/");
   const srcBox = tpl.origin === "original"
     ? `<div class="m-source-box">${icon("shield")}<span>${t.original} · ${tpl.author}</span></div>`
     : `<div class="m-source-box">${icon("link")}<span>${t.upstreamLabel}:</span><a href="${tpl.upstream_url}" target="_blank" rel="noopener">${tpl.upstream_url}</a>${icon("external")}</div>`;
@@ -683,17 +795,19 @@ function renderModal() {
         <div class="spec-meta-line">
           <span class="chip">${tpl.engine}</span>
           <span class="chip">${tpl.license}</span>
-          <span class="chip">${tpl.pages} ${t.pagesUnit}</span>
+          <span class="chip">${tpl.pages||"—"} ${t.pagesUnit}</span>
           <span class="chip">${tpl.author}</span>
+          <span class="chip">${tpl.status==="OK"?t.statusOk:t.statusWarn}</span>
         </div>
 
         ${srcBox}
 
         <div class="m-section">
           <h3>${t.compileCmd}</h3>
+          <p class="m-desc">${ui("从仓库根目录运行。先检查源码和依赖。","From the repository root. Inspect dependencies first.")}</p>
           <div class="cmd-bar">
-            <code>${cmd}</code>
-            <button class="btn" id="copyCmdBtn">${icon("copy")}<span>${t.copy}</span></button>
+            <code id="commandText"></code>
+            <button class="btn" id="copyCmdBtn" ${tpl.command?"":"hidden"}>${icon("copy")}<span>${t.copy}</span></button>
           </div>
         </div>
 
@@ -703,9 +817,14 @@ function renderModal() {
         </div>
 
         <div class="m-actions">
-          <a class="btn primary" href="${v.issueUrl}" target="_blank" rel="noopener">${icon("thumbs-up")}<span>${t.voteOnGh} (${v.count})</span></a>
+          ${saveButton(tpl)}
+          <button class="btn" id="permalink">${ui("复制链接","Copy link")}</button>
+          <button class="btn" id="prompt">${ui("复制 AI 提示词","AI prompt")}</button>
+          <a class="btn primary" href="${tpl.source}" target="_blank" rel="noopener">${ui("入口源码","Source file")}</a>
+          ${archive?`<a class="btn primary" href="./downloads/${tpl.id}.zip" download>${ui("下载此文档","Download")} ZIP</a>`:""}
+          <a class="btn primary" ${tpl.extra?"hidden":""} href="${v.issueUrl}" target="_blank" rel="noopener">${icon("thumbs-up")}<span>${t.voteOnGh} (${v.count})</span></a>
           <a class="btn" href="${tpl.readme_url}" target="_blank" rel="noopener">${icon("terminal")}<span>${t.guideBtn}</span></a>
-          <a class="btn" href="${tpl.showcase_url}" target="_blank" rel="noopener">${icon("eye")}<span>${t.showcaseBtn}</span></a>
+          <a class="btn" ${tpl.extra?"hidden":""} href="${tpl.showcase_url}" target="_blank" rel="noopener">${icon("eye")}<span>${t.showcaseBtn}</span></a>
           <a class="btn" href="${tpl.folder_url}" target="_blank" rel="noopener">${icon("external")}<span>${t.folderBtn}</span></a>
         </div>
       </div>
@@ -726,10 +845,21 @@ function renderModal() {
       renderModal();
     });
   });
-  $("copyCmdBtn").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(cmd); } catch {}
-    toast(t.copied);
-  });
+  $("commandText").textContent=cmd;
+  if (archive) {
+    const note=document.createElement("p");
+    note.className="m-desc";
+    note.textContent=ui("独立 ZIP 解压后，进入 "+tpl.work_dir+" 目录，跳过命令最前面的 cd 步骤。请保留共享宏包并核对示例图和字体。",
+      "After extracting the ZIP, enter "+tpl.work_dir+" and skip the initial cd. Keep shared packages and check images and fonts.");
+    $("commandText").parentElement.after(note);
+  }
+  $("copyCmdBtn").onclick=()=>copyText(cmd);
+  $("permalink").onclick=()=>copyText(tpl.link);
+  $("prompt").onclick=()=>copyText(ui(
+    `用 tex-index 获取「${title}」(${tpl.id})，入口 ${tpl.source}，引擎 ${tpl.engine}，许可 ${tpl.license}，验证状态 ${tpl.status}。先检查依赖与授权，保留署名，复制到新目录并按我的内容改写。不要执行来源不明的脚本。`,
+    `Use tex-index to adapt ${title} (${tpl.id}). Entry ${tpl.source}, ${tpl.engine}, ${tpl.license}, build ${tpl.status}. Inspect dependencies and licenses. Keep attribution, copy into a fresh directory and avoid untrusted scripts.`));
+  if(tpl.previews.length===1) $("modalContent").querySelectorAll(".gal-btn,.gal-thumbs").forEach(x=>x.hidden=true);
+  if(!tpl.preview) $("modalContent").querySelector(".gal-meta").hidden=true;
 }
 
 async function fetchLiveVotes() {
@@ -775,7 +905,7 @@ async function fetchLiveVotes() {
     $("syncText").textContent = t.synced(count);
     renderKPIs();
     renderGallery();
-    renderLeaderboard();
+    if(state.view==="leaderboard") renderLeaderboard();
   } catch {
     $("syncText").textContent = t.syncFail;
   }
@@ -804,18 +934,17 @@ function closeMobileSidebar() {
 async function init() {
   hydrateStaticIcons();
   applyTheme();
-  applyI18n();
-
-  const [res, colRes] = await Promise.all([fetch("./data/templates.json"), fetch("./data/collections.json")]);
+  const [res, colRes, index] = await Promise.all([fetch("./data/templates.json"), fetch("./data/collections.json"),fetch("./data/entries.json")]);
   state.data = await res.json();
   if (colRes.ok) state.collections = await colRes.json();
+  loadIndex(await index.json());
+  applyI18n();
+  startControls();
 
   renderKPIs();
   renderCategoryList();
   renderGallery();
-  renderLeaderboard();
-  renderCollections();
-  renderSources();
+
 
   $("navGallery").addEventListener("click", () => { switchView("gallery"); closeMobileSidebar(); });
   $("navLeaderboard").addEventListener("click", () => { switchView("leaderboard"); closeMobileSidebar(); });
@@ -840,8 +969,7 @@ async function init() {
     renderKPIs();
     renderCategoryList();
     renderGallery();
-    renderLeaderboard();
-    renderSources();
+    switchView(state.view);
     if (state.modalTpl) renderModal();
   });
 
@@ -857,6 +985,7 @@ async function init() {
   $("licenseFilter").addEventListener("change", (e) => { state.license = e.target.value; switchView("gallery"); renderGallery(); });
   $("sortSelect").addEventListener("change", (e) => { state.sort = e.target.value; renderGallery(); });
   $("resetFiltersBtn").addEventListener("click", () => {
+    state.group="all"; state.saved=false; state.verified=false; switchView("gallery");
     state.category = "all"; state.engine = "all"; state.docLang = "all"; state.license = "all"; state.query = "";
     $("searchInput").value = "";
     applyI18n();
@@ -889,4 +1018,7 @@ async function init() {
   fetchLiveVotes();
 }
 
-init();
+init().catch(err=>{
+  console.error(err);
+  $("heroDesc").textContent=ui("目录加载失败，请刷新页面重试。","Cannot load the index. Please refresh.");
+});

@@ -209,3 +209,16 @@ All non-original templates remain licensed under their respective upstream open-
 | `thesis/dccuchile-tesis` | ADI / FCFM, Universidad de Chile | `MIT` | `63d5aac7b8` | [https://github.com/dccuchile/memoria-tesis-latex](https://github.com/dccuchile/memoria-tesis-latex) |
 | `homework-exams/bracu-exam` | Mahdi Moosa | `MIT` | `e8e1b72267` | [https://github.com/mahdi-moosa/bracu_exam_template](https://github.com/mahdi-moosa/bracu_exam_template) |
 | `notes/chitshit` | Puyan | `MIT` | `2b6b186744` | [https://github.com/Purestone/chitshit](https://github.com/Purestone/chitshit) |
+
+## 合集中的独立文档 / Bundled documents
+
+已收录项目的子文档沿用各自上游及文件头许可。适配包括字体回退、宏包兼容、示例插图及排版修复。其中 [SJTUBeamer](slides/sjtubeamer/UPSTREAM_README.md) 的包、示例与视觉标识分别适用不同条件，部分示例文件头另有限制。本次拆分的四个示例由 SJTUG 创作，TeX Index 调整字体并在缺失标识时采用示例图，请按文件及学校规定使用。
+
+- Weibin Huang · [ChineseResearchLaTeX](https://github.com/huangwb8/ChineseResearchLaTeX/tree/9f4667f4eebe37b002e9b4ad5ac9e8dc4ed024e1) · MIT · [许可及改动](bundles/cn-research/README.md)
+  保留共用宏包和项目文件，使用示例图与可用字体代替部分原始资源，简历改用 fontawesome5。保留各文件中的第三方署名和许可。
+- BITNP · [BIThesis](https://github.com/BITNP/BIThesis/tree/97b8b44c715aea7c4e3e42f5650d5c6da14363fa) · LPPL-1.3c / public-domain examples · [许可及改动](bundles/bithesis/README.md)
+  需在 TeX 发行版中安装 BIThesis。保留示例源码，未打包学校标识、字体和 BIThesis 类文件。示例图、附件和个人信息已作替换。
+- Digital Media, Hagenberg · [HagenbergThesis](https://github.com/Digital-Media/HagenbergThesis/tree/6a988bc19fb3f67b5b65f015ace586617e066aa3) · CC-BY-4.0 / CC-BY-SA-4.0 · [许可及改动](bundles/hagenberg/README.md)
+  包含文档、示例图及本地类文件，调整部分插图、字体与编译配置。hgbaiusage-cognisance.sty 中的表格文本另按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可，源自 [Gimpel 等](https://doi.org/10.17605/OSF.IO/VGXF7)，由 FH OÖ 改编。
+- Pascal Wagler and John MacFarlane · [Eisvogel](https://github.com/Wandmalfarbe/pandoc-latex-template/tree/93cc5b8e08c658da012d7609491ae72b1aff72fc) · BSD-3-Clause · [许可及改动](bundles/eisvogel/README.md)
+  需 Pandoc 和 TeX 发行版。保留 Markdown 源与分文件模板，部分图片、字体及背景改用示例资源。特殊字体演示需要自行安装相应字体。

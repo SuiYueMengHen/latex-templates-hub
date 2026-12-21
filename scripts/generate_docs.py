@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate catalog/templates.json, zero-emoji dual READMEs per template,
-bilingual root README.md, and THIRD_PARTY_LICENSES.md for all 39 templates.
+bilingual root README.md, and THIRD_PARTY_LICENSES.md for all templates.
 """
 import json
 import os
@@ -7664,183 +7664,6 @@ def build_showcase_readme(t, prev_info, commit_info):
     assert_no_emoji(md, f"{t['id']}/README_SHOWCASE.md")
     return md
 
-def build_root_readme(catalog, collections):
-    total_tpl = len(catalog)
-    total_cats = len(CATEGORIES)
-    total_shots = sum(len(t["previews"]) for t in catalog)
-    cat_counts = {c["id"]: sum(1 for t in catalog if t["category"] == c["id"]) for c in CATEGORIES}
-    total_slides = cat_counts.get("slides", 0)
-    total_thesis = cat_counts.get("thesis", 0)
-
-    mega_rows = "\n".join(
-        f"| **{c['name']}** | `{c['license']}` | `{c['stars']}` | `{c['size_mb']} MB` | {c['desc_zh']} | [{c['repo']}]({c['url']}) |"
-        for c in collections.get("mega_collections", [])
-    )
-    uni_rows = "\n".join(
-        f"| `{u['region']}` | **{u['university']}** | `{u['license']}` | `{u['stars']}` | {u['note']} | [{u['repo']}]({u['url']}) |"
-        for u in collections.get("university_directory", [])
-    )
-
-    zh_sections, en_sections = [], []
-    for cat in CATEGORIES:
-        items = [t for t in catalog if t["category"] == cat["id"]]
-        if not items:
-            continue
-        r_zh, r_en = [], []
-        for t in items:
-            cover = t["previews"][0]["png"]
-            status = "Verified" if t["compile_status"] == "verified" else "Extra Pkg"
-            src_zh = "本仓库原创" if t["origin"] == "original" else f"[上游仓库]({t['upstream_url']})"
-            src_en = "Original" if t["origin"] == "original" else f"[Upstream]({t['upstream_url']})"
-            r_zh.append(
-                f"| <img src=\"{cover}\" width=\"104\" alt=\"{t['name_zh']}\"/> "
-                f"| **{t['name_zh']}**<br/><sub>{t['tagline_zh']}</sub> "
-                f"| `{t['engine']}` | `{t['license']}` | `{status}` | {src_zh} "
-                f"| [使用/AI指南](./{t['id']}/README.md)<br/>[模块截图](./{t['id']}/README_SHOWCASE.md) |"
-            )
-            r_en.append(
-                f"| <img src=\"{cover}\" width=\"104\" alt=\"{t['name_en']}\"/> "
-                f"| **{t['name_en']}**<br/><sub>{t['tagline_en']}</sub> "
-                f"| `{t['engine']}` | `{t['license']}` | `{status}` | {src_en} "
-                f"| [Guide](./{t['id']}/README.md)<br/>[Showcase](./{t['id']}/README_SHOWCASE.md) |"
-            )
-        zh_sections.append(
-            f"### {cat['name_zh']} ({len(items)})\n\n"
-            "| 预览 | 模板名称与简介 | 引擎 | 协议 | 状态 | 原始地址 | 文档 |\n"
-            "| :---: | --- | :---: | :---: | :---: | :---: | :---: |\n"
-            + "\n".join(r_zh)
-        )
-        en_sections.append(
-            f"### {cat['name_en']} ({len(items)})\n\n"
-            "| Preview | Template | Engine | License | Status | Source | Docs |\n"
-            "| :---: | --- | :---: | :---: | :---: | :---: | :---: |\n"
-            + "\n".join(r_en)
-        )
-
-    zh_dir_md = "\n\n".join(zh_sections)
-    en_dir_md = "\n\n".join(en_sections)
-
-    md = f"""# Awesome LaTeX Templates Hub
-
-<div align="center">
-
-**{total_tpl} 套精选开源 LaTeX 模板 · {total_cats} 大分类 · {total_shots} 张真实编译截图 · 含 {total_slides} 套 Beamer 主题与国内外高校汇总**
-
-[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Gallery_%26_Voting-111827?style=flat-square&logo=githubpages&logoColor=white)]({PAGES_URL})
-[![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](./LICENSE)
-[![Templates](https://img.shields.io/badge/Templates-{total_tpl}-334155?style=flat-square)](#模板总目录)
-[![Beamer](https://img.shields.io/badge/Beamer_Themes-{total_slides}-475569?style=flat-square)](#模板总目录)
-[![Previews](https://img.shields.io/badge/Screenshots-{total_shots}-64748b?style=flat-square)](#模板总目录)
-
-**[中文文档](#中文文档)** · **[English Documentation](#english-documentation)** · **[在线可视化站点]({PAGES_URL})** · **[第三方协议清单](./THIRD_PARTY_LICENSES.md)**
-
-</div>
-
----
-
-<a id="中文文档"></a>
-## 中文文档
-
-这是一个面向人类研究者、学生与 **AI Agent** 的精选开源 LaTeX 模板库。全部模板已按类别归档、完成本地编译与模块截图渲染，所有非原创模板均明确标注原始仓库地址与开源协议。
-
-每个模板目录均配备两份独立 README：
-
-1. **`README.md`**：编译引擎、一键与手动命令、参数选项、AI 改写防踩坑规范与 FAQ。
-2. **`README_SHOWCASE.md`**：核心特点汇总与所有主要模块的真实渲染截图。
-
-同时提供 **[GitHub Pages 可视化模板库]({PAGES_URL})**，支持分类检索、引擎/协议/语言筛选、模块截图轮播预览、一键复制编译命令，并基于 GitHub Issues Reaction 提供真实共享的模板投票排行榜。
-
-### 目录结构
-
-```text
-latex-templates-hub/
-|-- slides/              # 演示文稿 Beamer（{total_slides} 套）
-|-- thesis/              # 学位论文（{total_thesis} 套）
-|-- books/               # 书籍与教材（{cat_counts.get('books', 0)} 套）
-|-- papers/              # 学术论文与预印本（{cat_counts.get('papers', 0)} 套）
-|-- resumes/             # 简历与 CV（{cat_counts.get('resumes', 0)} 套）
-|-- posters/             # 学术海报（{cat_counts.get('posters', 0)} 套）
-|-- notes/               # 笔记与速查表（{cat_counts.get('notes', 0)} 套）
-|-- homework-exams/      # 作业、实验报告、试卷与基金申请（{cat_counts.get('homework-exams', 0)} 套）
-|-- diagrams/            # 科研绘图与 TikZ（{cat_counts.get('diagrams', 0)} 套）
-|-- catalog/             # 结构化 JSON 数据清单
-|-- docs/                # GitHub Pages 静态站点
-|-- scripts/             # 截图渲染、文档生成与投票同步脚本
-|-- LICENSE              # 仓库主体 MIT 协议
-`-- THIRD_PARTY_LICENSES.md  # 所有非原创模板的原始地址与协议清单
-```
-
-<a id="模板总目录"></a>
-### 模板总目录
-
-> 状态说明：`Verified` 表示本地 TeX Live 2025 编译通过；`Extra Pkg` 表示上游需要额外安装 `fontawesome6`（已保留上游编译 PDF 供预览）。
-
-{zh_dir_md}
-
-### 超大 LaTeX 集合仓库导航（Mega Collections）
-
-> 为保持本仓库轻快可直接克隆，以下百兆级合集或总索引仓库通过外部链接统一归档（完整数据见 [`catalog/collections.json`](./catalog/collections.json)）：
-
-| 集合名称 | 协议 | 星标 | 约体积 | 说明 | 原始地址 |
-| --- | :---: | :---: | :---: | --- | --- |
-{mega_rows}
-
-### 国内外更多高校论文模板索引（外部参考）
-
-| 地区 | 高校 / 机构 | 协议 | 星标 | 备注 | 原始地址 |
-| :---: | --- | :---: | :---: | --- | --- |
-{uni_rows}
-
-### 快速开始
-
-```bash
-git clone {REPO_URL}.git
-cd {REPO_NAME}
-
-# 进入任意模板目录编译（示例：高显经典力学教材模板）
-cd books/gaoxian-classical-mechanics
-latexmk
-```
-
-### 协议说明
-
-本仓库的编排结构、脚本、双语文档、GitHub Pages 站点与原创模板 `books/gaoxian-classical-mechanics` 采用 **[MIT 协议](./LICENSE)**。所有非原创模板均标注原始仓库地址并保留其原始开源协议（MIT / LPPL-1.3c / Apache-2.0 / Unlicense / CC-BY-SA-4.0），详见 **[`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md)**。
-
----
-
-<a id="english-documentation"></a>
-## English Documentation
-
-**Awesome LaTeX Templates Hub** is a curated collection of **{total_tpl} open-source LaTeX templates** across **{total_cats} categories** (including **{total_slides} Beamer presentation themes** and **{total_thesis} university thesis classes**), verified locally with **{total_shots} rendered module screenshots**.
-
-Every non-original template explicitly credits its upstream repository URL and original license. Each template folder includes:
-
-1. **`README.md`** — Human- and AI-agent-friendly build guide, class options, editing conventions, and troubleshooting.
-2. **`README_SHOWCASE.md`** — Key highlights and high-resolution rendered screenshots for every core module.
-
-Visit the **[Interactive GitHub Pages Gallery]({PAGES_URL})** to filter by category, engine, language, or license, inspect module screenshots, copy compile commands, and vote via live GitHub Issues reactions.
-
-### Template Directory
-
-{en_dir_md}
-
-### Quick Start
-
-```bash
-git clone {REPO_URL}.git
-cd {REPO_NAME}
-
-cd slides/arguelles-beamer
-latexmk -lualatex demo-arguelles.tex
-```
-
-### License & Attribution
-
-Curation, scripts, documentation, the GitHub Pages site, and the original template `books/gaoxian-classical-mechanics` are released under the **[MIT License](./LICENSE)**. Third-party templates remain under their respective upstream licenses, listed in **[`THIRD_PARTY_LICENSES.md`](./THIRD_PARTY_LICENSES.md)**.
-"""
-    assert_no_emoji(md, "README.md")
-    return md
-
 def build_third_party_licenses(catalog, commits):
     rows = []
     for t in catalog:
@@ -7920,12 +7743,10 @@ def main():
     with open(os.path.join(BASE, "docs", "data", "templates.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
 
-    cols_path = os.path.join(BASE, "catalog", "collections.json")
-    collections = json.load(open(cols_path, encoding="utf-8")) if os.path.exists(cols_path) else {}
-    with open(os.path.join(BASE, "README.md"), "w", encoding="utf-8") as f:
-        f.write(build_root_readme(catalog, collections))
+    from library import publish_catalog
+    credits = publish_catalog(catalog, CATEGORIES, compile_rep)
     with open(os.path.join(BASE, "THIRD_PARTY_LICENSES.md"), "w", encoding="utf-8") as f:
-        f.write(build_third_party_licenses(catalog, commits))
+        f.write(build_third_party_licenses(catalog, commits) + credits)
 
     print(f"OK: generated zero-emoji docs for {len(catalog)} templates across {len(CATEGORIES)} categories.")
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TeX Index"
+  short_description: "查找、筛选和复用 LaTeX 模板与独立示例"
+  default_prompt: "用 $tex-index 找到符合我需求的 LaTeX 模板，对比许可证、引擎和预览，再告诉我从哪个文件开始。"

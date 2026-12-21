@@ -1,12 +1,17 @@
 \documentclass[
   aspectratio=169,
-  fontset=ubuntu, % 使用 Noto Sans CJK SC 字体，需要先安装字体
+  fontset=fandol, % 使用 TeX Live 中的 Fandol 字体
 ]{ctexbeamer}
+% TeX Index: use a neutral placeholder when the university marks are absent.
+\let\IndexInclude\includegraphics
+\renewcommand{\includegraphics}[2][]{%
+  \IfFileExists{#2}{\IndexInclude[#1]{#2}}{\IndexInclude[#1]{example-image-a.pdf}}}
 \usetheme[
   max, % 可以替换成 maxplus, min 等以更换封面
   red, % 可以更换为 blue 颜色主题
   light, % 可以更换成 dark 使用深色主题
 ]{sjtubeamer}
+\let\includegraphics\IndexInclude
 \usesjtutheme{touying} % 使用 touying 子主题
 
 \usepackage{zhlipsum}

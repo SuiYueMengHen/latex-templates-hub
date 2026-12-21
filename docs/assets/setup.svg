@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" role="img" aria-label="Source only">
+ <rect width="800" height="550" fill="#fbfaf6"/><path d="M84 84H716M84 466H716" stroke="#214aae" stroke-width="2"/>
+ <text x="90" y="156" font-family="monospace" font-size="24" fill="#214aae">TeX Index / SOURCE</text>
+ <text x="90" y="304" font-family="Georgia,serif" font-size="56" fill="#151515">Check dependencies</text>
+ <text x="90" y="374" font-family="sans-serif" font-size="30" fill="#555">尚无预览，请检查编译环境</text>
+</svg>

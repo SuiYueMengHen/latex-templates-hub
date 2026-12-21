@@ -1,5 +1,11 @@
+\PassOptionsToClass{fontset=fandol}{ctexbeamer}
 \documentclass{ctexbeamer}
+% TeX Index: use a neutral placeholder when the university marks are absent.
+\let\IndexInclude\includegraphics
+\renewcommand{\includegraphics}[2][]{%
+  \IfFileExists{#2}{\IndexInclude[#1]{#2}}{\IndexInclude[#1]{example-image-a.pdf}}}
 \usetheme[red]{sjtubeamer}
+\let\includegraphics\IndexInclude
 \usesjtutheme{poster}
 % \usesjtutheme[landscape]{poster}
 % \usesjtutheme[sepinst]{poster}

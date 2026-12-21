@@ -1,0 +1,41 @@
+name: Review a template submission
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "投稿 Issue 编号（仅准备审核分支，不合并）"
+        type: string
+        required: true
+permissions:
+  contents: write
+  issues: read
+jobs:
+  prepare:
+    if: github.actor == github.repository_owner && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      ISSUE: ${{ inputs.issue }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          sparse-checkout: |
+            scripts
+            docs/data
+            community
+      - name: Validate issue and extract data without compilation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$ISSUE" =~ ^[1-9][0-9]{0,9}$ ]] || exit 1
+          python3 -I scripts/review_submission.py "$ISSUE"
+      - name: Publish a new review branch and show the PR link
+        run: |
+          branch="review/submission-$ISSUE-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f -- "community/issue-$ISSUE" docs/data/community.json
+          git commit -m "Review community submission #$ISSUE"
+          git push origin "HEAD:refs/heads/$branch"
+          echo "[核对文件、创建 PR 并手动合并](https://github.com/$GITHUB_REPOSITORY/compare/main...$branch?expand=1)" >> "$GITHUB_STEP_SUMMARY"

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body>
   <div class="app-shell">
@@ -115,10 +115,21 @@
               <div class="eyebrow" id="heroEyebrow"></div>
               <h1 id="heroTitle"></h1>
               <p id="heroDesc"></p>
+              <div class="hero-links">
+                <button id="playFilm" class="btn primary"></button>
+                <a class="btn" id="shareWork" href="./submit.html"></a>
+                <a class="btn" href="https://github.com/SuiYueMengHen/latex-templates-hub/tree/main/skills/tex-index">AI Skill</a>
+              </div>
             </div>
             <div class="kpi-strip" id="kpiStrip"></div>
           </div>
 
+          <div class="filterbar">
+            <select class="btn" id="group" aria-label="合集 / Collection"></select>
+            <button class="btn" id="verified"></button>
+            <button class="btn" id="saved"></button>
+            <button class="btn" id="clear"></button>
+          </div>
           <div class="list-toolbar">
             <div class="result-meta" id="resultCount"></div>
             <div class="toolbar-right">
@@ -131,6 +142,7 @@
 
           <div class="specimen-grid" id="templateGrid"></div>
           <div class="specimen-table-wrap hidden" id="templateTableWrap"></div>
+          <div class="more"><button class="btn" id="more"></button></div>
           <div class="empty-state hidden" id="emptyState"></div>
         </section>
 
@@ -162,7 +174,7 @@
           </div>
           <div class="panel table-panel" style="margin-bottom:20px">
             <div class="panel-title" style="padding:16px 20px 12px;margin:0" id="megaPanelTitle"></div>
-            <div class="sources-table-wrap" style="border:0;border-radius:0" id="megaTableWrap"></div>
+            <div class="hero-links" id="families"></div><div class="sources-table-wrap" style="border:0;border-radius:0" id="megaTableWrap"></div>
           </div>
           <div class="panel table-panel">
             <div class="panel-title" style="padding:16px 20px 12px;margin:0" id="uniPanelTitle"></div>
@@ -202,8 +214,12 @@
     </div>
   </div>
 
+  <dialog id="film" aria-labelledby="filmName">
+    <div><strong id="filmName">TeX Index</strong><button class="btn" id="endFilm">关闭</button></div>
+    <video controls playsinline preload="none" poster="./media/friday.jpg" src="./media/friday.mp4"></video>
+  </dialog>
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 
-  <script type="module" src="./app.js"></script>
+  <script type="module" src="./app.js?v=3"></script>
 </body>
 </html>

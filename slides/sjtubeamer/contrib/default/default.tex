@@ -1,5 +1,11 @@
+\PassOptionsToClass{fontset=fandol}{ctexbeamer}
 \documentclass[aspectratio=169]{ctexbeamer}
+% TeX Index: use a neutral placeholder when the university marks are absent.
+\let\IndexInclude\includegraphics
+\renewcommand{\includegraphics}[2][]{%
+  \IfFileExists{#2}{\IndexInclude[#1]{#2}}{\IndexInclude[#1]{example-image-a.pdf}}}
 \usetheme[light,default]{sjtubeamer} % 你需要向 sjtubeamer 传递 default 选项，dark 将不会影响标题页，标题页和节次页的样式会被清空
+\let\includegraphics\IndexInclude
 \usesjtutheme{default}      % 引入本插件，来进一步恢复默认主题
 \AtBeginSection{
   \begin{frame}

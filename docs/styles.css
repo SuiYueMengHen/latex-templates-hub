@@ -1137,3 +1137,50 @@ table.data-table tbody tr:hover { background: var(--surface-hover); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Discovery, sharing and film */
+[hidden] { display:none !important }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+.editorial-hero { grid-template-columns:minmax(0, 1.45fr) minmax(330px,1fr); align-items:center }
+.editorial-hero .eyebrow { color: var(--accent) }
+.editorial-hero h1 { font-size:clamp(28px,3.1vw,46px); line-height:1.2 }
+.hero-links,.filterbar,.more { display:flex; flex-wrap:wrap; align-items:center; gap:8px }
+.hero-links { margin-top:16px }
+.filterbar { margin-bottom:16px }
+#group { max-width:100%; min-width:170px; font-weight:600 }
+#clear { border:0; background:none; color:var(--ink-2) }
+.btn[aria-pressed=true],#families a { color:var(--accent); background:var(--accent-soft); border-color:var(--accent) }
+#families { margin:16px 18px }
+.more { justify-content:center; margin:22px 0 }
+.more button { padding:0 30px; height:40px }
+.spec-actions,.act-group { flex-wrap:wrap }
+.spec-actions .btn { padding:0 8px }
+.specimen-title,.specimen-desc,.m-desc,.m-info,.spec-source,.chip,.gal-meta { overflow-wrap:anywhere; min-width:0 }
+.chip { white-space:normal }
+.specimen { min-width:0 }
+.m-info .cmd-bar code { white-space:pre-wrap; overflow-wrap:anywhere }
+#film { width:min(94vw,1100px); padding:0; border:none; border-radius:12px; color:var(--ink); background:var(--surface) }
+#film::backdrop { background:rgb(12 15 20 / 75%) }
+#film div { display:flex; justify-content:space-between; align-items:center; padding:12px 16px; gap:12px; font-size:13px }
+#film video { display:block; width:100%; max-height:78vh; background:black; aspect-ratio:16/9 }
+@media(max-width:1120px) {
+ .editorial-hero { grid-template-columns:1fr;gap:18px }
+ .kpi-cell { padding:10px }
+}
+@media(max-width:600px) {
+ .kpi-strip { grid-template-columns:repeat(4,minmax(0,1fr)) }
+ .kpi-cell:nth-child(-n+2) { border-bottom:none; border-right:1px solid var(--border) }
+ .kpi-cell { padding:10px 5px; text-align:center }
+ .kpi-cell strong { font-size:18px }
+ .kpi-cell span { font-size:10px; white-space:normal }
+ .topbar { gap:6px; padding:0 12px }
+ .topbar-left,.topbar-right { gap:6px }
+ .search-kbd,.sync-pill { display:none }
+ .filterbar,.hero-links { gap:6px }
+ .filterbar .btn,.hero-links .btn { padding:0 8px; height:36px }
+ .filterbar #group { width:100% }
+ .editorial-hero { margin-bottom:14px; padding-bottom:14px }
+ .list-toolbar { flex-wrap:wrap }
+ .specimen-grid { grid-template-columns:minmax(0,1fr) }
+ .modal-grid { grid-template-columns:minmax(0,1fr) }
+}

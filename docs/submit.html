@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>分享模板 · TeX Index</title>
+    <meta name="referrer" content="no-referrer" />
+    <link rel="stylesheet" href="./styles.css?v=3" />
+    <link rel="stylesheet" href="./submit.css" />
+  </head>
+  <body>
+    <main class="sheet">
+      <nav>
+        <a href="./">← TeX Index</a><a href="#community">社区分享</a
+        ><a href="https://github.com/SuiYueMengHen/latex-templates-hub/blob/main/CONTRIBUTING.md"
+          >审核指南 / Guide</a
+        >
+      </nav>
+      <header>
+        <div class="eyebrow">TeX Index / Community</div>
+        <h1>分享你的 LaTeX 模板</h1>
+        <p>
+          填写信息，选择源文件，在 GitHub
+          确认公开投稿。维护者核对授权和文件后决定是否合并。请先删除个人资料、密钥、未发表内容和无权分享的校徽、字体或图片。
+        </p>
+      </header>
+      <form id="submission">
+        <fieldset>
+          <legend>01　作品信息</legend>
+          <label
+            >模板名称<input name="title" required maxlength="80" placeholder="例如　中文实验报告"
+          /></label>
+          <label
+            >原作者或团队<input name="author" required maxlength="80" placeholder="用于署名的公开名称"
+          /></label>
+          <label
+            >作品类型<select name="origin" required>
+              <option value="">请选择</option>
+              <option value="original">本人原创</option>
+              <option value="adapted">基于他人模板改编</option>
+              <option value="third-party">他人开源作品</option>
+            </select></label
+          >
+          <label
+            >原始来源（原创可选）<input type="url" name="source" maxlength="300" placeholder="https://…"
+          /></label>
+          <label
+            >开源许可<input
+              name="license"
+              required
+              maxlength="80"
+              list="licenses"
+              placeholder="例如　MIT 或 LPPL-1.3c"
+            />
+            <datalist id="licenses">
+              <option>MIT</option>
+              <option>LPPL-1.3c</option>
+              <option>Apache-2.0</option>
+              <option>BSD-3-Clause</option>
+              <option>CC-BY-4.0</option>
+              <option>CC-BY-SA-4.0</option>
+              <option>GPL-3.0-or-later</option>
+            </datalist>
+          </label>
+          <label
+            >分类<select name="category" required>
+              <option value="">请选择</option>
+              <option value="slides">演示文稿</option>
+              <option value="thesis">学位论文</option>
+              <option value="books">书籍</option>
+              <option value="papers">论文与预印本</option>
+              <option value="resumes">简历</option>
+              <option value="posters">海报</option>
+              <option value="notes">笔记与讲义</option>
+              <option value="homework-exams">作业与试卷</option>
+              <option value="diagrams">科研绘图</option>
+            </select></label
+          >
+          <label class="wide"
+            >用途、依赖、改动及授权说明<textarea
+              name="description"
+              required
+              maxlength="600"
+              rows="4"
+              placeholder="面向谁？需要哪些字体、宏包？改编了哪些部分？授权依据在哪里？"
+            ></textarea>
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>02　源文件</legend>
+          <label
+            >编译引擎<select name="engine" required>
+              <option>XeLaTeX</option>
+              <option>LuaLaTeX</option>
+              <option>pdfLaTeX</option>
+            </select></label
+          >
+          <label
+            >入口文件（含包内相对路径）<input name="entry" value="main.tex" required maxlength="160"
+          /></label>
+          <label class="wide"
+            >选择 .tex 单文件或 .zip 压缩包<input type="file" accept=".tex,.zip" id="file" required
+          /></label>
+          <p class="wide">
+            小型 UTF-8 单文件可随草稿提交。较大的文件和多文件项目请打包为 ZIP（最大 8
+            MiB），保留许可和依赖，并在 GitHub 确认页拖入同一份
+            ZIP。此页面只在本机处理文件，不会上传到第三方服务器。
+          </p>
+          <label class="wide confirm"
+            ><input
+              type="checkbox"
+              required
+              name="rights"
+            />我有权按所填许可公开分发这些文件，已移除隐私信息，同意公开审核。</label
+          >
+        </fieldset>
+        <button class="btn primary" type="submit">生成投稿草稿</button>
+        <p id="status" role="status" aria-live="polite"></p>
+        <div id="ready" hidden>
+          <h2>03　确认并提交</h2>
+          <p id="next"></p>
+          <pre id="summary"></pre>
+          <a id="issue" class="btn primary" target="_blank" rel="noopener noreferrer"
+            >在 GitHub 确认公开投稿</a
+          >
+          <details>
+            <summary>登录后草稿丢失或链接过长？</summary>
+            <p>
+              复制完整内容，粘贴到
+              <a
+                href="https://github.com/SuiYueMengHen/latex-templates-hub/issues/new"
+                target="_blank"
+                rel="noopener"
+                >新 Issue</a
+              >，填写标题，必要时附上 ZIP。
+            </p>
+            <textarea id="draft" readonly rows="6" aria-label="完整投稿内容"></textarea>
+          </details>
+        </div>
+      </form>
+      <section id="community">
+        <div class="eyebrow">Community / Reviewed</div>
+        <h2>社区分享</h2>
+        <p>仅展示经维护者审阅并合并的投稿。运行前仍需检查源码与许可，建议在隔离环境中编译。</p>
+        <div id="published" aria-live="polite"></div>
+      </section>
+    </main>
+    <script src="./submit.js" type="module"></script>
+  </body>
+</html>
