@@ -203,3 +203,9 @@ All non-original templates remain licensed under their respective upstream open-
 | `thesis/pgcomp-ufba` | PGCOMP-UFBA | `MIT` | `37195a4dd5` | [https://github.com/PGCOMP-UFBA/pgcomp-ufba-latex](https://github.com/PGCOMP-UFBA/pgcomp-ufba-latex) |
 | `papers/phd-proposal` | Noga H. Rotman | `MIT` | `e233183840` | [https://github.com/r02b/Latex-PhD_Proposal_Template](https://github.com/r02b/Latex-PhD_Proposal_Template) |
 | `slides/novabeamer` | Riccardo Martelli | `LPPL-1.3c` | `4ff5acbab2` | [https://github.com/Riccardo-Martelli/NovaBeamer-Theme](https://github.com/Riccardo-Martelli/NovaBeamer-Theme) |
+| `books/sidenotesplus` | Anton Vrba | `LPPL-1.3c` | `9dacce2dd8` | [https://github.com/anton-vrba/sidenotesplus](https://github.com/anton-vrba/sidenotesplus) |
+| `resumes/open-cv` | tobethieren | `LPPL-1.3c` | `035bcc1703` | [https://github.com/tobethieren/open-cv-template](https://github.com/tobethieren/open-cv-template) |
+| `resumes/full-width-cv` | Ali Habibi | `MIT` | `c985ee6e6e` | [https://github.com/tahahb79/Full-Width-Academic-Industry-CV-Resume-Template](https://github.com/tahahb79/Full-Width-Academic-Industry-CV-Resume-Template) |
+| `thesis/dccuchile-tesis` | ADI / FCFM, Universidad de Chile | `MIT` | `63d5aac7b8` | [https://github.com/dccuchile/memoria-tesis-latex](https://github.com/dccuchile/memoria-tesis-latex) |
+| `homework-exams/bracu-exam` | Mahdi Moosa | `MIT` | `e8e1b72267` | [https://github.com/mahdi-moosa/bracu_exam_template](https://github.com/mahdi-moosa/bracu_exam_template) |
+| `notes/chitshit` | Puyan | `MIT` | `2b6b186744` | [https://github.com/Purestone/chitshit](https://github.com/Purestone/chitshit) |

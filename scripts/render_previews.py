@@ -1697,6 +1697,48 @@ SPECS = {
             ("03-table", 11, "三线表与简洁页脚样式", "Booktabs Table & Minimalist Footer"),
         ],
     ),
+    "books/sidenotesplus": (
+        "tests-sidenoteplus.pdf",
+        [
+            ("01-notes", 1, "宽边注、边引文与警告批注排版", "Margin Notes, Side Citations & Alerts"),
+            ("02-figures", 2, "双面镜像边栏图与跨版面大图", "Twoside Margin & Full-Width Figures"),
+        ],
+    ),
+    "resumes/open-cv": (
+        "cv.pdf",
+        [
+            ("01-page1", 1, "Open CV 深蓝时间轴与技能标签页", "Open CV Navy Timeline & Skill Pills"),
+            ("02-page2", 2, "项目与扩展经历页", "Projects & Extended Experience Page"),
+        ],
+    ),
+    "resumes/full-width-cv": (
+        "cv-template.pdf",
+        [
+            ("01-page1", 1, "Palatino 满宽青蓝学术简历首页", "Full-Width Palatino Academic CV Page 1"),
+            ("02-page2", 2, "技能与推荐人续页", "Skills & References Page 2"),
+        ],
+    ),
+    "thesis/dccuchile-tesis": (
+        "main.pdf",
+        [
+            ("01-cover", 1, "智利大学西语学位论文封面", "U. de Chile Spanish Thesis Cover"),
+            ("02-toc", 5, "自动目录页", "Table of Contents"),
+            ("03-chapter", 8, "第 1 章西语正文排版", "Chapter 1 Spanish Body Layout"),
+        ],
+    ),
+    "homework-exams/bracu-exam": (
+        "bracu_exam_template.pdf",
+        [
+            ("01-part-a", 1, "BRACU 试卷卷头与选择题", "BRACU Exam Header & MCQs"),
+            ("02-part-b", 2, "横线/方框/虚线多种答题区", "Ruled, Boxed & Dotted Answer Spaces"),
+        ],
+    ),
+    "notes/chitshit": (
+        "meta_cheatsheet.pdf",
+        [
+            ("01-sheet", 1, "A4 横版 7 栏彩色语义速查卡", "7-Column Landscape Semantic Cheatsheet"),
+        ],
+    ),
 }
 
 # Optional per-module PDF overrides relative to template dir (used for multi-diagram collections)

@@ -1,0 +1,60 @@
+Open CV Template for LaTeX
+Manifest
+Copyright (C) 2026 Tobe Thieren
+
+This manifest lists the files that constitute the Work for the purposes of the
+LaTeX Project Public License (LPPL), version 1.3c or later.
+
+Root files
+----------
+README.md
+LICENSE
+Makefile
+build.ps1
+manifest.txt
+
+LaTeX class files
+-----------------
+src/shared/opencv.cls
+src/shared/opencv-nl.def
+src/shared/opencv-icons.tex   (generated; contains Font Awesome Free icon
+                               outlines, see the third-party notice below)
+
+Example documents
+-----------------
+src/en/profile.tex
+src/en/cv.tex
+src/en/letter.tex
+src/en/sections/experience.tex
+src/en/sections/education.tex
+src/en/sections/skills.tex
+src/en/sections/projects.tex
+src/en/sections/other.tex
+
+src/nl/profiel.tex
+src/nl/cv.tex
+src/nl/brief.tex
+src/nl/secties/ervaring.tex
+src/nl/secties/opleiding.tex
+src/nl/secties/vaardigheden.tex
+src/nl/secties/projecten.tex
+src/nl/secties/overige.tex
+
+Tools and documentation
+-----------------------
+tools/ats-check.py
+tools/cv-lint.py
+tools/make-icons.py
+tools/example-vacancy.txt
+docs/cv-guide.md
+.github/workflows/build.yml
+
+Third-party material (not part of the Work)
+-------------------------------------------
+assets/fonts/*.otf          Source Sans Pro, (C) Adobe, SIL Open Font License
+                            1.1; see assets/fonts/LICENSE.txt.
+Icon outlines in            Font Awesome Free 5, (C) Fonticons, Inc.,
+src/shared/opencv-icons.tex CC BY 4.0 (https://fontawesome.com/license/free).
+
+Other assets in assets/ are part of the Work only if they are original files
+created by the copyright holder and intended for distribution under LPPL.

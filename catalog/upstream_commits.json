@@ -810,5 +810,29 @@
   "slides/novabeamer": {
     "url": "https://github.com/Riccardo-Martelli/NovaBeamer-Theme",
     "commit": "4ff5acbab22d158c3af1699e9a3590ec24cad6e5"
+  },
+  "books/sidenotesplus": {
+    "url": "https://github.com/anton-vrba/sidenotesplus",
+    "commit": "9dacce2dd84d8a7989ee72edae106b5ca5edae37"
+  },
+  "resumes/open-cv": {
+    "url": "https://github.com/tobethieren/open-cv-template",
+    "commit": "035bcc17038323ca5b7edab132ad22ce5345b8cf"
+  },
+  "resumes/full-width-cv": {
+    "url": "https://github.com/tahahb79/Full-Width-Academic-Industry-CV-Resume-Template",
+    "commit": "c985ee6e6e87d68435a3263f5149fcb7fa65c914"
+  },
+  "thesis/dccuchile-tesis": {
+    "url": "https://github.com/dccuchile/memoria-tesis-latex",
+    "commit": "63d5aac7b8f1d664414a92bcf4aa964f47007ac7"
+  },
+  "homework-exams/bracu-exam": {
+    "url": "https://github.com/mahdi-moosa/bracu_exam_template",
+    "commit": "e8e1b722670990cb7b7dbf6299ae452f3be0dd12"
+  },
+  "notes/chitshit": {
+    "url": "https://github.com/Purestone/chitshit",
+    "commit": "2b6b186744b8ee1fa4653af0d8ca6a218a30e2fd"
   }
 }

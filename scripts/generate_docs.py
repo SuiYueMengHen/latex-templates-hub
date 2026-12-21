@@ -7266,6 +7266,232 @@ TEMPLATES = [
             "已将示例图路径替换为 example-image-a 并修正扁平目录后的 novabeamer-ref 引用路径。"
         ],
     },
+    {
+        "id": "books/sidenotesplus",
+        "category": "books", "slug": "sidenotesplus",
+        "name_zh": "sidenotesplus 双面对称宽边注书籍/报告宏包",
+        "name_en": "sidenotesplus Twoside Margin Notes & Wide-Figure Package (LPPL-1.3c)",
+        "tagline_zh": "LPPL-1.3c 经典宽边注宏包增强版，支持边栏图表、边引文、红色批注与跨栏大图",
+        "tagline_en": "LPPL-1.3c margin notes, side figures/tables, side citations & full-width floats",
+        "description_zh": "由 Anton Vrba 维护的宽边注排版宏包 sidenotesplus（anton-vrba/sidenotesplus，LPPL-1.3c 协议）。兼容标准 article/book 等文档类并保留双面对称布局，提供浮动/固定边注、边栏图表与边栏表格、侧边题注（sidecaption）、红色修订批注（\\sidealert）、biblatex 边引文及跨越边栏的通栏大图。仅收录纯净源码与示例，已剔除预编译 PDF。",
+        "description_en": "Margin-note and wide-float package by Anton Vrba (LPPL-1.3c). Preserves twoside symmetry across standard LaTeX classes with floating/fixed margin notes, margin figures and tables, side captions, toggleable red \\sidealert notes, biblatex side citations, and full-width spanning figures. Omitted prebuilt PDFs.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "Anton Vrba", "upstream_url": "https://github.com/anton-vrba/sidenotesplus", "stars": 0,
+        "entry": "tests-sidenoteplus.tex", "cls_file": "sidenotesplus.sty", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf tests-sidenoteplus.tex", "manual_cmd": "pdflatex tests-sidenoteplus.tex && pdflatex tests-sidenoteplus.tex",
+        "compile_status": "verified",
+        "tags": ["书籍", "边注", "教材排版", "Tufte", "LPPL-1.3c"],
+        "highlights_zh": [
+            "无需替换整个文档类即可给任意教材/讲义/报告加上 Tufte 式宽边注",
+            "原生支持双面对称、边栏图表、侧边题注与跨越边栏的通栏大图",
+            "内置可开关的 \\sidealert 修订提示与 biblatex 边引文接口",
+            "pdfLaTeX 干净编译（rc=0，4 页，200.6 KB，5.5s）"
+        ],
+        "highlights_en": [
+            "Adds Tufte-style wide margins to standard article/book classes without lock-in",
+            "Preserves twoside symmetry with margin floats, side captions & full-width figures",
+            "Includes toggleable red \\sidealert review marks and biblatex side citations",
+            "Clean pdfLaTeX build (rc=0, 4 pages, 200.6 KB, 5.5s)"
+        ],
+        "options_table": [
+            ("alerton", "批注开关", "启用", "关闭后自动隐藏所有 \\sidealert 修订提示"),
+            ("tests-sidenoteplusRagged.tex", "左对齐示例", "-", "附带非两端对齐边注演示")
+        ],
+        "ai_tips_zh": [
+            "配合 geometry 的 marginparwidth=55mm 和 marginparsep=10mm 可获得最佳教材阅读比例。"
+        ],
+        "troubleshooting_zh": [
+            "示例已直接使用 TeX Live 自带 mwe 占位图，默认双遍 pdfLaTeX 零报错。"
+        ],
+    },
+    {
+        "id": "resumes/open-cv",
+        "category": "resumes", "slug": "open-cv",
+        "name_zh": "Open CV 模块化英荷双语简历与求职信套装（SourceSansPro）",
+        "name_en": "Open CV Modular EN/NL XeLaTeX Resume & Cover Letter Suite (LPPL-1.3c)",
+        "tagline_zh": "LPPL-1.3c 现代深蓝时间轴 + 技能标签胶囊简历，附英/荷双语求职信与 SIL-OFL 字体",
+        "tagline_en": "LPPL-1.3c modern navy timeline CV + cover letter with bundled SIL-OFL SourceSansPro",
+        "description_zh": "由 tobethieren 维护的现代化模块化简历与求职信套装（tobethieren/open-cv-template，LPPL-1.3c 协议）。完整涵盖英语（src/en/）与荷兰语（src/nl/）两套 CV 及配套求职信模板，采用深蓝垂直时间轴、精致图标与浅灰圆角技能标签胶囊，并内置完整 SIL-OFL 许可的 SourceSansPro 七字重字体。本仓库已移除占位头像照片及构建脚本并注释 \\photo/\\foto 调用，默认无头像干净开箱即用。",
+        "description_en": "Modern modular CV and cover letter suite (LPPL-1.3c) supporting both English (src/en/) and Dutch (src/nl/). Features a refined navy timeline axis, crisp iconography, subtle gray skill pills, and 7 bundled SIL-OFL SourceSansPro weights. Stripped the photo placeholder, previews, and build scripts; commented optional \\photo/\\foto calls.",
+        "lang": "en", "engine": "XeLaTeX", "license": "LPPL-1.3c", "origin": "github",
+        "author": "tobethieren", "upstream_url": "https://github.com/tobethieren/open-cv-template", "stars": 0,
+        "entry": "cv.tex", "cls_file": "src/shared/opencv.cls", "work_dir": "src/en",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex cv.tex", "manual_cmd": "xelatex cv.tex && xelatex cv.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "求职信", "荷兰语", "时间轴", "LPPL-1.3c"],
+        "highlights_zh": [
+            "库内最具现代工程美感的简历模板之一：深蓝时间轴 + 圆角技能胶囊",
+            "同时附带英语（src/en/）与荷兰语（src/nl/）CV 及配套求职信",
+            "内置 7 字重 SIL-OFL SourceSansPro 字体，跨平台 XeLaTeX 排版完全一致",
+            "XeLaTeX 干净编译（rc=0，2 页，38.1 KB，5.9s）"
+        ],
+        "highlights_en": [
+            "Crisp modern navy timeline layout with rounded skill tags and icons",
+            "Includes English & Dutch CV and matching cover letter templates",
+            "Bundles 7 SIL-OFL SourceSansPro weights for identical cross-platform output",
+            "Clean XeLaTeX build (rc=0, 2 pages, 38.1 KB, 5.9s)"
+        ],
+        "options_table": [
+            ("src/en/cv.tex / letter.tex", "英文套装", "默认", "英文简历与配套求职信"),
+            ("src/nl/cv.tex / brief.tex", "荷兰语套装", "-", "荷兰语本地化简历与求职信")
+        ],
+        "ai_tips_zh": [
+            "请在 src/en 或 src/nl 工作目录下使用 XeLaTeX 编译，以便相对路径加载 ../../assets/fonts/ 字体。"
+        ],
+        "troubleshooting_zh": [
+            "已注释 profile.tex / profiel.tex 中的可选头像引用，如需头像可自行填入图片后取消注释。"
+        ],
+    },
+    {
+        "id": "resumes/full-width-cv",
+        "category": "resumes", "slug": "full-width-cv",
+        "name_zh": "Full-Width 满宽学术与工业通用简历模板（Palatino，2026）",
+        "name_en": "Full-Width Academic & Industry CV Template (Palatino, MIT, 2026)",
+        "tagline_zh": "MIT 2026 极简 10.7 KB 满宽简历类，Palatino 衬线 + 青蓝分隔线 + 图标对齐",
+        "tagline_en": "Lightweight 2026 MIT Palatino & teal full-width CV for academia and industry",
+        "description_zh": "由 Ali Habibi 于 2026 年发布的满宽学术与工业双用简历模板（tahahb79/Full-Width-Academic-Industry-CV-Resume-Template，MIT 协议，仅 10.7 KB）。采用经典 Palatino 衬线排版与青蓝细分割线，去除冗余侧边栏以最大化信息密度，内置教育、论文发表、科研项目、工作经历、技能与推荐人区块，且全部个人字段均为干净占位符。",
+        "description_en": "Clean full-width academic and industry CV template (MIT, 2026, 10.7 KB) by Ali Habibi. Pairs Palatino serif typography with crisp teal rules, inline icons, and zero wasted margins across education, publications, projects, experience, skills, and references. All sample fields use generic placeholders.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Ali Habibi", "upstream_url": "https://github.com/tahahb79/Full-Width-Academic-Industry-CV-Resume-Template", "stars": 0,
+        "entry": "cv-template.tex", "cls_file": "resume.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf cv-template.tex", "manual_cmd": "pdflatex cv-template.tex && pdflatex cv-template.tex",
+        "compile_status": "verified",
+        "tags": ["简历", "学术简历", "Palatino", "ATS", "MIT"],
+        "highlights_zh": [
+            "2026 年极简轻量实现（仅 4 个纯文本文件，10.7 KB）",
+            "Palatino 经典衬线 + 青蓝细横线，ATS 友好且兼顾高信息密度",
+            "所有示例姓名、邮箱、电话与推荐人均为通用占位符，开箱即改",
+            "pdfLaTeX 干净编译（rc=0，2 页，79.7 KB，2.3s）"
+        ],
+        "highlights_en": [
+            "Minimal 2026 release (4 pure-text files, 10.7 KB)",
+            "Palatino serif + teal section rules with high ATS readability",
+            "Every contact and reference field is a clean generic placeholder",
+            "Clean pdfLaTeX build (rc=0, 2 pages, 79.7 KB, 2.3s)"
+        ],
+        "options_table": [
+            ("resume.cls", "文档类", "-", "封装顶部居中联系方式、区块标题与条目宏")
+        ],
+        "ai_tips_zh": [
+            "如需压缩为一页单页简历，可将页边距与 \\vspace 略微收紧并精简推荐人区。"
+        ],
+        "troubleshooting_zh": [
+            "全套零外部字体与图片依赖，在标准 TeX Live 下秒速编译。"
+        ],
+    },
+    {
+        "id": "thesis/dccuchile-tesis",
+        "category": "thesis", "slug": "dccuchile-tesis",
+        "name_zh": "智利大学（U. de Chile）FCFM 官方西语学位论文文档类",
+        "name_en": "Universidad de Chile FCFM Spanish Thesis Class (umemoria.cls, MIT)",
+        "tagline_zh": "拉美智利 MIT 西班牙语本/硕学位论文官方模板（umemoria.cls），清爽极简零依赖",
+        "tagline_en": "Official MIT Spanish thesis & memoria class from Universidad de Chile FCFM (LATAM)",
+        "description_zh": "由智利大学物理与数学科学学院（FCFM, Universidad de Chile）开源维护的西班牙语学位论文与毕业设计文档类（dccuchile/memoria-tesis-latex，MIT 协议，仅 24 KB）。支持 Memoria de Título 与 Tesis de Magíster 双学位模式，涵盖西语封面、指导教师与答辩委员会、致谢、自动目录、分章正文、附录与参考文献。已剥离校徽与学院 PDF，改为 LOGO 安全占位框并调整间距消除文字接触。",
+        "description_en": "Official Spanish thesis and memoria class from FCFM at Universidad de Chile (MIT, 24 KB). Supports both undergraduate Memoria and MSc Tesis layouts with committee frontmatter, acknowledgments, TOC, chapters, appendices, and BibTeX. Stripped university crest PDFs in favor of a spaced LOGO placeholder and mwe sample figure.",
+        "lang": "es", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "ADI / FCFM, Universidad de Chile", "upstream_url": "https://github.com/dccuchile/memoria-tesis-latex", "stars": 0,
+        "entry": "main.tex", "cls_file": "umemoria.cls", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf main.tex", "manual_cmd": "pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex",
+        "compile_status": "verified",
+        "tags": ["学位论文", "智利", "拉美", "西班牙语", "MIT"],
+        "highlights_zh": [
+            "补齐拉美智利顶尖高校西班牙语学位论文官方模板（仅 24 KB）",
+            "清晰分章组织（intro / cap2 / cap3 / conclu / anexoA / bibliografia.bib）",
+            "已剥离校徽 PDF 并修正 umemoria.cls 占位框与文字间距",
+            "pdfLaTeX 干净编译（rc=0，20 页，133.9 KB，4.9s）"
+        ],
+        "highlights_en": [
+            "Adds Universidad de Chile's official Spanish thesis class (only 24 KB)",
+            "Clean multi-file chapter layout with bibliography and appendices",
+            "Stripped crest PDFs and refined LOGO box spacing on the title page",
+            "Clean pdfLaTeX build (rc=0, 20 pages, 133.9 KB, 4.9s)"
+        ],
+        "options_table": [
+            ("umemoria.cls", "论文类", "MIT", "支持 Memoria（本科）与 Tesis（硕士）选项")
+        ],
+        "ai_tips_zh": [
+            "编译后运行 bibtex main 即可生成西班牙语规范参考文献表。"
+        ],
+        "troubleshooting_zh": [
+            "已为 umemoria.cls 中的 imagenes/escudoU2014.pdf 添加 \\IfFileExists 安全占位框（1.4cm + 0.35cm 间距）。"
+        ],
+    },
+    {
+        "id": "homework-exams/bracu-exam",
+        "category": "homework-exams", "slug": "bracu-exam",
+        "name_zh": "孟加拉国 BRAC 大学标准考试试卷模板（南亚高校）",
+        "name_en": "BRAC University Exam Paper Template (Bangladesh, South Asia, MIT)",
+        "tagline_zh": "南亚孟加拉国 MIT 轻量 exam.cls 试卷模板，含分卷、右栏分值、多图题与四类答题区",
+        "tagline_en": "South Asian MIT exam.cls paper template with parts, MCQ, figure grids & 4 answer areas",
+        "description_zh": "由 Mahdi Moosa 为孟加拉国 BRAC 大学编写的轻量级标准试卷模板（mahdi-moosa/bracu_exam_template，MIT 协议，仅 5.8 KB）。基于 exam.cls，内置课程信息宏与学生姓名/学号卷头、Part A/B 分卷与连续题号继承、右栏括号分值、单行选择题、三列并行插图题，以及留白、横线、方框、虚线与短填词行五种答题区样式。已移除校徽 PDF 并替换为 LOGO 占位框与 mwe 示例图。",
+        "description_en": "Lightweight exam.cls paper template from BRAC University, Bangladesh (MIT, 5.8 KB). Expands South Asian coverage beyond India with course-header macros, Part A/B question numbering, right-margin bracketed points, inline MCQs, 3-up figure rows, and blank/ruled/boxed/dotted/short answer spaces. Replaced crest PDFs with LOGO and mwe placeholders.",
+        "lang": "en", "engine": "pdfLaTeX", "license": "MIT", "origin": "github",
+        "author": "Mahdi Moosa", "upstream_url": "https://github.com/mahdi-moosa/bracu_exam_template", "stars": 0,
+        "entry": "bracu_exam_template.tex", "cls_file": "exam.cls (TeX Live)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -pdf bracu_exam_template.tex", "manual_cmd": "pdflatex bracu_exam_template.tex && pdflatex bracu_exam_template.tex",
+        "compile_status": "verified",
+        "tags": ["试卷", "考试", "孟加拉国", "南亚", "MIT"],
+        "highlights_zh": [
+            "将南亚高校覆盖由印度拓展至第二国（孟加拉国 BRAC University）",
+            "一次性演示五种常见卷面答题区（留白/横线/方框/虚线/短填空）",
+            "仅 3 个文件（5.8 KB），已移除校徽 PDF 并使用 mwe 占位图",
+            "pdfLaTeX 干净编译（rc=0，2 页，102.3 KB，1.8s）"
+        ],
+        "highlights_en": [
+            "Second South Asian country represented in the hub (Bangladesh)",
+            "Demonstrates blank, ruled, boxed, dotted, and short answer areas",
+            "Tiny 5.8 KB footprint with LOGO and mwe figure placeholders",
+            "Clean pdfLaTeX build (rc=0, 2 pages, 102.3 KB, 1.8s)"
+        ],
+        "options_table": [
+            ("\\courseCode / \\examMarks", "卷头宏", "-", "集中管理课程号、学期、时长与总分"),
+            ("\\printanswers", "答案开关", "可选", "可快速切换学生卷与参考答案卷")
+        ],
+        "ai_tips_zh": [
+            "将 \\documentclass[12pt]{exam} 改为 [12pt,answers] 即可一键导出含标准答案的教师阅卷版。"
+        ],
+        "troubleshooting_zh": [
+            "已将原示例中的 5 处校徽图替换为卷头 LOGO 占位框与 mwe example-image-a/b/c。"
+        ],
+    },
+    {
+        "id": "notes/chitshit",
+        "category": "notes", "slug": "chitshit",
+        "name_zh": "Chitshit 7 栏横版彩色语义高密度考前速查卡（2025）",
+        "name_en": "Chitshit 7-Column Landscape Semantic Exam Cheatsheet (MIT, 2025)",
+        "tagline_zh": "MIT 2025 超高密度 A4 横版 7 栏 5pt 速查表，黄底荧光横幅 + 4 色语义标记",
+        "tagline_en": "MIT 2025 ultra-dense A4-landscape 7-column 5pt reference sheet w/ semantic colors",
+        "description_zh": "由 Puyan 于 2025 年发布的超高信息密度考前速查卡模板（Purestone/chitshit，MIT 协议，零图片纯文本）。采用 A4 横版 7 栏、5pt 紧凑排版与极窄页边距，通过荧光黄主题横幅（\\hlhighlight）及蓝/青/紫/绿四色语义命令（\\sectitle、\\concept、\\procname、\\category）实现极速视觉检索。附带自述用法卡与两份计算机课程示例。已为未安装的 Verdana 字体添加 \\IfFontExistsTF -> texgyreheros 开源回退。",
+        "description_en": "Ultra-dense A4-landscape 7-column 5pt reference sheet template (MIT, 2025, zero assets). Uses yellow section banners and 4 semantic accent commands (title, concept, process, category) for rapid exam lookup. Bundles a self-documenting meta sheet plus two CS course examples. Added portable \\IfFontExistsTF Verdana -> texgyreheros fallback.",
+        "lang": "en", "engine": "XeLaTeX", "license": "MIT", "origin": "github",
+        "author": "Puyan", "upstream_url": "https://github.com/Purestone/chitshit", "stars": 0,
+        "entry": "meta_cheatsheet.tex", "cls_file": "article + multicol (7 cols)", "work_dir": ".",
+        "compile_cmd": "latexmk -norc -no-shell-escape -xelatex meta_cheatsheet.tex", "manual_cmd": "xelatex meta_cheatsheet.tex && xelatex meta_cheatsheet.tex",
+        "compile_status": "verified",
+        "tags": ["速查卡", "复习", "A4横版", "7栏", "MIT"],
+        "highlights_zh": [
+            "与库内 3 栏数学速查卡明显区分：主打 7 栏 5pt 极高密度知识索引",
+            "内置荧光黄主题条 + 四色语义标签宏，考场翻阅定位效率极高",
+            "零位图纯文本，已添加 Verdana -> TeX Gyre Heros 自动开源字体回退",
+            "XeLaTeX 干净编译（rc=0，1 页满版 7 栏，51.6 KB，4.0s）"
+        ],
+        "highlights_en": [
+            "Distinct from existing 3-column cheatsheets: ultra-dense 7-column 5pt grid",
+            "Yellow section highlights + 4-color semantic markup for instant lookup",
+            "Zero-asset pure text with portable Verdana -> TeX Gyre Heros fallback",
+            "Clean XeLaTeX build (rc=0, 1 dense landscape page, 51.6 KB, 4.0s)"
+        ],
+        "options_table": [
+            ("multicols{7}", "栏数配置", "7 栏", "可自由调整为 6/8/9 栏"),
+            ("\\fontsize{5pt}{5pt}", "字号密度", "5pt", "可调至 4.5pt 以容纳更多条目")
+        ],
+        "ai_tips_zh": [
+            "另有 COMP5310_cheatsheet.tex 与 INFO6007_cheatsheet.tex 两份完整实战范例可参考。"
+        ],
+        "troubleshooting_zh": [
+            "已将 meta_cheatsheet.tex 与 INFO6007_cheatsheet.tex 中的 Verdana 包裹 \\IfFontExistsTF 安全回退。"
+        ],
+    },
 ]
 
 def assert_no_emoji(text, ctx):

@@ -1825,5 +1825,59 @@
     "time_s": 8.5,
     "pdf": "novabeamer-example.pdf",
     "tail": ""
+  },
+  "books/sidenotesplus": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 4,
+    "size_kb": 200.6,
+    "time_s": 5.5,
+    "pdf": "tests-sidenoteplus.pdf",
+    "tail": ""
+  },
+  "resumes/open-cv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 38.1,
+    "time_s": 5.9,
+    "pdf": "src/en/cv.pdf",
+    "tail": ""
+  },
+  "resumes/full-width-cv": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 79.7,
+    "time_s": 2.3,
+    "pdf": "cv-template.pdf",
+    "tail": ""
+  },
+  "thesis/dccuchile-tesis": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 20,
+    "size_kb": 133.9,
+    "time_s": 4.9,
+    "pdf": "main.pdf",
+    "tail": ""
+  },
+  "homework-exams/bracu-exam": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 2,
+    "size_kb": 102.3,
+    "time_s": 1.8,
+    "pdf": "bracu_exam_template.pdf",
+    "tail": ""
+  },
+  "notes/chitshit": {
+    "status": "OK",
+    "rc": 0,
+    "pages": 1,
+    "size_kb": 51.6,
+    "time_s": 4.0,
+    "pdf": "meta_cheatsheet.pdf",
+    "tail": ""
   }
 }
