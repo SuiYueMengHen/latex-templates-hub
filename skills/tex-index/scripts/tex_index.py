@@ -4,16 +4,26 @@ import argparse
 import json
 from pathlib import Path
 import shutil
+import ssl
 import sys
 import urllib.request
 
 SITE = "https://suiyuemenghen.github.io/latex-templates-hub/"
 
 
+def tls_context():
+    context = ssl.create_default_context()
+    # Some macOS Python distributions have no configured CA bundle.
+    if (sys.platform == "darwin" and not context.get_ca_certs()
+            and Path("/etc/ssl/cert.pem").is_file()):
+        context.load_verify_locations(cafile="/etc/ssl/cert.pem")
+    return context
+
+
 def load(root):
     if root:
         return json.loads((root / "docs/data/entries.json").read_text(encoding="utf-8"))
-    with urllib.request.urlopen(SITE + "data/entries.json", timeout=18) as r:
+    with urllib.request.urlopen(SITE + "data/entries.json", timeout=18, context=tls_context()) as r:
         return json.load(r)
 
 

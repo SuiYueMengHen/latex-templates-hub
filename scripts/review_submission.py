@@ -7,11 +7,13 @@ import io
 import json
 from pathlib import Path
 import re
+import ssl
 import stat
+import sys
 import subprocess
 import unicodedata
 from urllib.parse import urlsplit
-from urllib.request import HTTPRedirectHandler, build_opener
+from urllib.request import HTTPRedirectHandler, HTTPSHandler, build_opener
 import zipfile
 
 REPO = "SuiYueMengHen/latex-templates-hub"
@@ -68,10 +70,20 @@ class GithubRedirects(HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+def tls_context():
+    context = ssl.create_default_context()
+    # Some macOS Python distributions have no configured CA bundle.
+    if (sys.platform == "darwin" and not context.get_ca_certs()
+            and Path("/etc/ssl/cert.pem").is_file()):
+        context.load_verify_locations(cafile="/etc/ssl/cert.pem")
+    return context
+
+
 def download(body):
     urls = re.findall(ATTACHMENT,body)
     check(len(urls)==1,"Attach exactly one .zip to the GitHub issue")
-    with build_opener(GithubRedirects).open(urls[0],timeout=30) as response:
+    opener = build_opener(GithubRedirects, HTTPSHandler(context=tls_context()))
+    with opener.open(urls[0],timeout=30) as response:
         return response.read(LIMIT+1)
 
 
